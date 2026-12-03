@@ -1,0 +1,39 @@
+TRACE  dataset locomo, setting pooled (pooled), question 638, SNN seed 1
+question: When did Tim start playing the violin?
+gold chunk(s): 2568 "Tim: I've been playing for about four months now and it's been an amazing advent"
+memory size 5882 chunks; readout depth (global inhibition) top_k = 50; RRF weights {'bm25': 1.0, 'dense': 1.0, 'snn': 0.5}; rerank depth 30
+
+address neurons above theta (would fire without the global inhibition):
+  theta 0.01 :   5882 above theta -> list length  50; list length set by inhibition (stops at top_k)   <- tuned
+  theta 0.2  :    448 above theta -> list length  50; list length set by inhibition (stops at top_k)
+  theta 0.4  :     57 above theta -> list length  50; list length set by inhibition (stops at top_k)
+
+gold chunks in the SNN's current order:
+  chunk 2568: current rank 9, normalised current I' = 0.490  -> fires at theta 0.01: yes, theta 0.2: yes, theta 0.4: yes
+
+normalised current I' at a few ranks: #1: 1.000, #2: 0.797, #3: 0.745, #5: 0.524, #10: 0.488, #20: 0.442, #50: 0.408, #100: 0.373, #200: 0.333
+
+top 5 address neurons by input current:
+  #1 chunk 2566: I' = 1.000  "Tim: I'm learning how to play the violin now. I'm mostly into classica"
+  #2 chunk 2564: I' = 0.797  "Tim: Joined a travel club and, like I said, working on studies. Also p"
+  #3 chunk 2558: I' = 0.745  "Tim: Wow! How long have you been playing professionally?"
+  #4 chunk 2144: I' = 0.587  "Tim: Wow! How long have you been surfing?"
+  #5 chunk 2641: I' = 0.524  "Tim: What areas have you seen the most growth in during your training?"
+
+--- theta 0.01 (tuned) ---
+  SNN list (50 chunks), top 10: 2566 2564 2558 2144 2641 2351 2166 2690 [2568] 2567   gold at {2568: 9}
+  BM25 + dense + SNN (RRF) top 10: 2566 2558 2567 [2568] 2114 2116 2267 22 2329 2241   gold at {2568: 4}
+  ... + rerank top 10:            2566 2564 2351 2166 2558 2114 [2568] 2567 331 2239   gold at {2568: 7}
+
+--- theta 0.2 ---
+  SNN list (50 chunks), top 10: 2566 2564 2558 2144 2641 2351 2166 2690 [2568] 2567   gold at {2568: 9}
+  BM25 + dense + SNN (RRF) top 10: 2566 2558 2567 [2568] 2114 2116 2267 22 2329 2241   gold at {2568: 4}
+  ... + rerank top 10:            2566 2564 2351 2166 2558 2114 [2568] 2567 331 2239   gold at {2568: 7}
+
+--- theta 0.4 ---
+  SNN list (50 chunks), top 10: 2566 2564 2558 2144 2641 2351 2166 2690 [2568] 2567   gold at {2568: 9}
+  BM25 + dense + SNN (RRF) top 10: 2566 2558 2567 [2568] 2114 2116 2267 22 2329 2241   gold at {2568: 4}
+  ... + rerank top 10:            2566 2564 2351 2166 2558 2114 [2568] 2567 331 2239   gold at {2568: 7}
+
+BM25 top 10: 2566 2567 22 2017 4954 5558 2558 2114 2085 2116
+dense top 10: 2566 2558 2564 2567 331 2351 [2568] 2144 2155 2239

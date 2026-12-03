@@ -1,0 +1,40 @@
+TRACE  dataset limit, setting limit (all), question 148, SNN seed 1
+question: Who likes The Feeling of a Smooth Stone?
+gold chunk(s): 3 "Ula Yann likes Oolong Tea, Ties, Sea shanties, Brown Sugar, Violas, Animated Mov", 20 "Aubra Hokenson likes Giraffes, Salsa Dancing, Granola Bars, Soap Making, The Fee"
+memory size 50000 chunks; readout depth (global inhibition) top_k = 100; RRF weights {'bm25': 1.0, 'dense': 1.0, 'snn': 2.0}; rerank depth 100
+
+address neurons above theta (would fire without the global inhibition):
+  theta 0.2  :    103 above theta -> list length 100; list length set by inhibition (stops at top_k)
+  theta 0.3  :      2 above theta -> list length   2; list length set by theta   <- tuned
+  theta 0.4  :      2 above theta -> list length   2; list length set by theta
+
+gold chunks in the SNN's current order:
+  chunk 3: current rank 1, normalised current I' = 1.000  -> fires at theta 0.2: yes, theta 0.3: yes, theta 0.4: yes
+  chunk 20: current rank 2, normalised current I' = 0.999  -> fires at theta 0.2: yes, theta 0.3: yes, theta 0.4: yes
+
+normalised current I' at a few ranks: #1: 1.000, #2: 0.999, #3: 0.234, #5: 0.232, #10: 0.232, #20: 0.231, #50: 0.231, #100: 0.230, #200: 0.186
+
+top 5 address neurons by input current:
+  #1 chunk 3 (gold): I' = 1.000  "Ula Yann likes Oolong Tea, Ties, Sea shanties, Brown Sugar, Violas, An"
+  #2 chunk 20 (gold): I' = 0.999  "Aubra Hokenson likes Giraffes, Salsa Dancing, Granola Bars, Soap Makin"
+  #3 chunk 18002: I' = 0.234  "Stone Luth likes Fiddle Leaf Figs, Food Photography, Neuroscience, Sof"
+  #4 chunk 5540: I' = 0.232  "Diamond Castelano likes Nougat, Allspice, Handball, Electronic Keyboar"
+  #5 chunk 44484: I' = 0.232  "Elissa Paider likes Geysers, Adventure Movies, Stalactites, Food Photo"
+
+--- theta 0.2 ---
+  SNN list (100 chunks), top 10: [3] [20] 18002 5540 44484 42177 677 8616 48289 42391   gold at {3: 1, 20: 2}
+  BM25 + dense + SNN (RRF) top 10: 18002 8616 5540 [3] [20] 44484 36516 4413 48747 677   gold at {3: 4, 20: 5}
+  ... + rerank top 10:            [20] [3] 9125 18002 43893 18993 2175 39660 49625 6539   gold at {3: 2, 20: 1}
+
+--- theta 0.3 (tuned) ---
+  SNN list (2 chunks), top 10: [3] [20]   gold at {3: 1, 20: 2}
+  BM25 + dense + SNN (RRF) top 10: [3] [20] 8616 18002 5540 28511 46580 43893 651 1802   gold at {3: 1, 20: 2}
+  ... + rerank top 10:            [20] [3] 9125 18002 43893 18993 2175 6539 40131 29987   gold at {3: 2, 20: 1}
+
+--- theta 0.4 ---
+  SNN list (2 chunks), top 10: [3] [20]   gold at {3: 1, 20: 2}
+  BM25 + dense + SNN (RRF) top 10: [3] [20] 8616 18002 5540 28511 46580 43893 651 1802   gold at {3: 1, 20: 2}
+  ... + rerank top 10:            [20] [3] 9125 18002 43893 18993 2175 6539 40131 29987   gold at {3: 2, 20: 1}
+
+BM25 top 10: [3] [20] 43893 1802 1254 25159 39592 2834 28627 44484
+dense top 10: 28511 46580 651 18002 2574 15537 35890 43338 19193 34826

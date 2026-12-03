@@ -260,6 +260,271 @@ the fused system is unchanged on both LIMIT datasets.
 
 ---
 
-## θ = 0.4
+## θ = 0.4 (higher threshold: the SNN's lists can only get shorter)
 
-*(to follow)*
+Same setup, same scripts, same seeds and the same checks. The tuned-θ lists again reproduced the main
+benchmark exactly (30,420 lists, 0 differ). The dry count of new reranker pairs gave 0 for limit-small,
+10 for LoCoMo and 0 for full LIMIT, so everything ran on the laptop. Outputs are in results/theta_0.4/.
+
+```
+python results/theta_0.2/theta_experiment.py limit_small theta=0.4 norerank   (then: dry, then without flags)
+python results/theta_0.2/theta_experiment.py locomo theta=0.4
+python results/theta_0.2/theta_experiment.py limit theta=0.4
+python results/theta_0.2/theta_compare.py 0.4
+python results/theta_0.2/theta_experiment.py limit_small theta=0.4 trace=92 also=0.2
+python results/theta_0.2/theta_experiment.py limit theta=0.4 trace=148 also=0.2
+python results/theta_0.2/theta_experiment.py locomo theta=0.4 trace=638 also=0.2   (add setting=pooled)
+```
+
+The tables show all three θ values. The significance tests compare θ 0.4 with the tuned θ.
+
+### Results
+
+#### limit-small (46 documents, 800 report queries; tuned θ = 0.3)
+
+| method | θ | recall@2 | recall@10 | recall@100 |
+|---|---|---|---|---|
+| SNN all groups | 0.2 | 0.999 ± 0.000 | 0.999 ± 0.000 | 1.000 ± 0.000 |
+| SNN all groups | **0.3 (tuned)** | 0.999 ± 0.000 | 0.999 ± 0.000 | 1.000 ± 0.000 |
+| SNN all groups | 0.4 | 0.999 ± 0.000 | 0.999 ± 0.000 | 1.000 ± 0.000 |
+| BM25 + dense + SNN (RRF) | 0.2 | 0.979 ± 0.000 | 0.999 ± 0.000 | 1.000 ± 0.000 |
+| BM25 + dense + SNN (RRF) | **0.3 (tuned)** | 0.993 ± 0.000 | 0.999 ± 0.000 | 1.000 ± 0.000 |
+| BM25 + dense + SNN (RRF) | 0.4 | 0.996 ± 0.000 | 0.999 ± 0.000 | 1.000 ± 0.000 |
+| SNN all groups + rerank | 0.2 | 0.991 ± 0.000 | 1.000 ± 0.000 | 1.000 ± 0.000 |
+| SNN all groups + rerank | **0.3 (tuned)** | 0.996 ± 0.000 | 1.000 ± 0.000 | 1.000 ± 0.000 |
+| SNN all groups + rerank | 0.4 | 0.996 ± 0.000 | 1.000 ± 0.000 | 1.000 ± 0.000 |
+| BM25 + dense + SNN (RRF) + rerank | 0.2 | 0.981 ± 0.000 | 1.000 ± 0.000 | 1.000 ± 0.000 |
+| BM25 + dense + SNN (RRF) + rerank | **0.3 (tuned)** | 0.981 ± 0.000 | 1.000 ± 0.000 | 1.000 ± 0.000 |
+| BM25 + dense + SNN (RRF) + rerank | 0.4 | 0.981 ± 0.000 | 1.000 ± 0.000 | 1.000 ± 0.000 |
+| BM25 + dense (RRF) (reference, no SNN) | – | 0.477 | 0.899 | 1.000 |
+| BM25 + dense (RRF) + rerank (reference, no SNN) | – | 0.981 | 1.000 | 1.000 |
+
+| θ | address neurons above θ, mean (median) | listed, mean | list length set by the inhibition, not θ |
+|---|---|---|---|
+| 0.2 | 2.2 (2) | 2.2 of max 100 | 0.0% |
+| **0.3 (tuned)** | 2.1 (2) | 2.1 of max 100 | 0.0% |
+| 0.4 | 2.1 (2) | 2.1 of max 100 | 0.0% |
+
+Significance, θ 0.4 vs tuned θ 0.3 (A − B, 95% interval, p):
+
+| method | recall@2 | recall@10 | recall@100 | McNemar (recall@2 = 1) |
+|---|---|---|---|---|
+| SNN all groups | +0.000 [+0.000, +0.000] p 1.000 | +0.000 p 1.000 | −0.000 [−0.001, +0.000] p 1.000 | only θ 0.4: 0, only tuned: 0, p 1.000 |
+| BM25 + dense + SNN (RRF) | +0.003 [+0.001, +0.005] p 0.126 | +0.000 p 1.000 | +0.000 p 1.000 | only θ 0.4: 4, only tuned: 0, p 0.125 |
+| SNN all groups + rerank | +0.001 [−0.001, +0.003] p 0.507 | −0.000 p 1.000 | −0.000 p 1.000 | only θ 0.4: 2, only tuned: 1, p 1.000 |
+| BM25 + dense + SNN (RRF) + rerank | +0.000 [+0.000, +0.000] p 1.000 | +0.000 p 1.000 | +0.000 p 1.000 | only θ 0.4: 0, only tuned: 0, p 1.000 |
+
+For the fused system, the bootstrap interval excludes 0, but only 4 queries changed (all gains), and the
+permutation and McNemar tests give p ≈ 0.13. I count this as **not significant**.
+
+#### full LIMIT (50,000 documents, 800 report queries; tuned θ = 0.3)
+
+| method | θ | recall@2 | recall@10 | recall@100 |
+|---|---|---|---|---|
+| SNN all groups | 0.2 | 0.995 ± 0.000 | 0.995 ± 0.000 | 0.996 ± 0.000 |
+| SNN all groups | **0.3 (tuned)** | 0.995 ± 0.000 | 0.995 ± 0.000 | 0.996 ± 0.000 |
+| SNN all groups | 0.4 | 0.995 ± 0.000 | 0.995 ± 0.000 | 0.996 ± 0.000 |
+| BM25 + dense + SNN (RRF) | 0.2 | 0.959 ± 0.001 | 0.988 ± 0.000 | 0.999 ± 0.000 |
+| BM25 + dense + SNN (RRF) | **0.3 (tuned)** | 0.966 ± 0.001 | 0.988 ± 0.000 | 0.999 ± 0.000 |
+| BM25 + dense + SNN (RRF) | 0.4 | 0.967 ± 0.001 | 0.988 ± 0.000 | 0.999 ± 0.000 |
+| SNN all groups + rerank | 0.2 | 0.963 ± 0.000 | 0.987 ± 0.000 | 0.996 ± 0.000 |
+| SNN all groups + rerank | **0.3 (tuned)** | 0.964 ± 0.000 | 0.987 ± 0.000 | 0.996 ± 0.000 |
+| SNN all groups + rerank | 0.4 | 0.965 ± 0.000 | 0.987 ± 0.000 | 0.996 ± 0.000 |
+| BM25 + dense + SNN (RRF) + rerank | 0.2 | 0.726 ± 0.000 | 0.929 ± 0.000 | 0.999 ± 0.000 |
+| BM25 + dense + SNN (RRF) + rerank | **0.3 (tuned)** | 0.726 ± 0.000 | 0.929 ± 0.000 | 0.999 ± 0.000 |
+| BM25 + dense + SNN (RRF) + rerank | 0.4 | 0.726 ± 0.000 | 0.929 ± 0.000 | 0.999 ± 0.000 |
+| BM25 + dense (RRF) (reference, no SNN) | – | 0.419 | 0.931 | 0.958 |
+| BM25 + dense (RRF) + rerank (reference, no SNN) | – | 0.720 | 0.914 | 0.958 |
+
+| θ | address neurons above θ, mean (median) | listed, mean | list length set by the inhibition, not θ |
+|---|---|---|---|
+| 0.2 | 133.7 (2) | 4.3 of max 100 | 2.2% |
+| **0.3 (tuned)** | 73.2 (2) | 3.7 of max 100 | 1.6% |
+| 0.4 | 57.2 (2) | 3.7 of max 100 | 1.6% |
+
+Significance, θ 0.4 vs tuned θ 0.3:
+
+| method | recall@2 | recall@10 | recall@100 | McNemar (recall@2 = 1) |
+|---|---|---|---|---|
+| SNN all groups | +0.000 [+0.000, +0.000] p 1.000 | +0.000 p 1.000 | +0.000 p 1.000 | only θ 0.4: 0, only tuned: 0, p 1.000 |
+| BM25 + dense + SNN (RRF) | +0.001 [+0.000, +0.002] p 1.000 | +0.000 p 1.000 | +0.000 p 1.000 | only θ 0.4: 1, only tuned: 0, p 1.000 |
+| SNN all groups + rerank | +0.001 [+0.000, +0.004] p 1.000 | +0.000 p 1.000 | +0.000 p 1.000 | only θ 0.4: 1, only tuned: 0, p 1.000 |
+| BM25 + dense + SNN (RRF) + rerank | +0.000 [+0.000, +0.000] p 1.000 | +0.000 p 1.000 | +0.000 p 1.000 | only θ 0.4: 0, only tuned: 0, p 1.000 |
+
+#### LoCoMo (1,152 report questions, conversations 4–10)
+
+**Per conversation** (tuned θ = 0.3)
+
+| method | θ | hit@1 | recall@5 | recall@10 |
+|---|---|---|---|---|
+| SNN all groups | 0.2 | 0.312 ± 0.001 | 0.508 ± 0.004 | 0.616 ± 0.008 |
+| SNN all groups | **0.3 (tuned)** | 0.312 ± 0.001 | 0.508 ± 0.004 | 0.616 ± 0.008 |
+| SNN all groups | 0.4 | 0.312 ± 0.001 | 0.508 ± 0.004 | 0.616 ± 0.008 |
+| BM25 + dense + SNN (RRF) | 0.2 | 0.363 ± 0.004 | 0.551 ± 0.002 | 0.656 ± 0.001 |
+| BM25 + dense + SNN (RRF) | **0.3 (tuned)** | 0.363 ± 0.004 | 0.551 ± 0.002 | 0.656 ± 0.001 |
+| BM25 + dense + SNN (RRF) | 0.4 | 0.363 ± 0.004 | 0.554 ± 0.003 | 0.659 ± 0.002 |
+| SNN all groups + rerank | 0.2 | 0.492 ± 0.004 | 0.629 ± 0.003 | 0.688 ± 0.002 |
+| SNN all groups + rerank | **0.3 (tuned)** | 0.492 ± 0.004 | 0.629 ± 0.003 | 0.688 ± 0.002 |
+| SNN all groups + rerank | 0.4 | 0.492 ± 0.004 | 0.630 ± 0.003 | 0.688 ± 0.004 |
+| BM25 + dense + SNN (RRF) + rerank | 0.2 | 0.521 ± 0.001 | 0.669 ± 0.003 | 0.732 ± 0.003 |
+| BM25 + dense + SNN (RRF) + rerank | **0.3 (tuned)** | 0.521 ± 0.001 | 0.669 ± 0.003 | 0.732 ± 0.003 |
+| BM25 + dense + SNN (RRF) + rerank | 0.4 | 0.521 ± 0.001 | 0.668 ± 0.003 | 0.732 ± 0.004 |
+| BM25 + dense (RRF) (reference, no SNN) | – | 0.364 | 0.547 | 0.636 |
+| BM25 + dense (RRF) + rerank (reference, no SNN) | – | 0.532 | 0.672 | 0.738 |
+
+| θ | address neurons above θ, mean (median) | listed, mean | list length set by the inhibition, not θ |
+|---|---|---|---|
+| 0.2 | 335.6 (338) | 50.0 of max 50 | 100.0% |
+| **0.3 (tuned)** | 179.2 (172) | 49.4 of max 50 | 95.8% |
+| 0.4 | 89.1 (80) | 44.2 of max 50 | 71.1% |
+
+Significance, θ 0.4 vs tuned θ 0.3:
+
+| method | hit@1 | recall@5 | recall@10 | McNemar (hit@1) |
+|---|---|---|---|---|
+| SNN all groups | +0.000 [+0.000, +0.000] p 1.000 | +0.000 p 1.000 | −0.000 [−0.000, +0.000] p 1.000 | only θ 0.4: 0, only tuned: 0, p 1.000 |
+| BM25 + dense + SNN (RRF) | +0.000 [+0.000, +0.000] p 1.000 | **+0.003 [+0.001, +0.006] p 0.009** | +0.003 [+0.000, +0.006] p 0.054 | only θ 0.4: 0, only tuned: 0, p 1.000 |
+| SNN all groups + rerank | +0.000 [+0.000, +0.000] p 1.000 | +0.001 [−0.000, +0.003] p 0.128 | +0.000 [−0.001, +0.002] p 0.565 | only θ 0.4: 0, only tuned: 0, p 1.000 |
+| BM25 + dense + SNN (RRF) + rerank | +0.000 [+0.000, +0.000] p 1.000 | −0.001 [−0.003, +0.000] p 0.510 | −0.000 [−0.001, +0.000] p 0.490 | only θ 0.4: 0, only tuned: 0, p 1.000 |
+
+**Pooled** (all 5,882 turns; tuned θ = 0.01)
+
+| method | θ | hit@1 | recall@5 | recall@10 |
+|---|---|---|---|---|
+| SNN all groups | **0.01 (tuned)** | 0.302 ± 0.002 | 0.484 ± 0.009 | 0.584 ± 0.006 |
+| SNN all groups | 0.2 | 0.302 ± 0.002 | 0.484 ± 0.009 | 0.584 ± 0.006 |
+| SNN all groups | 0.4 | 0.302 ± 0.002 | 0.484 ± 0.009 | 0.584 ± 0.006 |
+| BM25 + dense + SNN (RRF) | **0.01 (tuned)** | 0.360 ± 0.003 | 0.543 ± 0.001 | 0.645 ± 0.001 |
+| BM25 + dense + SNN (RRF) | 0.2 | 0.360 ± 0.003 | 0.543 ± 0.001 | 0.645 ± 0.001 |
+| BM25 + dense + SNN (RRF) | 0.4 | 0.360 ± 0.003 | 0.543 ± 0.001 | 0.647 ± 0.001 |
+| SNN all groups + rerank | **0.01 (tuned)** | 0.485 ± 0.004 | 0.610 ± 0.004 | 0.662 ± 0.006 |
+| SNN all groups + rerank | 0.2 | 0.485 ± 0.004 | 0.610 ± 0.004 | 0.662 ± 0.006 |
+| SNN all groups + rerank | 0.4 | 0.485 ± 0.004 | 0.611 ± 0.004 | 0.662 ± 0.005 |
+| BM25 + dense + SNN (RRF) + rerank | **0.01 (tuned)** | 0.518 ± 0.001 | 0.665 ± 0.002 | 0.727 ± 0.004 |
+| BM25 + dense + SNN (RRF) + rerank | 0.2 | 0.518 ± 0.001 | 0.665 ± 0.002 | 0.727 ± 0.004 |
+| BM25 + dense + SNN (RRF) + rerank | 0.4 | 0.518 ± 0.001 | 0.665 ± 0.002 | 0.727 ± 0.004 |
+| BM25 + dense (RRF) (reference, no SNN) | – | 0.358 | 0.533 | 0.640 |
+| BM25 + dense (RRF) + rerank (reference, no SNN) | – | 0.527 | 0.667 | 0.731 |
+
+| θ | address neurons above θ, mean (median) | listed, mean | list length set by the inhibition, not θ |
+|---|---|---|---|
+| **0.01 (tuned)** | 5,871.6 (5,878) | 50.0 of max 50 | 100.0% |
+| 0.2 | 811.8 (622) | 50.0 of max 50 | 100.0% |
+| 0.4 | 210.8 (202) | 47.8 of max 50 | 90.2% |
+
+Significance, θ 0.4 vs tuned θ 0.01:
+
+| method | hit@1 | recall@5 | recall@10 | McNemar (hit@1) |
+|---|---|---|---|---|
+| SNN all groups | +0.000 [+0.000, +0.000] p 1.000 | +0.000 p 1.000 | +0.000 p 1.000 | only θ 0.4: 0, only tuned: 0, p 1.000 |
+| BM25 + dense + SNN (RRF) | +0.000 [+0.000, +0.000] p 1.000 | +0.000 [+0.000, +0.001] p 1.000 | +0.001 [+0.000, +0.003] p 0.498 | only θ 0.4: 0, only tuned: 0, p 1.000 |
+| SNN all groups + rerank | +0.000 [+0.000, +0.000] p 1.000 | +0.001 [+0.000, +0.001] p 0.249 | +0.001 [−0.001, +0.003] p 0.560 | only θ 0.4: 0, only tuned: 0, p 1.000 |
+| BM25 + dense + SNN (RRF) + rerank | +0.000 [+0.000, +0.000] p 1.000 | +0.000 [+0.000, +0.000] p 1.000 | +0.000 [+0.000, +0.001] p 1.000 | only θ 0.4: 0, only tuned: 0, p 1.000 |
+
+Full rows (tuning questions too, and changed-question counts): results/theta_0.4/theta_tests.json.
+
+### What changed and why
+
+1. **LIMIT (both sizes): practically nothing.** The gold documents have I′ ≈ 1. The tuned θ 0.3 already
+   silences the partial-match plateau (I′ ≈ 0.23 on full LIMIT), so raising θ to 0.4 removes almost
+   nothing more. The SNN still lists 2.1 (limit-small) and 3.7 (full LIMIT) chunks per query, the same
+   as at θ 0.3. The "above θ" mean drops from 73 to 57 on full LIMIT, but those questions are cut by the
+   inhibition at 100 in both cases (1.6%). Only a handful of queries change: 4 gains in the fused
+   recall@2 on limit-small (p 0.13) and 1 on full LIMIT (p 1.0). On limit-small one query loses a gold
+   document from the SNN-alone list (its current lies between 0.3 and 0.4 of the best). After the
+   reranker the fused system is identical.
+2. **LoCoMo per conversation: the first measurable effect, small, and only before the reranker.** At θ 0.4
+   the inhibition decides the list length for only 71.1% of questions (was 95.8%). For the other 29% the
+   SNN list ends early: 44.2 chunks on average instead of 49.4. The chunks that drop out are the weakest
+   ones, at the end of the SNN list. The SNN alone hardly moves, because its top 10 is the same. In RRF,
+   however, those chunks no longer get a small SNN vote, and that vote was sometimes enough to push a
+   gold turn that only BM25 and dense found out of the top 5 or top 10. Without them, the fused
+   system's recall@5 rises by +0.003 (p 0.009) and recall@10 by +0.003 (p 0.054); hit@1 does not change.
+   12 (recall@5) and 18 (recall@10) report questions change across the three seeds. Two cautions: LoCoMo
+   questions are clustered by conversation, so the interval is somewhat too narrow; and this is the only
+   p < 0.05 among the 48 θ 0.4 comparisons on report questions, so it should be read as a hint. After the
+   reranker it is gone (recall@5 −0.001, p 0.51).
+3. **LoCoMo pooled: almost nothing.** Pooled θ 0.4 still leaves 211 neurons above θ on average, and the
+   inhibition decides for 90.2% of questions (was 100% at the tuned θ 0.01). The 10% of shortened lists
+   change a few questions (recall@10 +0.001, p 0.50), and nothing changes after the reranker.
+
+### Traces (same questions as for θ 0.2; seed 1; all three θ values)
+
+Full traces: results/theta_0.4/trace_*.txt.
+
+**limit-small, question 92: "Who likes Baking Powder?"**
+
+```
+current order (I'):  #1 chunk 2 (gold) 1.000   #2 chunk 6 (gold) 0.999   #3 chunk 9 0.277
+θ 0.2        : 3 above θ -> SNN [2] [6] 9    RRF top 3: 9 [2] [6]     recall@2 = 0.5
+θ 0.3 (tuned): 2 above θ -> SNN [2] [6]      RRF top 3: [2] [6] 9     recall@2 = 1
+θ 0.4        : 2 above θ -> SNN [2] [6]      RRF top 3: [2] [6] 9     recall@2 = 1
+```
+θ 0.4 behaves exactly like the tuned θ here. The gap between the gold chunks (≈1.0) and the next chunk
+(0.277) is so large that any θ between 0.28 and 0.99 gives the same list.
+
+**full LIMIT, question 148: "Who likes The Feeling of a Smooth Stone?"**
+
+```
+current order (I'):  gold 1.000, 0.999, then a plateau of partial matches at 0.234 … 0.230
+θ 0.2        : 103 above θ -> list 100 (inhibition)   RRF top 5: 18002 8616 5540 [3] [20]
+θ 0.3 (tuned):   2 above θ -> list 2   (θ)            RRF top 5: [3] [20] 8616 18002 5540
+θ 0.4        :   2 above θ -> list 2   (θ)            RRF top 5: [3] [20] 8616 18002 5540
+```
+At θ 0.4 the result is the same as at the tuned θ. The plateau at 0.23 is already silent at 0.3, so
+raising θ further changes nothing.
+
+**LoCoMo, question 638 (conversation 5): "When did Tim start playing the violin?"** (gold turn 2568,
+I′ 0.277, current rank 42)
+
+```
+per conversation (top_k 50)
+θ 0.2        : 187 above θ -> list 50 (inhibition); gold fires (SNN rank 42)   RRF: gold rank 6
+θ 0.3 (tuned):  29 above θ -> list 29 (θ);  gold silent                        RRF: gold rank 12
+θ 0.4        :   5 above θ -> list 5  (θ);  gold silent                        RRF: gold rank 7
+                + rerank: gold at rank 7 for all three θ
+pooled (tuned θ 0.01): 5,882 / 448 / 57 above θ at 0.01 / 0.2 / 0.4 -> list 50 (inhibition) in all three;
+                gold at SNN rank 9, RRF rank 4, rerank rank 7 at every θ (identical lists)
+```
+This question shows both effects. At θ 0.2 the gold turn itself fires and gets an SNN vote. At θ 0.4 it
+does not fire, but only 5 chunks get an SNN vote, compared with 29 at θ 0.3. The weak chunks among the
+other 24 that outranked the gold turn at θ 0.3 thanks to their SNN vote no longer do. The gold turn's own BM25 and
+dense votes (dense rank 6) are then enough to bring it to RRF rank 7. Both extremes are better for this
+question than the tuned value. The middle value gives weak chunks a vote but still leaves the gold turn
+silent. The reranker gives rank 7 at every θ.
+
+### θ 0.4 in one paragraph
+
+Raising θ from the tuned value to 0.4 makes the SNN's lists shorter, removing only the weakest chunks at
+their end. On LIMIT this changes nothing measurable, because the tuned θ 0.3 already silences the
+partial matches. On LoCoMo per conversation, θ now decides the list length for 29% of questions (was 4%).
+Dropping the weak tail removes small RRF votes that pushed gold turns down, so the fused system's
+recall@5 gains +0.003 (p 0.009, recall@10 +0.003, p 0.054). This is the only significant result of the
+θ 0.4 run, and it disappears after the reranker. LoCoMo pooled and all reranked rows do not change.
+
+---
+
+## Summary over the three θ values
+
+| | θ 0.2 vs tuned | θ 0.4 vs tuned |
+|---|---|---|
+| SNN alone | no change anywhere | no change anywhere (1 query on limit-small) |
+| BM25 + dense + SNN, LIMIT | worse: recall@2 −0.014 (limit-small, p<0.001), −0.007 (full, p 0.002) | same (+0.003, p 0.13; +0.001, p 1.0) |
+| BM25 + dense + SNN, LoCoMo per conv | same | slightly better: recall@5 +0.003 (p 0.009) |
+| BM25 + dense + SNN, LoCoMo pooled | identical | same |
+| anything after the reranker | same, except SNN + rerank on limit-small −0.004 (p 0.014) | same |
+
+* **θ never changes the order, only the length of the SNN's list.** Whether it matters depends on who
+  sets the length: θ or the global inhibition (`top_k`). At the tuned values the inhibition sets it for
+  96–100% of LoCoMo questions and θ sets it for 98–100% of LIMIT questions. On LoCoMo θ is mostly not active;
+  on LIMIT it is.
+* **In this system, a longer SNN list mostly adds noise to RRF.** The extra chunks are weak or partial
+  matches, and in RRF every listed chunk gets a vote. This is why θ 0.2 hurts LIMIT (where the SNN has
+  RRF weight 2) and θ 0.4 helps LoCoMo per conversation slightly. The SNN on its own is insensitive to θ
+  in this range.
+* **The reranker removes almost all of these differences.** It re-scores the same top 30 / 100 candidates,
+  and the gold chunks are in that set at every θ.
+* **θ is not re-chosen.** These runs are exploration on report questions, and choosing θ from them would
+  use the report questions for tuning. The tuned values (0.3; pooled LoCoMo 0.01) stay as they are. If θ
+  is revisited, it must be done on the tuning questions only, for example by looking at the tuning-question
+  rows in results/theta_0.4/theta_tests.json.
