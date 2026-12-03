@@ -1,0 +1,34 @@
+TRACE  dataset limit_small, setting limit (all), question 92, SNN seed 1
+question: Who likes Baking Powder?
+gold chunk(s): 2 "Armand Schweda likes Eyeglasses, Mechanics, Mandolins, Barbershop quartets, Soap", 6 "Ovid Rahm likes Hermit Crabs, Secretarybirds, Renaissance Art, Animated Movies, "
+memory size 46 chunks; readout depth (global inhibition) top_k = 100; RRF weights {'bm25': 1.0, 'dense': 1.0, 'snn': 2.0}; rerank depth 100
+
+address neurons above theta (would fire without the global inhibition):
+  theta 0.2  :      3 above theta -> list length   3; list length set by theta
+  theta 0.3  :      2 above theta -> list length   2; list length set by theta   <- tuned
+
+gold chunks in the SNN's current order:
+  chunk 2: current rank 1, normalised current I' = 1.000  -> fires at theta 0.2: yes, theta 0.3: yes
+  chunk 6: current rank 2, normalised current I' = 0.999  -> fires at theta 0.2: yes, theta 0.3: yes
+
+normalised current I' at a few ranks: #1: 1.000, #2: 0.999, #3: 0.277, #5: 0.130, #10: 0.007, #20: 0.005
+
+top 5 address neurons by input current:
+  #1 chunk 2 (gold): I' = 1.000  "Armand Schweda likes Eyeglasses, Mechanics, Mandolins, Barbershop quar"
+  #2 chunk 6 (gold): I' = 0.999  "Ovid Rahm likes Hermit Crabs, Secretarybirds, Renaissance Art, Animate"
+  #3 chunk 9: I' = 0.277  "Ofelia Rosselot likes Speed Skating, Bee-eaters, Celery with peanut bu"
+  #4 chunk 37: I' = 0.150  "Terrell Varadarajan likes Turnovers, Violas, Abacuses, Dahlias, Rhinoc"
+  #5 chunk 22: I' = 0.130  "Mathew Weierke likes Cannoli, Electrical Engineering, The Industrial R"
+
+--- theta 0.2 ---
+  SNN list (3 chunks), top 10: [2] [6] 9   gold at {2: 1, 6: 2}
+  BM25 + dense + SNN (RRF) top 10: 9 [2] [6] 18 5 22 26 36 20 24   gold at {2: 2, 6: 3}
+  ... + rerank top 10:            9 [2] [6] 37 18 22 34 44 20 7   gold at {2: 2, 6: 3}
+
+--- theta 0.3 (tuned) ---
+  SNN list (2 chunks), top 10: [2] [6]   gold at {2: 1, 6: 2}
+  BM25 + dense + SNN (RRF) top 10: [2] [6] 9 18 5 22 26 36 20 24   gold at {2: 1, 6: 2}
+  ... + rerank top 10:            9 [2] [6] 37 18 22 34 44 20 7   gold at {2: 2, 6: 3}
+
+BM25 top 10: [2] [6] 9 37 18 34 22 27 35 23
+dense top 10: 9 32 26 24 40 29 10 5 18 36

@@ -1,0 +1,33 @@
+TRACE  dataset locomo, setting per_conversation (conv5), question 638, SNN seed 1
+question: When did Tim start playing the violin?
+gold chunk(s): 2568 "Tim: I've been playing for about four months now and it's been an amazing advent"
+memory size 680 chunks; readout depth (global inhibition) top_k = 50; RRF weights {'bm25': 1.0, 'dense': 1.0, 'snn': 1.0}; rerank depth 30
+
+address neurons above theta (would fire without the global inhibition):
+  theta 0.2  :    187 above theta -> list length  50; list length set by inhibition (stops at top_k)
+  theta 0.3  :     29 above theta -> list length  29; list length set by theta   <- tuned
+
+gold chunks in the SNN's current order:
+  chunk 2568: current rank 42, normalised current I' = 0.277  -> fires at theta 0.2: yes, theta 0.3: no
+
+normalised current I' at a few ranks: #1: 1.000, #2: 0.583, #3: 0.581, #5: 0.446, #10: 0.341, #20: 0.316, #50: 0.271, #100: 0.233, #200: 0.194
+
+top 5 address neurons by input current:
+  #1 chunk 2566: I' = 1.000  "Tim: I'm learning how to play the violin now. I'm mostly into classica"
+  #2 chunk 2564: I' = 0.583  "Tim: Joined a travel club and, like I said, working on studies. Also p"
+  #3 chunk 2567: I' = 0.581  "John: Wow! I hope I can hear you play the violin some day. How long ha"
+  #4 chunk 2558: I' = 0.565  "Tim: Wow! How long have you been playing professionally?"
+  #5 chunk 2144: I' = 0.446  "Tim: Wow! How long have you been surfing?"
+
+--- theta 0.2 ---
+  SNN list (50 chunks), top 10: 2566 2564 2567 2558 2144 2661 2641 2351 2753 2565   gold at {2568: 42}
+  BM25 + dense + SNN (RRF) top 10: 2566 2567 2558 2114 2565 [2568] 2201 2241 2564 2576   gold at {2568: 6}
+  ... + rerank top 10:            2566 2564 2351 2166 2558 2114 [2568] 2567 2239 2297   gold at {2568: 7}
+
+--- theta 0.3 (tuned) ---
+  SNN list (29 chunks), top 10: 2566 2564 2567 2558 2144 2661 2641 2351 2753 2565   gold at {2568: None}
+  BM25 + dense + SNN (RRF) top 10: 2566 2567 2558 2114 2565 2201 2241 2564 2576 2144   gold at {2568: 12}
+  ... + rerank top 10:            2566 2564 2351 2166 2558 2114 [2568] 2567 2239 2116   gold at {2568: 7}
+
+BM25 top 10: 2567 2566 2315 2558 2631 2114 2201 2085 2116 2280
+dense top 10: 2566 2558 2564 2567 2351 [2568] 2144 2155 2239 2114

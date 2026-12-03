@@ -1,0 +1,7 @@
+{
+ "dataset": "locomo",
+ "theta": 0.2,
+ "pairs": 102395,
+ "new_pairs": 14,
+ "minutes_at_50_per_s": 0.004666666666666667
+}

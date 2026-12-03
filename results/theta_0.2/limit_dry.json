@@ -1,0 +1,7 @@
+{
+ "dataset": "limit",
+ "theta": 0.2,
+ "pairs": 101853,
+ "new_pairs": 409,
+ "minutes_at_50_per_s": 0.13633333333333333
+}

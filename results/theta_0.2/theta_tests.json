@@ -1,0 +1,1410 @@
+[
+ {
+  "dataset": "limit_small",
+  "setting": "limit",
+  "method": "SNN all groups",
+  "subset": "report",
+  "theta": 0.2,
+  "theta_tuned": 0.3,
+  "n": 800,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "recall@2": {
+   "A": 0.99875,
+   "B": 0.99875,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@10": {
+   "A": 0.9989583333333334,
+   "B": 0.9989583333333334,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@100": {
+   "A": 1.0,
+   "B": 1.0,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "recall@2 = 1",
+   "only_new": 0,
+   "only_tuned": 0,
+   "p": 1.0
+  }
+ },
+ {
+  "dataset": "limit_small",
+  "setting": "limit",
+  "method": "SNN all groups",
+  "subset": "tune",
+  "theta": 0.2,
+  "theta_tuned": 0.3,
+  "n": 200,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "recall@2": {
+   "A": 1.0,
+   "B": 1.0,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@10": {
+   "A": 1.0,
+   "B": 1.0,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@100": {
+   "A": 1.0,
+   "B": 1.0,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "recall@2 = 1",
+   "only_new": 0,
+   "only_tuned": 0,
+   "p": 1.0
+  }
+ },
+ {
+  "dataset": "limit_small",
+  "setting": "limit",
+  "method": "BM25 + dense + SNN (RRF)",
+  "subset": "report",
+  "theta": 0.2,
+  "theta_tuned": 0.3,
+  "n": 800,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "recall@2": {
+   "A": 0.9789583333333334,
+   "B": 0.9933333333333334,
+   "diff": -0.014375,
+   "lo": -0.020625,
+   "hi": -0.00875,
+   "p": 9.999000099990002e-05,
+   "questions_changed": 22
+  },
+  "recall@10": {
+   "A": 0.9991666666666665,
+   "B": 0.9991666666666665,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@100": {
+   "A": 1.0,
+   "B": 1.0,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "recall@2 = 1",
+   "only_new": 0,
+   "only_tuned": 22,
+   "p": 4.76837158203125e-07
+  }
+ },
+ {
+  "dataset": "limit_small",
+  "setting": "limit",
+  "method": "BM25 + dense + SNN (RRF)",
+  "subset": "tune",
+  "theta": 0.2,
+  "theta_tuned": 0.3,
+  "n": 200,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "recall@2": {
+   "A": 0.9916666666666667,
+   "B": 0.995,
+   "diff": -0.003333333333333333,
+   "lo": -0.009166666666666667,
+   "hi": 0.0,
+   "p": 0.49165083491650835,
+   "questions_changed": 2
+  },
+  "recall@10": {
+   "A": 1.0,
+   "B": 1.0,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@100": {
+   "A": 1.0,
+   "B": 1.0,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "recall@2 = 1",
+   "only_new": 0,
+   "only_tuned": 1,
+   "p": 1.0
+  }
+ },
+ {
+  "dataset": "limit_small",
+  "setting": "limit",
+  "method": "SNN all groups + rerank",
+  "subset": "report",
+  "theta": 0.2,
+  "theta_tuned": 0.3,
+  "n": 800,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "recall@2": {
+   "A": 0.99125,
+   "B": 0.995625,
+   "diff": -0.004375,
+   "lo": -0.0075,
+   "hi": -0.00125,
+   "p": 0.014298570142985701,
+   "questions_changed": 7
+  },
+  "recall@10": {
+   "A": 1.0,
+   "B": 1.0,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@100": {
+   "A": 1.0,
+   "B": 1.0,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "recall@2 = 1",
+   "only_new": 0,
+   "only_tuned": 7,
+   "p": 0.015625
+  }
+ },
+ {
+  "dataset": "limit_small",
+  "setting": "limit",
+  "method": "SNN all groups + rerank",
+  "subset": "tune",
+  "theta": 0.2,
+  "theta_tuned": 0.3,
+  "n": 200,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "recall@2": {
+   "A": 0.9925,
+   "B": 0.995,
+   "diff": -0.0025,
+   "lo": -0.0075,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 1
+  },
+  "recall@10": {
+   "A": 1.0,
+   "B": 1.0,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@100": {
+   "A": 1.0,
+   "B": 1.0,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "recall@2 = 1",
+   "only_new": 0,
+   "only_tuned": 1,
+   "p": 1.0
+  }
+ },
+ {
+  "dataset": "limit_small",
+  "setting": "limit",
+  "method": "BM25 + dense + SNN (RRF) + rerank",
+  "subset": "report",
+  "theta": 0.2,
+  "theta_tuned": 0.3,
+  "n": 800,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "recall@2": {
+   "A": 0.980625,
+   "B": 0.980625,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@10": {
+   "A": 1.0,
+   "B": 1.0,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@100": {
+   "A": 1.0,
+   "B": 1.0,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "recall@2 = 1",
+   "only_new": 0,
+   "only_tuned": 0,
+   "p": 1.0
+  }
+ },
+ {
+  "dataset": "limit_small",
+  "setting": "limit",
+  "method": "BM25 + dense + SNN (RRF) + rerank",
+  "subset": "tune",
+  "theta": 0.2,
+  "theta_tuned": 0.3,
+  "n": 200,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "recall@2": {
+   "A": 0.9675,
+   "B": 0.9675,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@10": {
+   "A": 1.0,
+   "B": 1.0,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@100": {
+   "A": 1.0,
+   "B": 1.0,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "recall@2 = 1",
+   "only_new": 0,
+   "only_tuned": 0,
+   "p": 1.0
+  }
+ },
+ {
+  "dataset": "limit",
+  "setting": "limit",
+  "method": "SNN all groups",
+  "subset": "report",
+  "theta": 0.2,
+  "theta_tuned": 0.3,
+  "n": 800,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "recall@2": {
+   "A": 0.995,
+   "B": 0.995,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@10": {
+   "A": 0.9954166666666667,
+   "B": 0.9954166666666667,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@100": {
+   "A": 0.99625,
+   "B": 0.99625,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "recall@2 = 1",
+   "only_new": 0,
+   "only_tuned": 0,
+   "p": 1.0
+  }
+ },
+ {
+  "dataset": "limit",
+  "setting": "limit",
+  "method": "SNN all groups",
+  "subset": "tune",
+  "theta": 0.2,
+  "theta_tuned": 0.3,
+  "n": 200,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "recall@2": {
+   "A": 1.0,
+   "B": 1.0,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@10": {
+   "A": 1.0,
+   "B": 1.0,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@100": {
+   "A": 1.0,
+   "B": 1.0,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "recall@2 = 1",
+   "only_new": 0,
+   "only_tuned": 0,
+   "p": 1.0
+  }
+ },
+ {
+  "dataset": "limit",
+  "setting": "limit",
+  "method": "BM25 + dense + SNN (RRF)",
+  "subset": "report",
+  "theta": 0.2,
+  "theta_tuned": 0.3,
+  "n": 800,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "recall@2": {
+   "A": 0.95875,
+   "B": 0.96625,
+   "diff": -0.0075,
+   "lo": -0.0125,
+   "hi": -0.003125,
+   "p": 0.0017998200179982,
+   "questions_changed": 10
+  },
+  "recall@10": {
+   "A": 0.9877083333333334,
+   "B": 0.9877083333333334,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@100": {
+   "A": 0.99875,
+   "B": 0.99875,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "recall@2 = 1",
+   "only_new": 0,
+   "only_tuned": 10,
+   "p": 0.001953125
+  }
+ },
+ {
+  "dataset": "limit",
+  "setting": "limit",
+  "method": "BM25 + dense + SNN (RRF)",
+  "subset": "tune",
+  "theta": 0.2,
+  "theta_tuned": 0.3,
+  "n": 200,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "recall@2": {
+   "A": 0.9766666666666666,
+   "B": 0.9875,
+   "diff": -0.010833333333333335,
+   "lo": -0.025833333333333333,
+   "hi": 0.0,
+   "p": 0.2511748825117488,
+   "questions_changed": 3
+  },
+  "recall@10": {
+   "A": 1.0,
+   "B": 1.0,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@100": {
+   "A": 1.0,
+   "B": 1.0,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "recall@2 = 1",
+   "only_new": 0,
+   "only_tuned": 3,
+   "p": 0.25
+  }
+ },
+ {
+  "dataset": "limit",
+  "setting": "limit",
+  "method": "SNN all groups + rerank",
+  "subset": "report",
+  "theta": 0.2,
+  "theta_tuned": 0.3,
+  "n": 800,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "recall@2": {
+   "A": 0.9625,
+   "B": 0.96375,
+   "diff": -0.00125,
+   "lo": -0.003125,
+   "hi": 0.0,
+   "p": 0.4988501149885011,
+   "questions_changed": 2
+  },
+  "recall@10": {
+   "A": 0.9872916666666666,
+   "B": 0.9872916666666666,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@100": {
+   "A": 0.99625,
+   "B": 0.99625,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "recall@2 = 1",
+   "only_new": 0,
+   "only_tuned": 2,
+   "p": 0.5
+  }
+ },
+ {
+  "dataset": "limit",
+  "setting": "limit",
+  "method": "SNN all groups + rerank",
+  "subset": "tune",
+  "theta": 0.2,
+  "theta_tuned": 0.3,
+  "n": 200,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "recall@2": {
+   "A": 0.9825,
+   "B": 0.9875,
+   "diff": -0.005,
+   "lo": -0.0125,
+   "hi": 0.0,
+   "p": 0.5051494850514948,
+   "questions_changed": 2
+  },
+  "recall@10": {
+   "A": 1.0,
+   "B": 1.0,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@100": {
+   "A": 1.0,
+   "B": 1.0,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "recall@2 = 1",
+   "only_new": 0,
+   "only_tuned": 2,
+   "p": 0.5
+  }
+ },
+ {
+  "dataset": "limit",
+  "setting": "limit",
+  "method": "BM25 + dense + SNN (RRF) + rerank",
+  "subset": "report",
+  "theta": 0.2,
+  "theta_tuned": 0.3,
+  "n": 800,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "recall@2": {
+   "A": 0.72625,
+   "B": 0.72625,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@10": {
+   "A": 0.92875,
+   "B": 0.92875,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@100": {
+   "A": 0.99875,
+   "B": 0.99875,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "recall@2 = 1",
+   "only_new": 0,
+   "only_tuned": 0,
+   "p": 1.0
+  }
+ },
+ {
+  "dataset": "limit",
+  "setting": "limit",
+  "method": "BM25 + dense + SNN (RRF) + rerank",
+  "subset": "tune",
+  "theta": 0.2,
+  "theta_tuned": 0.3,
+  "n": 200,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "recall@2": {
+   "A": 0.7825,
+   "B": 0.7825,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@10": {
+   "A": 0.9441666666666667,
+   "B": 0.9441666666666667,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@100": {
+   "A": 1.0,
+   "B": 1.0,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "recall@2 = 1",
+   "only_new": 0,
+   "only_tuned": 0,
+   "p": 1.0
+  }
+ },
+ {
+  "dataset": "locomo",
+  "setting": "per_conversation",
+  "method": "SNN all groups",
+  "subset": "report",
+  "theta": 0.2,
+  "theta_tuned": 0.3,
+  "n": 1152,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "hit@1": {
+   "A": 0.31221064814814814,
+   "B": 0.31221064814814814,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@5": {
+   "A": 0.5077229011284722,
+   "B": 0.5077229011284722,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@10": {
+   "A": 0.6159130844907408,
+   "B": 0.6159130844907408,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "hit@1",
+   "only_new": 0,
+   "only_tuned": 0,
+   "p": 1.0
+  }
+ },
+ {
+  "dataset": "locomo",
+  "setting": "per_conversation",
+  "method": "SNN all groups",
+  "subset": "tune",
+  "theta": 0.2,
+  "theta_tuned": 0.3,
+  "n": 383,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "hit@1": {
+   "A": 0.3333333333333333,
+   "B": 0.3333333333333333,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@5": {
+   "A": 0.5451987232375979,
+   "B": 0.5451987232375979,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@10": {
+   "A": 0.6499564821583986,
+   "B": 0.6499564821583986,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "hit@1",
+   "only_new": 0,
+   "only_tuned": 0,
+   "p": 1.0
+  }
+ },
+ {
+  "dataset": "locomo",
+  "setting": "per_conversation",
+  "method": "BM25 + dense + SNN (RRF)",
+  "subset": "report",
+  "theta": 0.2,
+  "theta_tuned": 0.3,
+  "n": 1152,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "hit@1": {
+   "A": 0.363136574074074,
+   "B": 0.363136574074074,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@5": {
+   "A": 0.5506322694733795,
+   "B": 0.5506322694733795,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@10": {
+   "A": 0.6560257044270834,
+   "B": 0.6559774793113426,
+   "diff": 4.822511574074085e-05,
+   "lo": -0.0005304785879629627,
+   "hi": 0.0007716047453703705,
+   "p": 1.0,
+   "questions_changed": 3
+  },
+  "mcnemar": {
+   "on": "hit@1",
+   "only_new": 0,
+   "only_tuned": 0,
+   "p": 1.0
+  }
+ },
+ {
+  "dataset": "locomo",
+  "setting": "per_conversation",
+  "method": "BM25 + dense + SNN (RRF)",
+  "subset": "tune",
+  "theta": 0.2,
+  "theta_tuned": 0.3,
+  "n": 383,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "hit@1": {
+   "A": 0.38468233246301126,
+   "B": 0.38468233246301126,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@5": {
+   "A": 0.5608500130548303,
+   "B": 0.5608500130548303,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@10": {
+   "A": 0.6890774560487379,
+   "B": 0.6895126170583116,
+   "diff": -0.0004351610095735421,
+   "lo": -0.0013054830287206264,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 1
+  },
+  "mcnemar": {
+   "on": "hit@1",
+   "only_new": 0,
+   "only_tuned": 0,
+   "p": 1.0
+  }
+ },
+ {
+  "dataset": "locomo",
+  "setting": "per_conversation",
+  "method": "SNN all groups + rerank",
+  "subset": "report",
+  "theta": 0.2,
+  "theta_tuned": 0.3,
+  "n": 1152,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "hit@1": {
+   "A": 0.4916087962962962,
+   "B": 0.4916087962962962,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@5": {
+   "A": 0.6288989493634259,
+   "B": 0.6288989493634259,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@10": {
+   "A": 0.6879273110532407,
+   "B": 0.6879273110532407,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "hit@1",
+   "only_new": 0,
+   "only_tuned": 0,
+   "p": 1.0
+  }
+ },
+ {
+  "dataset": "locomo",
+  "setting": "per_conversation",
+  "method": "SNN all groups + rerank",
+  "subset": "tune",
+  "theta": 0.2,
+  "theta_tuned": 0.3,
+  "n": 383,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "hit@1": {
+   "A": 0.5082680591818973,
+   "B": 0.5082680591818973,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@5": {
+   "A": 0.6606179277632723,
+   "B": 0.6606179277632723,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@10": {
+   "A": 0.7173484168842473,
+   "B": 0.7173484168842473,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "hit@1",
+   "only_new": 0,
+   "only_tuned": 0,
+   "p": 1.0
+  }
+ },
+ {
+  "dataset": "locomo",
+  "setting": "per_conversation",
+  "method": "BM25 + dense + SNN (RRF) + rerank",
+  "subset": "report",
+  "theta": 0.2,
+  "theta_tuned": 0.3,
+  "n": 1152,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "hit@1": {
+   "A": 0.5208333333333334,
+   "B": 0.5208333333333334,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@5": {
+   "A": 0.6694053871527778,
+   "B": 0.6694053871527778,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@10": {
+   "A": 0.7319527100694444,
+   "B": 0.7319527100694444,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "hit@1",
+   "only_new": 0,
+   "only_tuned": 0,
+   "p": 1.0
+  }
+ },
+ {
+  "dataset": "locomo",
+  "setting": "per_conversation",
+  "method": "BM25 + dense + SNN (RRF) + rerank",
+  "subset": "tune",
+  "theta": 0.2,
+  "theta_tuned": 0.3,
+  "n": 383,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "hit@1": {
+   "A": 0.5378590078328982,
+   "B": 0.5378590078328982,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@5": {
+   "A": 0.7152306362053962,
+   "B": 0.7152306362053962,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@10": {
+   "A": 0.7826950983463882,
+   "B": 0.7826950983463882,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "hit@1",
+   "only_new": 0,
+   "only_tuned": 0,
+   "p": 1.0
+  }
+ },
+ {
+  "dataset": "locomo",
+  "setting": "pooled",
+  "method": "SNN all groups",
+  "subset": "report",
+  "theta": 0.2,
+  "theta_tuned": 0.01,
+  "n": 1152,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "hit@1": {
+   "A": 0.3017939814814815,
+   "B": 0.3017939814814815,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@5": {
+   "A": 0.48384474351851847,
+   "B": 0.48384474351851847,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@10": {
+   "A": 0.5841334817708334,
+   "B": 0.5841334817708334,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "hit@1",
+   "only_new": 0,
+   "only_tuned": 0,
+   "p": 1.0
+  }
+ },
+ {
+  "dataset": "locomo",
+  "setting": "pooled",
+  "method": "SNN all groups",
+  "subset": "tune",
+  "theta": 0.2,
+  "theta_tuned": 0.01,
+  "n": 383,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "hit@1": {
+   "A": 0.3272410791993037,
+   "B": 0.3272410791993037,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@5": {
+   "A": 0.5164055691906005,
+   "B": 0.5164055691906005,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@10": {
+   "A": 0.623701767624021,
+   "B": 0.623701767624021,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "hit@1",
+   "only_new": 0,
+   "only_tuned": 0,
+   "p": 1.0
+  }
+ },
+ {
+  "dataset": "locomo",
+  "setting": "pooled",
+  "method": "BM25 + dense + SNN (RRF)",
+  "subset": "report",
+  "theta": 0.2,
+  "theta_tuned": 0.01,
+  "n": 1152,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "hit@1": {
+   "A": 0.3602430555555556,
+   "B": 0.3602430555555556,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@5": {
+   "A": 0.5427682364872685,
+   "B": 0.5427682364872685,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@10": {
+   "A": 0.6454550999710649,
+   "B": 0.6454550999710649,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "hit@1",
+   "only_new": 0,
+   "only_tuned": 0,
+   "p": 1.0
+  }
+ },
+ {
+  "dataset": "locomo",
+  "setting": "pooled",
+  "method": "BM25 + dense + SNN (RRF)",
+  "subset": "tune",
+  "theta": 0.2,
+  "theta_tuned": 0.01,
+  "n": 383,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "hit@1": {
+   "A": 0.37423846823324625,
+   "B": 0.37423846823324625,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@5": {
+   "A": 0.5724833167972151,
+   "B": 0.5724833167972151,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@10": {
+   "A": 0.6717290400348129,
+   "B": 0.6717290400348129,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "hit@1",
+   "only_new": 0,
+   "only_tuned": 0,
+   "p": 1.0
+  }
+ },
+ {
+  "dataset": "locomo",
+  "setting": "pooled",
+  "method": "SNN all groups + rerank",
+  "subset": "report",
+  "theta": 0.2,
+  "theta_tuned": 0.01,
+  "n": 1152,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "hit@1": {
+   "A": 0.4849537037037038,
+   "B": 0.4849537037037038,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@5": {
+   "A": 0.610142339699074,
+   "B": 0.610142339699074,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@10": {
+   "A": 0.6617722650462963,
+   "B": 0.6617722650462963,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "hit@1",
+   "only_new": 0,
+   "only_tuned": 0,
+   "p": 1.0
+  }
+ },
+ {
+  "dataset": "locomo",
+  "setting": "pooled",
+  "method": "SNN all groups + rerank",
+  "subset": "tune",
+  "theta": 0.2,
+  "theta_tuned": 0.01,
+  "n": 383,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "hit@1": {
+   "A": 0.5108790252393385,
+   "B": 0.5108790252393385,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@5": {
+   "A": 0.6430809390774587,
+   "B": 0.6430809390774587,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@10": {
+   "A": 0.7029300818102697,
+   "B": 0.7029300818102697,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "hit@1",
+   "only_new": 0,
+   "only_tuned": 0,
+   "p": 1.0
+  }
+ },
+ {
+  "dataset": "locomo",
+  "setting": "pooled",
+  "method": "BM25 + dense + SNN (RRF) + rerank",
+  "subset": "report",
+  "theta": 0.2,
+  "theta_tuned": 0.01,
+  "n": 1152,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "hit@1": {
+   "A": 0.5182291666666666,
+   "B": 0.5182291666666666,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@5": {
+   "A": 0.6648673854166667,
+   "B": 0.6648673854166667,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@10": {
+   "A": 0.7269739563078704,
+   "B": 0.7269739563078704,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "hit@1",
+   "only_new": 0,
+   "only_tuned": 0,
+   "p": 1.0
+  }
+ },
+ {
+  "dataset": "locomo",
+  "setting": "pooled",
+  "method": "BM25 + dense + SNN (RRF) + rerank",
+  "subset": "tune",
+  "theta": 0.2,
+  "theta_tuned": 0.01,
+  "n": 383,
+  "seeds_A": 3,
+  "seeds_B": 3,
+  "hit@1": {
+   "A": 0.5387293298520452,
+   "B": 0.5387293298520452,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@5": {
+   "A": 0.7000000008703221,
+   "B": 0.7000000008703221,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "recall@10": {
+   "A": 0.763620540469974,
+   "B": 0.763620540469974,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p": 1.0,
+   "questions_changed": 0
+  },
+  "mcnemar": {
+   "on": "hit@1",
+   "only_new": 0,
+   "only_tuned": 0,
+   "p": 1.0
+  }
+ }
+]
