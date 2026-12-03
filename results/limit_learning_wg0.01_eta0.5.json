@@ -1,0 +1,841 @@
+{
+ "A": 400,
+ "B": 400,
+ "seeds": 3,
+ "runs": [
+  {
+   "seed": 1,
+   "reward": "reranker",
+   "word_gain": 0.01,
+   "eta": 0.5,
+   "before": {
+    "A": {
+     "SNN all groups": {
+      "recall@2": 0.9925,
+      "recall@10": 0.99375,
+      "recall@100": 0.995
+     },
+     "system (fused, before rerank)": {
+      "recall@2": 0.955,
+      "recall@10": 0.98875,
+      "recall@100": 1.0
+     },
+     "system + rerank": {
+      "recall@2": 0.7125,
+      "recall@10": 0.92125,
+      "recall@100": 1.0
+     }
+    },
+    "B": {
+     "SNN all groups": {
+      "recall@2": 0.9975,
+      "recall@10": 0.9975,
+      "recall@100": 0.9975
+     },
+     "system (fused, before rerank)": {
+      "recall@2": 0.97625,
+      "recall@10": 0.9875,
+      "recall@100": 0.9975
+     },
+     "system + rerank": {
+      "recall@2": 0.74,
+      "recall@10": 0.93625,
+      "recall@100": 0.9975
+     }
+    },
+    "A paraphrased": {
+     "which": {
+      "SNN all groups": {
+       "recall@2": 0.9925,
+       "recall@10": 0.9925,
+       "recall@100": 0.995
+      },
+      "system (fused, before rerank)": {
+       "recall@2": 0.95625,
+       "recall@10": 0.98625,
+       "recall@100": 1.0
+      }
+     },
+     "fond": {
+      "SNN all groups": {
+       "recall@2": 0.9925,
+       "recall@10": 0.99375,
+       "recall@100": 0.995
+      },
+      "system (fused, before rerank)": {
+       "recall@2": 0.95375,
+       "recall@10": 0.99,
+       "recall@100": 1.0
+      }
+     }
+    }
+   },
+   "learning": {
+    "wrong_plus": 396,
+    "wrong_minus": 8,
+    "n_plus": 990,
+    "n_minus": 52,
+    "synapses_changed": 1585,
+    "wrong_plus_rate": 0.4,
+    "wrong_minus_rate": 0.15384615384615385
+   },
+   "after": {
+    "A": {
+     "SNN all groups": {
+      "recall@2": 0.9925,
+      "recall@10": 1.0,
+      "recall@100": 1.0
+     },
+     "system (fused, before rerank)": {
+      "recall@2": 0.9475,
+      "recall@10": 0.99375,
+      "recall@100": 1.0
+     },
+     "system + rerank": {
+      "recall@2": 0.7125,
+      "recall@10": 0.92125,
+      "recall@100": 1.0
+     }
+    },
+    "B": {
+     "SNN all groups": {
+      "recall@2": 0.9975,
+      "recall@10": 0.9975,
+      "recall@100": 0.9975
+     },
+     "system (fused, before rerank)": {
+      "recall@2": 0.97625,
+      "recall@10": 0.98875,
+      "recall@100": 0.9975
+     },
+     "system + rerank": {
+      "recall@2": 0.74,
+      "recall@10": 0.93625,
+      "recall@100": 0.9975
+     }
+    },
+    "A paraphrased": {
+     "which": {
+      "SNN all groups": {
+       "recall@2": 0.9925,
+       "recall@10": 0.99875,
+       "recall@100": 1.0
+      },
+      "system (fused, before rerank)": {
+       "recall@2": 0.9475,
+       "recall@10": 0.9925,
+       "recall@100": 1.0
+      }
+     },
+     "fond": {
+      "SNN all groups": {
+       "recall@2": 0.9925,
+       "recall@10": 1.0,
+       "recall@100": 1.0
+      },
+      "system (fused, before rerank)": {
+       "recall@2": 0.94875,
+       "recall@10": 0.9925,
+       "recall@100": 1.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 1,
+   "reward": "oracle (gold labels, upper bound)",
+   "word_gain": 0.01,
+   "eta": 0.5,
+   "before": {
+    "A": {
+     "SNN all groups": {
+      "recall@2": 0.9925,
+      "recall@10": 0.99375,
+      "recall@100": 0.995
+     },
+     "system (fused, before rerank)": {
+      "recall@2": 0.955,
+      "recall@10": 0.98875,
+      "recall@100": 1.0
+     },
+     "system + rerank": {
+      "recall@2": 0.7125,
+      "recall@10": 0.92125,
+      "recall@100": 1.0
+     }
+    },
+    "B": {
+     "SNN all groups": {
+      "recall@2": 0.9975,
+      "recall@10": 0.9975,
+      "recall@100": 0.9975
+     },
+     "system (fused, before rerank)": {
+      "recall@2": 0.97625,
+      "recall@10": 0.9875,
+      "recall@100": 0.9975
+     },
+     "system + rerank": {
+      "recall@2": 0.74,
+      "recall@10": 0.93625,
+      "recall@100": 0.9975
+     }
+    },
+    "A paraphrased": {
+     "which": {
+      "SNN all groups": {
+       "recall@2": 0.9925,
+       "recall@10": 0.9925,
+       "recall@100": 0.995
+      },
+      "system (fused, before rerank)": {
+       "recall@2": 0.95625,
+       "recall@10": 0.98625,
+       "recall@100": 1.0
+      }
+     },
+     "fond": {
+      "SNN all groups": {
+       "recall@2": 0.9925,
+       "recall@10": 0.99375,
+       "recall@100": 0.995
+      },
+      "system (fused, before rerank)": {
+       "recall@2": 0.95375,
+       "recall@10": 0.99,
+       "recall@100": 1.0
+      }
+     }
+    }
+   },
+   "learning": {
+    "wrong_plus": 0,
+    "wrong_minus": 0,
+    "n_plus": 800,
+    "n_minus": 153,
+    "synapses_changed": 1435,
+    "wrong_plus_rate": 0.0,
+    "wrong_minus_rate": 0.0
+   },
+   "after": {
+    "A": {
+     "SNN all groups": {
+      "recall@2": 1.0,
+      "recall@10": 1.0,
+      "recall@100": 1.0
+     },
+     "system (fused, before rerank)": {
+      "recall@2": 0.98625,
+      "recall@10": 1.0,
+      "recall@100": 1.0
+     },
+     "system + rerank": {
+      "recall@2": 0.7125,
+      "recall@10": 0.92125,
+      "recall@100": 1.0
+     }
+    },
+    "B": {
+     "SNN all groups": {
+      "recall@2": 0.9975,
+      "recall@10": 0.9975,
+      "recall@100": 0.9975
+     },
+     "system (fused, before rerank)": {
+      "recall@2": 0.97625,
+      "recall@10": 0.9875,
+      "recall@100": 0.9975
+     },
+     "system + rerank": {
+      "recall@2": 0.74,
+      "recall@10": 0.93625,
+      "recall@100": 0.9975
+     }
+    },
+    "A paraphrased": {
+     "which": {
+      "SNN all groups": {
+       "recall@2": 1.0,
+       "recall@10": 1.0,
+       "recall@100": 1.0
+      },
+      "system (fused, before rerank)": {
+       "recall@2": 0.98625,
+       "recall@10": 1.0,
+       "recall@100": 1.0
+      }
+     },
+     "fond": {
+      "SNN all groups": {
+       "recall@2": 1.0,
+       "recall@10": 1.0,
+       "recall@100": 1.0
+      },
+      "system (fused, before rerank)": {
+       "recall@2": 0.985,
+       "recall@10": 1.0,
+       "recall@100": 1.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 2,
+   "reward": "reranker",
+   "word_gain": 0.01,
+   "eta": 0.5,
+   "before": {
+    "A": {
+     "SNN all groups": {
+      "recall@2": 0.9925,
+      "recall@10": 0.9925,
+      "recall@100": 0.995
+     },
+     "system (fused, before rerank)": {
+      "recall@2": 0.9575,
+      "recall@10": 0.9875,
+      "recall@100": 1.0
+     },
+     "system + rerank": {
+      "recall@2": 0.7125,
+      "recall@10": 0.92125,
+      "recall@100": 1.0
+     }
+    },
+    "B": {
+     "SNN all groups": {
+      "recall@2": 0.9975,
+      "recall@10": 0.9975,
+      "recall@100": 0.9975
+     },
+     "system (fused, before rerank)": {
+      "recall@2": 0.975,
+      "recall@10": 0.9875,
+      "recall@100": 0.9975
+     },
+     "system + rerank": {
+      "recall@2": 0.74,
+      "recall@10": 0.93625,
+      "recall@100": 0.9975
+     }
+    },
+    "A paraphrased": {
+     "which": {
+      "SNN all groups": {
+       "recall@2": 0.9925,
+       "recall@10": 0.99375,
+       "recall@100": 0.995
+      },
+      "system (fused, before rerank)": {
+       "recall@2": 0.9575,
+       "recall@10": 0.98625,
+       "recall@100": 1.0
+      }
+     },
+     "fond": {
+      "SNN all groups": {
+       "recall@2": 0.9925,
+       "recall@10": 0.99375,
+       "recall@100": 0.995
+      },
+      "system (fused, before rerank)": {
+       "recall@2": 0.955,
+       "recall@10": 0.98875,
+       "recall@100": 1.0
+      }
+     }
+    }
+   },
+   "learning": {
+    "wrong_plus": 396,
+    "wrong_minus": 8,
+    "n_plus": 990,
+    "n_minus": 53,
+    "synapses_changed": 1584,
+    "wrong_plus_rate": 0.4,
+    "wrong_minus_rate": 0.1509433962264151
+   },
+   "after": {
+    "A": {
+     "SNN all groups": {
+      "recall@2": 0.9925,
+      "recall@10": 0.99875,
+      "recall@100": 1.0
+     },
+     "system (fused, before rerank)": {
+      "recall@2": 0.94875,
+      "recall@10": 0.9925,
+      "recall@100": 1.0
+     },
+     "system + rerank": {
+      "recall@2": 0.7125,
+      "recall@10": 0.92125,
+      "recall@100": 1.0
+     }
+    },
+    "B": {
+     "SNN all groups": {
+      "recall@2": 0.9975,
+      "recall@10": 0.9975,
+      "recall@100": 0.9975
+     },
+     "system (fused, before rerank)": {
+      "recall@2": 0.975,
+      "recall@10": 0.9875,
+      "recall@100": 0.9975
+     },
+     "system + rerank": {
+      "recall@2": 0.74,
+      "recall@10": 0.93625,
+      "recall@100": 0.9975
+     }
+    },
+    "A paraphrased": {
+     "which": {
+      "SNN all groups": {
+       "recall@2": 0.9925,
+       "recall@10": 1.0,
+       "recall@100": 1.0
+      },
+      "system (fused, before rerank)": {
+       "recall@2": 0.94875,
+       "recall@10": 0.99375,
+       "recall@100": 1.0
+      }
+     },
+     "fond": {
+      "SNN all groups": {
+       "recall@2": 0.9925,
+       "recall@10": 1.0,
+       "recall@100": 1.0
+      },
+      "system (fused, before rerank)": {
+       "recall@2": 0.94875,
+       "recall@10": 0.99375,
+       "recall@100": 1.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 2,
+   "reward": "oracle (gold labels, upper bound)",
+   "word_gain": 0.01,
+   "eta": 0.5,
+   "before": {
+    "A": {
+     "SNN all groups": {
+      "recall@2": 0.9925,
+      "recall@10": 0.9925,
+      "recall@100": 0.995
+     },
+     "system (fused, before rerank)": {
+      "recall@2": 0.9575,
+      "recall@10": 0.9875,
+      "recall@100": 1.0
+     },
+     "system + rerank": {
+      "recall@2": 0.7125,
+      "recall@10": 0.92125,
+      "recall@100": 1.0
+     }
+    },
+    "B": {
+     "SNN all groups": {
+      "recall@2": 0.9975,
+      "recall@10": 0.9975,
+      "recall@100": 0.9975
+     },
+     "system (fused, before rerank)": {
+      "recall@2": 0.975,
+      "recall@10": 0.9875,
+      "recall@100": 0.9975
+     },
+     "system + rerank": {
+      "recall@2": 0.74,
+      "recall@10": 0.93625,
+      "recall@100": 0.9975
+     }
+    },
+    "A paraphrased": {
+     "which": {
+      "SNN all groups": {
+       "recall@2": 0.9925,
+       "recall@10": 0.99375,
+       "recall@100": 0.995
+      },
+      "system (fused, before rerank)": {
+       "recall@2": 0.9575,
+       "recall@10": 0.98625,
+       "recall@100": 1.0
+      }
+     },
+     "fond": {
+      "SNN all groups": {
+       "recall@2": 0.9925,
+       "recall@10": 0.99375,
+       "recall@100": 0.995
+      },
+      "system (fused, before rerank)": {
+       "recall@2": 0.955,
+       "recall@10": 0.98875,
+       "recall@100": 1.0
+      }
+     }
+    }
+   },
+   "learning": {
+    "wrong_plus": 0,
+    "wrong_minus": 0,
+    "n_plus": 800,
+    "n_minus": 153,
+    "synapses_changed": 1435,
+    "wrong_plus_rate": 0.0,
+    "wrong_minus_rate": 0.0
+   },
+   "after": {
+    "A": {
+     "SNN all groups": {
+      "recall@2": 1.0,
+      "recall@10": 1.0,
+      "recall@100": 1.0
+     },
+     "system (fused, before rerank)": {
+      "recall@2": 0.98625,
+      "recall@10": 1.0,
+      "recall@100": 1.0
+     },
+     "system + rerank": {
+      "recall@2": 0.7125,
+      "recall@10": 0.92125,
+      "recall@100": 1.0
+     }
+    },
+    "B": {
+     "SNN all groups": {
+      "recall@2": 0.9975,
+      "recall@10": 0.9975,
+      "recall@100": 0.9975
+     },
+     "system (fused, before rerank)": {
+      "recall@2": 0.975,
+      "recall@10": 0.9875,
+      "recall@100": 0.9975
+     },
+     "system + rerank": {
+      "recall@2": 0.74,
+      "recall@10": 0.93625,
+      "recall@100": 0.9975
+     }
+    },
+    "A paraphrased": {
+     "which": {
+      "SNN all groups": {
+       "recall@2": 1.0,
+       "recall@10": 1.0,
+       "recall@100": 1.0
+      },
+      "system (fused, before rerank)": {
+       "recall@2": 0.98625,
+       "recall@10": 1.0,
+       "recall@100": 1.0
+      }
+     },
+     "fond": {
+      "SNN all groups": {
+       "recall@2": 1.0,
+       "recall@10": 1.0,
+       "recall@100": 1.0
+      },
+      "system (fused, before rerank)": {
+       "recall@2": 0.98625,
+       "recall@10": 0.9975,
+       "recall@100": 1.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 3,
+   "reward": "reranker",
+   "word_gain": 0.01,
+   "eta": 0.5,
+   "before": {
+    "A": {
+     "SNN all groups": {
+      "recall@2": 0.9925,
+      "recall@10": 0.99375,
+      "recall@100": 0.995
+     },
+     "system (fused, before rerank)": {
+      "recall@2": 0.9575,
+      "recall@10": 0.9875,
+      "recall@100": 1.0
+     },
+     "system + rerank": {
+      "recall@2": 0.7125,
+      "recall@10": 0.92125,
+      "recall@100": 1.0
+     }
+    },
+    "B": {
+     "SNN all groups": {
+      "recall@2": 0.9975,
+      "recall@10": 0.9975,
+      "recall@100": 0.9975
+     },
+     "system (fused, before rerank)": {
+      "recall@2": 0.97625,
+      "recall@10": 0.9875,
+      "recall@100": 0.9975
+     },
+     "system + rerank": {
+      "recall@2": 0.74,
+      "recall@10": 0.93625,
+      "recall@100": 0.9975
+     }
+    },
+    "A paraphrased": {
+     "which": {
+      "SNN all groups": {
+       "recall@2": 0.99375,
+       "recall@10": 0.99375,
+       "recall@100": 0.995
+      },
+      "system (fused, before rerank)": {
+       "recall@2": 0.9575,
+       "recall@10": 0.98875,
+       "recall@100": 1.0
+      }
+     },
+     "fond": {
+      "SNN all groups": {
+       "recall@2": 0.99375,
+       "recall@10": 0.99375,
+       "recall@100": 0.995
+      },
+      "system (fused, before rerank)": {
+       "recall@2": 0.95625,
+       "recall@10": 0.9875,
+       "recall@100": 1.0
+      }
+     }
+    }
+   },
+   "learning": {
+    "wrong_plus": 396,
+    "wrong_minus": 8,
+    "n_plus": 990,
+    "n_minus": 49,
+    "synapses_changed": 1581,
+    "wrong_plus_rate": 0.4,
+    "wrong_minus_rate": 0.16326530612244897
+   },
+   "after": {
+    "A": {
+     "SNN all groups": {
+      "recall@2": 0.99125,
+      "recall@10": 1.0,
+      "recall@100": 1.0
+     },
+     "system (fused, before rerank)": {
+      "recall@2": 0.94875,
+      "recall@10": 0.99375,
+      "recall@100": 1.0
+     },
+     "system + rerank": {
+      "recall@2": 0.7125,
+      "recall@10": 0.92125,
+      "recall@100": 1.0
+     }
+    },
+    "B": {
+     "SNN all groups": {
+      "recall@2": 0.9975,
+      "recall@10": 0.9975,
+      "recall@100": 0.9975
+     },
+     "system (fused, before rerank)": {
+      "recall@2": 0.97625,
+      "recall@10": 0.98875,
+      "recall@100": 0.9975
+     },
+     "system + rerank": {
+      "recall@2": 0.74,
+      "recall@10": 0.93625,
+      "recall@100": 0.9975
+     }
+    },
+    "A paraphrased": {
+     "which": {
+      "SNN all groups": {
+       "recall@2": 0.99125,
+       "recall@10": 1.0,
+       "recall@100": 1.0
+      },
+      "system (fused, before rerank)": {
+       "recall@2": 0.94875,
+       "recall@10": 0.99375,
+       "recall@100": 1.0
+      }
+     },
+     "fond": {
+      "SNN all groups": {
+       "recall@2": 0.99125,
+       "recall@10": 1.0,
+       "recall@100": 1.0
+      },
+      "system (fused, before rerank)": {
+       "recall@2": 0.95,
+       "recall@10": 0.9925,
+       "recall@100": 1.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 3,
+   "reward": "oracle (gold labels, upper bound)",
+   "word_gain": 0.01,
+   "eta": 0.5,
+   "before": {
+    "A": {
+     "SNN all groups": {
+      "recall@2": 0.9925,
+      "recall@10": 0.99375,
+      "recall@100": 0.995
+     },
+     "system (fused, before rerank)": {
+      "recall@2": 0.9575,
+      "recall@10": 0.9875,
+      "recall@100": 1.0
+     },
+     "system + rerank": {
+      "recall@2": 0.7125,
+      "recall@10": 0.92125,
+      "recall@100": 1.0
+     }
+    },
+    "B": {
+     "SNN all groups": {
+      "recall@2": 0.9975,
+      "recall@10": 0.9975,
+      "recall@100": 0.9975
+     },
+     "system (fused, before rerank)": {
+      "recall@2": 0.97625,
+      "recall@10": 0.9875,
+      "recall@100": 0.9975
+     },
+     "system + rerank": {
+      "recall@2": 0.74,
+      "recall@10": 0.93625,
+      "recall@100": 0.9975
+     }
+    },
+    "A paraphrased": {
+     "which": {
+      "SNN all groups": {
+       "recall@2": 0.99375,
+       "recall@10": 0.99375,
+       "recall@100": 0.995
+      },
+      "system (fused, before rerank)": {
+       "recall@2": 0.9575,
+       "recall@10": 0.98875,
+       "recall@100": 1.0
+      }
+     },
+     "fond": {
+      "SNN all groups": {
+       "recall@2": 0.99375,
+       "recall@10": 0.99375,
+       "recall@100": 0.995
+      },
+      "system (fused, before rerank)": {
+       "recall@2": 0.95625,
+       "recall@10": 0.9875,
+       "recall@100": 1.0
+      }
+     }
+    }
+   },
+   "learning": {
+    "wrong_plus": 0,
+    "wrong_minus": 0,
+    "n_plus": 800,
+    "n_minus": 154,
+    "synapses_changed": 1437,
+    "wrong_plus_rate": 0.0,
+    "wrong_minus_rate": 0.0
+   },
+   "after": {
+    "A": {
+     "SNN all groups": {
+      "recall@2": 1.0,
+      "recall@10": 1.0,
+      "recall@100": 1.0
+     },
+     "system (fused, before rerank)": {
+      "recall@2": 0.9875,
+      "recall@10": 0.9975,
+      "recall@100": 1.0
+     },
+     "system + rerank": {
+      "recall@2": 0.7125,
+      "recall@10": 0.92125,
+      "recall@100": 1.0
+     }
+    },
+    "B": {
+     "SNN all groups": {
+      "recall@2": 0.9975,
+      "recall@10": 0.9975,
+      "recall@100": 0.9975
+     },
+     "system (fused, before rerank)": {
+      "recall@2": 0.97625,
+      "recall@10": 0.9875,
+      "recall@100": 0.9975
+     },
+     "system + rerank": {
+      "recall@2": 0.74,
+      "recall@10": 0.93625,
+      "recall@100": 0.9975
+     }
+    },
+    "A paraphrased": {
+     "which": {
+      "SNN all groups": {
+       "recall@2": 1.0,
+       "recall@10": 1.0,
+       "recall@100": 1.0
+      },
+      "system (fused, before rerank)": {
+       "recall@2": 0.9875,
+       "recall@10": 1.0,
+       "recall@100": 1.0
+      }
+     },
+     "fond": {
+      "SNN all groups": {
+       "recall@2": 1.0,
+       "recall@10": 1.0,
+       "recall@100": 1.0
+      },
+      "system (fused, before rerank)": {
+       "recall@2": 0.985,
+       "recall@10": 0.9975,
+       "recall@100": 1.0
+      }
+     }
+    }
+   }
+  }
+ ]
+}

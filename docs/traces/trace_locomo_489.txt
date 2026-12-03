@@ -1,0 +1,59 @@
+﻿====================================================================================================
+locomo question 489 (report split), memory 'conv4' of setting 'per_conversation': 629 chunks; SNN seed 1
+Q: What inspired Joanna's new screenplay on 25 February, 2022?
+   gold chunk 1542: Joanna: Thanks, Nate! It was inspired by personal experiences and my own journey of self-discovery.
+settings (tuning/locomo.json [per_conversation]): {"n_pop": 16384, "pop_k": 1024, "group_norm": true, "ent_norm_power": 0.0, "gains": {"entity": 0.0, "concept": 0.0, "population": 1.0, "word": 1.0}, "bm25_k1": 0.9, "bm25_b": 0.4, "theta": 0.3, "rrf_weights": {"bm25": 1.0, "dense": 1.0, "snn": 1.0}}
+(built BM25, dense and SNN in 0s)
+
+1. FEATURE NEURONS THE QUESTION ACTIVATES (rates sum to 1 within a group)
+   entity   : the question's entity strings {"joanna's": 1.0, '25 february': 1.0, '25': 0.5, 'february': 0.5, '2022': 1.0}
+      none known to the memory
+      not in any stored chunk (no neuron): ["joanna's", '25 february', '25', 'february', '2022']
+   population: 1024 of 16,384 neurons active (k-WTA keeps 1024); largest rates: #13494 0.0019, #15037 0.0018, #4135 0.0018, #14754 0.0018, #10972 0.0018, #3600 0.0018
+   concept  : 25 prototypes; nearest 3: #17 sim 0.464, #0 sim 0.376, #3 sim 0.276
+   word     : content words ['inspired', "joanna's", 'new', 'screenplay', '25', 'february', '2022']; learned word neurons active: 0 (synapses start at zero)
+   gains used: {'entity': 0.0, 'concept': 0.0, 'population': 1.0, 'word': 1.0}; group_norm = True
+
+2. ADDRESS NEURONS (one per chunk). theta = 0.3 of the largest input; tau = 20 ms; readout stops after 50 spikes
+   629 of 629 neurons get input > 0; 87 are above theta (the rest stay silent); 50 fire before the inhibition stops the readout; 37 above theta are stopped by the inhibition
+     chunk gold     entity    concept population       word   I total   I/max     spike                 status
+      1999               0          0          1          0         1  1.0000    7.13ms               fired #1
+      1705               0          0      0.629          0     0.629  0.6289   12.96ms               fired #2
+      1475               0          0      0.623          0     0.623  0.6230   13.14ms               fired #3
+      2021               0          0       0.61          0      0.61  0.6100   13.54ms               fired #4
+      2039               0          0      0.607          0     0.607  0.6075   13.62ms               fired #5
+      1682               0          0       0.59          0      0.59  0.5900   14.20ms               fired #6
+      1784               0          0      0.574          0     0.574  0.5742   14.78ms               fired #7
+      1641               0          0      0.551          0     0.551  0.5512   15.71ms               fired #8
+      1661               0          0      0.538          0     0.538  0.5381   16.31ms               fired #9
+      1663               0          0      0.533          0     0.533  0.5332   16.54ms              fired #10
+   ... (gold chunks outside the top rows:)
+      1542  *            0          0      0.226          0     0.226  0.2264       -         silent (< theta)
+reranker cache: 428,034 scores loaded from work/rerank_cache_cross-encoder-ms-marco-MiniLM-L-6-v2.npz
+
+3. FUSION AND RERANKING. RRF: score = sum_r w_r / (60 + rank_r), weights {'bm25': 1.0, 'dense': 1.0, 'snn': 1.0}; each retriever gives its top 50; shortlist = top 30
+     chunk gold  BM25 dense   SNN  RRF score       = bm25 + dense + snn RRF #   rerank FINAL  text
+      1972         20    24     -    0.02440   0.01250 + 0.01190 + 0.00000    23    0.294     1  Joanna: Thanks, Nate! The meetings went really …
+      1780         46    15     -    0.02277   0.00943 + 0.01333 + 0.00000    28   -0.161     2  Joanna: Thanks, Nate! I'm stoked about this new…
+      1705         13    13     2    0.04353   0.01370 + 0.01370 + 0.01613     3   -0.748     3  Joanna: Thinking back to the tough times finish…
+      1641          1    10     8    0.04539   0.01639 + 0.01429 + 0.01471     1   -0.842     4  Joanna: Not much is new other than the screenpl…
+      1778          -    36    15    0.02375   0.00000 + 0.01042 + 0.01333    25   -0.924     5  Joanna: Woodhaven has had an interesting past w…
+      2069          -    19    16    0.02582   0.00000 + 0.01266 + 0.01316    21   -1.679     6  Joanna: One of the actors came up to me and tol…
+      2021          -     5     4    0.03101   0.00000 + 0.01538 + 0.01562    11   -2.069     7  Joanna: Great to hear! I just finished with the…
+      1711          9    28    46    0.03529   0.01449 + 0.01136 + 0.00943     7   -2.115     8  Joanna: Nate, after finishing my screenplay I g…
+      1502         23     7    14    0.04049   0.01205 + 0.01493 + 0.01351     5   -2.248     9  Joanna: Hey Nate, long time no see! The screenp…
+      1738         21     9    19    0.03950   0.01235 + 0.01449 + 0.01266     6   -2.276    10  Joanna: Hey Nate! Yesterday was crazy cool - I …
+      1538         17     6    13    0.04184   0.01299 + 0.01515 + 0.01370     4   -2.318    11  Joanna: It's about a thirty year old woman on a…
+      1475         16     4     3    0.04466   0.01316 + 0.01562 + 0.01587     2   -2.349    12  Joanna: Woo! I finally finished my first full s…
+      1999          -     1     1    0.03279   0.00000 + 0.01639 + 0.01639     9   -2.367    13  Joanna: I am writing another movie script! It's…
+      2039          -     2     5    0.03151   0.00000 + 0.01613 + 0.01538    10   -2.589    15  Joanna: Yup! I worked hard on another script an…
+      1621         48    21    27    0.03310   0.00926 + 0.01235 + 0.01149     8   -7.086    28  Joanna: Yeah, that's me in that photo! Acting w…
+      1542  *       7     -     -    0.01493   0.01493 + 0.00000 + 0.00000    45        -     -  Joanna: Thanks, Nate! It was inspired by person…
+
+4. WHAT HAPPENED TO EACH GOLD CHUNK
+   metrics of the final list: hit@1 0.000, recall@5 0.000, recall@10 0.000
+   gold 1542: bm25 #7, dense not in top 50, snn not in top 50; SNN: below theta (silent); SNN input by group {'population': '0.226', 'concept': '0'}
+      without the SNN (BM25 + dense RRF): #25 (inside the top-30 shortlist); its reranker score 1.005
+      RRF #45 with 0.01493: below the shortlist's last score 0.02262 (#30), so the reranker never saw it
+
+[0s]

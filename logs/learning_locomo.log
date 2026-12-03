@@ -1,0 +1,58 @@
+﻿reranker cache: 427,918 scores loaded from work/rerank_cache_cross-encoder-ms-marco-MiniLM-L-6-v2.npz
+loading reranker cross-encoder/ms-marco-MiniLM-L-6-v2 (max_length 256) ...
+
+seed 1, reward = reranker  [37s]
+  A SNN all groups                   hit@1 0.347 -> 0.381  recall@5 0.530 -> 0.583  recall@10 0.642 -> 0.682
+  A system (fused, before rerank)    hit@1 0.379 -> 0.368  recall@5 0.571 -> 0.577  recall@10 0.673 -> 0.681
+  A system + rerank                  hit@1 0.540 -> 0.540  recall@5 0.704 -> 0.701  recall@10 0.768 -> 0.766
+  B SNN all groups                   hit@1 0.302 -> 0.302  recall@5 0.487 -> 0.489  recall@10 0.591 -> 0.593
+  B system (fused, before rerank)    hit@1 0.359 -> 0.359  recall@5 0.543 -> 0.543  recall@10 0.647 -> 0.647
+  B system + rerank                  hit@1 0.519 -> 0.519  recall@5 0.666 -> 0.666  recall@10 0.730 -> 0.730
+  rewards: 730 x +1 (491 on non-evidence, 67.3%), 691 x -1 (2 on evidence, 0.3%); 6705 synapse updates
+
+seed 1, reward = oracle (gold labels, upper bound)  [64s]
+  A SNN all groups                   hit@1 0.347 -> 0.624  recall@5 0.530 -> 0.774  recall@10 0.642 -> 0.811
+  A system (fused, before rerank)    hit@1 0.379 -> 0.436  recall@5 0.571 -> 0.610  recall@10 0.673 -> 0.715
+  A system + rerank                  hit@1 0.540 -> 0.543  recall@5 0.704 -> 0.712  recall@10 0.768 -> 0.779
+  B SNN all groups                   hit@1 0.302 -> 0.304  recall@5 0.487 -> 0.490  recall@10 0.591 -> 0.592
+  B system (fused, before rerank)    hit@1 0.359 -> 0.358  recall@5 0.543 -> 0.543  recall@10 0.647 -> 0.649
+  B system + rerank                  hit@1 0.519 -> 0.519  recall@5 0.666 -> 0.666  recall@10 0.730 -> 0.731
+  rewards: 519 x +1 (0 on non-evidence, 0.0%), 3523 x -1 (0 on evidence, 0.0%); 19177 synapse updates
+
+seed 2, reward = reranker  [90s]
+  A SNN all groups                   hit@1 0.316 -> 0.347  recall@5 0.512 -> 0.566  recall@10 0.613 -> 0.671
+  A system (fused, before rerank)    hit@1 0.381 -> 0.376  recall@5 0.572 -> 0.587  recall@10 0.672 -> 0.675
+  A system + rerank                  hit@1 0.538 -> 0.538  recall@5 0.698 -> 0.697  recall@10 0.762 -> 0.760
+  B SNN all groups                   hit@1 0.304 -> 0.304  recall@5 0.473 -> 0.474  recall@10 0.583 -> 0.582
+  B system (fused, before rerank)    hit@1 0.364 -> 0.365  recall@5 0.542 -> 0.541  recall@10 0.645 -> 0.644
+  B system + rerank                  hit@1 0.517 -> 0.517  recall@5 0.666 -> 0.666  recall@10 0.729 -> 0.729
+  rewards: 728 x +1 (492 on non-evidence, 67.6%), 733 x -1 (2 on evidence, 0.3%); 6955 synapse updates
+
+seed 2, reward = oracle (gold labels, upper bound)  [116s]
+  A SNN all groups                   hit@1 0.316 -> 0.614  recall@5 0.512 -> 0.760  recall@10 0.613 -> 0.793
+  A system (fused, before rerank)    hit@1 0.381 -> 0.420  recall@5 0.572 -> 0.607  recall@10 0.672 -> 0.715
+  A system + rerank                  hit@1 0.538 -> 0.543  recall@5 0.698 -> 0.706  recall@10 0.762 -> 0.773
+  B SNN all groups                   hit@1 0.304 -> 0.306  recall@5 0.473 -> 0.478  recall@10 0.583 -> 0.583
+  B system (fused, before rerank)    hit@1 0.364 -> 0.365  recall@5 0.542 -> 0.542  recall@10 0.645 -> 0.644
+  B system + rerank                  hit@1 0.517 -> 0.518  recall@5 0.666 -> 0.666  recall@10 0.729 -> 0.729
+  rewards: 519 x +1 (0 on non-evidence, 0.0%), 3535 x -1 (0 on evidence, 0.0%); 19206 synapse updates
+
+seed 3, reward = reranker  [142s]
+  A SNN all groups                   hit@1 0.319 -> 0.363  recall@5 0.507 -> 0.565  recall@10 0.616 -> 0.665
+  A system (fused, before rerank)    hit@1 0.363 -> 0.363  recall@5 0.575 -> 0.577  recall@10 0.670 -> 0.675
+  A system + rerank                  hit@1 0.538 -> 0.538  recall@5 0.698 -> 0.696  recall@10 0.761 -> 0.758
+  B SNN all groups                   hit@1 0.299 -> 0.299  recall@5 0.491 -> 0.490  recall@10 0.579 -> 0.579
+  B system (fused, before rerank)    hit@1 0.359 -> 0.359  recall@5 0.543 -> 0.543  recall@10 0.645 -> 0.645
+  B system + rerank                  hit@1 0.518 -> 0.518  recall@5 0.662 -> 0.663  recall@10 0.722 -> 0.722
+  rewards: 727 x +1 (489 on non-evidence, 67.3%), 723 x -1 (5 on evidence, 0.7%); 6769 synapse updates
+
+seed 3, reward = oracle (gold labels, upper bound)  [170s]
+  A SNN all groups                   hit@1 0.319 -> 0.601  recall@5 0.507 -> 0.740  recall@10 0.616 -> 0.788
+  A system (fused, before rerank)    hit@1 0.363 -> 0.413  recall@5 0.575 -> 0.599  recall@10 0.670 -> 0.703
+  A system + rerank                  hit@1 0.538 -> 0.540  recall@5 0.698 -> 0.707  recall@10 0.761 -> 0.770
+  B SNN all groups                   hit@1 0.299 -> 0.301  recall@5 0.491 -> 0.492  recall@10 0.579 -> 0.580
+  B system (fused, before rerank)    hit@1 0.359 -> 0.359  recall@5 0.543 -> 0.543  recall@10 0.645 -> 0.645
+  B system + rerank                  hit@1 0.518 -> 0.518  recall@5 0.662 -> 0.661  recall@10 0.722 -> 0.721
+  rewards: 519 x +1 (0 on non-evidence, 0.0%), 3534 x -1 (0 on evidence, 0.0%); 19224 synapse updates
+
+saved results/locomo_learning.json

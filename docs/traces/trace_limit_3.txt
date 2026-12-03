@@ -1,0 +1,58 @@
+﻿====================================================================================================
+limit question 3 (report split), memory 'all' of setting 'limit': 50,000 chunks; SNN seed 1
+Q: Who likes Holland Lops?
+   gold chunk 0: Olinda Posso likes Bagels, Hot Chocolate, Pumpkin Seeds, The Industrial Revolution, Cola Soda, Quinoa, Alfajores, Rats,…
+   gold chunk 4: Julia Matsil likes Feta Cheese, Sewing, Cymbals, Sichuan Peppercorns, Wrestling, Volleyball, Necklaces, Rafflesia Flowe…
+settings (tuning/limit.json [limit]): {"n_pop": 65536, "pop_k": 1024, "group_norm": false, "ent_norm_power": 0.0, "gains": {"entity": 0.01, "concept": 0.0, "population": 1.0, "word": 1.0}, "bm25_k1": 1.2, "bm25_b": 0.75, "theta": 0.3, "rrf_weights": {"bm25": 1.0, "dense": 1.0, "snn": 2.0}}
+(built BM25, dense and SNN in 321s)
+
+1. FEATURE NEURONS THE QUESTION ACTIVATES (rates sum to 1 within a group)
+   entity   : the question's entity strings {'holland lops': 1.0, 'holland': 0.5, 'lops': 0.5}
+      neuron     54 'holland lops': query weight 1.0 x idf 9.904 -> rate 0.5205  (in 2 chunks)
+      neuron     55 'holland': query weight 0.5 x idf 8.680 -> rate 0.2281  (in 8 chunks)
+      neuron     56 'lops': query weight 0.5 x idf 9.567 -> rate 0.2514  (in 3 chunks)
+   population: 1024 of 65,536 neurons active (k-WTA keeps 1024); largest rates: #64779 0.0017, #48787 0.0016, #39848 0.0015, #64543 0.0015, #48161 0.0015, #28341 0.0014
+   concept  : 512 prototypes; nearest 3: #180 sim 0.301, #443 sim 0.208, #2 sim 0.181
+   word     : content words ['holland', 'lops']; learned word neurons active: 0 (synapses start at zero)
+   gains used: {'entity': 0.01, 'concept': 0.0, 'population': 1.0, 'word': 1.0}; group_norm = False
+
+2. ADDRESS NEURONS (one per chunk). theta = 0.3 of the largest input; tau = 20 ms; readout stops after 100 spikes
+   49,999 of 50,000 neurons get input > 0; 2 are above theta (the rest stay silent); 2 fire before the inhibition stops the readout; 0 above theta are stopped by the inhibition
+     chunk gold     entity    concept population       word   I total   I/max     spike                 status
+         4  *       0.0076          0   1.46e-05          0   0.00762  1.0000    7.13ms               fired #1
+         0  *       0.0076          0   7.51e-06          0   0.00761  0.9991    7.14ms               fired #2
+     23628         0.00126          0   3.23e-05          0   0.00129  0.1693       -         silent (< theta)
+      2294         0.00114          0   4.23e-05          0   0.00118  0.1553       -         silent (< theta)
+      2479         0.00114          0   3.99e-05          0   0.00118  0.1550       -         silent (< theta)
+     38990         0.00114          0   3.74e-05          0   0.00118  0.1546       -         silent (< theta)
+      7773         0.00114          0   3.69e-05          0   0.00118  0.1546       -         silent (< theta)
+     44473         0.00114          0   2.07e-05          0   0.00116  0.1524       -         silent (< theta)
+     48924         0.00114          0   1.75e-05          0   0.00116  0.1520       -         silent (< theta)
+     30483               0          0   4.26e-05          0  4.26e-05  0.0056       -         silent (< theta)
+reranker cache: 607,655 scores loaded from work_limit/rerank_cache_cross-encoder-ms-marco-MiniLM-L-6-v2_len512.npz
+
+3. FUSION AND RERANKING. RRF: score = sum_r w_r / (60 + rank_r), weights {'bm25': 1.0, 'dense': 1.0, 'snn': 2.0}; each retriever gives its top 100; shortlist = top 100
+     chunk gold  BM25 dense   SNN  RRF score       = bm25 + dense + snn RRF #   rerank FINAL  text
+     23628          3    43     -    0.02558   0.01587 + 0.00971 + 0.00000     7    3.410     1  Raegan Lops likes Stalactites, Lo-fi music, Red…
+         4  *       2     -     1    0.04892   0.01613 + 0.00000 + 0.03279     1    3.146     2  Julia Matsil likes Feta Cheese, Sewing, Cymbals…
+     38990          4     1     -    0.03202   0.01562 + 0.01639 + 0.00000     3    2.440     3  Holland Cap likes Crows, Abstract Expressionism…
+      2479          5     9     -    0.02988   0.01538 + 0.01449 + 0.00000     6    2.238     4  Holland Campochiaro likes Crows, Geysers, Archa…
+         0  *       1     -     2    0.04865   0.01639 + 0.00000 + 0.03226     2    2.173     5  Olinda Posso likes Bagels, Hot Chocolate, Pumpk…
+     48924          9    39     -    0.02459   0.01449 + 0.01010 + 0.00000     8    1.749     6  Holland Pettet likes Film scores, Handball, Bro…
+     44473          8     -     -    0.01471   0.01471 + 0.00000 + 0.00000    13    1.719     7  Holland Gogolewski likes Kite Flying, Legal Dra…
+      2294          7     3     -    0.03080   0.01493 + 0.01587 + 0.00000     4    1.688     8  Holland Shagoury likes Suits, Akbari Pistachios…
+      7773          6     4     -    0.03078   0.01515 + 0.01562 + 0.00000     5    1.688     9  Holland Capuchino likes Road Cycling, Jumpsuits…
+     14507          -    38     -    0.01020   0.00000 + 0.01020 + 0.00000    72   -1.742    10  Lonnie Pupp likes the Houston Astros, Snow Leop…
+     43561          -     5     -    0.01538   0.00000 + 0.01538 + 0.00000    10   -4.470    27  Delois Loeks likes Steppes, Djembes, Washing Ma…
+     30483          -     2     -    0.01613   0.00000 + 0.01613 + 0.00000     9   -4.954    31  Lorna Croegaert likes Road Cycling, Eggs Benedi…
+
+4. WHAT HAPPENED TO EACH GOLD CHUNK
+   metrics of the final list: recall@2 0.500, recall@10 1.000, recall@100 1.000
+   gold 0: bm25 #1, dense not in top 100, snn #2; SNN fired it #2; SNN input by group {'entity': '0.0076', 'population': '7.51e-06', 'concept': '0'}
+      without the SNN (BM25 + dense RRF): #7 (inside the top-100 shortlist); its reranker score 2.173
+      RRF #2 (0.04865); reranker 2.173 -> final #5; the final #1 is chunk 23628 with reranker 3.410 (not gold)
+   gold 4: bm25 #2, dense not in top 100, snn #1; SNN fired it #1; SNN input by group {'entity': '0.0076', 'population': '1.46e-05', 'concept': '0'}
+      without the SNN (BM25 + dense RRF): #8 (inside the top-100 shortlist); its reranker score 3.146
+      RRF #1 (0.04892); reranker 3.146 -> final #2; the final #1 is chunk 23628 with reranker 3.410 (not gold)
+
+[323s]

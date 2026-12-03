@@ -1,0 +1,94 @@
+﻿
+=== locomo / per_conversation: 3 memories, 383 tuning questions ===
+A. population only, recall@10
+   n_pop   4096 pop_k   64: 0.479 (MRR 0.292)   [0.3s]
+   n_pop   4096 pop_k  128: 0.571 (MRR 0.347)   [0.3s]
+   n_pop   4096 pop_k  256: 0.602 (MRR 0.372)   [0.4s]
+   n_pop   4096 pop_k  512: 0.616 (MRR 0.383)   [0.4s]
+   n_pop   4096 pop_k 1024: 0.620 (MRR 0.366)   [0.6s]
+   n_pop   8192 pop_k   64: 0.476 (MRR 0.276)   [0.5s]
+   n_pop   8192 pop_k  128: 0.577 (MRR 0.340)   [0.5s]
+   n_pop   8192 pop_k  256: 0.594 (MRR 0.367)   [0.5s]
+   n_pop   8192 pop_k  512: 0.601 (MRR 0.388)   [0.5s]
+   n_pop   8192 pop_k 1024: 0.607 (MRR 0.376)   [0.6s]
+   n_pop  16384 pop_k   64: 0.485 (MRR 0.275)   [0.7s]
+   n_pop  16384 pop_k  128: 0.596 (MRR 0.344)   [0.7s]
+   n_pop  16384 pop_k  256: 0.639 (MRR 0.388)   [0.7s]
+   n_pop  16384 pop_k  512: 0.650 (MRR 0.406)   [0.7s]
+   n_pop  16384 pop_k 1024: 0.664 (MRR 0.410)   [0.8s]
+   n_pop  32768 pop_k   64: 0.458 (MRR 0.264)   [1.3s]
+   n_pop  32768 pop_k  128: 0.563 (MRR 0.323)   [1.3s]
+   n_pop  32768 pop_k  256: 0.621 (MRR 0.376)   [1.3s]
+   n_pop  32768 pop_k  512: 0.643 (MRR 0.386)   [1.3s]
+   n_pop  32768 pop_k 1024: 0.661 (MRR 0.411)   [1.4s]
+   n_pop  65536 pop_k   64: 0.435 (MRR 0.267)   [2.3s]
+   n_pop  65536 pop_k  128: 0.535 (MRR 0.318)   [2.3s]
+   n_pop  65536 pop_k  256: 0.609 (MRR 0.357)   [2.3s]
+   n_pop  65536 pop_k  512: 0.635 (MRR 0.388)   [2.3s]
+   n_pop  65536 pop_k 1024: 0.645 (MRR 0.400)   [2.5s]
+   -> n_pop=16384 pop_k=1024
+B. all groups, recall@10 (theta 1e-3)
+   group_norm=True  ent_norm_power=0.0: best entity 0.0 concept 0.0 -> 0.664; entity 0.25 concept 0.15 -> 0.661; entity 0.1 concept 0.0 -> 0.661
+   group_norm=True  ent_norm_power=0.25: best entity 0.0 concept 0.0 -> 0.664; entity 0.1 concept 0.0 -> 0.657; entity 0.0 concept 0.15 -> 0.657
+   group_norm=True  ent_norm_power=0.5: best entity 0.0 concept 0.0 -> 0.664; entity 0.1 concept 0.0 -> 0.658; entity 0.0 concept 0.15 -> 0.657
+   group_norm=False ent_norm_power=0.0: best entity 0.0 concept 0.0 -> 0.664; entity 0.05 concept 0.0 -> 0.653; entity 0.01 concept 0.0 -> 0.653
+   group_norm=False ent_norm_power=0.25: best entity 0.0 concept 0.0 -> 0.664; entity 0.05 concept 0.3 -> 0.268; entity 0.01 concept 0.05 -> 0.263
+   group_norm=False ent_norm_power=0.5: best entity 0.0 concept 0.0 -> 0.664; entity 0.05 concept 0.3 -> 0.240; entity 0.01 concept 0.05 -> 0.237
+   -> group_norm=True ent_norm_power=0.0 entity=0.0 concept=0.0 (0.664)
+C. fused BM25 + dense + SNN, recall@30 of the fused list
+   BM25 k1=0.9 b=0.4: BM25 alone recall@30 0.658; BM25 + dense 0.831
+   BM25 k1=1.2 b=0.75: BM25 alone recall@30 0.645; BM25 + dense 0.830
+   theta 0.01: SNN weight 0.5/1/2 -> 0.856 / 0.864 / 0.845   (median SNN list 50)
+   theta 0.05: SNN weight 0.5/1/2 -> 0.856 / 0.864 / 0.845   (median SNN list 50)
+   theta 0.10: SNN weight 0.5/1/2 -> 0.856 / 0.864 / 0.845   (median SNN list 50)
+   theta 0.20: SNN weight 0.5/1/2 -> 0.856 / 0.864 / 0.845   (median SNN list 50)
+   theta 0.30: SNN weight 0.5/1/2 -> 0.856 / 0.864 / 0.845   (median SNN list 50)
+   -> theta=0.3 SNN RRF weight=1.0 (0.864); BM25 + dense alone 0.831
+
+=== locomo / pooled: 1 memories, 383 tuning questions ===
+A. population only, recall@10
+   n_pop   4096 pop_k   64: 0.422 (MRR 0.242)   [1.5s]
+   n_pop   4096 pop_k  128: 0.496 (MRR 0.307)   [1.7s]
+   n_pop   4096 pop_k  256: 0.571 (MRR 0.331)   [2.0s]
+   n_pop   4096 pop_k  512: 0.576 (MRR 0.355)   [2.6s]
+   n_pop   4096 pop_k 1024: 0.578 (MRR 0.347)   [4.7s]
+   n_pop   8192 pop_k   64: 0.411 (MRR 0.238)   [2.5s]
+   n_pop   8192 pop_k  128: 0.490 (MRR 0.304)   [2.5s]
+   n_pop   8192 pop_k  256: 0.537 (MRR 0.344)   [2.5s]
+   n_pop   8192 pop_k  512: 0.564 (MRR 0.338)   [2.8s]
+   n_pop   8192 pop_k 1024: 0.556 (MRR 0.340)   [3.8s]
+   n_pop  16384 pop_k   64: 0.425 (MRR 0.249)   [4.0s]
+   n_pop  16384 pop_k  128: 0.543 (MRR 0.312)   [3.9s]
+   n_pop  16384 pop_k  256: 0.592 (MRR 0.361)   [4.0s]
+   n_pop  16384 pop_k  512: 0.619 (MRR 0.376)   [4.1s]
+   n_pop  16384 pop_k 1024: 0.616 (MRR 0.364)   [4.7s]
+   n_pop  32768 pop_k   64: 0.443 (MRR 0.271)   [6.7s]
+   n_pop  32768 pop_k  128: 0.540 (MRR 0.329)   [6.7s]
+   n_pop  32768 pop_k  256: 0.596 (MRR 0.379)   [7.1s]
+   n_pop  32768 pop_k  512: 0.607 (MRR 0.391)   [6.6s]
+   n_pop  32768 pop_k 1024: 0.624 (MRR 0.397)   [7.8s]
+   n_pop  65536 pop_k   64: 0.408 (MRR 0.245)   [8.6s]
+   n_pop  65536 pop_k  128: 0.497 (MRR 0.292)   [8.7s]
+   n_pop  65536 pop_k  256: 0.563 (MRR 0.344)   [8.7s]
+   n_pop  65536 pop_k  512: 0.608 (MRR 0.372)   [8.7s]
+   n_pop  65536 pop_k 1024: 0.614 (MRR 0.373)   [9.1s]
+   -> n_pop=32768 pop_k=1024
+B. all groups, recall@10 (theta 1e-3)
+   group_norm=True  ent_norm_power=0.0: best entity 0.25 concept 0.15 -> 0.642; entity 0.5 concept 0.15 -> 0.640; entity 0.5 concept 0.0 -> 0.639
+   group_norm=True  ent_norm_power=0.25: best entity 0.1 concept 0.15 -> 0.633; entity 0.1 concept 0.0 -> 0.626; entity 0.0 concept 0.0 -> 0.624
+   group_norm=True  ent_norm_power=0.5: best entity 0.1 concept 0.15 -> 0.628; entity 0.0 concept 0.0 -> 0.624; entity 0.0 concept 0.15 -> 0.624
+   group_norm=False ent_norm_power=0.0: best entity 0.05 concept 0.0 -> 0.632; entity 0.01 concept 0.0 -> 0.632; entity 0.0 concept 0.0 -> 0.624
+   group_norm=False ent_norm_power=0.25: best entity 0.0 concept 0.0 -> 0.624; entity 0.01 concept 0.01 -> 0.210; entity 0.05 concept 0.0 -> 0.198
+   group_norm=False ent_norm_power=0.5: best entity 0.0 concept 0.0 -> 0.624; entity 0.05 concept 0.0 -> 0.198; entity 0.01 concept 0.0 -> 0.198
+   -> group_norm=True ent_norm_power=0.0 entity=0.25 concept=0.15 (0.642)
+C. fused BM25 + dense + SNN, recall@30 of the fused list
+   BM25 k1=0.9 b=0.4: BM25 alone recall@30 0.638; BM25 + dense 0.808
+   BM25 k1=1.2 b=0.75: BM25 alone recall@30 0.600; BM25 + dense 0.802
+   theta 0.01: SNN weight 0.5/1/2 -> 0.845 / 0.840 / 0.833   (median SNN list 50)
+   theta 0.05: SNN weight 0.5/1/2 -> 0.845 / 0.840 / 0.833   (median SNN list 50)
+   theta 0.10: SNN weight 0.5/1/2 -> 0.845 / 0.840 / 0.833   (median SNN list 50)
+   theta 0.20: SNN weight 0.5/1/2 -> 0.845 / 0.840 / 0.833   (median SNN list 50)
+   theta 0.30: SNN weight 0.5/1/2 -> 0.845 / 0.840 / 0.833   (median SNN list 50)
+   -> theta=0.01 SNN RRF weight=0.5 (0.845); BM25 + dense alone 0.808
+
+saved tuning/locomo.json

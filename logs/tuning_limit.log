@@ -1,0 +1,48 @@
+﻿
+=== limit / limit: 1 memories, 200 tuning questions ===
+A. population only, recall@2
+   n_pop   4096 pop_k   64: 0.000 (MRR 0.000)   [19.1s]
+   n_pop   4096 pop_k  128: 0.000 (MRR 0.000)   [19.2s]
+   n_pop   4096 pop_k  256: 0.005 (MRR 0.003)   [19.9s]
+   n_pop   4096 pop_k  512: 0.000 (MRR 0.000)   [30.1s]
+   n_pop   4096 pop_k 1024: 0.007 (MRR 0.006)   [41.8s]
+   n_pop   8192 pop_k   64: 0.000 (MRR 0.000)   [31.9s]
+   n_pop   8192 pop_k  128: 0.000 (MRR 0.000)   [28.6s]
+   n_pop   8192 pop_k  256: 0.003 (MRR 0.001)   [30.5s]
+   n_pop   8192 pop_k  512: 0.003 (MRR 0.003)   [32.7s]
+   n_pop   8192 pop_k 1024: 0.003 (MRR 0.003)   [38.3s]
+   n_pop  16384 pop_k   64: 0.003 (MRR 0.003)   [41.4s]
+   n_pop  16384 pop_k  128: 0.003 (MRR 0.003)   [37.0s]
+   n_pop  16384 pop_k  256: 0.003 (MRR 0.003)   [32.9s]
+   n_pop  16384 pop_k  512: 0.003 (MRR 0.003)   [34.6s]
+   n_pop  16384 pop_k 1024: 0.003 (MRR 0.001)   [39.5s]
+   n_pop  32768 pop_k   64: 0.003 (MRR 0.003)   [50.0s]
+   n_pop  32768 pop_k  128: 0.003 (MRR 0.001)   [49.9s]
+   n_pop  32768 pop_k  256: 0.000 (MRR 0.000)   [51.1s]
+   n_pop  32768 pop_k  512: 0.005 (MRR 0.004)   [51.2s]
+   n_pop  32768 pop_k 1024: 0.003 (MRR 0.001)   [54.5s]
+   n_pop  65536 pop_k   64: 0.000 (MRR 0.000)   [70.5s]
+   n_pop  65536 pop_k  128: 0.000 (MRR 0.000)   [72.8s]
+   n_pop  65536 pop_k  256: 0.003 (MRR 0.001)   [75.3s]
+   n_pop  65536 pop_k  512: 0.005 (MRR 0.004)   [82.3s]
+   n_pop  65536 pop_k 1024: 0.010 (MRR 0.006)   [83.9s]
+   -> n_pop=65536 pop_k=1024
+B. all groups, recall@2 (theta 1e-3)
+   group_norm=True  ent_norm_power=0.0: best entity 1.0 concept 0.0 -> 0.983; entity 1.0 concept 0.15 -> 0.973; entity 1.0 concept 0.3 -> 0.925
+   group_norm=True  ent_norm_power=0.25: best entity 1.0 concept 0.0 -> 0.983; entity 1.0 concept 0.15 -> 0.973; entity 1.0 concept 0.3 -> 0.915
+   group_norm=True  ent_norm_power=0.5: best entity 1.0 concept 0.0 -> 0.978; entity 1.0 concept 0.15 -> 0.958; entity 1.0 concept 0.3 -> 0.897
+   group_norm=False ent_norm_power=0.0: best entity 1.0 concept 0.3 -> 1.000; entity 1.0 concept 0.05 -> 1.000; entity 1.0 concept 0.01 -> 1.000
+   group_norm=False ent_norm_power=0.25: best entity 1.0 concept 0.05 -> 1.000; entity 1.0 concept 0.01 -> 1.000; entity 1.0 concept 0.0 -> 1.000
+   group_norm=False ent_norm_power=0.5: best entity 1.0 concept 0.05 -> 1.000; entity 1.0 concept 0.01 -> 1.000; entity 1.0 concept 0.0 -> 1.000
+   -> group_norm=False ent_norm_power=0.0 entity=0.01 concept=0.0 (1.000)
+C. fused BM25 + dense + SNN, recall@100 of the fused list
+   BM25 k1=0.9 b=0.4: BM25 alone recall@100 0.970; BM25 + dense 0.968
+   BM25 k1=1.2 b=0.75: BM25 alone recall@100 0.970; BM25 + dense 0.968
+   theta 0.01: SNN weight 0.5/1/2 -> 0.978 / 1.000 / 1.000   (median SNN list 2)
+   theta 0.05: SNN weight 0.5/1/2 -> 0.978 / 1.000 / 1.000   (median SNN list 2)
+   theta 0.10: SNN weight 0.5/1/2 -> 0.978 / 1.000 / 1.000   (median SNN list 2)
+   theta 0.20: SNN weight 0.5/1/2 -> 0.978 / 1.000 / 1.000   (median SNN list 2)
+   theta 0.30: SNN weight 0.5/1/2 -> 0.978 / 1.000 / 1.000   (median SNN list 2)
+   -> theta=0.3 SNN RRF weight=2.0 (1.000); BM25 + dense alone 0.968
+
+saved tuning/limit.json

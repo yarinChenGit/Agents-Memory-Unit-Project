@@ -1,0 +1,82 @@
+﻿reranker cache: 607,632 scores loaded from work_limit/rerank_cache_cross-encoder-ms-marco-MiniLM-L-6-v2_len512.npz
+loading reranker cross-encoder/ms-marco-MiniLM-L-6-v2 (max_length 512) ...
+
+seed 1, reward = reranker  [190s]
+  A SNN all groups                   recall@2 0.993 -> 0.993  recall@10 0.994 -> 1.000  recall@100 0.995 -> 1.000
+  A system (fused, before rerank)    recall@2 0.955 -> 0.948  recall@10 0.989 -> 0.994  recall@100 1.000 -> 1.000
+  A system + rerank                  recall@2 0.713 -> 0.713  recall@10 0.921 -> 0.921  recall@100 1.000 -> 1.000
+  B SNN all groups                   recall@2 0.998 -> 0.998  recall@10 0.998 -> 0.998  recall@100 0.998 -> 0.998
+  B system (fused, before rerank)    recall@2 0.976 -> 0.976  recall@10 0.988 -> 0.989  recall@100 0.998 -> 0.998
+  B system + rerank                  recall@2 0.740 -> 0.740  recall@10 0.936 -> 0.936  recall@100 0.998 -> 0.998
+  A paraphrase 'which' SNN all groups         recall@2 0.993 -> 0.993  recall@10 0.993 -> 0.999  recall@100 0.995 -> 1.000
+  A paraphrase 'which' system (fused, before rerank) recall@2 0.956 -> 0.948  recall@10 0.986 -> 0.993  recall@100 1.000 -> 1.000
+  A paraphrase 'fond' SNN all groups         recall@2 0.993 -> 0.993  recall@10 0.994 -> 1.000  recall@100 0.995 -> 1.000
+  A paraphrase 'fond' system (fused, before rerank) recall@2 0.954 -> 0.949  recall@10 0.990 -> 0.993  recall@100 1.000 -> 1.000
+  rewards: 990 x +1 (396 on non-evidence, 40.0%), 52 x -1 (8 on evidence, 15.4%); 1585 synapse updates
+
+seed 1, reward = oracle (gold labels, upper bound)  [258s]
+  A SNN all groups                   recall@2 0.993 -> 1.000  recall@10 0.994 -> 1.000  recall@100 0.995 -> 1.000
+  A system (fused, before rerank)    recall@2 0.955 -> 0.986  recall@10 0.989 -> 1.000  recall@100 1.000 -> 1.000
+  A system + rerank                  recall@2 0.713 -> 0.713  recall@10 0.921 -> 0.921  recall@100 1.000 -> 1.000
+  B SNN all groups                   recall@2 0.998 -> 0.998  recall@10 0.998 -> 0.998  recall@100 0.998 -> 0.998
+  B system (fused, before rerank)    recall@2 0.976 -> 0.976  recall@10 0.988 -> 0.988  recall@100 0.998 -> 0.998
+  B system + rerank                  recall@2 0.740 -> 0.740  recall@10 0.936 -> 0.936  recall@100 0.998 -> 0.998
+  A paraphrase 'which' SNN all groups         recall@2 0.993 -> 1.000  recall@10 0.993 -> 1.000  recall@100 0.995 -> 1.000
+  A paraphrase 'which' system (fused, before rerank) recall@2 0.956 -> 0.986  recall@10 0.986 -> 1.000  recall@100 1.000 -> 1.000
+  A paraphrase 'fond' SNN all groups         recall@2 0.993 -> 1.000  recall@10 0.994 -> 1.000  recall@100 0.995 -> 1.000
+  A paraphrase 'fond' system (fused, before rerank) recall@2 0.954 -> 0.985  recall@10 0.990 -> 1.000  recall@100 1.000 -> 1.000
+  rewards: 800 x +1 (0 on non-evidence, 0.0%), 153 x -1 (0 on evidence, 0.0%); 1435 synapse updates
+
+seed 2, reward = reranker  [391s]
+  A SNN all groups                   recall@2 0.993 -> 0.993  recall@10 0.993 -> 0.999  recall@100 0.995 -> 1.000
+  A system (fused, before rerank)    recall@2 0.958 -> 0.949  recall@10 0.988 -> 0.993  recall@100 1.000 -> 1.000
+  A system + rerank                  recall@2 0.713 -> 0.713  recall@10 0.921 -> 0.921  recall@100 1.000 -> 1.000
+  B SNN all groups                   recall@2 0.998 -> 0.998  recall@10 0.998 -> 0.998  recall@100 0.998 -> 0.998
+  B system (fused, before rerank)    recall@2 0.975 -> 0.975  recall@10 0.988 -> 0.988  recall@100 0.998 -> 0.998
+  B system + rerank                  recall@2 0.740 -> 0.740  recall@10 0.936 -> 0.936  recall@100 0.998 -> 0.998
+  A paraphrase 'which' SNN all groups         recall@2 0.993 -> 0.993  recall@10 0.994 -> 1.000  recall@100 0.995 -> 1.000
+  A paraphrase 'which' system (fused, before rerank) recall@2 0.958 -> 0.949  recall@10 0.986 -> 0.994  recall@100 1.000 -> 1.000
+  A paraphrase 'fond' SNN all groups         recall@2 0.993 -> 0.993  recall@10 0.994 -> 1.000  recall@100 0.995 -> 1.000
+  A paraphrase 'fond' system (fused, before rerank) recall@2 0.955 -> 0.949  recall@10 0.989 -> 0.994  recall@100 1.000 -> 1.000
+  rewards: 990 x +1 (396 on non-evidence, 40.0%), 53 x -1 (8 on evidence, 15.1%); 1584 synapse updates
+
+seed 2, reward = oracle (gold labels, upper bound)  [446s]
+  A SNN all groups                   recall@2 0.993 -> 1.000  recall@10 0.993 -> 1.000  recall@100 0.995 -> 1.000
+  A system (fused, before rerank)    recall@2 0.958 -> 0.986  recall@10 0.988 -> 1.000  recall@100 1.000 -> 1.000
+  A system + rerank                  recall@2 0.713 -> 0.713  recall@10 0.921 -> 0.921  recall@100 1.000 -> 1.000
+  B SNN all groups                   recall@2 0.998 -> 0.998  recall@10 0.998 -> 0.998  recall@100 0.998 -> 0.998
+  B system (fused, before rerank)    recall@2 0.975 -> 0.975  recall@10 0.988 -> 0.988  recall@100 0.998 -> 0.998
+  B system + rerank                  recall@2 0.740 -> 0.740  recall@10 0.936 -> 0.936  recall@100 0.998 -> 0.998
+  A paraphrase 'which' SNN all groups         recall@2 0.993 -> 1.000  recall@10 0.994 -> 1.000  recall@100 0.995 -> 1.000
+  A paraphrase 'which' system (fused, before rerank) recall@2 0.958 -> 0.986  recall@10 0.986 -> 1.000  recall@100 1.000 -> 1.000
+  A paraphrase 'fond' SNN all groups         recall@2 0.993 -> 1.000  recall@10 0.994 -> 1.000  recall@100 0.995 -> 1.000
+  A paraphrase 'fond' system (fused, before rerank) recall@2 0.955 -> 0.986  recall@10 0.989 -> 0.998  recall@100 1.000 -> 1.000
+  rewards: 800 x +1 (0 on non-evidence, 0.0%), 153 x -1 (0 on evidence, 0.0%); 1435 synapse updates
+
+seed 3, reward = reranker  [576s]
+  A SNN all groups                   recall@2 0.993 -> 0.991  recall@10 0.994 -> 1.000  recall@100 0.995 -> 1.000
+  A system (fused, before rerank)    recall@2 0.958 -> 0.949  recall@10 0.988 -> 0.994  recall@100 1.000 -> 1.000
+  A system + rerank                  recall@2 0.713 -> 0.713  recall@10 0.921 -> 0.921  recall@100 1.000 -> 1.000
+  B SNN all groups                   recall@2 0.998 -> 0.998  recall@10 0.998 -> 0.998  recall@100 0.998 -> 0.998
+  B system (fused, before rerank)    recall@2 0.976 -> 0.976  recall@10 0.988 -> 0.989  recall@100 0.998 -> 0.998
+  B system + rerank                  recall@2 0.740 -> 0.740  recall@10 0.936 -> 0.936  recall@100 0.998 -> 0.998
+  A paraphrase 'which' SNN all groups         recall@2 0.994 -> 0.991  recall@10 0.994 -> 1.000  recall@100 0.995 -> 1.000
+  A paraphrase 'which' system (fused, before rerank) recall@2 0.958 -> 0.949  recall@10 0.989 -> 0.994  recall@100 1.000 -> 1.000
+  A paraphrase 'fond' SNN all groups         recall@2 0.994 -> 0.991  recall@10 0.994 -> 1.000  recall@100 0.995 -> 1.000
+  A paraphrase 'fond' system (fused, before rerank) recall@2 0.956 -> 0.950  recall@10 0.988 -> 0.993  recall@100 1.000 -> 1.000
+  rewards: 990 x +1 (396 on non-evidence, 40.0%), 49 x -1 (8 on evidence, 16.3%); 1581 synapse updates
+
+seed 3, reward = oracle (gold labels, upper bound)  [631s]
+  A SNN all groups                   recall@2 0.993 -> 1.000  recall@10 0.994 -> 1.000  recall@100 0.995 -> 1.000
+  A system (fused, before rerank)    recall@2 0.958 -> 0.988  recall@10 0.988 -> 0.998  recall@100 1.000 -> 1.000
+  A system + rerank                  recall@2 0.713 -> 0.713  recall@10 0.921 -> 0.921  recall@100 1.000 -> 1.000
+  B SNN all groups                   recall@2 0.998 -> 0.998  recall@10 0.998 -> 0.998  recall@100 0.998 -> 0.998
+  B system (fused, before rerank)    recall@2 0.976 -> 0.976  recall@10 0.988 -> 0.988  recall@100 0.998 -> 0.998
+  B system + rerank                  recall@2 0.740 -> 0.740  recall@10 0.936 -> 0.936  recall@100 0.998 -> 0.998
+  A paraphrase 'which' SNN all groups         recall@2 0.994 -> 1.000  recall@10 0.994 -> 1.000  recall@100 0.995 -> 1.000
+  A paraphrase 'which' system (fused, before rerank) recall@2 0.958 -> 0.988  recall@10 0.989 -> 1.000  recall@100 1.000 -> 1.000
+  A paraphrase 'fond' SNN all groups         recall@2 0.994 -> 1.000  recall@10 0.994 -> 1.000  recall@100 0.995 -> 1.000
+  A paraphrase 'fond' system (fused, before rerank) recall@2 0.956 -> 0.985  recall@10 0.988 -> 0.998  recall@100 1.000 -> 1.000
+  rewards: 800 x +1 (0 on non-evidence, 0.0%), 154 x -1 (0 on evidence, 0.0%); 1437 synapse updates
+
+saved results/limit_learning_wg0.01_eta0.5.json

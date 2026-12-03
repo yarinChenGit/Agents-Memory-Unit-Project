@@ -1,0 +1,20 @@
+﻿reranker cache: 607,629 scores loaded from work_limit/rerank_cache_cross-encoder-ms-marco-MiniLM-L-6-v2_len512.npz
+learning tuning on 100 + 100 tuning questions; criterion recall@100 of the fused list
+  word gain  0.00 eta 0.50: A' 1.000 -> 1.000   B' 1.000 -> 1.000
+  word gain  0.01 eta 0.50: A' 1.000 -> 1.000   B' 1.000 -> 1.000
+  word gain  0.01 eta 0.10: A' 1.000 -> 1.000   B' 1.000 -> 1.000
+  word gain  0.01 eta 0.02: A' 1.000 -> 1.000   B' 1.000 -> 1.000
+loading reranker cross-encoder/ms-marco-MiniLM-L-6-v2 (max_length 512) ...
+  word gain  0.03 eta 0.50: A' 1.000 -> 1.000   B' 1.000 -> 1.000
+  word gain  0.03 eta 0.10: A' 1.000 -> 1.000   B' 1.000 -> 1.000
+  word gain  0.03 eta 0.02: A' 1.000 -> 1.000   B' 1.000 -> 1.000
+  word gain  0.10 eta 0.50: A' 1.000 -> 0.995   B' 1.000 -> 1.000
+  word gain  0.10 eta 0.10: A' 1.000 -> 1.000   B' 1.000 -> 1.000
+  word gain  0.10 eta 0.02: A' 1.000 -> 1.000   B' 1.000 -> 1.000
+  word gain  0.30 eta 0.50: A' 1.000 -> 0.975   B' 1.000 -> 0.990
+  word gain  0.30 eta 0.10: A' 1.000 -> 0.995   B' 1.000 -> 1.000
+  word gain  0.30 eta 0.02: A' 1.000 -> 1.000   B' 1.000 -> 1.000
+  word gain  1.00 eta 0.50: A' 1.000 -> 0.975   B' 1.000 -> 0.990
+  word gain  1.00 eta 0.10: A' 1.000 -> 0.995   B' 1.000 -> 0.990
+  word gain  1.00 eta 0.02: A' 1.000 -> 0.995   B' 1.000 -> 1.000
+  -> word gain 0.0, eta 0.5  (saved tuning/limit_learning.json)

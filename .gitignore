@@ -1,0 +1,39 @@
+# --- large binaries and caches (recreate them, see README) ---
+*.f32
+rerank_cache_*.npz
+rerank_scores*.npz
+*.sqlite
+
+# --- datasets and everything derived from them ---
+data/
+locomo10.json
+sources/
+stores/
+colab_rerank/
+
+# work folders: keep only the small result summaries and the fixed splits.
+# Dataset copies (chunks/questions/texts/paraphrases .json), embeddings, reranker
+# caches and the large per-question CSVs (4-18 MB) stay local.
+/work*/*
+!/work*/split.json
+!/work*/locomo_results_*.json
+
+# --- backups ---
+results_backup/
+tuning_backup/
+
+# --- Python / tools ---
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.claude/
+
+# --- secrets ---
+.env
+.env.*
+*.pem
+*.key
+credentials*.json

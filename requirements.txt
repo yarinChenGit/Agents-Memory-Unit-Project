@@ -1,0 +1,12 @@
+# Versions installed on the development laptop (Python 3.9.13, CPU only).
+numpy==2.0.2
+scipy==1.13.1
+scikit-learn==1.6.1          # TF-IDF in locomo_benchmark.py; English stop-word list for BM25
+sentence-transformers==5.1.2 # BGE-large embeddings and the cross-encoder reranker
+torch==2.8.0                 # used by sentence-transformers (CPU)
+transformers==4.57.6
+pytest==8.4.2                # tests/ (installed for prompt 2)
+rank-bm25==0.2.2             # only to check our own BM25 in stage2_check.py
+# optional, only for MemoryUnit.ingest_file on binary documents:
+# pypdf        (PDF)
+# python-docx  (DOCX)

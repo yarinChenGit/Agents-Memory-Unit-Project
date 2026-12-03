@@ -1,0 +1,19 @@
+﻿reranker cache: 607,655 scores loaded from work_limit/rerank_cache_cross-encoder-ms-marco-MiniLM-L-6-v2_len512.npz
+limit: one feedback pass over 400 questions of half A, reward = oracle, word gain 0.01, eta 0.5, seed 1
+rewards: {'wrong_plus': 0, 'wrong_minus': 0, 'n_plus': 800, 'n_minus': 153, 'synapses_changed': 1435, 'wrong_plus_rate': 0.0, 'wrong_minus_rate': 0.0}
+
+1,376 plastic synapses exist (1,172 positive, 204 negative). Largest |weight|:
+   word 'levels' -> chunk 2 (an evidence chunk of some A question): +0.3500   Leslie Chueh likes Daffodils, Yoga, Woodpeckers, Levels, Screen Print…
+   word 'bammy' -> chunk 6 (an evidence chunk of some A question): +0.3500   Celie Scherbert likes Documentary Films, Almond Milk, Sneakers, Prepa…
+   word 'cod' -> chunk 21 (an evidence chunk of some A question): +0.3500   Burl Corlis likes Balconies, Mathematics, BMX Biking, Buttes, Tie-dye…
+   word 'rainbows' -> chunk 22 (an evidence chunk of some A question): +0.3500   Saniyah Jankowski likes Handbags, Egg Noodles, Magnet Fishing, Cinnam…
+   word 'butchers' -> chunk 23 (an evidence chunk of some A question): +0.3500   Judi Wion likes Word Searches, Red Wolves, Strudels, Comedy Movies, M…
+   word 'armadillos' -> chunk 0 (an evidence chunk of some A question): +0.3500   Olinda Posso likes Bagels, Hot Chocolate, Pumpkin Seeds, The Industri…
+
+questions whose best gold rank moved: 20 of 400 (fused list: 20 up, 0 down; 999 = not in the list)
+   q 689: 'Who likes A cappella music?'  SNN #999 -> #1, fused #68 -> #1
+   q 666: 'Who likes Having a snowball fight?'  SNN #999 -> #1, fused #68 -> #1
+   q 984: 'Who likes Hope?'  SNN #1 -> #1, fused #9 -> #1
+   q 602: 'Who likes Jade?'  SNN #1 -> #1, fused #9 -> #1
+   q 430: 'Who likes Sanders?'  SNN #1 -> #1, fused #11 -> #3
+   q 191: 'Who likes Patience?'  SNN #1 -> #1, fused #10 -> #2

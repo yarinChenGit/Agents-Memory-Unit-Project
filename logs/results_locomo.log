@@ -1,0 +1,178 @@
+﻿locomo / per_conversation: settings {"n_pop": 16384, "pop_k": 1024, "group_norm": true, "ent_norm_power": 0.0, "gains": {"entity": 0.0, "concept": 0.0, "population": 1.0, "word": 1.0}, "bm25_k1": 0.9, "bm25_b": 0.4, "theta": 0.3, "rrf_weights": {"bm25": 1.0, "dense": 1.0, "snn": 1.0}}
+  per_conversation conv1: 419 chunks, 150 questions, 3 SNN seeds [2s]
+  per_conversation conv2: 369 chunks, 81 questions, 3 SNN seeds [1s]
+  per_conversation conv3: 663 chunks, 152 questions, 3 SNN seeds [2s]
+  per_conversation conv4: 629 chunks, 199 questions, 3 SNN seeds [2s]
+  per_conversation conv5: 680 chunks, 178 questions, 3 SNN seeds [3s]
+  per_conversation conv6: 675 chunks, 123 questions, 3 SNN seeds [2s]
+  per_conversation conv7: 689 chunks, 150 questions, 3 SNN seeds [4s]
+  per_conversation conv8: 681 chunks, 191 questions, 3 SNN seeds [4s]
+  per_conversation conv9: 509 chunks, 156 questions, 3 SNN seeds [2s]
+  per_conversation conv10: 568 chunks, 155 questions, 3 SNN seeds [3s]
+locomo / pooled: settings {"n_pop": 32768, "pop_k": 1024, "group_norm": true, "ent_norm_power": 0.0, "gains": {"entity": 0.25, "concept": 0.15, "population": 1.0, "word": 1.0}, "bm25_k1": 0.9, "bm25_b": 0.4, "theta": 0.01, "rrf_weights": {"bm25": 1.0, "dense": 1.0, "snn": 0.5}}
+  pooled pooled: 5882 chunks, 1535 questions, 3 SNN seeds [89s]
+retrieval done [114s]
+reranker cache: 363,785 scores loaded from work/rerank_cache_cross-encoder-ms-marco-MiniLM-L-6-v2.npz
+reranker: 196,734 distinct pairs, 63,811 not yet cached
+  reranking 63,811 new pairs (132,923 already cached)
+loading reranker cross-encoder/ms-marco-MiniLM-L-6-v2 (max_length 256) ...
+    2,048/63,811 pairs, 38 pairs/s, about 26.8 min left
+    4,096/63,811 pairs, 42 pairs/s, about 24.0 min left
+    6,144/63,811 pairs, 43 pairs/s, about 22.2 min left
+    8,192/63,811 pairs, 44 pairs/s, about 21.2 min left
+    10,240/63,811 pairs, 46 pairs/s, about 19.6 min left
+    12,288/63,811 pairs, 48 pairs/s, about 17.9 min left
+    14,336/63,811 pairs, 49 pairs/s, about 16.7 min left
+    16,384/63,811 pairs, 52 pairs/s, about 15.1 min left
+    18,432/63,811 pairs, 54 pairs/s, about 14.0 min left
+    20,480/63,811 pairs, 54 pairs/s, about 13.3 min left
+    22,528/63,811 pairs, 53 pairs/s, about 13.0 min left
+    24,576/63,811 pairs, 53 pairs/s, about 12.4 min left
+    26,624/63,811 pairs, 53 pairs/s, about 11.7 min left
+    28,672/63,811 pairs, 53 pairs/s, about 11.1 min left
+    30,720/63,811 pairs, 53 pairs/s, about 10.5 min left
+    32,768/63,811 pairs, 53 pairs/s, about 9.8 min left
+    34,816/63,811 pairs, 52 pairs/s, about 9.3 min left
+    36,864/63,811 pairs, 52 pairs/s, about 8.7 min left
+    38,912/63,811 pairs, 52 pairs/s, about 8.0 min left
+    40,960/63,811 pairs, 52 pairs/s, about 7.3 min left
+    43,008/63,811 pairs, 52 pairs/s, about 6.7 min left
+    45,056/63,811 pairs, 52 pairs/s, about 6.0 min left
+    47,104/63,811 pairs, 52 pairs/s, about 5.3 min left
+    49,152/63,811 pairs, 52 pairs/s, about 4.7 min left
+    51,200/63,811 pairs, 52 pairs/s, about 4.0 min left
+    53,248/63,811 pairs, 52 pairs/s, about 3.4 min left
+    55,296/63,811 pairs, 52 pairs/s, about 2.7 min left
+    57,344/63,811 pairs, 52 pairs/s, about 2.1 min left
+    59,392/63,811 pairs, 52 pairs/s, about 1.4 min left
+    61,440/63,811 pairs, 51 pairs/s, about 0.8 min left
+    63,488/63,811 pairs, 51 pairs/s, about 0.1 min left
+    63,811/63,811 pairs, 51 pairs/s, about 0.0 min left
+
+locomo: REPORT questions (never used for tuning)
+  [per_conversation]  n = 1152 questions
+  method                                                hit@1         recall@5        recall@10
+  BM25                                                  0.319            0.480            0.547
+  BM25 + dense (RRF)                                    0.364            0.547            0.636
+  BM25 + dense + SNN (RRF)                       0.363+-0.004     0.551+-0.002     0.656+-0.001
+  SNN all groups                                 0.312+-0.001     0.508+-0.004     0.616+-0.008
+  SNN entity + word                              0.072+-0.000     0.103+-0.000     0.122+-0.000
+  SNN entity only                                0.072+-0.000     0.103+-0.000     0.122+-0.000
+  SNN population + concept                       0.287+-0.013     0.467+-0.007     0.567+-0.007
+  SNN population only                            0.312+-0.001     0.508+-0.004     0.616+-0.008
+  dense                                                 0.365            0.568            0.661
+  BM25 + dense (RRF) + rerank                           0.532            0.672            0.738
+  BM25 + dense + SNN (RRF) + rerank              0.521+-0.001     0.669+-0.003     0.732+-0.003
+  BM25 + rerank                                         0.501            0.577            0.608
+  SNN all groups + rerank                        0.492+-0.004     0.629+-0.003     0.688+-0.002
+  SNN entity + word + rerank                     0.156+-0.000     0.156+-0.000     0.163+-0.000
+  SNN entity only + rerank                       0.156+-0.000     0.156+-0.000     0.163+-0.000
+  SNN population + concept + rerank              0.474+-0.004     0.598+-0.002     0.650+-0.005
+  SNN population only + rerank                   0.492+-0.004     0.629+-0.003     0.688+-0.002
+  dense + rerank                                        0.512            0.654            0.714
+  [pooled]  n = 1152 questions
+  method                                                hit@1         recall@5        recall@10
+  BM25                                                  0.310            0.459            0.524
+  BM25 + dense (RRF)                                    0.358            0.533            0.640
+  BM25 + dense + SNN (RRF)                       0.360+-0.003     0.543+-0.001     0.645+-0.001
+  SNN all groups                                 0.302+-0.002     0.484+-0.009     0.584+-0.006
+  SNN entity + word                              0.072+-0.000     0.099+-0.000     0.118+-0.000
+  SNN entity only                                0.072+-0.000     0.099+-0.000     0.118+-0.000
+  SNN population + concept                       0.291+-0.006     0.475+-0.010     0.576+-0.004
+  SNN population only                            0.298+-0.007     0.499+-0.006     0.593+-0.002
+  dense                                                 0.359            0.550            0.642
+  BM25 + dense (RRF) + rerank                           0.527            0.667            0.731
+  BM25 + dense + SNN (RRF) + rerank              0.518+-0.001     0.665+-0.002     0.727+-0.004
+  BM25 + rerank                                         0.487            0.558            0.587
+  SNN all groups + rerank                        0.485+-0.004     0.610+-0.004     0.662+-0.006
+  SNN entity + word + rerank                     0.148+-0.000     0.148+-0.000     0.154+-0.000
+  SNN entity only + rerank                       0.148+-0.000     0.148+-0.000     0.154+-0.000
+  SNN population + concept + rerank              0.481+-0.007     0.606+-0.005     0.658+-0.005
+  SNN population only + rerank                   0.488+-0.006     0.617+-0.005     0.669+-0.003
+  dense + rerank                                        0.506            0.648            0.703
+
+locomo: TUNING questions (used to choose the settings)
+  [per_conversation]  n = 383 questions
+  method                                                hit@1         recall@5        recall@10
+  BM25                                                  0.334            0.517            0.580
+  BM25 + dense (RRF)                                    0.410            0.584            0.690
+  BM25 + dense + SNN (RRF)                       0.385+-0.006     0.561+-0.006     0.690+-0.004
+  SNN all groups                                 0.333+-0.002     0.545+-0.017     0.650+-0.013
+  SNN entity + word                              0.055+-0.000     0.072+-0.000     0.086+-0.000
+  SNN entity only                                0.055+-0.000     0.072+-0.000     0.086+-0.000
+  SNN population + concept                       0.311+-0.007     0.518+-0.005     0.626+-0.011
+  SNN population only                            0.333+-0.002     0.545+-0.017     0.650+-0.013
+  dense                                                 0.381            0.587            0.708
+  BM25 + dense (RRF) + rerank                           0.535            0.702            0.770
+  BM25 + dense + SNN (RRF) + rerank              0.538+-0.000     0.715+-0.006     0.783+-0.005
+  BM25 + rerank                                         0.504            0.600            0.636
+  SNN all groups + rerank                        0.508+-0.004     0.661+-0.003     0.717+-0.004
+  SNN entity + word + rerank                     0.117+-0.000     0.136+-0.000     0.141+-0.000
+  SNN entity only + rerank                       0.117+-0.000     0.136+-0.000     0.141+-0.000
+  SNN population + concept + rerank              0.504+-0.012     0.662+-0.007     0.717+-0.009
+  SNN population only + rerank                   0.508+-0.004     0.661+-0.003     0.717+-0.004
+  dense + rerank                                        0.530            0.704            0.767
+  [pooled]  n = 383 questions
+  method                                                hit@1         recall@5        recall@10
+  BM25                                                  0.285            0.453            0.512
+  BM25 + dense (RRF)                                    0.368            0.569            0.661
+  BM25 + dense + SNN (RRF)                       0.374+-0.010     0.572+-0.002     0.672+-0.002
+  SNN all groups                                 0.327+-0.017     0.516+-0.012     0.624+-0.016
+  SNN entity + word                              0.055+-0.000     0.072+-0.000     0.086+-0.000
+  SNN entity only                                0.055+-0.000     0.072+-0.000     0.086+-0.000
+  SNN population + concept                       0.305+-0.015     0.502+-0.012     0.609+-0.013
+  SNN population only                            0.315+-0.020     0.510+-0.013     0.619+-0.010
+  dense                                                 0.363            0.566            0.672
+  BM25 + dense (RRF) + rerank                           0.533            0.682            0.744
+  BM25 + dense + SNN (RRF) + rerank              0.539+-0.002     0.700+-0.003     0.764+-0.004
+  BM25 + rerank                                         0.491            0.588            0.619
+  SNN all groups + rerank                        0.511+-0.004     0.643+-0.002     0.703+-0.011
+  SNN entity + word + rerank                     0.117+-0.000     0.136+-0.000     0.141+-0.000
+  SNN entity only + rerank                       0.117+-0.000     0.136+-0.000     0.141+-0.000
+  SNN population + concept + rerank              0.510+-0.008     0.633+-0.009     0.694+-0.014
+  SNN population only + rerank                   0.514+-0.005     0.649+-0.002     0.708+-0.007
+  dense + rerank                                        0.525            0.682            0.736
+
+locomo: ALL questions
+  [per_conversation]  n = 1535 questions
+  method                                                hit@1         recall@5        recall@10
+  BM25                                                  0.323            0.489            0.555
+  BM25 + dense (RRF)                                    0.375            0.556            0.649
+  BM25 + dense + SNN (RRF)                       0.369+-0.004     0.553+-0.001     0.664+-0.001
+  SNN all groups                                 0.317+-0.001     0.517+-0.004     0.624+-0.009
+  SNN entity + word                              0.068+-0.000     0.095+-0.000     0.113+-0.000
+  SNN entity only                                0.068+-0.000     0.095+-0.000     0.113+-0.000
+  SNN population + concept                       0.293+-0.009     0.479+-0.004     0.582+-0.007
+  SNN population only                            0.317+-0.001     0.517+-0.004     0.624+-0.009
+  dense                                                 0.369            0.573            0.673
+  BM25 + dense (RRF) + rerank                           0.533            0.680            0.746
+  BM25 + dense + SNN (RRF) + rerank              0.525+-0.001     0.681+-0.001     0.745+-0.001
+  BM25 + rerank                                         0.502            0.583            0.615
+  SNN all groups + rerank                        0.496+-0.003     0.637+-0.003     0.695+-0.002
+  SNN entity + word + rerank                     0.147+-0.000     0.151+-0.000     0.158+-0.000
+  SNN entity only + rerank                       0.147+-0.000     0.151+-0.000     0.158+-0.000
+  SNN population + concept + rerank              0.481+-0.005     0.614+-0.003     0.667+-0.005
+  SNN population only + rerank                   0.496+-0.003     0.637+-0.003     0.695+-0.002
+  dense + rerank                                        0.517            0.667            0.728
+  [pooled]  n = 1535 questions
+  method                                                hit@1         recall@5        recall@10
+  BM25                                                  0.304            0.457            0.521
+  BM25 + dense (RRF)                                    0.360            0.542            0.645
+  BM25 + dense + SNN (RRF)                       0.364+-0.004     0.550+-0.001     0.652+-0.001
+  SNN all groups                                 0.308+-0.005     0.492+-0.008     0.594+-0.008
+  SNN entity + word                              0.068+-0.000     0.092+-0.000     0.110+-0.000
+  SNN entity only                                0.068+-0.000     0.092+-0.000     0.110+-0.000
+  SNN population + concept                       0.294+-0.004     0.482+-0.009     0.584+-0.006
+  SNN population only                            0.302+-0.001     0.502+-0.006     0.599+-0.001
+  dense                                                 0.360            0.554            0.649
+  BM25 + dense (RRF) + rerank                           0.528            0.671            0.734
+  BM25 + dense + SNN (RRF) + rerank              0.523+-0.001     0.674+-0.002     0.736+-0.004
+  BM25 + rerank                                         0.488            0.565            0.595
+  SNN all groups + rerank                        0.491+-0.004     0.618+-0.003     0.672+-0.007
+  SNN entity + word + rerank                     0.141+-0.000     0.145+-0.000     0.151+-0.000
+  SNN entity only + rerank                       0.141+-0.000     0.145+-0.000     0.151+-0.000
+  SNN population + concept + rerank              0.488+-0.007     0.613+-0.006     0.667+-0.007
+  SNN population only + rerank                   0.494+-0.005     0.625+-0.003     0.678+-0.004
+  dense + rerank                                        0.511            0.657            0.711
+
+saved results/locomo_results.json and results/locomo_perq.csv [1369s]

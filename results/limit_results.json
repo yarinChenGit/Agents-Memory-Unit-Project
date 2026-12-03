@@ -1,0 +1,571 @@
+{
+ "report": {
+  "limit | BM25": {
+   "n": 800,
+   "seeds": 1,
+   "recall@2": 0.925,
+   "recall@2_std": 0.0,
+   "recall@10": 0.946875,
+   "recall@10_std": 0.0,
+   "recall@100": 0.963125,
+   "recall@100_std": 0.0
+  },
+  "limit | dense": {
+   "n": 800,
+   "seeds": 1,
+   "recall@2": 0.005,
+   "recall@2_std": 0.0,
+   "recall@10": 0.015625,
+   "recall@10_std": 0.0,
+   "recall@100": 0.03375,
+   "recall@100_std": 0.0
+  },
+  "limit | BM25 + dense (RRF)": {
+   "n": 800,
+   "seeds": 1,
+   "recall@2": 0.41875,
+   "recall@2_std": 0.0,
+   "recall@10": 0.930625,
+   "recall@10_std": 0.0,
+   "recall@100": 0.9575,
+   "recall@100_std": 0.0
+  },
+  "limit | SNN all groups": {
+   "n": 800,
+   "seeds": 3,
+   "recall@2": 0.995,
+   "recall@2_std": 0.0,
+   "recall@10": 0.9954166666666667,
+   "recall@10_std": 0.0003608439182435084,
+   "recall@100": 0.99625,
+   "recall@100_std": 0.0
+  },
+  "limit | SNN population only": {
+   "n": 800,
+   "seeds": 3,
+   "recall@2": 0.004375,
+   "recall@2_std": 0.0006250000000000001,
+   "recall@10": 0.009791666666666666,
+   "recall@10_std": 0.0003608439182435164,
+   "recall@100": 0.03229166666666667,
+   "recall@100_std": 0.002194927865177656
+  },
+  "limit | SNN population + concept": {
+   "n": 800,
+   "seeds": 3,
+   "recall@2": 0.00020833333333333335,
+   "recall@2_std": 0.0003608439182435161,
+   "recall@10": 0.0008333333333333334,
+   "recall@10_std": 0.0003608439182435161,
+   "recall@100": 0.0025,
+   "recall@100_std": 0.0
+  },
+  "limit | SNN entity only": {
+   "n": 800,
+   "seeds": 3,
+   "recall@2": 0.99625,
+   "recall@2_std": 0.0,
+   "recall@10": 0.99625,
+   "recall@10_std": 0.0,
+   "recall@100": 0.99625,
+   "recall@100_std": 0.0
+  },
+  "limit | SNN entity + word": {
+   "n": 800,
+   "seeds": 3,
+   "recall@2": 0.99625,
+   "recall@2_std": 0.0,
+   "recall@10": 0.99625,
+   "recall@10_std": 0.0,
+   "recall@100": 0.99625,
+   "recall@100_std": 0.0
+  },
+  "limit | BM25 + dense + SNN (RRF)": {
+   "n": 800,
+   "seeds": 3,
+   "recall@2": 0.96625,
+   "recall@2_std": 0.0006250000000000422,
+   "recall@10": 0.9877083333333333,
+   "recall@10_std": 0.0003608439182435084,
+   "recall@100": 0.9987499999999999,
+   "recall@100_std": 1.3597399555105182e-16
+  },
+  "limit | BM25 + rerank": {
+   "n": 800,
+   "seeds": 1,
+   "recall@2": 0.875,
+   "recall@2_std": 0.0,
+   "recall@10": 0.94625,
+   "recall@10_std": 0.0,
+   "recall@100": 0.963125,
+   "recall@100_std": 0.0
+  },
+  "limit | dense + rerank": {
+   "n": 800,
+   "seeds": 1,
+   "recall@2": 0.031875,
+   "recall@2_std": 0.0,
+   "recall@10": 0.03375,
+   "recall@10_std": 0.0,
+   "recall@100": 0.03375,
+   "recall@100_std": 0.0
+  },
+  "limit | BM25 + dense (RRF) + rerank": {
+   "n": 800,
+   "seeds": 1,
+   "recall@2": 0.72,
+   "recall@2_std": 0.0,
+   "recall@10": 0.91375,
+   "recall@10_std": 0.0,
+   "recall@100": 0.9575,
+   "recall@100_std": 0.0
+  },
+  "limit | SNN all groups + rerank": {
+   "n": 800,
+   "seeds": 3,
+   "recall@2": 0.96375,
+   "recall@2_std": 0.0,
+   "recall@10": 0.9872916666666667,
+   "recall@10_std": 0.0003608439182435725,
+   "recall@100": 0.99625,
+   "recall@100_std": 0.0
+  },
+  "limit | SNN population only + rerank": {
+   "n": 800,
+   "seeds": 3,
+   "recall@2": 0.029791666666666664,
+   "recall@2_std": 0.001572882174014739,
+   "recall@10": 0.03208333333333333,
+   "recall@10_std": 0.001909406539564935,
+   "recall@100": 0.03229166666666667,
+   "recall@100_std": 0.002194927865177656
+  },
+  "limit | SNN population + concept + rerank": {
+   "n": 800,
+   "seeds": 3,
+   "recall@2": 0.0025,
+   "recall@2_std": 0.0,
+   "recall@10": 0.0025,
+   "recall@10_std": 0.0,
+   "recall@100": 0.0025,
+   "recall@100_std": 0.0
+  },
+  "limit | SNN entity only + rerank": {
+   "n": 800,
+   "seeds": 3,
+   "recall@2": 0.910625,
+   "recall@2_std": 0.0,
+   "recall@10": 0.9631250000000001,
+   "recall@10_std": 1.3597399555105182e-16,
+   "recall@100": 0.99625,
+   "recall@100_std": 0.0
+  },
+  "limit | SNN entity + word + rerank": {
+   "n": 800,
+   "seeds": 3,
+   "recall@2": 0.910625,
+   "recall@2_std": 0.0,
+   "recall@10": 0.9631250000000001,
+   "recall@10_std": 1.3597399555105182e-16,
+   "recall@100": 0.99625,
+   "recall@100_std": 0.0
+  },
+  "limit | BM25 + dense + SNN (RRF) + rerank": {
+   "n": 800,
+   "seeds": 3,
+   "recall@2": 0.72625,
+   "recall@2_std": 0.0,
+   "recall@10": 0.92875,
+   "recall@10_std": 0.0,
+   "recall@100": 0.9987499999999999,
+   "recall@100_std": 1.3597399555105182e-16
+  }
+ },
+ "tune": {
+  "limit | BM25": {
+   "n": 200,
+   "seeds": 1,
+   "recall@2": 0.9325,
+   "recall@2_std": 0.0,
+   "recall@10": 0.9475,
+   "recall@10_std": 0.0,
+   "recall@100": 0.97,
+   "recall@100_std": 0.0
+  },
+  "limit | dense": {
+   "n": 200,
+   "seeds": 1,
+   "recall@2": 0.0025,
+   "recall@2_std": 0.0,
+   "recall@10": 0.0225,
+   "recall@10_std": 0.0,
+   "recall@100": 0.0475,
+   "recall@100_std": 0.0
+  },
+  "limit | BM25 + dense (RRF)": {
+   "n": 200,
+   "seeds": 1,
+   "recall@2": 0.4275,
+   "recall@2_std": 0.0,
+   "recall@10": 0.9475,
+   "recall@10_std": 0.0,
+   "recall@100": 0.9675,
+   "recall@100_std": 0.0
+  },
+  "limit | SNN all groups": {
+   "n": 200,
+   "seeds": 3,
+   "recall@2": 1.0,
+   "recall@2_std": 0.0,
+   "recall@10": 1.0,
+   "recall@10_std": 0.0,
+   "recall@100": 1.0,
+   "recall@100_std": 0.0
+  },
+  "limit | SNN population only": {
+   "n": 200,
+   "seeds": 3,
+   "recall@2": 0.01,
+   "recall@2_std": 0.0,
+   "recall@10": 0.018333333333333333,
+   "recall@10_std": 0.003818813079129866,
+   "recall@100": 0.04083333333333333,
+   "recall@100_std": 0.003818813079129866
+  },
+  "limit | SNN population + concept": {
+   "n": 200,
+   "seeds": 3,
+   "recall@2": 0.0,
+   "recall@2_std": 0.0,
+   "recall@10": 0.0,
+   "recall@10_std": 0.0,
+   "recall@100": 0.0008333333333333334,
+   "recall@100_std": 0.0014433756729740645
+  },
+  "limit | SNN entity only": {
+   "n": 200,
+   "seeds": 3,
+   "recall@2": 1.0,
+   "recall@2_std": 0.0,
+   "recall@10": 1.0,
+   "recall@10_std": 0.0,
+   "recall@100": 1.0,
+   "recall@100_std": 0.0
+  },
+  "limit | SNN entity + word": {
+   "n": 200,
+   "seeds": 3,
+   "recall@2": 1.0,
+   "recall@2_std": 0.0,
+   "recall@10": 1.0,
+   "recall@10_std": 0.0,
+   "recall@100": 1.0,
+   "recall@100_std": 0.0
+  },
+  "limit | BM25 + dense + SNN (RRF)": {
+   "n": 200,
+   "seeds": 3,
+   "recall@2": 0.9875000000000002,
+   "recall@2_std": 1.3597399555105182e-16,
+   "recall@10": 1.0,
+   "recall@10_std": 0.0,
+   "recall@100": 1.0,
+   "recall@100_std": 0.0
+  },
+  "limit | BM25 + rerank": {
+   "n": 200,
+   "seeds": 1,
+   "recall@2": 0.8975,
+   "recall@2_std": 0.0,
+   "recall@10": 0.9575,
+   "recall@10_std": 0.0,
+   "recall@100": 0.97,
+   "recall@100_std": 0.0
+  },
+  "limit | dense + rerank": {
+   "n": 200,
+   "seeds": 1,
+   "recall@2": 0.045,
+   "recall@2_std": 0.0,
+   "recall@10": 0.0475,
+   "recall@10_std": 0.0,
+   "recall@100": 0.0475,
+   "recall@100_std": 0.0
+  },
+  "limit | BM25 + dense (RRF) + rerank": {
+   "n": 200,
+   "seeds": 1,
+   "recall@2": 0.77,
+   "recall@2_std": 0.0,
+   "recall@10": 0.93,
+   "recall@10_std": 0.0,
+   "recall@100": 0.9675,
+   "recall@100_std": 0.0
+  },
+  "limit | SNN all groups + rerank": {
+   "n": 200,
+   "seeds": 3,
+   "recall@2": 0.9875000000000002,
+   "recall@2_std": 1.3597399555105182e-16,
+   "recall@10": 1.0,
+   "recall@10_std": 0.0,
+   "recall@100": 1.0,
+   "recall@100_std": 0.0
+  },
+  "limit | SNN population only + rerank": {
+   "n": 200,
+   "seeds": 3,
+   "recall@2": 0.03833333333333333,
+   "recall@2_std": 0.0014433756729740658,
+   "recall@10": 0.04083333333333333,
+   "recall@10_std": 0.003818813079129866,
+   "recall@100": 0.04083333333333333,
+   "recall@100_std": 0.003818813079129866
+  },
+  "limit | SNN population + concept + rerank": {
+   "n": 200,
+   "seeds": 3,
+   "recall@2": 0.0008333333333333334,
+   "recall@2_std": 0.0014433756729740645,
+   "recall@10": 0.0008333333333333334,
+   "recall@10_std": 0.0014433756729740645,
+   "recall@100": 0.0008333333333333334,
+   "recall@100_std": 0.0014433756729740645
+  },
+  "limit | SNN entity only + rerank": {
+   "n": 200,
+   "seeds": 3,
+   "recall@2": 0.9325,
+   "recall@2_std": 0.0,
+   "recall@10": 0.9725,
+   "recall@10_std": 0.0,
+   "recall@100": 1.0,
+   "recall@100_std": 0.0
+  },
+  "limit | SNN entity + word + rerank": {
+   "n": 200,
+   "seeds": 3,
+   "recall@2": 0.9325,
+   "recall@2_std": 0.0,
+   "recall@10": 0.9725,
+   "recall@10_std": 0.0,
+   "recall@100": 1.0,
+   "recall@100_std": 0.0
+  },
+  "limit | BM25 + dense + SNN (RRF) + rerank": {
+   "n": 200,
+   "seeds": 3,
+   "recall@2": 0.7825000000000001,
+   "recall@2_std": 1.3597399555105182e-16,
+   "recall@10": 0.9441666666666667,
+   "recall@10_std": 0.0014433756729740337,
+   "recall@100": 1.0,
+   "recall@100_std": 0.0
+  }
+ },
+ "all": {
+  "limit | BM25": {
+   "n": 1000,
+   "seeds": 1,
+   "recall@2": 0.9265,
+   "recall@2_std": 0.0,
+   "recall@10": 0.947,
+   "recall@10_std": 0.0,
+   "recall@100": 0.9645,
+   "recall@100_std": 0.0
+  },
+  "limit | dense": {
+   "n": 1000,
+   "seeds": 1,
+   "recall@2": 0.0045,
+   "recall@2_std": 0.0,
+   "recall@10": 0.017,
+   "recall@10_std": 0.0,
+   "recall@100": 0.0365,
+   "recall@100_std": 0.0
+  },
+  "limit | BM25 + dense (RRF)": {
+   "n": 1000,
+   "seeds": 1,
+   "recall@2": 0.4205,
+   "recall@2_std": 0.0,
+   "recall@10": 0.934,
+   "recall@10_std": 0.0,
+   "recall@100": 0.9595,
+   "recall@100_std": 0.0
+  },
+  "limit | SNN all groups": {
+   "n": 1000,
+   "seeds": 3,
+   "recall@2": 0.996,
+   "recall@2_std": 0.0,
+   "recall@10": 0.9963333333333334,
+   "recall@10_std": 0.0002886751345948452,
+   "recall@100": 0.997,
+   "recall@100_std": 0.0
+  },
+  "limit | SNN population only": {
+   "n": 1000,
+   "seeds": 3,
+   "recall@2": 0.0055000000000000005,
+   "recall@2_std": 0.0005,
+   "recall@10": 0.011500000000000002,
+   "recall@10_std": 0.0005000000000000004,
+   "recall@100": 0.034,
+   "recall@100_std": 0.0017320508075688791
+  },
+  "limit | SNN population + concept": {
+   "n": 1000,
+   "seeds": 3,
+   "recall@2": 0.00016666666666666666,
+   "recall@2_std": 0.0002886751345948129,
+   "recall@10": 0.0006666666666666666,
+   "recall@10_std": 0.0002886751345948129,
+   "recall@100": 0.002166666666666667,
+   "recall@100_std": 0.0002886751345948129
+  },
+  "limit | SNN entity only": {
+   "n": 1000,
+   "seeds": 3,
+   "recall@2": 0.997,
+   "recall@2_std": 0.0,
+   "recall@10": 0.997,
+   "recall@10_std": 0.0,
+   "recall@100": 0.997,
+   "recall@100_std": 0.0
+  },
+  "limit | SNN entity + word": {
+   "n": 1000,
+   "seeds": 3,
+   "recall@2": 0.997,
+   "recall@2_std": 0.0,
+   "recall@10": 0.997,
+   "recall@10_std": 0.0,
+   "recall@100": 0.997,
+   "recall@100_std": 0.0
+  },
+  "limit | BM25 + dense + SNN (RRF)": {
+   "n": 1000,
+   "seeds": 3,
+   "recall@2": 0.9705,
+   "recall@2_std": 0.0005000000000000004,
+   "recall@10": 0.9901666666666668,
+   "recall@10_std": 0.0002886751345948452,
+   "recall@100": 0.999,
+   "recall@100_std": 0.0
+  },
+  "limit | BM25 + rerank": {
+   "n": 1000,
+   "seeds": 1,
+   "recall@2": 0.8795,
+   "recall@2_std": 0.0,
+   "recall@10": 0.9485,
+   "recall@10_std": 0.0,
+   "recall@100": 0.9645,
+   "recall@100_std": 0.0
+  },
+  "limit | dense + rerank": {
+   "n": 1000,
+   "seeds": 1,
+   "recall@2": 0.0345,
+   "recall@2_std": 0.0,
+   "recall@10": 0.0365,
+   "recall@10_std": 0.0,
+   "recall@100": 0.0365,
+   "recall@100_std": 0.0
+  },
+  "limit | BM25 + dense (RRF) + rerank": {
+   "n": 1000,
+   "seeds": 1,
+   "recall@2": 0.73,
+   "recall@2_std": 0.0,
+   "recall@10": 0.917,
+   "recall@10_std": 0.0,
+   "recall@100": 0.9595,
+   "recall@100_std": 0.0
+  },
+  "limit | SNN all groups + rerank": {
+   "n": 1000,
+   "seeds": 3,
+   "recall@2": 0.9685,
+   "recall@2_std": 0.0,
+   "recall@10": 0.9898333333333333,
+   "recall@10_std": 0.0002886751345947811,
+   "recall@100": 0.997,
+   "recall@100_std": 0.0
+  },
+  "limit | SNN population only + rerank": {
+   "n": 1000,
+   "seeds": 3,
+   "recall@2": 0.0315,
+   "recall@2_std": 0.0013228756555322965,
+   "recall@10": 0.03383333333333333,
+   "recall@10_std": 0.0016072751268321607,
+   "recall@100": 0.034,
+   "recall@100_std": 0.0017320508075688791
+  },
+  "limit | SNN population + concept + rerank": {
+   "n": 1000,
+   "seeds": 3,
+   "recall@2": 0.002166666666666667,
+   "recall@2_std": 0.0002886751345948129,
+   "recall@10": 0.002166666666666667,
+   "recall@10_std": 0.0002886751345948129,
+   "recall@100": 0.002166666666666667,
+   "recall@100_std": 0.0002886751345948129
+  },
+  "limit | SNN entity only + rerank": {
+   "n": 1000,
+   "seeds": 3,
+   "recall@2": 0.915,
+   "recall@2_std": 0.0,
+   "recall@10": 0.965,
+   "recall@10_std": 0.0,
+   "recall@100": 0.997,
+   "recall@100_std": 0.0
+  },
+  "limit | SNN entity + word + rerank": {
+   "n": 1000,
+   "seeds": 3,
+   "recall@2": 0.915,
+   "recall@2_std": 0.0,
+   "recall@10": 0.965,
+   "recall@10_std": 0.0,
+   "recall@100": 0.997,
+   "recall@100_std": 0.0
+  },
+  "limit | BM25 + dense + SNN (RRF) + rerank": {
+   "n": 1000,
+   "seeds": 3,
+   "recall@2": 0.7375000000000002,
+   "recall@2_std": 1.3597399555105182e-16,
+   "recall@10": 0.9318333333333334,
+   "recall@10_std": 0.0002886751345948452,
+   "recall@100": 0.999,
+   "recall@100_std": 0.0
+  }
+ },
+ "settings": {
+  "limit": {
+   "n_pop": 65536,
+   "pop_k": 1024,
+   "group_norm": false,
+   "ent_norm_power": 0.0,
+   "gains": {
+    "entity": 0.01,
+    "concept": 0.0,
+    "population": 1.0,
+    "word": 1.0
+   },
+   "bm25_k1": 1.2,
+   "bm25_b": 0.75,
+   "theta": 0.3,
+   "rrf_weights": {
+    "bm25": 1.0,
+    "dense": 1.0,
+    "snn": 2.0
+   }
+  }
+ },
+ "seeds": 3
+}

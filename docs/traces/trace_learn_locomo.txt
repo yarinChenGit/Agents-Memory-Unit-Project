@@ -1,0 +1,27 @@
+﻿reranker cache: 428,034 scores loaded from work/rerank_cache_cross-encoder-ms-marco-MiniLM-L-6-v2.npz
+locomo: one feedback pass over 383 questions of half A, reward = reranker, word gain 0.1, eta 0.5, seed 1
+rewards: {'wrong_plus': 491, 'wrong_minus': 2, 'n_plus': 730, 'n_minus': 691, 'synapses_changed': 6705, 'wrong_plus_rate': 0.6726027397260274, 'wrong_minus_rate': 0.002894356005788712}
+
+5,682 plastic synapses exist (2,801 positive, 2,881 negative). Largest |weight|:
+   word 'gina' -> chunk 696 : -0.8972   Gina: When are you opening the studio?
+   word 'melanie' -> chunk 166 (an evidence chunk of some A question): +0.8949   Melanie: Yeah, Caroline, my family's been great - their love and supp…
+   word 'jon' -> chunk 451 (an evidence chunk of some A question): +0.7837   Gina: Wow, nice spot! Where is it? Got any other features you want to…
+   word 'camping' -> chunk 202 (an evidence chunk of some A question): +0.7307   Melanie: We always look forward to our family camping trip. We roast …
+   word 'melanie' -> chunk 327 : -0.6986   Melanie: Music's amazing, isn't it? Any songs that have deep meaning …
+   word 'caroline' -> chunk 267 : -0.6500   Caroline: Thanks, Melanie. Art gives me a sense of freedom, but so do…
+   word 'family' -> chunk 166 (an evidence chunk of some A question): +0.6477   Melanie: Yeah, Caroline, my family's been great - their love and supp…
+   word 'maria' -> chunk 1225 : -0.6318   Maria: Yeah, that's important. A safe home is key.
+   word 'jon' -> chunk 423 : -0.6024   Gina: That's cool, Jon! What got you into this biz?
+   word 'melanie' -> chunk 341 (an evidence chunk of some A question): +0.5928   Melanie: Seven years now, and I've finally found my real muses: paint…
+
+questions whose best gold rank moved: 168 of 383 (fused list: 39 up, 19 down; 999 = not in the list)
+   q 323: 'How often does John work out with his family?'  SNN #21 -> #22, fused #29 -> #999
+   q 292: 'When did Maria adopt Shadow?'  SNN #999 -> #48, fused #27 -> #13
+   q 109: 'What creative project do Mel and her kids do together besid…'  SNN #999 -> #40, fused #11 -> #8
+   q 364: 'What did John do the week before August 3, 2023 involving h…'  SNN #999 -> #43, fused #7 -> #2
+   q 341: 'What exciting news did Maria share on 16 June, 2023?'  SNN #999 -> #40, fused #3 -> #3
+   q 156: 'When is Jon's group performing at a festival?'  SNN #32 -> #7, fused #4 -> #2
+   q 319: 'What topic has John been blogging about recently?'  SNN #37 -> #13, fused #3 -> #2
+   q 19: 'What do Melanie's kids like?'  SNN #35 -> #15, fused #23 -> #20
+   q 347: 'Why did Maria need to help her cousin find a new place to l…'  SNN #31 -> #12, fused #1 -> #1
+   q 210: 'What does Jon's dance make him?'  SNN #22 -> #11, fused #28 -> #22
