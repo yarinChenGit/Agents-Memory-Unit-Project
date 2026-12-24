@@ -1,0 +1,10 @@
+{
+ "docs/PLAN_HELDOUT.md": "9017db96d032ed99645e5c08251f4ceafefe9f23b967c482f98f91fd0749cd99",
+ "results/bonus/decision.json": "6c32fa9e0db83c404f697e6ef37432f17bf535fa806726e076140e3274da7c5b",
+ "hybrid_memory/heldout_check.py": "96013cf91c1f49ba940d2a4514837428d2a7a683a32416bc44ffdd990c94cc77",
+ "hybrid_memory/bonus_test.py": "2a44f22a87b85e6e942af7b59569af4ae019e4312a565a35af8fc9f6588de0eb",
+ "hybrid_memory/context_text.py": "4be457eb3d7e662d619ff8fff77c13140909acffb1f2f298ac995fc2b9eaa5d7",
+ "colab_lists/out/lists_per_conversation.npz": "3ae860079cb36c21b63215379fa3e7de579be18a3f858cd1017573f06a4e080c",
+ "colab_lists/out/lists_pooled.npz": "fe11584fe9883a10128735447fbfd0dd6eab67726b3029a38571a2d9e384381b",
+ "colab_heldout/manifest.json": "6e44e137c64e68a2bcafa25f50203dd0395c2250956490a0d7625393af8571f9"
+}

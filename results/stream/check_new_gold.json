@@ -1,0 +1,199 @@
+{
+ "mismatches": 0,
+ "by_condition": {
+  "b|gte1|H_q": {
+   "cases": 21,
+   "ambiguous": 16,
+   "chunks": 5,
+   "in_f20": 5,
+   "in_f30": 5,
+   "learned_fused30_changed": 0
+  },
+  "b|gte3|H_q": {
+   "cases": 48,
+   "chunks": 31,
+   "in_f20": 29,
+   "in_f30": 31,
+   "learned_fused30_changed": 0,
+   "ambiguous": 22
+  },
+  "b|minilm|H_q": {
+   "cases": 26,
+   "ambiguous": 21,
+   "chunks": 5,
+   "in_f20": 5,
+   "in_f30": 5,
+   "learned_fused30_changed": 0
+  },
+  "b|oracle|H_q": {
+   "cases": 58,
+   "chunks": 59,
+   "in_f20": 45,
+   "in_f30": 59,
+   "learned_fused30_changed": 0,
+   "ambiguous": 14
+  },
+  "d|gte1|H_conv": {
+   "cases": 66,
+   "ambiguous": 19,
+   "chunks": 47,
+   "in_f20": 43,
+   "in_f30": 47,
+   "learned_fused30_changed": 0
+  },
+  "d|gte1|H_q": {
+   "cases": 57,
+   "chunks": 54,
+   "in_f20": 54,
+   "in_f30": 54,
+   "learned_fused30_changed": 0,
+   "ambiguous": 13
+  },
+  "d|gte3|H_conv": {
+   "cases": 65,
+   "ambiguous": 20,
+   "chunks": 45,
+   "in_f20": 41,
+   "in_f30": 45,
+   "learned_fused30_changed": 0
+  },
+  "d|gte3|H_q": {
+   "cases": 56,
+   "chunks": 54,
+   "in_f20": 53,
+   "in_f30": 54,
+   "learned_fused30_changed": 0,
+   "ambiguous": 12
+  },
+  "d|oracle|H_conv": {
+   "cases": 50,
+   "ambiguous": 17,
+   "chunks": 33,
+   "in_f20": 33,
+   "in_f30": 33,
+   "learned_fused30_changed": 0
+  },
+  "d|oracle|H_q": {
+   "cases": 48,
+   "chunks": 47,
+   "in_f20": 47,
+   "in_f30": 47,
+   "learned_fused30_changed": 0,
+   "ambiguous": 12
+  },
+  "e_w|gte3|H_conv": {
+   "cases": 66,
+   "ambiguous": 20,
+   "chunks": 46,
+   "in_f20": 42,
+   "in_f30": 46,
+   "learned_fused30_changed": 0
+  },
+  "e_w|gte3|H_q": {
+   "cases": 61,
+   "chunks": 56,
+   "in_f20": 55,
+   "in_f30": 56,
+   "learned_fused30_changed": 0,
+   "ambiguous": 15
+  },
+  "e_w|oracle|H_conv": {
+   "cases": 48,
+   "ambiguous": 15,
+   "chunks": 33,
+   "in_f20": 33,
+   "in_f30": 33,
+   "learned_fused30_changed": 0
+  },
+  "e_w|oracle|H_q": {
+   "cases": 49,
+   "chunks": 48,
+   "in_f20": 48,
+   "in_f30": 48,
+   "learned_fused30_changed": 0,
+   "ambiguous": 12
+  },
+  "e|gte1|H_conv": {
+   "cases": 66,
+   "ambiguous": 20,
+   "chunks": 46,
+   "in_f20": 42,
+   "in_f30": 46,
+   "learned_fused30_changed": 0
+  },
+  "e|gte1|H_q": {
+   "cases": 56,
+   "chunks": 53,
+   "in_f20": 53,
+   "in_f30": 53,
+   "learned_fused30_changed": 0,
+   "ambiguous": 13
+  },
+  "e|gte3|H_conv": {
+   "cases": 67,
+   "ambiguous": 21,
+   "chunks": 46,
+   "in_f20": 43,
+   "in_f30": 46,
+   "learned_fused30_changed": 0
+  },
+  "e|gte3|H_q": {
+   "cases": 56,
+   "chunks": 51,
+   "in_f20": 50,
+   "in_f30": 51,
+   "learned_fused30_changed": 0,
+   "ambiguous": 15
+  },
+  "e|minilm|H_conv": {
+   "cases": 63,
+   "ambiguous": 19,
+   "chunks": 44,
+   "in_f20": 42,
+   "in_f30": 44,
+   "learned_fused30_changed": 0
+  },
+  "e|minilm|H_q": {
+   "cases": 54,
+   "chunks": 46,
+   "in_f20": 46,
+   "in_f30": 46,
+   "learned_fused30_changed": 0,
+   "ambiguous": 14
+  },
+  "e|oracle|H_conv": {
+   "cases": 48,
+   "ambiguous": 15,
+   "chunks": 33,
+   "in_f20": 33,
+   "in_f30": 33,
+   "learned_fused30_changed": 0
+  },
+  "e|oracle|H_q": {
+   "cases": 49,
+   "chunks": 48,
+   "in_f20": 48,
+   "in_f30": 48,
+   "learned_fused30_changed": 0,
+   "ambiguous": 12
+  }
+ },
+ "total": {
+  "H_q": {
+   "cases": 639,
+   "ambiguous": 191,
+   "chunks": 557,
+   "in_f20": 538,
+   "in_f30": 557,
+   "learned_fused30_changed": 0
+  },
+  "H_conv": {
+   "cases": 539,
+   "ambiguous": 166,
+   "chunks": 373,
+   "in_f20": 352,
+   "in_f30": 373,
+   "learned_fused30_changed": 0
+  }
+ }
+}

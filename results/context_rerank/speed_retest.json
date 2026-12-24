@@ -1,0 +1,519 @@
+{
+ "what": "the one retest of docs/PLAN_RETIMING.md: gte_mb, fp32, CPU, batches of 16; reranking only, NOT the three searches",
+ "status": "finished",
+ "started": "2026-12-24 02:31:44",
+ "idle_window": {
+  "start": "2026-12-24 02:31:45",
+  "end": "2026-12-24 03:01:49",
+  "seconds": 1804.2029999999795,
+  "average_load_percent": 8.429608938547487,
+  "max_load_percent": 14.8,
+  "readings": 179,
+  "restarts": [],
+  "total_wait_s": 1804.2029999999795
+ },
+ "sha256": {
+  "docs/PLAN_RETIMING.md": "f41c19d174111ba311b9b3b23d2983497b9da2b96ba038d3d6964da77b212f5b",
+  "hybrid_memory/context_retime.py": "f901167314387051e11bbf0d232b0441b064b792c8fe6de899007908970e9e29",
+  "results/context_rerank/speed.json": "ff24ca0889f5a6748d46ca23869ac9a0e1a3b87e8220cd54b64cd8d68ebaa9f3"
+ },
+ "threads": 10,
+ "charger": true,
+ "power_mode": "ded574b5-45a0-4f42-8737-46345c09c238",
+ "budget": "820 pairs approved outside the live-scoring budget, for this retest only",
+ "first_timing": {
+  "seconds_per_question": {
+   "average": 5.349246333333336,
+   "median": 5.8541843,
+   "slowest": 6.725779000000003
+  },
+  "A0_only": {
+   "average": 1.8998219416666666,
+   "median": 1.9702992999999989,
+   "slowest": 2.394900100000001
+  },
+  "A3_only": {
+   "average": 3.449424391666668,
+   "median": 3.6860079000000034,
+   "slowest": 4.387450300000001
+  },
+  "finished": "2026-12-24 01:03:39"
+ },
+ "old_test": {
+  "seconds_per_20_pairs": 1.0456887599999847,
+  "seconds_for_100_pairs": 5.228443799999923,
+  "pairs_per_s": 19.126149926293838,
+  "valid_range": [
+   0.904,
+   1.356
+  ],
+  "earlier_value": 1.13,
+  "valid": true
+ },
+ "valid": true,
+ "passes": true,
+ "machine": [
+  {
+   "when": "before the old test (warm-up included)",
+   "load_percent": 44.9,
+   "of_which_this_test": 38.599767588905934,
+   "mhz": 2400.0
+  },
+  {
+   "when": "after the old test",
+   "load_percent": 41.7,
+   "of_which_this_test": 33.18879267108768,
+   "mhz": 2400.0
+  },
+  {
+   "when": "before the first question (warm-up included)",
+   "load_percent": 45.8,
+   "of_which_this_test": 35.020405112846774,
+   "mhz": 2400.0
+  },
+  {
+   "when": "after question 6",
+   "load_percent": 43.8,
+   "of_which_this_test": 35.42705486228838,
+   "mhz": 2400.0
+  },
+  {
+   "when": "after question 15",
+   "load_percent": 41.8,
+   "of_which_this_test": 33.21780001066107,
+   "mhz": 2400.0
+  },
+  {
+   "when": "after question 28",
+   "load_percent": 41.5,
+   "of_which_this_test": 34.287205123914255,
+   "mhz": 2400.0
+  },
+  {
+   "when": "after question 66",
+   "load_percent": 42.7,
+   "of_which_this_test": 34.523121256696,
+   "mhz": 2400.0
+  },
+  {
+   "when": "after question 101",
+   "load_percent": 40.3,
+   "of_which_this_test": 32.41875073747427,
+   "mhz": 2400.0
+  },
+  {
+   "when": "after question 115",
+   "load_percent": 41.5,
+   "of_which_this_test": 33.2269491286335,
+   "mhz": 2400.0
+  },
+  {
+   "when": "after question 191",
+   "load_percent": 40.6,
+   "of_which_this_test": 31.66238731338939,
+   "mhz": 2400.0
+  },
+  {
+   "when": "after question 237",
+   "load_percent": 43.0,
+   "of_which_this_test": 34.41207536864013,
+   "mhz": 2400.0
+  },
+  {
+   "when": "after question 248",
+   "load_percent": 37.9,
+   "of_which_this_test": 30.481630504022775,
+   "mhz": 2400.0
+  },
+  {
+   "when": "after question 309",
+   "load_percent": 41.8,
+   "of_which_this_test": 32.914393823821996,
+   "mhz": 2400.0
+  },
+  {
+   "when": "after question 316",
+   "load_percent": 42.9,
+   "of_which_this_test": 34.65106265370056,
+   "mhz": 2400.0
+  },
+  {
+   "when": "after question 349",
+   "load_percent": 43.7,
+   "of_which_this_test": 35.302075312639055,
+   "mhz": 2400.0
+  }
+ ],
+ "pairs_through_model": {
+  "invented": 56,
+  "real": 820
+ },
+ "max_abs_diff_from_cached": {
+  "old test": 1.239776611328125e-05,
+  "A0": 5.0067901611328125e-06,
+  "A3": 7.927417755126953e-06
+ },
+ "tolerance": 0.001,
+ "scores_match": true,
+ "trouble_during_run": [],
+ "seconds_per_question": {
+  "A0_alone": {
+   "average": 1.4361210916666967,
+   "median": 1.4178048500000386,
+   "slowest": 2.275052599999981
+  },
+  "A0+A3": {
+   "average": 4.003907283333338,
+   "median": 3.7950721499998963,
+   "slowest": 5.875961400000051
+  },
+  "A0+A3_part_A0": {
+   "average": 1.44892971666665,
+   "median": 1.428427000000056,
+   "slowest": 2.289128699999992
+  },
+  "A0+A3_part_A3": {
+   "average": 2.5549775666666883,
+   "median": 2.342842850000011,
+   "slowest": 3.7973996000000625
+  }
+ },
+ "limit_s": 5.0,
+ "information_only": {
+  "note": "decides nothing; the limit applies to the average of A0+A3",
+  "n_questions_over_limit": {
+   "A0_alone": 0,
+   "A0+A3": 2
+  },
+  "questions_over_limit": {
+   "A0_alone": [],
+   "A0+A3": [
+    316,
+    349
+   ]
+  }
+ },
+ "run_order": [
+  {
+   "q": 6,
+   "block": "A0",
+   "s": 1.4266907999999603
+  },
+  {
+   "q": 6,
+   "block": "A0+A3",
+   "s": 3.724855700000262
+  },
+  {
+   "q": 15,
+   "block": "A0+A3",
+   "s": 3.2542042000000038
+  },
+  {
+   "q": 15,
+   "block": "A0",
+   "s": 1.1675728999998682
+  },
+  {
+   "q": 28,
+   "block": "A0",
+   "s": 1.5678487999998652
+  },
+  {
+   "q": 28,
+   "block": "A0+A3",
+   "s": 3.867410800000016
+  },
+  {
+   "q": 66,
+   "block": "A0+A3",
+   "s": 3.81195149999985
+  },
+  {
+   "q": 66,
+   "block": "A0",
+   "s": 1.2565114000001358
+  },
+  {
+   "q": 101,
+   "block": "A0",
+   "s": 1.4380069000001185
+  },
+  {
+   "q": 101,
+   "block": "A0+A3",
+   "s": 3.8671428999998625
+  },
+  {
+   "q": 115,
+   "block": "A0+A3",
+   "s": 3.7781927999999425
+  },
+  {
+   "q": 115,
+   "block": "A0",
+   "s": 1.394124500000089
+  },
+  {
+   "q": 191,
+   "block": "A0",
+   "s": 1.408918900000117
+  },
+  {
+   "q": 191,
+   "block": "A0+A3",
+   "s": 3.6498033000000305
+  },
+  {
+   "q": 237,
+   "block": "A0+A3",
+   "s": 2.7563952000000427
+  },
+  {
+   "q": 237,
+   "block": "A0",
+   "s": 0.9264765000000352
+  },
+  {
+   "q": 248,
+   "block": "A0",
+   "s": 0.8824974000001475
+  },
+  {
+   "q": 248,
+   "block": "A0+A3",
+   "s": 3.024671799999851
+  },
+  {
+   "q": 309,
+   "block": "A0+A3",
+   "s": 4.64629600000012
+  },
+  {
+   "q": 309,
+   "block": "A0",
+   "s": 1.5478166000000328
+  },
+  {
+   "q": 316,
+   "block": "A0",
+   "s": 1.9419358000000102
+  },
+  {
+   "q": 316,
+   "block": "A0+A3",
+   "s": 5.875961400000051
+  },
+  {
+   "q": 349,
+   "block": "A0+A3",
+   "s": 5.790001800000027
+  },
+  {
+   "q": 349,
+   "block": "A0",
+   "s": 2.275052599999981
+  }
+ ],
+ "per_question": [
+  {
+   "q": 6,
+   "conv": 0,
+   "blocks": [
+    "A0",
+    "A0+A3"
+   ],
+   "formats_in_A0+A3": [
+    "A0",
+    "A3"
+   ],
+   "A0_alone": 1.4266907999999603,
+   "A0+A3": 3.724855700000262,
+   "A0+A3_part_A0": 1.4234129000001303,
+   "A0+A3_part_A3": 2.3014428000001317
+  },
+  {
+   "q": 15,
+   "conv": 0,
+   "blocks": [
+    "A0+A3",
+    "A0"
+   ],
+   "formats_in_A0+A3": [
+    "A0",
+    "A3"
+   ],
+   "A0+A3": 3.2542042000000038,
+   "A0+A3_part_A0": 1.1668333000000075,
+   "A0+A3_part_A3": 2.0873708999999963,
+   "A0_alone": 1.1675728999998682
+  },
+  {
+   "q": 28,
+   "conv": 0,
+   "blocks": [
+    "A0",
+    "A0+A3"
+   ],
+   "formats_in_A0+A3": [
+    "A3",
+    "A0"
+   ],
+   "A0_alone": 1.5678487999998652,
+   "A0+A3": 3.867410800000016,
+   "A0+A3_part_A0": 1.5213946999999735,
+   "A0+A3_part_A3": 2.3460161000000426
+  },
+  {
+   "q": 66,
+   "conv": 0,
+   "blocks": [
+    "A0+A3",
+    "A0"
+   ],
+   "formats_in_A0+A3": [
+    "A3",
+    "A0"
+   ],
+   "A0+A3": 3.81195149999985,
+   "A0+A3_part_A0": 1.3184727999998813,
+   "A0+A3_part_A3": 2.4934786999999687,
+   "A0_alone": 1.2565114000001358
+  },
+  {
+   "q": 101,
+   "conv": 0,
+   "blocks": [
+    "A0",
+    "A0+A3"
+   ],
+   "formats_in_A0+A3": [
+    "A0",
+    "A3"
+   ],
+   "A0_alone": 1.4380069000001185,
+   "A0+A3": 3.8671428999998625,
+   "A0+A3_part_A0": 1.4334410999999818,
+   "A0+A3_part_A3": 2.4337017999998807
+  },
+  {
+   "q": 115,
+   "conv": 0,
+   "blocks": [
+    "A0+A3",
+    "A0"
+   ],
+   "formats_in_A0+A3": [
+    "A0",
+    "A3"
+   ],
+   "A0+A3": 3.7781927999999425,
+   "A0+A3_part_A0": 1.4385231999999633,
+   "A0+A3_part_A3": 2.3396695999999793,
+   "A0_alone": 1.394124500000089
+  },
+  {
+   "q": 191,
+   "conv": 1,
+   "blocks": [
+    "A0",
+    "A0+A3"
+   ],
+   "formats_in_A0+A3": [
+    "A3",
+    "A0"
+   ],
+   "A0_alone": 1.408918900000117,
+   "A0+A3": 3.6498033000000305,
+   "A0+A3_part_A0": 1.355980099999897,
+   "A0+A3_part_A3": 2.2938232000001335
+  },
+  {
+   "q": 237,
+   "conv": 2,
+   "blocks": [
+    "A0+A3",
+    "A0"
+   ],
+   "formats_in_A0+A3": [
+    "A3",
+    "A0"
+   ],
+   "A0+A3": 2.7563952000000427,
+   "A0+A3_part_A0": 0.9384612000001198,
+   "A0+A3_part_A3": 1.817933999999923,
+   "A0_alone": 0.9264765000000352
+  },
+  {
+   "q": 248,
+   "conv": 2,
+   "blocks": [
+    "A0",
+    "A0+A3"
+   ],
+   "formats_in_A0+A3": [
+    "A0",
+    "A3"
+   ],
+   "A0_alone": 0.8824974000001475,
+   "A0+A3": 3.024671799999851,
+   "A0+A3_part_A0": 0.8686647999998058,
+   "A0+A3_part_A3": 2.156007000000045
+  },
+  {
+   "q": 309,
+   "conv": 2,
+   "blocks": [
+    "A0+A3",
+    "A0"
+   ],
+   "formats_in_A0+A3": [
+    "A0",
+    "A3"
+   ],
+   "A0+A3": 4.64629600000012,
+   "A0+A3_part_A0": 1.5542820000000575,
+   "A0+A3_part_A3": 3.092014000000063,
+   "A0_alone": 1.5478166000000328
+  },
+  {
+   "q": 316,
+   "conv": 2,
+   "blocks": [
+    "A0",
+    "A0+A3"
+   ],
+   "formats_in_A0+A3": [
+    "A3",
+    "A0"
+   ],
+   "A0_alone": 1.9419358000000102,
+   "A0+A3": 5.875961400000051,
+   "A0+A3_part_A0": 2.0785617999999886,
+   "A0+A3_part_A3": 3.7973996000000625
+  },
+  {
+   "q": 349,
+   "conv": 2,
+   "blocks": [
+    "A0+A3",
+    "A0"
+   ],
+   "formats_in_A0+A3": [
+    "A3",
+    "A0"
+   ],
+   "A0+A3": 5.790001800000027,
+   "A0+A3_part_A0": 2.289128699999992,
+   "A0+A3_part_A3": 3.5008731000000353,
+   "A0_alone": 2.275052599999981
+  }
+ ],
+ "seconds_between_blocks_in_total": 1.367939199999455,
+ "real_pairs_as_planned": true,
+ "charger_after": true,
+ "power_mode_after": "ded574b5-45a0-4f42-8737-46345c09c238",
+ "seconds_since_keyboard_or_mouse_input": 2015.516,
+ "truncated": 0,
+ "finished": "2026-12-24 03:03:10"
+}

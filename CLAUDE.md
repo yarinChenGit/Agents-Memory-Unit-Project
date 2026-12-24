@@ -1,12 +1,24 @@
-# Agent Long-Term Memory Project: memory unit for an LLM agent (TPAM / SNN retrieval)
+**Start here:** read `docs/handbook/00_START_HERE.md` first, then the working rules in `docs/handbook/04_OPEN_ITEMS_AND_RULES.md`, before running or changing anything; where this file and the handbook disagree, the handbook is newer.
+
+# Agent Long-Term Memory Project: memory unit for an LLM agent (hybrid SNN retrieval)
 
 Research project: a brain-style associative memory as the retrieval memory of an LLM agent.
 It stores chunks (conversation turns) and returns the few relevant chunk IDs for a question.
-It is based on Frady & Sommer 2019 (TPAM, arXiv:1901.07718): we use the architecture, not a replication.
-Background: `TPAM_SNN_project_summary.pdf` (root, not `docs/`). The code is the ground truth.
-Briefs: `promet1.pdf` (prompt 1: understand), `PROMPT_2_build_the_hybrid_SNN_memory.md` (prompt 2: build; in progress).
+Current system: BM25 + dense + feature-neuron SNN (`hybrid_memory/`), merged by RRF, top 20 reranked by gte_mb.
+The first phase was TPAM (Frady & Sommer 2019, arXiv:1901.07718); it is history, kept as a reference.
+The code is the ground truth. The old briefs and the TPAM summary PDF were removed on purpose: do not restore them.
 
-## Code map (root = current code; `Embed_modeles/` = older snapshots v1/V2/V3)
+## Current state (December 2026; details and sources in the handbook)
+- System, teacher and learning rules, full code map: `docs/handbook/01_SYSTEM.md`.
+- Results, and which are superseded: `02_RESULTS.md`. Every "+ rerank" and learning number from the MiniLM era is superseded.
+- Reranker and teacher: gte_mb replaced MiniLM-L6. `MemoryUnit` and `TextReranker` still default to MiniLM and the
+  old reward rule; gte_mb and the new teacher are wired only into the experiment code.
+- Stream learning: the SNN's own list improves, the final answer does not yet. Nothing is running.
+- Decisions and dropped ideas: `03_HISTORY_AND_DECISIONS.md`. Terms and conversation numbering: `05_GLOSSARY.md`.
+- Live scoring: 300 pairs in total across all runs, enforced by `hybrid_memory/live_budget.py` (count in
+  `results/live_budget.json`). When it stops a run, ask the user; never reset the count or raise the limit yourself.
+
+## Code map: TPAM phase and data preparation (root; `Embed_modeles/` = older snapshots v1/V2/V3)
 - `tpam_memory.py`: `TPAMMemory` (sparse phasor keys K=20 of N, `_prep` centring, ridge index
   `R=(XnXnᵀ+λI)⁻¹Xn` cached by data fingerprint, factored `cue = S@(R@prep(q))`, dense softmax
   attractor `_project` over top-64, `settle`, `rank`, `spread` through link matrix L), `ShardedTPAM` (negative result).
@@ -18,11 +30,12 @@ Briefs: `promet1.pdf` (prompt 1: understand), `PROMPT_2_build_the_hybrid_SNN_mem
 - `Embed_modeles/V2/prepare_locomo.py`: `locomo10.json` → chunks/questions/texts. `Embed_modeles/v1/embed_bge.py`: old BGE-small.
 - `snn_memory.py` (root): the original draft of the feature-neuron SNN, kept unchanged; the working version is
   `hybrid_memory/snn_memory.py`.
-- NOT present (listed in the PDFs): `capacity_experiment.py`, `demo_agent_memory.py`, `make_report.py`,
+- NOT present (named in the old briefs): `capacity_experiment.py`, `demo_agent_memory.py`, `make_report.py`,
   `embed.mjs`, `llm_judge.py`.
-- Rules from the user: do not change existing files; TPAM is not rerun (reference rows only, from existing results).
+- Rules from the user: Don't change existing files or results without my approval; first say which file and why.
+  TPAM is not rerun (reference rows only, from existing results).
 
-## Retrieval path (one question)
+## TPAM retrieval path (history; the current path is in the handbook, 01 §2)
 `tpam_ranker` builds `TPAMMemory(dense, ridge, seed)`, `add(X)`, optional `link_sequence(g, session labels)`.
 `rank(q)`: `u = S(R·prep(q))` → `settle` (first step softmax over raw cue overlaps, then k-WTA loop) → winner
 first if overlap ≥ 0.9 → rest by `cue_scores(spread(u)) = |Sᴴu|/K`. Note: the magnitude means TPAM ranks by
@@ -46,27 +59,24 @@ python compare.py work best | list | "A" "B"
 ```
 Result filename tag omits coslink and reranker model: runs differing only in those overwrite each other.
 
-## Current results (BGE-large, 8,000 neurons, ridge 3, links 0.3, rerank top 30)
+## TPAM results (history, MiniLM reranker; BGE-large, 8,000 neurons, ridge 3, links 0.3, rerank top 30)
 Per conv: TPAM+links+TF-IDF+rerank hit@1 .534 R@5 .687 R@10 .751 vs cosine+TF-IDF+rerank .530/.675/.744.
 Pooled: .511/.640/.688 vs .522/.664/.726. Five seeds: only significant edge = per-conv R@5 +0.011 (links).
 Pooled 64k neurons: ties on hit@1/R@5, cosine better on R@10. Index ceiling pooled R@10 .644 vs cosine .649:
-single-embedding input + linear index = cannot beat the embedding. Next: feature-neuron SNN + BM25 + dense, RRF, R-STDP.
+single-embedding input + linear index = cannot beat the embedding. This is why the hybrid was built.
 
-## Prompt 2: hybrid memory unit (`hybrid_memory/`, tests in `tests/`, deps in `requirements.txt`)
+## Hybrid memory unit, base modules (`hybrid_memory/`, tests in `tests/`, deps in `requirements.txt`)
 - `chunk_store` (SQLite pointer table, permanent chunk_id), `prepare_sources` (sources/, stores/, work_limit*/),
   `embedding_store`, `bm25` (own Okapi, k1 .9 b .4), `dense` (float64, = cosine_ranker), `snn_memory`
   (FeatureSNNMemory, fixes 1-7 in its docstring), `fusion` (RRF), `rerank` (BenchReranker: LoCoMo cache reused,
   LIMIT max_length 512 own cache; saves every 2,048 pairs, retries if OneDrive locks the file), `reward`, `memory_unit`.
-- Experiments: `tune_snn` (tuning questions only -> tuning/<ds>.json), `hybrid_benchmark` (results/<ds>_*;
+- Newer modules (`reranker_zoo`, `rr_*`, `plastic_snn`, `assoc_layer`, `learned_code`, `live_cache`, `live_budget`,
+  `stream_*`): see the handbook, 01 §5.
+- Base experiments: `tune_snn` (tuning questions only -> tuning/<ds>.json), `hybrid_benchmark` (results/<ds>_*;
   `dry`, `rerank=main`), `learning` (+ `tune`, `word_gain=` `eta=`), `hybrid_compare` (stats), `embed_resumable`.
 - Datasets: `locomo`, `limit_small` (work_limit_small), `limit` (work_limit; needs the ~5 h BGE-large run).
 - Splits: LoCoMo tune = conv 0-2, report = 3-9; LIMIT split.json (200 tune / 800 report; learn_A/B halves).
 - Run heavy jobs ONE at a time. The laptop sleeps on idle unless `powercfg /change standby-timeout-ac 0`.
-- Tests: `python -m pytest tests -q` (14).
-- Results (all runs done; report: docs/HYBRID_RESULTS.md, tables: docs/HYBRID_TABLES.md via make_tables):
-  SNN gains on LIMIT come only from the entity group (= phrase/keyword matching; full LIMIT R@2 .995).
-  Population-only never beats dense (full LIMIT tie near 0; limit-small and LoCoMo significantly worse).
-  Full LIMIT: proposed > BM25+dense even after rerank (R@2 +.006 p .008); reranker hurts on LIMIT.
-  LoCoMo: proposed ties BM25+dense after rerank (per-conv hit@1 -0.011, p .005).
-  R-STDP: no transfer to unseen questions; reranker reward wrong +1: 67% LoCoMo, 40% LIMIT.
+- Tests: `python -m pytest tests -q` (25). `tests/test_plastic.py` uses the real LoCoMo memory (about a minute), and its
+  leakage test goes through the live-scoring path.
 - Full-LIMIT embeddings and 345k reranker pairs were done on Colab (export_pairs / colab_rerank.py; checked).

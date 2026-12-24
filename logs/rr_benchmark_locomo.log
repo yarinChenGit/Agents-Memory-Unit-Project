@@ -1,0 +1,95 @@
+  per_conversation conv1: 419 chunks, 150 questions, 3 SNN seeds [2s]
+  per_conversation conv2: 369 chunks, 81 questions, 3 SNN seeds [1s]
+  per_conversation conv3: 663 chunks, 152 questions, 3 SNN seeds [3s]
+  per_conversation conv4: 629 chunks, 199 questions, 3 SNN seeds [3s]
+  per_conversation conv5: 680 chunks, 178 questions, 3 SNN seeds [3s]
+  per_conversation conv6: 675 chunks, 123 questions, 3 SNN seeds [2s]
+  per_conversation conv7: 689 chunks, 150 questions, 3 SNN seeds [3s]
+  per_conversation conv8: 681 chunks, 191 questions, 3 SNN seeds [3s]
+  per_conversation conv9: 509 chunks, 156 questions, 3 SNN seeds [2s]
+  per_conversation conv10: 568 chunks, 155 questions, 3 SNN seeds [3s]
+  pooled pooled: 5882 chunks, 1535 questions, 3 SNN seeds [57s]
+retrieval done, 64,470 shortlists to rerank [81s]
+reranker cache: 428,034 scores loaded from work/rerank_cache_cross-encoder-ms-marco-MiniLM-L-6-v2.npz
+minilm6@30: 0 pairs missing from the cache
+minilm6@20: 0 pairs missing from the cache
+gte_mb@20: 0 pairs missing from the cache
+
+locomo: REPORT questions
+  [per_conversation]  n = 1152 questions
+  method                                                hit@1         recall@5        recall@10
+  BM25                                                  0.319            0.480            0.547
+  BM25 + dense (RRF)                                    0.364            0.547            0.636
+  BM25 + dense (RRF) + rerank gte_mb@20                 0.556            0.692            0.733
+  BM25 + dense (RRF) + rerank minilm6@20                0.526            0.649            0.705
+  BM25 + dense (RRF) + rerank minilm6@30                0.532            0.672            0.738
+  BM25 + dense + SNN (RRF)                       0.363+-0.004     0.551+-0.002     0.656+-0.001
+  BM25 + dense + SNN (RRF) + rerank gte_mb@20     0.561+-0.001     0.710+-0.000     0.756+-0.002
+  BM25 + dense + SNN (RRF) + rerank minilm6@20     0.518+-0.002     0.660+-0.001     0.723+-0.002
+  BM25 + dense + SNN (RRF) + rerank minilm6@30     0.521+-0.001     0.669+-0.003     0.732+-0.003
+  BM25 + rerank gte_mb@20                               0.512            0.583            0.597
+  BM25 + rerank minilm6@20                              0.490            0.564            0.589
+  BM25 + rerank minilm6@30                              0.501            0.577            0.608
+  SNN all groups                                 0.312+-0.001     0.508+-0.004     0.616+-0.008
+  SNN all groups + rerank gte_mb@20              0.524+-0.007     0.659+-0.003     0.694+-0.008
+  SNN all groups + rerank minilm6@20             0.482+-0.005     0.613+-0.008     0.667+-0.007
+  SNN all groups + rerank minilm6@30             0.492+-0.004     0.629+-0.003     0.688+-0.002
+  SNN entity + word                              0.072+-0.000     0.103+-0.000     0.122+-0.000
+  SNN entity + word + rerank gte_mb@20           0.150+-0.000     0.139+-0.000     0.144+-0.000
+  SNN entity + word + rerank minilm6@20          0.140+-0.000     0.135+-0.000     0.141+-0.000
+  SNN entity + word + rerank minilm6@30          0.156+-0.000     0.156+-0.000     0.163+-0.000
+  SNN entity only                                0.072+-0.000     0.103+-0.000     0.122+-0.000
+  SNN entity only + rerank gte_mb@20             0.150+-0.000     0.139+-0.000     0.144+-0.000
+  SNN entity only + rerank minilm6@20            0.140+-0.000     0.135+-0.000     0.141+-0.000
+  SNN entity only + rerank minilm6@30            0.156+-0.000     0.156+-0.000     0.163+-0.000
+  SNN population + concept                       0.287+-0.013     0.467+-0.007     0.567+-0.007
+  SNN population + concept + rerank gte_mb@20     0.495+-0.005     0.615+-0.009     0.645+-0.010
+  SNN population + concept + rerank minilm6@20     0.457+-0.007     0.573+-0.007     0.622+-0.009
+  SNN population + concept + rerank minilm6@30     0.474+-0.004     0.598+-0.002     0.650+-0.005
+  SNN population only                            0.312+-0.001     0.508+-0.004     0.616+-0.008
+  SNN population only + rerank gte_mb@20         0.524+-0.007     0.659+-0.003     0.694+-0.008
+  SNN population only + rerank minilm6@20        0.482+-0.005     0.613+-0.008     0.667+-0.007
+  SNN population only + rerank minilm6@30        0.492+-0.004     0.629+-0.003     0.688+-0.002
+  dense                                                 0.365            0.568            0.661
+  dense + rerank gte_mb@20                              0.549            0.685            0.724
+  dense + rerank minilm6@20                             0.507            0.640            0.696
+  dense + rerank minilm6@30                             0.512            0.654            0.714
+  [pooled]  n = 1152 questions
+  method                                                hit@1         recall@5        recall@10
+  BM25                                                  0.310            0.459            0.524
+  BM25 + dense (RRF)                                    0.358            0.533            0.640
+  BM25 + dense (RRF) + rerank gte_mb@20                 0.559            0.692            0.731
+  BM25 + dense (RRF) + rerank minilm6@20                0.523            0.651            0.707
+  BM25 + dense (RRF) + rerank minilm6@30                0.527            0.667            0.731
+  BM25 + dense + SNN (RRF)                       0.360+-0.003     0.543+-0.001     0.645+-0.001
+  BM25 + dense + SNN (RRF) + rerank gte_mb@20     0.554+-0.001     0.696+-0.002     0.737+-0.003
+  BM25 + dense + SNN (RRF) + rerank minilm6@20     0.515+-0.001     0.651+-0.001     0.709+-0.003
+  BM25 + dense + SNN (RRF) + rerank minilm6@30     0.518+-0.001     0.665+-0.002     0.727+-0.004
+  BM25 + rerank gte_mb@20                               0.501            0.562            0.576
+  BM25 + rerank minilm6@20                              0.482            0.544            0.570
+  BM25 + rerank minilm6@30                              0.487            0.558            0.587
+  SNN all groups                                 0.302+-0.002     0.484+-0.009     0.584+-0.006
+  SNN all groups + rerank gte_mb@20              0.512+-0.001     0.630+-0.002     0.658+-0.003
+  SNN all groups + rerank minilm6@20             0.478+-0.003     0.593+-0.004     0.640+-0.003
+  SNN all groups + rerank minilm6@30             0.485+-0.004     0.610+-0.004     0.662+-0.006
+  SNN entity + word                              0.072+-0.000     0.099+-0.000     0.118+-0.000
+  SNN entity + word + rerank gte_mb@20           0.147+-0.000     0.136+-0.000     0.141+-0.000
+  SNN entity + word + rerank minilm6@20          0.137+-0.000     0.131+-0.000     0.138+-0.000
+  SNN entity + word + rerank minilm6@30          0.148+-0.000     0.148+-0.000     0.154+-0.000
+  SNN entity only                                0.072+-0.000     0.099+-0.000     0.118+-0.000
+  SNN entity only + rerank gte_mb@20             0.147+-0.000     0.136+-0.000     0.141+-0.000
+  SNN entity only + rerank minilm6@20            0.137+-0.000     0.131+-0.000     0.138+-0.000
+  SNN entity only + rerank minilm6@30            0.148+-0.000     0.148+-0.000     0.154+-0.000
+  SNN population + concept                       0.291+-0.006     0.475+-0.010     0.576+-0.004
+  SNN population + concept + rerank gte_mb@20     0.508+-0.001     0.624+-0.001     0.650+-0.003
+  SNN population + concept + rerank minilm6@20     0.471+-0.004     0.586+-0.005     0.633+-0.005
+  SNN population + concept + rerank minilm6@30     0.481+-0.007     0.606+-0.005     0.658+-0.005
+  SNN population only                            0.298+-0.007     0.499+-0.006     0.593+-0.002
+  SNN population only + rerank gte_mb@20         0.519+-0.003     0.640+-0.002     0.668+-0.004
+  SNN population only + rerank minilm6@20        0.479+-0.005     0.600+-0.003     0.649+-0.001
+  SNN population only + rerank minilm6@30        0.488+-0.006     0.617+-0.005     0.669+-0.003
+  dense                                                 0.359            0.550            0.642
+  dense + rerank gte_mb@20                              0.541            0.670            0.708
+  dense + rerank minilm6@20                             0.497            0.630            0.685
+  dense + rerank minilm6@30                             0.506            0.648            0.703
+saved results/gte_mb/locomo_results.json and locomo_perq.csv [85s]

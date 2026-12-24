@@ -1,0 +1,264 @@
+
+## q4 conv0 cat1 missed in: pooled per_conversation
+Q: What is Caroline's identity?
+ [1:56 pm on 8 May, 2023] pooled BM25 9999 dense 108 SNN 123 | per conv 9999 108 106
+        Caroline: I went to a LGBTQ support group yesterday and it was so powerful.
+        Melanie: Wow, that's cool, Caroline! What happened that was so awesome? Did you hear any inspiring stories?
+   GOLD Caroline: The transgender stories were so inspiring! I was so happy and thankful for all the support. [shares a photo: a photo of a dog walking past a wall with a painting of a woman]
+        Melanie: Wow, love that painting! So cool you found such a helpful group. What's it done for you?
+
+## q67 conv0 cat3 missed in: pooled per_conversation
+Q: What personality traits might Melanie say Caroline has?
+ [4:33 pm on 12 July, 2023] pooled BM25 84 dense 60 SNN 111 | per conv 78 60 126
+        Melanie: Wow, Caroline, that sounds awesome! So glad you felt accepted and supported. Events like these are great for reminding us of how strong community can be!
+        Caroline: Yeah, it's true! Having people who back you makes such a huge difference. It's great to see how far LGBTQ rights have come, but there's still plenty of progress to be made. I wanna help make a difference.
+   GOLD Melanie: Wow, Caroline. We've come so far, but there's more to do. Your drive to help is awesome! What's your plan to pitch in?
+        Caroline: Thanks, Mell! I'm still looking into counseling and mental health jobs. It's important to me that people have someone to talk to, and I want to help make that happen.
+ [3:31 pm on 23 August, 2023] pooled BM25 88 dense 110 SNN 86 | per conv 82 110 9999
+        Melanie: Wow, Caroline, that's great! Art's awesome for showing us who we really are and getting in touch with ourselves. What else helps you out?
+        Caroline: Thanks, Melanie. Art gives me a sense of freedom, but so does having supportive people around, promoting LGBTQ rights and being true to myself. I want to live authentically and help others to do the same.
+   GOLD Melanie: Wow, Caroline! That's amazing. You really care about being real and helping others. Wishing you the best on your adoption journey!
+        Caroline: Thanks, Melanie! I really appreciate it. Excited for the future! Bye!
+ [12:09 am on 13 September, 2023] pooled BM25 241 dense 383 SNN 407 | per conv 216 346 9999
+        Melanie: Caroline, it's got to be tough dealing with those changes. Glad you've found people who uplift and accept you! Here's to a good time at the café last weekend - they even had thoughtful signs like this! It brings me so much happiness. [shares a photo: a photo of a sign posted on a door stating that someone is not being able to leave]
+        Caroline: Whoa, Mel, that sign looks serious. Did anything happen?
+   GOLD Melanie: The sign was just a precaution, I had a great time. But thank you for your concern, you're so thoughtful!
+        Caroline: Phew! Glad it all worked out and you had a good time at the park!
+
+## q73 conv0 cat1 missed in: pooled 
+Q: How many children does Melanie have?
+ [6:55 pm on 20 October, 2023] pooled BM25 319 dense 96 SNN 116 | per conv 257 96 107
+   GOLD Melanie: Hey Caroline, that roadtrip this past weekend was insane! We were all freaked when my son got into an accident. We were so lucky he was okay. It was a real scary experience. Thankfully it's over now. What's been up since we last talked? [shares a photo: a photo of a car dashboard with a white cloth and a steering wheel]
+        Caroline: Oops, sorry 'bout the accident! Must have been traumatizing for you guys. Thank goodness your son's okay. Life sure can be a roller coaster.
+ [6:55 pm on 20 October, 2023] pooled BM25 153 dense 124 SNN 71 | per conv 91 121 16
+        Melanie: Yeah, you're right, Caroline. Family's super important to me. Especially after the accident, I've thought a lot about how much I need them. They mean the world to me and I'm so thankful to have them. Thankfully, they enjoyed the Grand Canyon a lot! [shares a photo: a photo of two children standing on a rocky cliff overlooking a canyon]
+        Caroline: The kids look so cute, Mel! I bet they bring lots of joy. How did they handle the accident?
+   GOLD Melanie: Thanks! They were scared but we reassured them and explained their brother would be OK. They're tough kids.
+        Caroline: Kids are amazingly resilient in tough situations. They have an amazing ability to bounce back.
+
+## q83 conv0 cat4 missed in: pooled 
+Q: What are Caroline's plans for the summer?
+ [1:14 pm on 25 May, 2023] pooled BM25 9999 dense 344 SNN 128 | per conv 9999 284 47
+        Caroline: That's great, Mel! Taking time for yourself is so important. You're doing an awesome job looking after yourself and your family!
+        Melanie: Thanks, Caroline. It's still a work in progress, but I'm doing my best. My kids are so excited about summer break! We're thinking about going camping next month. Any fun plans for the summer?
+   GOLD Caroline: Researching adoption agencies — it's been a dream to have a family and give a loving home to kids who need it.
+        Melanie: Wow, Caroline! That's awesome! Taking in kids in need - you're so kind. Your future family is gonna be so lucky to have you!
+
+## q87 conv0 cat4 missed in: pooled per_conversation
+Q: What does Melanie think about Caroline's decision to adopt?
+ [1:14 pm on 25 May, 2023] pooled BM25 306 dense 159 SNN 90 | per conv 129 159 9999
+        Melanie: That's great, Caroline! Loving the inclusivity and support. Anything you're excited for in the adoption process?
+        Caroline: I'm thrilled to make a family for kids who need one. It'll be tough as a single parent, but I'm up for the challenge!
+   GOLD Melanie: You're doing something amazing! Creating a family for those kids is so lovely. You'll be an awesome mom! Good luck!
+        Caroline: Thanks, Melanie! Your kind words really mean a lot. I'll do my best to make sure these kids have a safe and loving home.
+
+## q104 conv0 cat4 missed in: pooled 
+Q: What are the new shoes that Melanie got used for?
+ [4:33 pm on 12 July, 2023] pooled BM25 9999 dense 86 SNN 113 | per conv 9999 80 7
+        Caroline: Ah, they're adorable! What are their names? Pets sure do bring so much joy to us!
+        Melanie: Luna and Oliver! They are so sweet and playful - they really liven up the house! Just got some new shoes, too! [shares a photo: a photo of a person wearing pink sneakers on a white rug]
+   GOLD Caroline: Love that purple color! For walking or running?
+        Melanie: Thanks, Caroline! These are for running. Been running longer since our last chat - a great way to destress and clear my mind. [shares a photo: a photo of a pair of pink sneakers in a box]
+
+## q137 conv0 cat4 missed in: pooled 
+Q: What was the poetry reading that Caroline attended about?
+ [10:31 am on 13 October, 2023] pooled BM25 9999 dense 237 SNN 368 | per conv 9999 212 29
+        Melanie: I wanted a peaceful blue streaks to show tranquility. Blue calms me, so I wanted the painting to have a serene vibe while still having lots of vibrant colors.
+        Caroline: Yeah, it's very calming. It's awesome how art can show emotions. By the way, I went to a poetry reading last Fri - it was really powerful! Ever been to one? [shares a photo: a photo of a poster on a wall in a classroom]
+   GOLD Melanie: Nope, never been to something like that. What was it about? What made it so special?
+        Caroline: It was a transgender poetry reading where transgender people shared their stories through poetry. It was extra special 'cause it was a safe place for self-expression and it was really empowering to hear others share and celebrate their identities. [shares a photo: a photography of a sign that says trans lives matter]
+
+## q147 conv0 cat4 missed in: pooled per_conversation
+Q: What do Melanie's family give her?
+ [6:55 pm on 20 October, 2023] pooled BM25 9999 dense 83 SNN 78 | per conv 9999 83 71
+        Melanie: Thanks! They were scared but we reassured them and explained their brother would be OK. They're tough kids.
+        Caroline: Kids are amazingly resilient in tough situations. They have an amazing ability to bounce back.
+   GOLD Melanie: They're really amazing. Wish I was that resilient too. But they give me the strength to keep going.
+        Caroline: Our loved ones give us strength to tackle any challenge - it's amazing!
+
+## q153 conv1 cat1 missed in: pooled per_conversation
+Q: What do Jon and Gina both have in common?
+ [4:04 pm on 20 January, 2023] pooled BM25 73 dense 93 SNN 69 | per conv 70 93 9999
+        Gina: Hey Jon! Good to see you. What's up? Anything new?
+   GOLD Jon: Hey Gina! Good to see you too. Lost my job as a banker yesterday, so I'm gonna take a shot at starting my own business.
+        Gina: Sorry about your job Jon, but starting your own business sounds awesome! Unfortunately, I also lost my job at Door Dash this month. What business are you thinking of?
+ [4:04 pm on 20 January, 2023] pooled BM25 99 dense 169 SNN 124 | per conv 95 169 9999
+        Gina: Hey Jon! Good to see you. What's up? Anything new?
+        Jon: Hey Gina! Good to see you too. Lost my job as a banker yesterday, so I'm gonna take a shot at starting my own business.
+   GOLD Gina: Sorry about your job Jon, but starting your own business sounds awesome! Unfortunately, I also lost my job at Door Dash this month. What business are you thinking of?
+        Jon: Sorry to hear that! I'm starting a dance studio 'cause I'm passionate about dancing and it'd be great to share it with others.
+ [4:04 pm on 20 January, 2023] pooled BM25 309 dense 284 SNN 260 | per conv 328 280 9999
+        Jon: Hey Gina! Good to see you too. Lost my job as a banker yesterday, so I'm gonna take a shot at starting my own business.
+        Gina: Sorry about your job Jon, but starting your own business sounds awesome! Unfortunately, I also lost my job at Door Dash this month. What business are you thinking of?
+   GOLD Jon: Sorry to hear that! I'm starting a dance studio 'cause I'm passionate about dancing and it'd be great to share it with others.
+        Gina: That's cool, Jon! What got you into this biz?
+ [2:32 pm on 29 January, 2023] pooled BM25 168 dense 95 SNN 149 | per conv 164 95 101
+   GOLD Gina: Hey Jon! Long time no see! Things have been hectic lately. I just launched an ad campaign for my clothing store in hopes of growing the business. Starting my own store and taking risks is both scary and rewarding. I'm excited to see where it takes me! [shares a photo: a photo of a clothing store with a variety of clothes on display]
+        Jon: Hey Gina! Whoa, your store looks great! All your hard work really paid off - congrats! Must be awesome to see your stuff on display.
+
+## q168 conv1 cat1 missed in: pooled 
+Q: Do Jon and Gina start businesses out of what they love?
+ [4:04 pm on 20 January, 2023] pooled BM25 371 dense 158 SNN 154 | per conv 334 158 109
+        Jon: Hey Gina! Good to see you too. Lost my job as a banker yesterday, so I'm gonna take a shot at starting my own business.
+        Gina: Sorry about your job Jon, but starting your own business sounds awesome! Unfortunately, I also lost my job at Door Dash this month. What business are you thinking of?
+   GOLD Jon: Sorry to hear that! I'm starting a dance studio 'cause I'm passionate about dancing and it'd be great to share it with others.
+        Gina: That's cool, Jon! What got you into this biz?
+ [2:35 pm on 16 March, 2023] pooled BM25 170 dense 144 SNN 179 | per conv 17 144 17
+        Gina: Yay! My online clothes store is open! I've been dreaming of this for a while now - can't wait to see what happens! [shares a photo: a photo of a computer screen showing a book and a pair of shoes]
+        Jon: Congrats! That's awesome! What gave you the idea to start the online store?
+   GOLD Gina: Thanks! I'm passionate about fashion trends and finding unique pieces. Plus, I wanted to blend my love for dance and fashion, so it was a perfect match.
+        Jon: Wow, that's awesome! Combining your two interests into a store is super cool. Best of luck with it! [shares a photo: a photo of three young girls standing next to each other with trophies]
+
+## q181 conv1 cat1 missed in: pooled per_conversation
+Q: How long did it take for Jon to open his studio?
+ [4:04 pm on 20 January, 2023] pooled BM25 538 dense 106 SNN 84 | per conv 196 98 88
+        Gina: Hey Jon! Good to see you. What's up? Anything new?
+   GOLD Jon: Hey Gina! Good to see you too. Lost my job as a banker yesterday, so I'm gonna take a shot at starting my own business.
+        Gina: Sorry about your job Jon, but starting your own business sounds awesome! Unfortunately, I also lost my job at Door Dash this month. What business are you thinking of?
+ [10:04 am on 19 June, 2023] pooled BM25 627 dense 176 SNN 146 | per conv 255 142 82
+        Jon: Thanks! Your pride and support mean a lot. Looking forward to enjoying the moment with you.
+        Gina: I'll be right by your side, Jon. Let's live it up and make some great memories tomorrow. So excited! [shares a photo: a photo of a group of people in a dance studio]
+   GOLD Jon: Yeah! Let's make some awesome memories tomorrow at the grand opening! [shares a photo: a photo of a man in a native costume is giving another man a high five]
+        Gina: Can't wait to make more memories at your dance studio!
+
+## q193 conv1 cat4 missed in: pooled per_conversation
+Q: What do the dancers in the photo represent?
+ [4:04 pm on 20 January, 2023] pooled BM25 9999 dense 188 SNN 583 | per conv 9999 92 57
+        Gina: Wow, it looks great! What dances do you practice? Got any projects planned?
+        Jon: Thanks! I rehearsed with a small group of dancers after work. We do all kinds of dances, from contemporary to hip-hop. We've got some cool projects in the works. Finishing up choreography to perform at a nearby festival next month. Can't wait! [shares a photo: a photo of a group of dancers in white dresses on a stage]
+   GOLD Gina: Wow, it looks awesome! Are they yours at the festival? They're so graceful!
+        Jon: Yeah, they're the ones performing at the festival! They've been practicing hard and will definitely impress with their grace and skill.
+
+## q194 conv1 cat4 missed in: pooled per_conversation
+Q: What does Gina say about the dancers in the photo?
+ [4:04 pm on 20 January, 2023] pooled BM25 9999 dense 468 SNN 334 | per conv 9999 267 129
+        Jon: Thanks! I rehearsed with a small group of dancers after work. We do all kinds of dances, from contemporary to hip-hop. We've got some cool projects in the works. Finishing up choreography to perform at a nearby festival next month. Can't wait! [shares a photo: a photo of a group of dancers in white dresses on a stage]
+        Gina: Wow, it looks awesome! Are they yours at the festival? They're so graceful!
+   GOLD Jon: Yeah, they're the ones performing at the festival! They've been practicing hard and will definitely impress with their grace and skill.
+        Gina: Wow, they look great! Can't wait to see them rock the festival. Gonna be awesome!
+
+## q195 conv1 cat4 missed in: pooled 
+Q: What is Jon's attitude towards being part of the dance festival?
+ [4:04 pm on 20 January, 2023] pooled BM25 9999 dense 78 SNN 62 | per conv 9999 78 46
+        Jon: Yeah, they're the ones performing at the festival! They've been practicing hard and will definitely impress with their grace and skill.
+        Gina: Wow, they look great! Can't wait to see them rock the festival. Gonna be awesome!
+   GOLD Jon: Yeah, awesome! Glad to be part of it.
+
+## q206 conv1 cat4 missed in: pooled per_conversation
+Q: What did Jon and Gina compare their entrepreneurial journeys to?
+ [2:35 pm on 16 March, 2023] pooled BM25 500 dense 149 SNN 210 | per conv 325 149 177
+        Jon: Yeah, it's been a rollercoaster. But your success really inspires me to keep pushing forward. Your determination is awesome!
+        Gina: Thanks, Jon! Your words are really encouraging. Glad my journey is inspiring others.
+   GOLD Jon: Yeah, totally! It's great we both face the same challenges, it motivates us and it's like having a partner to dance with!
+        Gina: Yep! We're both on different paths, but it's nice to have someone to root for us. We can do it!
+ [2:35 pm on 16 March, 2023] pooled BM25 344 dense 106 SNN 154 | per conv 203 106 76
+        Gina: Thanks, Jon! Your words are really encouraging. Glad my journey is inspiring others.
+        Jon: Yeah, totally! It's great we both face the same challenges, it motivates us and it's like having a partner to dance with!
+   GOLD Gina: Yep! We're both on different paths, but it's nice to have someone to root for us. We can do it!
+        Jon: Definitely! Having someone back us up is great. Let's keep going and reach success together!
+
+## q207 conv1 cat4 missed in: pooled per_conversation
+Q: What advice does Gina give to Jon about running a successful business?
+ [7:28 pm on 23 March, 2023] pooled BM25 518 dense 267 SNN 269 | per conv 362 257 123
+        Jon: Thanks Gina! It's been tough, but I'm gonna make it happen. It's been great! And hey, you're awesome with your store. How's it going?
+        Gina: Thanks! Appreciate your kind words. Store's going good, just been keeping up with fashion trends so I can offer the best pieces to customers. It's been a lot of work, but really enjoying it. Got any advice or tips on running a successful biz?
+   GOLD Jon: Yeah, brand identity is key. Make sure yours stands out. Also be sure to build relationships with your customers – let them know you care. And don't forget to stay positive and motivate others. Your energy will be contagious!
+        Gina: Thanks for the advice, Jon! Building relationships and creating a strong brand image for my store is something I'm always working on. You're right, staying positive is key. What helps you stay motivated with your dance studio business?
+
+## q222 conv1 cat4 missed in: pooled per_conversation
+Q: How does Jon feel about the opening night of his dance studio?
+ [10:04 am on 19 June, 2023] pooled BM25 498 dense 116 SNN 177 | per conv 239 112 9999
+        Jon: The official opening night is tomorrow. I'm working hard to make everything just right. Can't wait to see it all come together! [shares a photo: a photo of a group of young dancers in a dance studio]
+        Gina: Congrats, Jon! The studio looks amazing. You've put a lot of work into this and I'm so pumped for the launch tomorrow. Don't miss a beat!
+   GOLD Jon: Thanks, Gina! I'm excited! It's been a wild ride, but I'm feeling good and ready to give it my best.
+        Gina: Wow, Jon, you must be so excited! You've come so far since we last talked, and tomorrow's gonna be a blast! All those long nights were worth it - so take some time to savor it. Capture the joy and thrill that dance brings - it's magical!
+
+## q224 conv1 cat4 missed in: pooled per_conversation
+Q: What does Jon plan to do at the grand opening of his dance studio?
+ [10:04 am on 19 June, 2023] pooled BM25 411 dense 130 SNN 212 | per conv 266 126 9999
+        Jon: Thanks, Gina! I'm excited! It's been a wild ride, but I'm feeling good and ready to give it my best.
+        Gina: Wow, Jon, you must be so excited! You've come so far since we last talked, and tomorrow's gonna be a blast! All those long nights were worth it - so take some time to savor it. Capture the joy and thrill that dance brings - it's magical!
+   GOLD Jon: Tomorrow's gonna be an awesome night and I'm not gonna forget a second of it. I put so much into this and I want to savor all the good vibes. Thanks for always having my back. You're the best!
+        Gina: I'm always proud of you. Enjoy the good feels tomorrow, you earned it!
+
+## q225 conv1 cat4 missed in: pooled per_conversation
+Q: What does Gina say to Jon about the grand opening?
+ [10:04 am on 19 June, 2023] pooled BM25 137 dense 60 SNN 77 | per conv 126 60 9999
+        Gina: I'm always proud of you. Enjoy the good feels tomorrow, you earned it!
+        Jon: Thanks! Your pride and support mean a lot. Looking forward to enjoying the moment with you.
+   GOLD Gina: I'll be right by your side, Jon. Let's live it up and make some great memories tomorrow. So excited! [shares a photo: a photo of a group of people in a dance studio]
+        Jon: Yeah! Let's make some awesome memories tomorrow at the grand opening! [shares a photo: a photo of a man in a native costume is giving another man a high five]
+
+## q230 conv1 cat4 missed in: per_conversation
+Q: What offer does Gina make to Jon regarding social media?
+ [5:44 pm on 21 July, 2023] pooled BM25 233 dense 245 SNN 49 | per conv 186 223 83
+        Gina: Sounds like a great plan, Jon! An online platform can really show off your studio and get investors. Need help with anything?
+        Jon: Thanks, Gina! Appreciate the offer. Need help with marketing strategies - any advice on reaching my target audience and raising awareness for the dance studio?
+   GOLD Gina: Yeah Jon, marketing is key for getting your dance studio noticed. Instagram and TikTok can help you reach a younger crowd. Posting dance clips or content related to dance can help. You could also collaborate with local influencers or dance communities. I could help you with making content or even managing your accounts if you want.
+        Jon: Sounds great. I'd really appreciate your help with making content and managing my social media. Let's get together and make the dance studio look awesome! [shares a photo: a photo of a room with a mirror and a desk]
+
+## q234 conv2 cat1 missed in: pooled 
+Q: What type of volunteering have John and Maria both done?
+ [6:10 pm on 22 December, 2022] pooled BM25 334 dense 127 SNN 107 | per conv 314 123 120
+   GOLD Maria: Hey John, been a few days since we chatted. In the meantime, I donated my old car to a homeless shelter I volunteer at yesterday. How's the campaign going? I'm keen to hearabout it.
+        John: Hi Maria! It's been an interesting ride so far. I've been networking with some people to get their input.
+ [8:30 pm on 1 January, 2023] pooled BM25 1434 dense 202 SNN 124 | per conv 656 196 22
+        John: Thanks, Maria! It's great to have a group of people with the same passion for serving. It's been really inspiring sharing stories, advice, and encouragement.
+        Maria: That's great to hear! It's always inspiring to share thos things with like-minded individuals. By the way, have you had the chance to meet any of them in person?
+ [shares a photo: a photo of a poster on a table with a santa clause]
+   GOLD John: We held some events and got to meet some people. We went to a homeless shelter to give out food and supplies. Seeing the smiles on their faces, we knew we made a real difference. We also organized a toy drive for kids in need. It was amazing seeing the community come together to spread some joy.
+        Maria: That sounds great, John. It's nice to see the difference you're making. Do you have any ideas for future projects?
+
+## q236 conv2 cat2 missed in: pooled 
+Q: When did Maria go to the beach?
+ [8:30 pm on 1 January, 2023] pooled BM25 57 dense 295 SNN 732 | per conv 5 243 85
+        John: That's a chill pic! Where did you find it?
+        Maria: I took it at the beach last month. Watching the sunset was so peaceful, it made me feel connected to nature and appreciate life's small moments.
+   GOLD John: Wow, nature can be so beautiful! It reminds me of the film camera I had as a kid, I took plenty of beach pics. Thanks for sharing.
+        Maria: Glad you enjoyed it, John! It's amazing how beautiful it can be.
+
+## q241 conv2 cat2 missed in: pooled per_conversation
+Q: When did Maria meet Jean?
+ [8:55 pm on 25 February, 2023] pooled BM25 630 dense 410 SNN 398 | per conv 389 339 330
+   GOLD Maria: Hey John, how's it going? Just wanted to give you the heads up on what's been happening lately- I took a creative writing class recently, and it was super enlightening!
+        John: Hey Maria! Wanted to let you know that I'm running for office again. It's been a wild ride, but I'm more excited than ever! How have you been? [shares a photo: a photo of a crowd of people sitting on a sidewalk with umbrellas]
+
+## q272 conv2 cat3 missed in: pooled 
+Q: Does John live close to a beach or the mountains?
+ [6:59 pm on 5 July, 2023] pooled BM25 1459 dense 64 SNN 522 | per conv 531 29 76
+        John: Definitely, Maria! Finding those special sources is key for staying motivated and tackling challenges. It's great when we figure out what makes us feel excited and alive.
+        Maria: Yeah, John, those little things can spark our enthusiasm and motivate us. It's incredible how something as simple as a walk or a song can totally switch up our outlook.
+   GOLD John: Yeah, Maria. Little things like this can make a big impact in how we think. Oh, and here's a pic I got from my walk last week. It always reminds me to take a break, breathe, and appreciate nature. [shares a photo: a photo of a sunset over the ocean with a sailboat in the distance]
+        Maria: That picture is amazing! The colors are so vibrant - really shows the calmness of the ocean. How often do you get to see sunsets like that on your walks?
+
+## q276 conv2 cat3 missed in: pooled per_conversation
+Q: Would John be open to moving to another country?
+ [8:55 pm on 25 February, 2023] pooled BM25 1161 dense 272 SNN 711 | per conv 453 145 258
+        Maria: Hey John, how's it going? Just wanted to give you the heads up on what's been happening lately- I took a creative writing class recently, and it was super enlightening!
+   GOLD John: Hey Maria! Wanted to let you know that I'm running for office again. It's been a wild ride, but I'm more excited than ever! How have you been? [shares a photo: a photo of a crowd of people sitting on a sidewalk with umbrellas]
+        Maria: Congrats, John! What made you decide to run again? As for me, I've been volunteering at a homeless shelter and it's really rewarding.
+ [3:34 pm on 17 July, 2023] pooled BM25 1046 dense 998 SNN 359 | per conv 407 450 72
+        John: Hey Maria, last week was really eye-opening. I visited a veteran's hospital and met some amazing people. It made me appreciate what we have and the need to give back.
+        Maria: Wow, John! That sounds awesome. It's so important to appreciate and support those who served in the military. Did you learn anything cool during your visit?
+   GOLD John: I heard some cool stories from an elderly veteran named Samuel. It was inspiring and heartbreaking, but seeing their resilience really filled me with hope. It reminded me why I wanted to join the military.
+        Maria: It's inspiring to see the resilience of the veterans in your group. Their stories are both inspiring and heartbreaking, but they fill us with hope. [shares a photo: a photo of a group of people sitting on a couch talking]
+
+## q338 conv2 cat4 missed in: pooled per_conversation
+Q: What new activity did Maria start recently, as mentioned on 3 June, 2023?
+ [11:51 am on 3 June, 2023] pooled BM25 1158 dense 1368 SNN 415 | per conv 497 541 183
+        Maria: That's a great lesson to pass on to your kids, John. Both are really important for strong relationships. Any plans to give another pet a loving home?
+        John: We're considering adopting a rescue dog - for love and to teach our kids responsibility and compassion.
+   GOLD Maria: John, that's such a great idea! It gives the pup a loving home and teaches your kids important values. If you need any help, let me know! I just started volunteering at a local dog shelter once a month.
+        John: Thanks for the offer, Maria! It's so awesome to have friends like you. If we need help, we'll let you know. Appreciate it!
+
+## q353 conv2 cat4 missed in: pooled per_conversation
+Q: What motivated Maria and John to discuss potential solutions for their community on 7 July, 2023?
+ [6:29 pm on 7 July, 2023] pooled BM25 54 dense 88 SNN 107 | per conv 64 88 73
+   GOLD John: Maria, since we talked, it's been tough. My old area was hit by a nasty flood last week. The infrastructure wasn't great so lots of homes were ruined. It's reminding me we need to fix things up in our community.
+        Maria: Sorry to hear about what happened in your area, John. That must have been tough for you and everyone there. Is there anything I can do to help?
+
+## q362 conv2 cat4 missed in: pooled per_conversation
+Q: What community service did Maria mention that she was involved in on 31 July, 2023?
+ [1:59 pm on 31 July, 2023] pooled BM25 735 dense 72 SNN 96 | per conv 470 71 245
+   GOLD Maria: Hey John, I'm doing ok - hope you are too. Some interesting stuff has been going on; last week I dropped off that stuff I baked at the homeless shelter. It was great and I'm more motivated than ever to help people.
+        John: Hey Maria, that's awesome! I'm really inspired by your drive to make a difference. You mentioned your work at the homeless shelter last time and it made me think of how I could help too, so I just joined a fire-fighting brigade. It's such a great feeling to do something to give back to my community!

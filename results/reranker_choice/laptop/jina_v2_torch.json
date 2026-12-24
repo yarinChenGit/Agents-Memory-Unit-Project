@@ -1,0 +1,10 @@
+{
+ "key": "jina_v2",
+ "backend": "torch",
+ "load_s": 4.480916738510132,
+ "threads": 10,
+ "pairs_per_s_locomo": 22.070055930434584,
+ "pairs_per_s_limit": 7.571063104190314,
+ "peak_rss_gb": 2.26582528,
+ "truncated": 0
+}

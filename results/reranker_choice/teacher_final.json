@@ -1,0 +1,94 @@
+{
+ "t_pos": 2.8843380991527265,
+ "floor": 1.8989637292058845,
+ "t_neg": 1.2527281990420807,
+ "neg_cap": 3,
+ "neg_max_gold": 0.015,
+ "floor_cal_mean_f05": 0.7922907940265889,
+ "locomo": {
+  "without_floor": {
+   "precision": 0.7222222222222222,
+   "recall": 0.34210526315789475,
+   "f05": 0.5909090909090909,
+   "correct_plus_per_q": 0.3385416666666667,
+   "plus_per_q": 0.46875,
+   "minus_per_q": 3.0,
+   "minus_on_gold": 0.005208333333333333,
+   "n_minus": 576,
+   "correct_plus_per_minus": 0.11284722222222222
+  },
+  "with_floor": {
+   "precision": 0.7303370786516854,
+   "recall": 0.34210526315789475,
+   "f05": 0.5952380952380952,
+   "correct_plus_per_q": 0.3385416666666667,
+   "plus_per_q": 0.4635416666666667,
+   "minus_per_q": 3.0,
+   "minus_on_gold": 0.005208333333333333,
+   "n_minus": 576,
+   "correct_plus_per_minus": 0.11284722222222222
+  },
+  "plus_on_no_gold_questions_without_floor": [
+   6,
+   31
+  ],
+  "plus_on_no_gold_questions_with_floor": [
+   6,
+   31
+  ]
+ },
+ "limit": {
+  "without_floor": {
+   "precision": 0.9528795811518325,
+   "recall": 0.91,
+   "f05": 0.9439834024896266,
+   "correct_plus_per_q": 1.82,
+   "plus_per_q": 1.91,
+   "minus_per_q": 0.03,
+   "minus_on_gold": 0.3333333333333333,
+   "n_minus": 3,
+   "correct_plus_per_minus": 60.666666666666664
+  },
+  "with_floor": {
+   "precision": 0.9659090909090909,
+   "recall": 0.85,
+   "f05": 0.9402654867256637,
+   "correct_plus_per_q": 1.7,
+   "plus_per_q": 1.76,
+   "minus_per_q": 0.03,
+   "minus_on_gold": 0.3333333333333333,
+   "n_minus": 3,
+   "correct_plus_per_minus": 56.666666666666664
+  },
+  "plus_on_no_gold_questions_without_floor": [
+   0,
+   0
+  ],
+  "plus_on_no_gold_questions_with_floor": [
+   0,
+   0
+  ]
+ },
+ "no_relevant_in_memory_sim": {
+  "locomo": {
+   "without_floor": {
+    "false_plus_per_q": 0.22916666666666666,
+    "share_q_with_false_plus": 0.22395833333333334
+   },
+   "with_floor": {
+    "false_plus_per_q": 0.22395833333333334,
+    "share_q_with_false_plus": 0.21875
+   }
+  },
+  "limit": {
+   "without_floor": {
+    "false_plus_per_q": 0.38,
+    "share_q_with_false_plus": 0.23
+   },
+   "with_floor": {
+    "false_plus_per_q": 0.07,
+    "share_q_with_false_plus": 0.05
+   }
+  }
+ }
+}

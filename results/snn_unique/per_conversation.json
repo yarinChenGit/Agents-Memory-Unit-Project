@@ -1,0 +1,1594 @@
+{
+ "questions": 383,
+ "gold chunks": 519,
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "seed-1 merged lists equal to shortlists.json (top 20)": 383,
+ "SNN list shorter than 50, questions": 34,
+ "1 recall@20/50/100": {
+  "BM25": [
+   0.6372,
+   0.6775,
+   0.7122
+  ],
+  "dense": [
+   0.7886,
+   0.8792,
+   0.9296
+  ],
+  "centred dense": [
+   0.7488,
+   0.8551,
+   0.936
+  ],
+  "SNN": [
+   0.7423,
+   0.8466,
+   0.9175
+  ],
+  "union": {
+   "20": {
+    "two lists": 0.8569,
+    "size": 33.6,
+    "two lists, deeper, equal size": 0.8654,
+    "three lists": 0.885,
+    "size3": 41.5
+   },
+   "50": {
+    "two lists": 0.9,
+    "size": 82.1,
+    "two lists, deeper, equal size": 0.909,
+    "three lists": 0.9256,
+    "size3": 99.3
+   },
+   "100": {
+    "two lists": 0.941,
+    "size": 156.9,
+    "two lists, deeper, equal size": 0.948,
+    "three lists": 0.9608,
+    "size3": 182.0
+   }
+  },
+  "merged BM25+dense": [
+   0.7704,
+   0.8768,
+   0.9
+  ],
+  "merged three": [
+   0.8156,
+   0.8968,
+   0.9249
+  ]
+ },
+ "overlap of top 50": {
+  "SNN with dense": 0.572,
+  "SNN with centred": 0.844,
+  "centred with dense": 0.577,
+  "SNN seed with seed": 0.774,
+  "noisy dense copy with copy": 0.446,
+  "noisy centred copy with copy": 0.783
+ },
+ "noise size": {
+  "dense": 0.0369873046875,
+  "centred": 0.0313720703125
+ },
+ "third list: recall of the merged list": {
+  "BM25 + dense": {
+   "R@5": 0.5835,
+   "R@10": 0.6899,
+   "R@20": 0.7704,
+   "minus SNN merge": -0.0452,
+   "ci": [
+    -0.0701,
+    -0.0208
+   ],
+   "p": 0.0003,
+   "minus BM25+dense": 0.0,
+   "p2": 1.0,
+   "reranked": {
+    "questions": 383,
+    "pairs missing": 0,
+    "hit@1 R@5 R@10": [
+     0.5535,
+     0.7201,
+     0.759
+    ],
+    "SNN merge, same questions": [
+     0.5596,
+     0.7542,
+     0.7989
+    ]
+   }
+  },
+  "+ SNN x0.5": {
+   "R@5": 0.584,
+   "R@10": 0.696,
+   "R@20": 0.8105,
+   "minus SNN merge": -0.005,
+   "ci": [
+    -0.0164,
+    0.0062
+   ],
+   "p": 0.3928,
+   "minus BM25+dense": 0.0401,
+   "p2": 0.0002,
+   "reranked": {
+    "questions": 383,
+    "pairs missing": 0,
+    "hit@1 R@5 R@10": [
+     0.5631,
+     0.7489,
+     0.798
+    ],
+    "SNN merge, same questions": [
+     0.5596,
+     0.7542,
+     0.7989
+    ]
+   }
+  },
+  "+ population code only x0.5": {
+   "R@5": 0.584,
+   "R@10": 0.696,
+   "R@20": 0.8105,
+   "minus SNN merge": -0.005,
+   "ci": [
+    -0.0164,
+    0.0062
+   ],
+   "p": 0.3928,
+   "minus BM25+dense": 0.0401,
+   "p2": 0.0002,
+   "reranked": {
+    "questions": 383,
+    "pairs missing": 0,
+    "hit@1 R@5 R@10": [
+     0.5631,
+     0.7489,
+     0.798
+    ],
+    "SNN merge, same questions": [
+     0.5596,
+     0.7542,
+     0.7989
+    ]
+   }
+  },
+  "+ dense again x0.5": {
+   "R@5": 0.6011,
+   "R@10": 0.6918,
+   "R@20": 0.7788,
+   "minus SNN merge": -0.0368,
+   "ci": [
+    -0.0594,
+    -0.0157
+   ],
+   "p": 0.0006,
+   "minus BM25+dense": 0.0084,
+   "p2": 0.3794,
+   "reranked": {
+    "questions": 383,
+    "pairs missing": 0,
+    "hit@1 R@5 R@10": [
+     0.5561,
+     0.726,
+     0.7693
+    ],
+    "SNN merge, same questions": [
+     0.5596,
+     0.7542,
+     0.7989
+    ]
+   }
+  },
+  "+ BM25 again x0.5": {
+   "R@5": 0.5813,
+   "R@10": 0.6549,
+   "R@20": 0.6984,
+   "minus SNN merge": -0.1172,
+   "ci": [
+    -0.1516,
+    -0.0833
+   ],
+   "p": 0.0,
+   "minus BM25+dense": -0.072,
+   "p2": 0.0,
+   "reranked": {
+    "questions": 383,
+    "pairs missing": 0,
+    "hit@1 R@5 R@10": [
+     0.5379,
+     0.6568,
+     0.6852
+    ],
+    "SNN merge, same questions": [
+     0.5596,
+     0.7542,
+     0.7989
+    ]
+   }
+  },
+  "+ noisy dense x0.5": {
+   "R@5": 0.5861,
+   "R@10": 0.6803,
+   "R@20": 0.784,
+   "minus SNN merge": -0.0316,
+   "ci": [
+    -0.0512,
+    -0.0122
+   ],
+   "p": 0.0012,
+   "minus BM25+dense": 0.0136,
+   "p2": 0.0931,
+   "reranked": {
+    "questions": 364,
+    "pairs missing": 53,
+    "hit@1 R@5 R@10": [
+     0.5559,
+     0.7231,
+     0.7655
+    ],
+    "SNN merge, same questions": [
+     0.5531,
+     0.7471,
+     0.7937
+    ]
+   }
+  },
+  "+ centred dense x0.5": {
+   "R@5": 0.5859,
+   "R@10": 0.7006,
+   "R@20": 0.8101,
+   "minus SNN merge": -0.0055,
+   "ci": [
+    -0.0201,
+    0.0082
+   ],
+   "p": 0.4628,
+   "minus BM25+dense": 0.0397,
+   "p2": 0.0005,
+   "reranked": {
+    "questions": 382,
+    "pairs missing": 1,
+    "hit@1 R@5 R@10": [
+     0.5602,
+     0.7483,
+     0.8014
+    ],
+    "SNN merge, same questions": [
+     0.5585,
+     0.7548,
+     0.7997
+    ]
+   }
+  },
+  "+ noisy centred x0.5": {
+   "R@5": 0.5851,
+   "R@10": 0.6995,
+   "R@20": 0.8088,
+   "minus SNN merge": -0.0068,
+   "ci": [
+    -0.0216,
+    0.0071
+   ],
+   "p": 0.3834,
+   "minus BM25+dense": 0.0384,
+   "p2": 0.0004,
+   "reranked": {
+    "questions": 382,
+    "pairs missing": 4,
+    "hit@1 R@5 R@10": [
+     0.5593,
+     0.7464,
+     0.7958
+    ],
+    "SNN merge, same questions": [
+     0.5585,
+     0.7548,
+     0.7997
+    ]
+   }
+  },
+  "+ SNN averaged over 10 seeds x0.5": {
+   "R@5": 0.5872,
+   "R@10": 0.7032,
+   "R@20": 0.8127,
+   "minus SNN merge": -0.0029,
+   "ci": [
+    -0.016,
+    0.0102
+   ],
+   "p": 0.6837,
+   "minus BM25+dense": 0.0423,
+   "p2": 0.0003,
+   "reranked": {
+    "questions": 382,
+    "pairs missing": 1,
+    "hit@1 R@5 R@10": [
+     0.5654,
+     0.7529,
+     0.8027
+    ],
+    "SNN merge, same questions": [
+     0.5585,
+     0.7548,
+     0.7997
+    ]
+   }
+  },
+  "+ SNN x1.0": {
+   "R@5": 0.5609,
+   "R@10": 0.6895,
+   "R@20": 0.8156,
+   "minus SNN merge": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "minus BM25+dense": 0.0452,
+   "p2": 0.0003,
+   "reranked": {
+    "questions": 383,
+    "pairs missing": 0,
+    "hit@1 R@5 R@10": [
+     0.5596,
+     0.7542,
+     0.7989
+    ],
+    "SNN merge, same questions": [
+     0.5596,
+     0.7542,
+     0.7989
+    ]
+   }
+  },
+  "+ population code only x1.0": {
+   "R@5": 0.5609,
+   "R@10": 0.6891,
+   "R@20": 0.8156,
+   "minus SNN merge": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "minus BM25+dense": 0.0452,
+   "p2": 0.0003,
+   "reranked": {
+    "questions": 382,
+    "pairs missing": 1,
+    "hit@1 R@5 R@10": [
+     0.5585,
+     0.7535,
+     0.7984
+    ],
+    "SNN merge, same questions": [
+     0.5585,
+     0.7535,
+     0.7984
+    ]
+   }
+  },
+  "+ dense again x1.0": {
+   "R@5": 0.5994,
+   "R@10": 0.6874,
+   "R@20": 0.7905,
+   "minus SNN merge": -0.0251,
+   "ci": [
+    -0.0465,
+    -0.0054
+   ],
+   "p": 0.0154,
+   "minus BM25+dense": 0.0201,
+   "p2": 0.0567,
+   "reranked": {
+    "questions": 383,
+    "pairs missing": 0,
+    "hit@1 R@5 R@10": [
+     0.564,
+     0.7346,
+     0.7804
+    ],
+    "SNN merge, same questions": [
+     0.5596,
+     0.7542,
+     0.7989
+    ]
+   }
+  },
+  "+ BM25 again x1.0": {
+   "R@5": 0.5779,
+   "R@10": 0.6432,
+   "R@20": 0.701,
+   "minus SNN merge": -0.1146,
+   "ci": [
+    -0.1496,
+    -0.0801
+   ],
+   "p": 0.0,
+   "minus BM25+dense": -0.0694,
+   "p2": 0.0,
+   "reranked": {
+    "questions": 383,
+    "pairs missing": 0,
+    "hit@1 R@5 R@10": [
+     0.5379,
+     0.6594,
+     0.6879
+    ],
+    "SNN merge, same questions": [
+     0.5596,
+     0.7542,
+     0.7989
+    ]
+   }
+  },
+  "+ noisy dense x1.0": {
+   "R@5": 0.5775,
+   "R@10": 0.6777,
+   "R@20": 0.7862,
+   "minus SNN merge": -0.0294,
+   "ci": [
+    -0.0479,
+    -0.0116
+   ],
+   "p": 0.0012,
+   "minus BM25+dense": 0.0158,
+   "p2": 0.1173,
+   "reranked": {
+    "questions": 346,
+    "pairs missing": 97,
+    "hit@1 R@5 R@10": [
+     0.5539,
+     0.7139,
+     0.7604
+    ],
+    "SNN merge, same questions": [
+     0.552,
+     0.7387,
+     0.787
+    ]
+   }
+  },
+  "+ centred dense x1.0": {
+   "R@5": 0.5728,
+   "R@10": 0.6899,
+   "R@20": 0.809,
+   "minus SNN merge": -0.0066,
+   "ci": [
+    -0.0174,
+    0.0033
+   ],
+   "p": 0.2258,
+   "minus BM25+dense": 0.0386,
+   "p2": 0.0042,
+   "reranked": {
+    "questions": 382,
+    "pairs missing": 1,
+    "hit@1 R@5 R@10": [
+     0.555,
+     0.742,
+     0.7925
+    ],
+    "SNN merge, same questions": [
+     0.5585,
+     0.7548,
+     0.7997
+    ]
+   }
+  },
+  "+ noisy centred x1.0": {
+   "R@5": 0.5755,
+   "R@10": 0.6926,
+   "R@20": 0.8163,
+   "minus SNN merge": 0.0007,
+   "ci": [
+    -0.0098,
+    0.0104
+   ],
+   "p": 0.9028,
+   "minus BM25+dense": 0.0459,
+   "p2": 0.0004,
+   "reranked": {
+    "questions": 379,
+    "pairs missing": 8,
+    "hit@1 R@5 R@10": [
+     0.562,
+     0.7526,
+     0.8019
+    ],
+    "SNN merge, same questions": [
+     0.5602,
+     0.7555,
+     0.8007
+    ]
+   }
+  },
+  "+ SNN averaged over 10 seeds x1.0": {
+   "R@5": 0.5703,
+   "R@10": 0.6958,
+   "R@20": 0.8175,
+   "minus SNN merge": 0.0019,
+   "ci": [
+    -0.0084,
+    0.0117
+   ],
+   "p": 0.7445,
+   "minus BM25+dense": 0.0471,
+   "p2": 0.0004,
+   "reranked": {
+    "questions": 382,
+    "pairs missing": 1,
+    "hit@1 R@5 R@10": [
+     0.5654,
+     0.7544,
+     0.801
+    ],
+    "SNN merge, same questions": [
+     0.5585,
+     0.7548,
+     0.7997
+    ]
+   }
+  },
+  "+ SNN x2": {
+   "R@5": 0.5551,
+   "R@10": 0.678,
+   "R@20": 0.7805,
+   "minus SNN merge": -0.035,
+   "ci": [
+    -0.0543,
+    -0.0169
+   ],
+   "p": 0.0001,
+   "minus BM25+dense": 0.0101,
+   "p2": 0.5521,
+   "reranked": {
+    "questions": 378,
+    "pairs missing": 5,
+    "hit@1 R@5 R@10": [
+     0.5317,
+     0.7168,
+     0.7641
+    ],
+    "SNN merge, same questions": [
+     0.5591,
+     0.7536,
+     0.7989
+    ]
+   }
+  },
+  "+ population code only x2": {
+   "R@5": 0.5551,
+   "R@10": 0.678,
+   "R@20": 0.7797,
+   "minus SNN merge": -0.0359,
+   "ci": [
+    -0.0553,
+    -0.0176
+   ],
+   "p": 0.0,
+   "minus BM25+dense": 0.0093,
+   "p2": 0.5843,
+   "reranked": {
+    "questions": 378,
+    "pairs missing": 7,
+    "hit@1 R@5 R@10": [
+     0.5317,
+     0.7168,
+     0.7632
+    ],
+    "SNN merge, same questions": [
+     0.5591,
+     0.7536,
+     0.7989
+    ]
+   }
+  },
+  "+ dense again x2": {
+   "R@5": 0.6013,
+   "R@10": 0.697,
+   "R@20": 0.8123,
+   "minus SNN merge": -0.0033,
+   "ci": [
+    -0.0216,
+    0.0146
+   ],
+   "p": 0.7224,
+   "minus BM25+dense": 0.0419,
+   "p2": 0.0008,
+   "reranked": {
+    "questions": 383,
+    "pairs missing": 0,
+    "hit@1 R@5 R@10": [
+     0.5614,
+     0.7463,
+     0.7954
+    ],
+    "SNN merge, same questions": [
+     0.5596,
+     0.7542,
+     0.7989
+    ]
+   }
+  },
+  "+ BM25 again x2": {
+   "R@5": 0.5718,
+   "R@10": 0.6401,
+   "R@20": 0.699,
+   "minus SNN merge": -0.1165,
+   "ci": [
+    -0.1517,
+    -0.0816
+   ],
+   "p": 0.0,
+   "minus BM25+dense": -0.0714,
+   "p2": 0.0,
+   "reranked": {
+    "questions": 383,
+    "pairs missing": 0,
+    "hit@1 R@5 R@10": [
+     0.5379,
+     0.6594,
+     0.6868
+    ],
+    "SNN merge, same questions": [
+     0.5596,
+     0.7542,
+     0.7989
+    ]
+   }
+  },
+  "+ noisy dense x2": {
+   "R@5": 0.5594,
+   "R@10": 0.6513,
+   "R@20": 0.7499,
+   "minus SNN merge": -0.0657,
+   "ci": [
+    -0.089,
+    -0.0434
+   ],
+   "p": 0.0,
+   "minus BM25+dense": -0.0205,
+   "p2": 0.1259,
+   "reranked": {
+    "questions": 320,
+    "pairs missing": 205,
+    "hit@1 R@5 R@10": [
+     0.5365,
+     0.6767,
+     0.7229
+    ],
+    "SNN merge, same questions": [
+     0.5625,
+     0.7342,
+     0.7854
+    ]
+   }
+  },
+  "+ centred dense x2": {
+   "R@5": 0.5592,
+   "R@10": 0.6808,
+   "R@20": 0.7868,
+   "minus SNN merge": -0.0288,
+   "ci": [
+    -0.049,
+    -0.0094
+   ],
+   "p": 0.0056,
+   "minus BM25+dense": 0.0164,
+   "p2": 0.3525,
+   "reranked": {
+    "questions": 382,
+    "pairs missing": 1,
+    "hit@1 R@5 R@10": [
+     0.5393,
+     0.7188,
+     0.7689
+    ],
+    "SNN merge, same questions": [
+     0.5585,
+     0.7548,
+     0.7997
+    ]
+   }
+  },
+  "+ noisy centred x2": {
+   "R@5": 0.5646,
+   "R@10": 0.6745,
+   "R@20": 0.793,
+   "minus SNN merge": -0.0226,
+   "ci": [
+    -0.0433,
+    -0.0029
+   ],
+   "p": 0.028,
+   "minus BM25+dense": 0.0225,
+   "p2": 0.1697,
+   "reranked": {
+    "questions": 377,
+    "pairs missing": 10,
+    "hit@1 R@5 R@10": [
+     0.5411,
+     0.7232,
+     0.773
+    ],
+    "SNN merge, same questions": [
+     0.5606,
+     0.7542,
+     0.7997
+    ]
+   }
+  },
+  "+ SNN averaged over 10 seeds x2": {
+   "R@5": 0.5562,
+   "R@10": 0.6871,
+   "R@20": 0.7946,
+   "minus SNN merge": -0.0209,
+   "ci": [
+    -0.041,
+    -0.0023
+   ],
+   "p": 0.039,
+   "minus BM25+dense": 0.0242,
+   "p2": 0.1525,
+   "reranked": {
+    "questions": 381,
+    "pairs missing": 4,
+    "hit@1 R@5 R@10": [
+     0.5407,
+     0.728,
+     0.7762
+    ],
+    "SNN merge, same questions": [
+     0.5573,
+     0.7542,
+     0.7992
+    ]
+   }
+  },
+  "dense x2 + SNN x1.0": {
+   "R@5": 0.5654,
+   "R@10": 0.6922,
+   "R@20": 0.8183,
+   "minus SNN merge": 0.0028,
+   "ci": [
+    -0.0074,
+    0.0128
+   ],
+   "p": 0.6276,
+   "minus BM25+dense": 0.0479,
+   "p2": 0.0008,
+   "reranked": {
+    "questions": 380,
+    "pairs missing": 3,
+    "hit@1 R@5 R@10": [
+     0.5588,
+     0.7501,
+     0.801
+    ],
+    "SNN merge, same questions": [
+     0.5588,
+     0.7522,
+     0.7973
+    ]
+   }
+  },
+  "dense x2 + SNN x1": {
+   "R@5": 0.5654,
+   "R@10": 0.6922,
+   "R@20": 0.8183,
+   "minus SNN merge": 0.0028,
+   "ci": [
+    -0.0074,
+    0.0128
+   ],
+   "p": 0.6276,
+   "minus BM25+dense": 0.0479,
+   "p2": 0.0008,
+   "reranked": {
+    "questions": 380,
+    "pairs missing": 3,
+    "hit@1 R@5 R@10": [
+     0.5588,
+     0.7501,
+     0.801
+    ],
+    "SNN merge, same questions": [
+     0.5588,
+     0.7522,
+     0.7973
+    ]
+   }
+  },
+  "dense x2 + centred x1": {
+   "R@5": 0.5742,
+   "R@10": 0.6969,
+   "R@20": 0.8158,
+   "minus SNN merge": 0.0002,
+   "ci": [
+    -0.0124,
+    0.0121
+   ],
+   "p": 1.0,
+   "minus BM25+dense": 0.0453,
+   "p2": 0.002,
+   "reranked": {
+    "questions": 382,
+    "pairs missing": 1,
+    "hit@1 R@5 R@10": [
+     0.5576,
+     0.7466,
+     0.8019
+    ],
+    "SNN merge, same questions": [
+     0.5585,
+     0.7548,
+     0.7997
+    ]
+   }
+  },
+  "dense x2 + noisy dense x1": {
+   "R@5": 0.5822,
+   "R@10": 0.6829,
+   "R@20": 0.8019,
+   "minus SNN merge": -0.0136,
+   "ci": [
+    -0.0302,
+    0.003
+   ],
+   "p": 0.1244,
+   "minus BM25+dense": 0.0315,
+   "p2": 0.0128,
+   "reranked": {
+    "questions": 361,
+    "pairs missing": 67,
+    "hit@1 R@5 R@10": [
+     0.554,
+     0.7303,
+     0.7782
+    ],
+    "SNN merge, same questions": [
+     0.5522,
+     0.7452,
+     0.7922
+    ]
+   }
+  },
+  "dense x3 + SNN x1.0": {
+   "R@5": 0.5743,
+   "R@10": 0.6945,
+   "R@20": 0.8162,
+   "minus SNN merge": 0.0006,
+   "ci": [
+    -0.012,
+    0.0128
+   ],
+   "p": 0.9484,
+   "minus BM25+dense": 0.0457,
+   "p2": 0.0021,
+   "reranked": {
+    "questions": 380,
+    "pairs missing": 3,
+    "hit@1 R@5 R@10": [
+     0.557,
+     0.7472,
+     0.797
+    ],
+    "SNN merge, same questions": [
+     0.5588,
+     0.7522,
+     0.7973
+    ]
+   }
+  },
+  "dense x3 + SNN x1": {
+   "R@5": 0.5743,
+   "R@10": 0.6945,
+   "R@20": 0.8162,
+   "minus SNN merge": 0.0006,
+   "ci": [
+    -0.012,
+    0.0128
+   ],
+   "p": 0.9484,
+   "minus BM25+dense": 0.0457,
+   "p2": 0.0021,
+   "reranked": {
+    "questions": 380,
+    "pairs missing": 3,
+    "hit@1 R@5 R@10": [
+     0.557,
+     0.7472,
+     0.797
+    ],
+    "SNN merge, same questions": [
+     0.5588,
+     0.7522,
+     0.7973
+    ]
+   }
+  },
+  "dense x3 + centred x1": {
+   "R@5": 0.5758,
+   "R@10": 0.6974,
+   "R@20": 0.8144,
+   "minus SNN merge": -0.0011,
+   "ci": [
+    -0.0148,
+    0.0121
+   ],
+   "p": 0.8784,
+   "minus BM25+dense": 0.044,
+   "p2": 0.0031,
+   "reranked": {
+    "questions": 383,
+    "pairs missing": 0,
+    "hit@1 R@5 R@10": [
+     0.5561,
+     0.7453,
+     0.7985
+    ],
+    "SNN merge, same questions": [
+     0.5596,
+     0.7542,
+     0.7989
+    ]
+   }
+  },
+  "dense x3 + noisy dense x1": {
+   "R@5": 0.5822,
+   "R@10": 0.6841,
+   "R@20": 0.8043,
+   "minus SNN merge": -0.0113,
+   "ci": [
+    -0.0284,
+    0.0054
+   ],
+   "p": 0.2097,
+   "minus BM25+dense": 0.0339,
+   "p2": 0.0086,
+   "reranked": {
+    "questions": 367,
+    "pairs missing": 44,
+    "hit@1 R@5 R@10": [
+     0.5577,
+     0.7313,
+     0.7782
+    ],
+    "SNN merge, same questions": [
+     0.5568,
+     0.7475,
+     0.7938
+    ]
+   }
+  },
+  "lists of 100, BM25 + dense": {
+   "R@5": 0.5815,
+   "R@10": 0.6752,
+   "R@20": 0.7371,
+   "minus SNN merge": -0.0785,
+   "ci": [
+    -0.108,
+    -0.0499
+   ],
+   "p": 0.0,
+   "minus BM25+dense": -0.0333,
+   "p2": 0.0029,
+   "reranked": {
+    "questions": 352,
+    "pairs missing": 43,
+    "hit@1 R@5 R@10": [
+     0.5568,
+     0.6786,
+     0.7224
+    ],
+    "SNN merge, same questions": [
+     0.5578,
+     0.7455,
+     0.79
+    ]
+   }
+  },
+  "BM25 + centred instead of dense": {
+   "R@5": 0.5376,
+   "R@10": 0.654,
+   "R@20": 0.7582,
+   "minus SNN merge": -0.0574,
+   "ci": [
+    -0.0826,
+    -0.0326
+   ],
+   "p": 0.0,
+   "minus BM25+dense": -0.0122,
+   "p2": 0.3568,
+   "reranked": {
+    "questions": 377,
+    "pairs missing": 6,
+    "hit@1 R@5 R@10": [
+     0.557,
+     0.7125,
+     0.7412
+    ],
+    "SNN merge, same questions": [
+     0.5606,
+     0.755,
+     0.7962
+    ]
+   }
+  },
+  "BM25 + centred x2, no dense": {
+   "R@5": 0.5404,
+   "R@10": 0.6449,
+   "R@20": 0.7587,
+   "minus SNN merge": -0.0568,
+   "ci": [
+    -0.0847,
+    -0.0299
+   ],
+   "p": 0.0001,
+   "minus BM25+dense": -0.0117,
+   "p2": 0.4969,
+   "reranked": {
+    "questions": 378,
+    "pairs missing": 5,
+    "hit@1 R@5 R@10": [
+     0.5344,
+     0.7026,
+     0.7445
+    ],
+    "SNN merge, same questions": [
+     0.5591,
+     0.7557,
+     0.7968
+    ]
+   }
+  }
+ },
+ "2 unique gold": {
+  "1": {
+   "gold missed by BM25 and dense top 50": 72,
+   "questions": 51,
+   "pairs without a gte_mb score (three lists / two lists)": [
+    0,
+    0
+   ],
+   "SNN top 10": {
+    "gold": 4,
+    "questions": 4,
+    "other at 51-200 (dense, BM25, either)": [
+     4,
+     0,
+     4
+    ],
+    "in merged top 20": 0,
+    "reranked 1-5": 0,
+    "reranked 1": 0,
+    "question has no other gold in F2 top 20": 2
+   },
+   "SNN top 20": {
+    "gold": 7,
+    "questions": 7,
+    "other at 51-200 (dense, BM25, either)": [
+     7,
+     1,
+     7
+    ],
+    "in merged top 20": 0,
+    "reranked 1-5": 0,
+    "reranked 1": 0,
+    "question has no other gold in F2 top 20": 4
+   },
+   "SNN top 50": {
+    "gold": 18,
+    "questions": 16,
+    "other at 51-200 (dense, BM25, either)": [
+     14,
+     2,
+     15
+    ],
+    "in merged top 20": 0,
+    "reranked 1-5": 0,
+    "reranked 1": 0,
+    "question has no other gold in F2 top 20": 11
+   }
+  },
+  "2": {
+   "gold missed by BM25 and dense top 50": 72,
+   "questions": 51,
+   "pairs without a gte_mb score (three lists / two lists)": [
+    0,
+    0
+   ],
+   "SNN top 10": {
+    "gold": 3,
+    "questions": 3,
+    "other at 51-200 (dense, BM25, either)": [
+     3,
+     1,
+     3
+    ],
+    "in merged top 20": 0,
+    "reranked 1-5": 0,
+    "reranked 1": 0,
+    "question has no other gold in F2 top 20": 2
+   },
+   "SNN top 20": {
+    "gold": 8,
+    "questions": 8,
+    "other at 51-200 (dense, BM25, either)": [
+     7,
+     1,
+     7
+    ],
+    "in merged top 20": 0,
+    "reranked 1-5": 0,
+    "reranked 1": 0,
+    "question has no other gold in F2 top 20": 6
+   },
+   "SNN top 50": {
+    "gold": 18,
+    "questions": 17,
+    "other at 51-200 (dense, BM25, either)": [
+     13,
+     4,
+     15
+    ],
+    "in merged top 20": 0,
+    "reranked 1-5": 0,
+    "reranked 1": 0,
+    "question has no other gold in F2 top 20": 11
+   }
+  },
+  "3": {
+   "gold missed by BM25 and dense top 50": 72,
+   "questions": 51,
+   "pairs without a gte_mb score (three lists / two lists)": [
+    0,
+    0
+   ],
+   "SNN top 10": {
+    "gold": 4,
+    "questions": 4,
+    "other at 51-200 (dense, BM25, either)": [
+     4,
+     0,
+     4
+    ],
+    "in merged top 20": 0,
+    "reranked 1-5": 0,
+    "reranked 1": 0,
+    "question has no other gold in F2 top 20": 2
+   },
+   "SNN top 20": {
+    "gold": 5,
+    "questions": 5,
+    "other at 51-200 (dense, BM25, either)": [
+     5,
+     0,
+     5
+    ],
+    "in merged top 20": 0,
+    "reranked 1-5": 0,
+    "reranked 1": 0,
+    "question has no other gold in F2 top 20": 2
+   },
+   "SNN top 50": {
+    "gold": 18,
+    "questions": 16,
+    "other at 51-200 (dense, BM25, either)": [
+     14,
+     4,
+     16
+    ],
+    "in merged top 20": 0,
+    "reranked 1-5": 0,
+    "reranked 1": 0,
+    "question has no other gold in F2 top 20": 10
+   }
+  }
+ },
+ "3 merged top 20: new and lost": {
+  "1": {
+   "new with the SNN": {
+    "gold": 34,
+    "questions": 32,
+    "both had it in top 50": 0,
+    "only dense": 33,
+    "only BM25": 1,
+    "neither": 0,
+    "median dense rank": 12.0,
+    "SNN rank <= dense rank": 22,
+    "centred rank < dense rank": 17,
+    "reranked 1-5": 21,
+    "reranked 1": 7
+   },
+   "lost with the SNN": {
+    "gold": 10,
+    "questions": 9,
+    "both had it in top 50": 4,
+    "only dense": 3,
+    "only BM25": 3,
+    "neither": 0,
+    "median dense rank": 23.5,
+    "reranked 1-5 without the SNN": 5,
+    "reranked 1 without": 2
+   },
+   "after reranking, hit@1 R@5 R@10": {
+    "n": 383,
+    "BM25+dense": [
+     0.5535,
+     0.7201,
+     0.759
+    ],
+    "three": [
+     0.564,
+     0.7605,
+     0.8009
+    ]
+   }
+  },
+  "2": {
+   "new with the SNN": {
+    "gold": 30,
+    "questions": 28,
+    "both had it in top 50": 0,
+    "only dense": 30,
+    "only BM25": 0,
+    "neither": 0,
+    "median dense rank": 10.5,
+    "SNN rank <= dense rank": 20,
+    "centred rank < dense rank": 16,
+    "reranked 1-5": 16,
+    "reranked 1": 4
+   },
+   "lost with the SNN": {
+    "gold": 14,
+    "questions": 13,
+    "both had it in top 50": 7,
+    "only dense": 4,
+    "only BM25": 3,
+    "neither": 0,
+    "median dense rank": 24.5,
+    "reranked 1-5 without the SNN": 6,
+    "reranked 1 without": 3
+   },
+   "after reranking, hit@1 R@5 R@10": {
+    "n": 383,
+    "BM25+dense": [
+     0.5535,
+     0.7201,
+     0.759
+    ],
+    "three": [
+     0.5587,
+     0.7442,
+     0.7924
+    ]
+   }
+  },
+  "3": {
+   "new with the SNN": {
+    "gold": 35,
+    "questions": 34,
+    "both had it in top 50": 0,
+    "only dense": 35,
+    "only BM25": 0,
+    "neither": 0,
+    "median dense rank": 11.0,
+    "SNN rank <= dense rank": 22,
+    "centred rank < dense rank": 18,
+    "reranked 1-5": 22,
+    "reranked 1": 6
+   },
+   "lost with the SNN": {
+    "gold": 12,
+    "questions": 11,
+    "both had it in top 50": 5,
+    "only dense": 3,
+    "only BM25": 4,
+    "neither": 0,
+    "median dense rank": 24.0,
+    "reranked 1-5 without the SNN": 6,
+    "reranked 1 without": 4
+   },
+   "after reranking, hit@1 R@5 R@10": {
+    "n": 383,
+    "BM25+dense": [
+     0.5535,
+     0.7201,
+     0.759
+    ],
+    "three": [
+     0.5561,
+     0.7579,
+     0.8035
+    ]
+   }
+  }
+ },
+ "5 noise or information": {
+  "missed gold found in top 50, by copies": {
+   "SNN": {
+    "per copy": 17.8,
+    "any copy": 34,
+    "at least half": 18,
+    "all": 8
+   },
+   "noisy dense": {
+    "per copy": 9.9,
+    "any copy": 39,
+    "at least half": 4,
+    "all": 0
+   },
+   "noisy centred": {
+    "per copy": 18.6,
+    "any copy": 32,
+    "at least half": 20,
+    "all": 8
+   }
+  },
+  "missed gold in top 50": {
+   "centred dense": 19,
+   "SNN averaged": 19,
+   "dense ranks 51-75 (as many as BM25 + dense take)": 13,
+   "dense 51-100": 26
+  },
+  "all non-gold+gold slots outside BM25 and dense top 50, per question": {
+   "SNN": 17.2,
+   "noisy dense": 19.1,
+   "centred": 17.0,
+   "noisy centred": 17.9
+  },
+  "given the dense rank": {
+   "SNN": {
+    "found": 18.0,
+    "expected from clean rank": 5.5,
+    "sd": 2.1,
+    "gold chunks": 72.0
+   },
+   "centred": {
+    "found": 19.0,
+    "expected from clean rank": 5.3,
+    "sd": 2.1,
+    "gold chunks": 72.0
+   },
+   "noisy dense": {
+    "found": 10.3,
+    "expected from clean rank": 8.3,
+    "sd": 2.5,
+    "gold chunks": 72.0
+   },
+   "SNN averaged": {
+    "found": 19.0,
+    "expected from clean rank": 4.9,
+    "sd": 2.0,
+    "gold chunks": 72.0
+   }
+  },
+  "given the CENTRED rank, outside BM25 and dense": {
+   "SNN": {
+    "found": 18.0,
+    "expected from clean rank": 17.4,
+    "sd": 2.0,
+    "gold chunks": 72.0
+   },
+   "population only": {
+    "found": 18.0,
+    "expected from clean rank": 17.4,
+    "sd": 2.0,
+    "gold chunks": 72.0
+   },
+   "noisy centred": {
+    "found": 20.7,
+    "expected from clean rank": 17.3,
+    "sd": 2.0,
+    "gold chunks": 72.0
+   }
+  },
+  "given the CENTRED rank, outside BM25, dense and centred": {
+   "SNN": {
+    "found": 2.0,
+    "expected from clean rank": 2.5,
+    "sd": 1.4,
+    "gold chunks": 53.0
+   },
+   "population only": {
+    "found": 2.0,
+    "expected from clean rank": 2.5,
+    "sd": 1.4,
+    "gold chunks": 53.0
+   },
+   "noisy centred": {
+    "found": 4.3,
+    "expected from clean rank": 2.5,
+    "sd": 1.3,
+    "gold chunks": 53.0
+   }
+  }
+ },
+ "4 what they share": {
+  "all gold": {
+   "n": 519.0,
+   "category 1": 0.355,
+   "category 2": 0.179,
+   "category 3": 0.069,
+   "category 4": 0.397,
+   "when": 0.168,
+   "q_other_name": 0.164,
+   "chunk_number": 0.037,
+   "photo": 0.364,
+   "speaker_in_q": 0.942,
+   "neighbour_top20": 0.543,
+   "other_gold_top20": 0.324,
+   "cos": 0.648,
+   "no shared word": 0.308,
+   "shared words": 1.337,
+   "chunk words": 39.961,
+   "short chunk (<=12 words)": 0.019,
+   "question words": 8.89,
+   "dense rank 51-100": 0.066,
+   "dense rank 101-200": 0.058,
+   "I_entity": 0.0,
+   "I_concept": 0.0,
+   "I_population": 0.712
+  },
+  "only BM25": {
+   "n": 12.0,
+   "category 1": 0.417,
+   "category 2": 0.167,
+   "category 3": 0.167,
+   "category 4": 0.25,
+   "when": 0.167,
+   "q_other_name": 0.0,
+   "chunk_number": 0.0,
+   "photo": 0.333,
+   "speaker_in_q": 0.917,
+   "neighbour_top20": 0.5,
+   "other_gold_top20": 0.25,
+   "cos": 0.562,
+   "no shared word": 0.083,
+   "shared words": 1.833,
+   "chunk words": 49.5,
+   "short chunk (<=12 words)": 0.083,
+   "question words": 9.333,
+   "dense rank 51-100": 0.667,
+   "dense rank 101-200": 0.25,
+   "I_entity": 0.0,
+   "I_concept": 0.0,
+   "I_population": 0.466
+  },
+  "only dense": {
+   "n": 133.0,
+   "category 1": 0.526,
+   "category 2": 0.068,
+   "category 3": 0.105,
+   "category 4": 0.301,
+   "when": 0.053,
+   "q_other_name": 0.105,
+   "chunk_number": 0.045,
+   "photo": 0.398,
+   "speaker_in_q": 0.977,
+   "neighbour_top20": 0.549,
+   "other_gold_top20": 0.496,
+   "cos": 0.637,
+   "no shared word": 0.714,
+   "shared words": 0.323,
+   "chunk words": 37.669,
+   "short chunk (<=12 words)": 0.023,
+   "question words": 8.105,
+   "dense rank 51-100": 0.0,
+   "dense rank 101-200": 0.0,
+   "I_entity": 0.0,
+   "I_concept": 0.0,
+   "I_population": 0.682
+  },
+  "missed by both": {
+   "n": 72.0,
+   "category 1": 0.5,
+   "category 2": 0.014,
+   "category 3": 0.194,
+   "category 4": 0.292,
+   "when": 0.014,
+   "q_other_name": 0.069,
+   "chunk_number": 0.0,
+   "photo": 0.25,
+   "speaker_in_q": 0.903,
+   "neighbour_top20": 0.292,
+   "other_gold_top20": 0.361,
+   "cos": 0.557,
+   "no shared word": 0.861,
+   "shared words": 0.139,
+   "chunk words": 34.736,
+   "short chunk (<=12 words)": 0.028,
+   "question words": 8.611,
+   "dense rank 51-100": 0.361,
+   "dense rank 101-200": 0.375,
+   "I_entity": 0.0,
+   "I_concept": 0.0,
+   "I_population": 0.391
+  },
+  "SNN only (share of 3 seeds)": {
+   "n": 18.0,
+   "category 1": 0.537,
+   "category 2": 0.0,
+   "category 3": 0.167,
+   "category 4": 0.296,
+   "when": 0.0,
+   "q_other_name": 0.056,
+   "chunk_number": 0.0,
+   "photo": 0.185,
+   "speaker_in_q": 0.907,
+   "neighbour_top20": 0.444,
+   "other_gold_top20": 0.463,
+   "cos": 0.569,
+   "no shared word": 0.944,
+   "shared words": 0.056,
+   "chunk words": 32.852,
+   "short chunk (<=12 words)": 0.111,
+   "question words": 7.889,
+   "dense rank 51-100": 0.519,
+   "dense rank 101-200": 0.241,
+   "I_entity": 0.0,
+   "I_concept": 0.0,
+   "I_population": 0.597
+  },
+  "missed by all three": {
+   "n": 54.0,
+   "category 1": 0.488,
+   "category 2": 0.019,
+   "category 3": 0.204,
+   "category 4": 0.29,
+   "when": 0.019,
+   "q_other_name": 0.074,
+   "chunk_number": 0.0,
+   "photo": 0.272,
+   "speaker_in_q": 0.901,
+   "neighbour_top20": 0.241,
+   "other_gold_top20": 0.327,
+   "cos": 0.553,
+   "no shared word": 0.833,
+   "shared words": 0.167,
+   "chunk words": 35.364,
+   "short chunk (<=12 words)": 0.0,
+   "question words": 8.852,
+   "dense rank 51-100": 0.309,
+   "dense rank 101-200": 0.42,
+   "I_entity": 0.0,
+   "I_concept": 0.0,
+   "I_population": 0.322
+  }
+ },
+ "6 questions with no gold in any top 50 (seed 1)": [
+  4,
+  67,
+  87,
+  147,
+  153,
+  181,
+  193,
+  194,
+  206,
+  207,
+  222,
+  224,
+  225,
+  230,
+  241,
+  276,
+  338,
+  353,
+  362
+ ]
+}

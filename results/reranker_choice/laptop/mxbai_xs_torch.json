@@ -1,0 +1,10 @@
+{
+ "key": "mxbai_xs",
+ "backend": "torch",
+ "load_s": 4.440778732299805,
+ "threads": 10,
+ "pairs_per_s_locomo": 49.87275877198719,
+ "pairs_per_s_limit": 22.712628047781003,
+ "peak_rss_gb": 0.956944384,
+ "truncated": 0
+}

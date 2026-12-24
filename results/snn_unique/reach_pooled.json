@@ -1,0 +1,159 @@
+{
+ "merged top-20 places taken by chunks from only one list": {
+  "BM25": 44,
+  "dense": 7,
+  "SNN": 0
+ },
+ "missing gold": {
+  "gold": 144,
+  "questions": 100,
+  "of them with no gold at all in the top 20": 60
+ },
+ "one of the 3 turns before it is in the merged top 20": {
+  "gold": 44,
+  "questions": 40,
+  "of them with no gold at all in the top 20": 28
+ },
+ "the turn before it is": {
+  "gold": 23,
+  "questions": 23,
+  "of them with no gold at all in the top 20": 18
+ },
+ "one of the 3 turns after it is": {
+  "gold": 42,
+  "questions": 37,
+  "of them with no gold at all in the top 20": 26
+ },
+ "question gives a full date = the chunk's session date": {
+  "gold": 3,
+  "questions": 3,
+  "of them with no gold at all in the top 20": 3
+ },
+ "all questions that give a full date": 9,
+ "question names exactly one speaker, the chunk is by that speaker": {
+  "gold": 105,
+  "questions": 74,
+  "of them with no gold at all in the top 20": 38
+ },
+ "... and dense rank among that speaker's chunks <= 20": {
+  "gold": 28,
+  "questions": 26,
+  "of them with no gold at all in the top 20": 11
+ },
+ "questions naming exactly one speaker": 345,
+ "gold chunks by the named speaker, share": 0.97,
+ "groups": {
+  "SNN": {
+   "recall@20/50 alone": [
+    0.7141,
+    0.8263
+   ],
+   "missed gold in its top 50": 13.0,
+   "expected from the dense rank": 6.4,
+   "sd": 2.2,
+   "among chunks by a named speaker: found, expected, sd": [
+    12.3,
+    6.7,
+    2.3
+   ]
+  },
+  "entity": {
+   "recall@20/50 alone": [
+    0.1182,
+    0.1983
+   ],
+   "missed gold in its top 50": 17.0,
+   "expected from the dense rank": 7.9,
+   "sd": 2.5,
+   "among chunks by a named speaker: found, expected, sd": [
+    17.0,
+    8.9,
+    2.6
+   ]
+  },
+  "concept": {
+   "recall@20/50 alone": [
+    0.2808,
+    0.4825
+   ],
+   "missed gold in its top 50": 14.0,
+   "expected from the dense rank": 9.4,
+   "sd": 2.6,
+   "among chunks by a named speaker: found, expected, sd": [
+    13.3,
+    9.0,
+    2.6
+   ]
+  },
+  "entity + concept": {
+   "recall@20/50 alone": [
+    0.3466,
+    0.5378
+   ],
+   "missed gold in its top 50": 17.0,
+   "expected from the dense rank": 9.4,
+   "sd": 2.6,
+   "among chunks by a named speaker: found, expected, sd": [
+    17.0,
+    10.3,
+    2.8
+   ]
+  },
+  "population": {
+   "recall@20/50 alone": [
+    0.7102,
+    0.8187
+   ],
+   "missed gold in its top 50": 11.0,
+   "expected from the dense rank": 6.2,
+   "sd": 2.2,
+   "among chunks by a named speaker: found, expected, sd": [
+    10.0,
+    5.4,
+    2.1
+   ]
+  },
+  "entity, random ties": {
+   "recall@20/50 alone": [
+    0.1123,
+    0.1793
+   ],
+   "missed gold in its top 50": 10.7,
+   "expected from the dense rank": 8.2,
+   "sd": 2.5,
+   "among chunks by a named speaker: found, expected, sd": [
+    10.7,
+    9.7,
+    2.8
+   ]
+  },
+  "concept, random ties": {
+   "recall@20/50 alone": [
+    0.2808,
+    0.4825
+   ],
+   "missed gold in its top 50": 14.0,
+   "expected from the dense rank": 9.4,
+   "sd": 2.6,
+   "among chunks by a named speaker: found, expected, sd": [
+    13.3,
+    9.0,
+    2.6
+   ]
+  },
+  "entity + concept, random ties": {
+   "recall@20/50 alone": [
+    0.3477,
+    0.5396
+   ],
+   "missed gold in its top 50": 15.7,
+   "expected from the dense rank": 9.4,
+   "sd": 2.6,
+   "among chunks by a named speaker: found, expected, sd": [
+    15.7,
+    10.4,
+    2.8
+   ]
+  }
+ }
+}

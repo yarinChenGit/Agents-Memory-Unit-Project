@@ -1,0 +1,78 @@
+{
+ "locomo tune-rep": {
+  "n_questions": 192,
+  "gte_mb cap 3": {
+   "plus_per_q": 0.4635416666666667,
+   "wrong_plus_rate": 0.2696629213483146,
+   "correct_plus_per_q": 0.3385416666666667,
+   "minus_per_q": 3.0,
+   "wrong_minus_rate": 0.005208333333333333
+  },
+  "gte_mb cap 1": {
+   "plus_per_q": 0.4635416666666667,
+   "wrong_plus_rate": 0.2696629213483146,
+   "correct_plus_per_q": 0.3385416666666667,
+   "minus_per_q": 1.0,
+   "wrong_minus_rate": 0.0
+  },
+  "MiniLM old rule": {
+   "plus_per_q": 1.8177083333333333,
+   "wrong_plus_rate": 0.6848137535816619,
+   "correct_plus_per_q": 0.5729166666666666,
+   "minus_per_q": 1.9947916666666667,
+   "wrong_minus_rate": 0.0026109660574412533
+  }
+ },
+ "locomo report": {
+  "n_questions": 1152,
+  "gte_mb cap 3": {
+   "plus_per_q": 0.4375,
+   "wrong_plus_rate": 0.21031746031746032,
+   "correct_plus_per_q": 0.3454861111111111,
+   "minus_per_q": 3.0,
+   "wrong_minus_rate": 0.005208333333333333
+  },
+  "gte_mb cap 1": {
+   "plus_per_q": 0.4375,
+   "wrong_plus_rate": 0.21031746031746032,
+   "correct_plus_per_q": 0.3454861111111111,
+   "minus_per_q": 1.0,
+   "wrong_minus_rate": 0.005208333333333333
+  },
+  "MiniLM old rule": {
+   "plus_per_q": 1.8628472222222223,
+   "wrong_plus_rate": 0.6505125815470643,
+   "correct_plus_per_q": 0.6510416666666666,
+   "minus_per_q": 2.1866319444444446,
+   "wrong_minus_rate": 0.0059547439460103215
+  }
+ },
+ "limit tune-rep": {
+  "n_questions": 100,
+  "gte_mb cap 3": {
+   "plus_per_q": 1.76,
+   "wrong_plus_rate": 0.03409090909090909,
+   "correct_plus_per_q": 1.7,
+   "minus_per_q": 0.03,
+   "wrong_minus_rate": 0.3333333333333333
+  },
+  "gte_mb cap 1": {
+   "plus_per_q": 1.76,
+   "wrong_plus_rate": 0.03409090909090909,
+   "correct_plus_per_q": 1.7,
+   "minus_per_q": 0.02,
+   "wrong_minus_rate": 0.5
+  },
+  "MiniLM old rule": {
+   "plus_per_q": 2.44,
+   "wrong_plus_rate": 0.35655737704918034,
+   "correct_plus_per_q": 1.57,
+   "minus_per_q": 0.02,
+   "wrong_minus_rate": 0.0
+  }
+ },
+ "limit report": {
+  "missing_gte": 40836,
+  "missing_minilm": 0
+ }
+}

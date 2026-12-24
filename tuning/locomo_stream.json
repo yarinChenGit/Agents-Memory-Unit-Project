@@ -1,0 +1,43 @@
+{
+ "criterion": "tuning held-out (conversation 2) fused recall@30, mean of 3 orders, teacher gte3",
+ "no_learning": 0.8706140350877195,
+ "params": {
+  "c": {
+   "eta": 0.05,
+   "g_a": 0.1,
+   "delta_df": 0.02,
+   "lam_d": 0.0
+  },
+  "d": {
+   "eta": 0.05,
+   "a_max": 1.0
+  },
+  "f": {
+   "eta": 0.05,
+   "a_max": 1.0
+  }
+ },
+ "scores": {
+  "c": 0.8706140350877195,
+  "d": 0.8700657894736841,
+  "f": 0.8717105263157897
+ },
+ "beats_no_learning": {
+  "c": false,
+  "d": false,
+  "f": true
+ },
+ "fixed": {
+  "lam_neg": 0.5,
+  "kappa": 1.0,
+  "k_post": 64,
+  "k_a": 256,
+  "row_budget": 256,
+  "m_max": 1.0,
+  "lam_a": 0.0,
+  "eta_b": 0.001,
+  "A": "full 1024 x 1024 (rank-32 not tried)",
+  "reward": "+-1 (the calibrated teacher; confidence scaling not tried)"
+ },
+ "seconds": 3663.2433536052704
+}

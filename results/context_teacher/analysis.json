@@ -1,0 +1,108 @@
+{
+ "A0": {
+  "threshold_z": 2.4853082386145586,
+  "floor": 2.2023369061013924,
+  "reporting_half": {
+   "n_q": 192,
+   "ordinary_precision": 0.6166666666666667,
+   "ordinary_recall": 0.3894736842105263,
+   "ordinary_plus": 120,
+   "explored_recall": 0.04878048780487805,
+   "explored_correct": 2,
+   "explored_gold": 41,
+   "explored_plus": 7,
+   "explored_precision": 0.2857142857142857,
+   "explored_correct_per_q": 0.010416666666666666
+  },
+  "cross": {
+   "n_q": 383,
+   "ordinary_precision": 0.6889952153110048,
+   "ordinary_recall": 0.35294117647058826,
+   "ordinary_plus": 209,
+   "explored_recall": 0.08695652173913043,
+   "explored_correct": 6,
+   "explored_gold": 69,
+   "explored_plus": 11,
+   "explored_precision": 0.5454545454545454,
+   "explored_correct_per_q": 0.015665796344647518
+  },
+  "current_rule_all_q": {
+   "n_q": 383,
+   "ordinary_precision": 0.7597765363128491,
+   "ordinary_recall": 0.3333333333333333,
+   "ordinary_plus": 179,
+   "explored_recall": 0.07246376811594203,
+   "explored_correct": 5,
+   "explored_gold": 69,
+   "explored_plus": 7,
+   "explored_precision": 0.7142857142857143,
+   "explored_correct_per_q": 0.013054830287206266
+  },
+  "current_rule_reporting_half": {
+   "n_q": 192,
+   "ordinary_precision": 0.7303370786516854,
+   "ordinary_recall": 0.34210526315789475,
+   "ordinary_plus": 89,
+   "explored_recall": 0.024390243902439025,
+   "explored_correct": 1,
+   "explored_gold": 41,
+   "explored_plus": 3,
+   "explored_precision": 0.3333333333333333,
+   "explored_correct_per_q": 0.005208333333333333
+  },
+  "gold_rank": {
+   "all": {
+    "n": 477,
+    "mean": 8.725366876310273,
+    "median": 2.0
+   },
+   "explored": {
+    "n": 69,
+    "mean": 34.56521739130435,
+    "median": 17.0
+   }
+  },
+  "by_type_explored_cross": {
+   "context in the neighbouring turn": {
+    "n": 12,
+    "recognised": 2,
+    "median_rank": 6.5
+   },
+   "date": {
+    "n": 4,
+    "recognised": 1,
+    "median_rank": 57.0
+   },
+   "decoy": {
+    "n": 1,
+    "recognised": 0,
+    "median_rank": 48.0
+   },
+   "detail inside a long turn": {
+    "n": 6,
+    "recognised": 1,
+    "median_rank": 4.5
+   },
+   "different words": {
+    "n": 38,
+    "recognised": 2,
+    "median_rank": 28.0
+   },
+   "other": {
+    "n": 5,
+    "recognised": 0,
+    "median_rank": 14.0
+   },
+   "short reply": {
+    "n": 3,
+    "recognised": 0,
+    "median_rank": 38.0
+   }
+  }
+ },
+ "team_A0_ordinary_from_teacher_choice_json": {
+  "precision": 0.6949152542372882,
+  "recall": 0.43157894736842106,
+  "correct_plus_per_q": 0.4270833333333333
+ }
+}

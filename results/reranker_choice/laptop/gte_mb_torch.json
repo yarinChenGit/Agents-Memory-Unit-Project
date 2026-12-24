@@ -1,0 +1,10 @@
+{
+ "key": "gte_mb",
+ "backend": "torch",
+ "load_s": 4.700936555862427,
+ "threads": 10,
+ "pairs_per_s_locomo": 17.703352735685183,
+ "pairs_per_s_limit": 5.795090076861034,
+ "peak_rss_gb": 1.011888128,
+ "truncated": 0
+}

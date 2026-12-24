@@ -1,0 +1,10 @@
+{
+ "key": "minilm6",
+ "backend": "torch",
+ "load_s": 3.7510604858398438,
+ "threads": 10,
+ "pairs_per_s_locomo": 217.95510159328492,
+ "pairs_per_s_limit": 92.7536231884058,
+ "peak_rss_gb": 0.531349504,
+ "truncated": 0
+}

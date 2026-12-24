@@ -1,0 +1,26 @@
+{
+ "A0": {
+  "over_512_before": 0,
+  "over_512_after": 0,
+  "mean_tokens": 51.18225293673887,
+  "max_tokens": 135
+ },
+ "A1": {
+  "over_512_before": 0,
+  "over_512_after": 0,
+  "mean_tokens": 62.95438624851816,
+  "max_tokens": 147
+ },
+ "A2": {
+  "over_512_before": 0,
+  "over_512_after": 0,
+  "mean_tokens": 89.80517835973704,
+  "max_tokens": 207
+ },
+ "A3": {
+  "over_512_before": 0,
+  "over_512_after": 0,
+  "mean_tokens": 101.79026565362646,
+  "max_tokens": 219
+ }
+}

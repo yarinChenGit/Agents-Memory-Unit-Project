@@ -1,0 +1,61 @@
+--- a/hybrid_memory/live_budget.py
++++ b/hybrid_memory/live_budget.py
+@@ -25,6 +25,9 @@
+ from .reranker_zoo import MissingPairs
+ 
+ LIMIT = 300
++# Approved by the project owner on 24 December 2026, for the long-learning experiment only
++# (stream_long.py, docs/LONG_STREAM.md): 3,500 pairs in total. Every other caller keeps LIMIT.
++EXCEPTIONS = {"long_stream": 3500}
+ PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "results", "live_budget.json")
+ 
+ 
+@@ -33,8 +36,10 @@
+ 
+ 
+ class LiveBudget:
+-    def __init__(self, path=PATH, limit=LIMIT):
+-        self.path, self.limit = str(path), limit
++    def __init__(self, path=PATH, limit=LIMIT, exception=None):
++        # exception: a name in EXCEPTIONS; an unknown name is a KeyError
++        self.path, self.general, self.exception = str(path), limit, exception
++        self.limit = limit if exception is None else EXCEPTIONS[exception]
+ 
+     def used(self):
+         if not os.path.exists(self.path):
+@@ -63,8 +68,11 @@
+         os.makedirs(os.path.dirname(self.path) or ".", exist_ok=True)
+         tmp = self.path + ".tmp"
+         with open(tmp, "w", encoding="utf-8") as f:
+-            json.dump({"used": used, "limit": self.limit, "last": what,
+-                       "updated": time.strftime("%Y-%m-%d %H:%M:%S")}, f, indent=1)
++            d = {"used": used, "limit": self.general, "last": what,
++                 "updated": time.strftime("%Y-%m-%d %H:%M:%S")}
++            if self.exception:
++                d["exception"] = {"only_for": self.exception, "total": self.limit}
++            json.dump(d, f, indent=1)
+         for attempt in range(10):                      # OneDrive may hold the file for a moment
+             try:
+                 return os.replace(tmp, self.path)
+--- a/hybrid_memory/stream_long.py
++++ b/hybrid_memory/stream_long.py
+@@ -43,7 +43,9 @@
+ from .stream_explore import Explorer
+ 
+ OUT, SAVED = "results/stream/long", "results/stream/explore"
+-PASSES, ORDERS, MAX_NEW = 5, (1, 2, 3), 170
++# MAX_NEW: 121 used at the start + 3,379 = 3,500 in total. The first cap was 170;
++# raised by the project owner on 24 December 2026.
++PASSES, ORDERS, MAX_NEW = 5, (1, 2, 3), 3379
+ TOL = 0.002                                             # pass 1 check, see above
+ HIDDEN = (457, 1633)                                    # (question, chunk)
+ POOL = ("explored", "uncached_skipped")                 # pool sizes: may differ from the saved runs (cache grew)
+@@ -72,7 +74,7 @@
+     """the shared counter, plus this experiment's own limit"""
+ 
+     def __init__(self):
+-        super().__init__()
++        super().__init__(exception="long_stream")
+         if not os.path.exists(START):
+             json.dump({"used_at_start": self.used(), "max_new": MAX_NEW}, open(START, "w"))
+         self.start = json.load(open(START))["used_at_start"]

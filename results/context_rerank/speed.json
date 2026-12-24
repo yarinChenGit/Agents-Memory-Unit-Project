@@ -1,0 +1,162 @@
+{
+ "what": "A0+A3 reranking of 20 chunks per question, gte_mb, fp32, CPU, batches of 16, each format scored in its own call",
+ "covers": "reranking only (building the text, tokenising, scoring), NOT the three searches (BM25, dense, SNN)",
+ "questions": "12 LoCoMo tuning questions (conversations 0-2), seed 0, pooled memory, SNN seed 1",
+ "pairs": 480,
+ "budget": "approved outside the live-scoring budget",
+ "seconds_per_question": {
+  "average": 5.349246333333336,
+  "median": 5.8541843,
+  "slowest": 6.725779000000003
+ },
+ "A0_only": {
+  "average": 1.8998219416666666,
+  "median": 1.9702992999999989,
+  "slowest": 2.394900100000001
+ },
+ "A3_only": {
+  "average": 3.449424391666668,
+  "median": 3.6860079000000034,
+  "slowest": 4.387450300000001
+ },
+ "limit_s": 5.0,
+ "average_within_limit": false,
+ "information_only": {
+  "note": "decides nothing; the limit applies to the average",
+  "slowest_s": 6.725779000000003,
+  "n_questions_over_limit": 8,
+  "questions_over_limit": [
+   28,
+   66,
+   101,
+   115,
+   191,
+   309,
+   316,
+   349
+  ]
+ },
+ "tokens_per_pair": {
+  "A0": {
+   "sample": {
+    "mean": 54.3375,
+    "max": 110,
+    "longest_question_mean": 65.75
+   },
+   "all_383": {
+    "mean": 55.110313315926895,
+    "max": 118,
+    "longest_question_mean": 76.85
+   }
+  },
+  "A3": {
+   "sample": {
+    "mean": 104.40833333333332,
+    "max": 188,
+    "longest_question_mean": 120.35
+   },
+   "all_383": {
+    "mean": 104.54516971279374,
+    "max": 198,
+    "longest_question_mean": 134.25
+   }
+  }
+ },
+ "truncated": 0,
+ "threads": 10,
+ "charger": true,
+ "trouble_during_run": [],
+ "max_abs_diff_from_cached": {
+  "A0": 5.0067901611328125e-06,
+  "A3": 7.927417755126953e-06
+ },
+ "tolerance": 0.001,
+ "scores_match": true,
+ "per_question": [
+  {
+   "q": 6,
+   "conv": 0,
+   "s": 3.6468508,
+   "s_A0": 1.4308939,
+   "s_A3": 2.2159569
+  },
+  {
+   "q": 15,
+   "conv": 0,
+   "s": 3.305302000000001,
+   "s_A0": 1.2265244000000006,
+   "s_A3": 2.0787776000000004
+  },
+  {
+   "q": 28,
+   "conv": 0,
+   "s": 6.315565100000001,
+   "s_A0": 1.9281147999999995,
+   "s_A3": 4.387450300000001
+  },
+  {
+   "q": 66,
+   "conv": 0,
+   "s": 6.407304400000001,
+   "s_A0": 2.3328193000000006,
+   "s_A3": 4.0744851
+  },
+  {
+   "q": 101,
+   "conv": 0,
+   "s": 6.419967000000003,
+   "s_A0": 2.358042900000001,
+   "s_A3": 4.061924100000002
+  },
+  {
+   "q": 115,
+   "conv": 0,
+   "s": 5.898145400000004,
+   "s_A0": 2.1765597999999997,
+   "s_A3": 3.7215856000000045
+  },
+  {
+   "q": 191,
+   "conv": 1,
+   "s": 5.818313500000002,
+   "s_A0": 2.1678832999999997,
+   "s_A3": 3.6504302000000024
+  },
+  {
+   "q": 237,
+   "conv": 2,
+   "s": 4.499160899999993,
+   "s_A0": 1.533790499999995,
+   "s_A3": 2.9653703999999976
+  },
+  {
+   "q": 248,
+   "conv": 2,
+   "s": 4.125979600000008,
+   "s_A0": 1.4332094000000026,
+   "s_A3": 2.6927702000000053
+  },
+  {
+   "q": 309,
+   "conv": 2,
+   "s": 5.138533200000005,
+   "s_A0": 1.8026411000000024,
+   "s_A3": 3.3358921000000024
+  },
+  {
+   "q": 316,
+   "conv": 2,
+   "s": 6.725779000000003,
+   "s_A0": 2.394900100000001,
+   "s_A3": 4.330878900000002
+  },
+  {
+   "q": 349,
+   "conv": 2,
+   "s": 5.890055099999998,
+   "s_A0": 2.0124837999999983,
+   "s_A3": 3.8775712999999996
+  }
+ ],
+ "finished": "2026-12-24 01:03:39"
+}

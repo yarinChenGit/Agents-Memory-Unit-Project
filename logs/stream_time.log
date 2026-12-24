@@ -1,0 +1,20 @@
+tuned/a/none: 37s, live misses {'gte_mb': 0, 'minilm6': 0}, rewards {'plus': 0, 'wrong_plus': 0, 'minus': 0, 'wrong_minus': 0, 'correct_plus': 0}, H_q fused_r30 0.798 -> 0.798
+tuned/b/gte3: 90s, live misses {'gte_mb': 0, 'minilm6': 0}, rewards {'plus': 360, 'wrong_plus': 74, 'minus': 2544, 'wrong_minus': 15, 'correct_plus': 286}, H_q fused_r30 0.798 -> 0.801
+tuned/c/gte3: 94s, live misses {'gte_mb': 0, 'minilm6': 0}, rewards {'plus': 359, 'wrong_plus': 75, 'minus': 2544, 'wrong_minus': 17, 'correct_plus': 284}, H_q fused_r30 0.798 -> 0.793
+`torch_dtype` is deprecated! Use `dtype` instead!
+tuned/d/gte3: 113s, live misses {'gte_mb': 10, 'minilm6': 0}, rewards {'plus': 370, 'wrong_plus': 81, 'minus': 2544, 'wrong_minus': 17, 'correct_plus': 289}, H_q fused_r30 0.798 -> 0.788
+tuned/e/gte3: 113s, live misses {'gte_mb': 0, 'minilm6': 0}, rewards {'plus': 373, 'wrong_plus': 80, 'minus': 2544, 'wrong_minus': 19, 'correct_plus': 293}, H_q fused_r30 0.798 -> 0.805
+Traceback (most recent call last):
+  File "C:\Users\YarinChen2\AppData\Local\Programs\Python\Python39\lib\runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "C:\Users\YarinChen2\AppData\Local\Programs\Python\Python39\lib\runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "C:\Users\YarinChen2\OneDrive\Documents\Memory-Unit_LLM_Project\hybrid_memory\stream_eval.py", line 314, in <module>
+    main(sys.argv[1])
+  File "C:\Users\YarinChen2\OneDrive\Documents\Memory-Unit_LLM_Project\hybrid_memory\stream_eval.py", line 291, in main
+    r = run(world, st, m, t, order=1, seed=1, params=params, save=False)
+  File "C:\Users\YarinChen2\OneDrive\Documents\Memory-Unit_LLM_Project\hybrid_memory\stream_eval.py", line 267, in run
+    world.gte.save()
+  File "C:\Users\YarinChen2\OneDrive\Documents\Memory-Unit_LLM_Project\hybrid_memory\live_cache.py", line 81, in save
+    os.replace(tmp, self.extra_path)
+PermissionError: [WinError 5] Access is denied: 'results/stream/live_gte_mb.npz.tmp.npz' -> 'results/stream/live_gte_mb.npz'

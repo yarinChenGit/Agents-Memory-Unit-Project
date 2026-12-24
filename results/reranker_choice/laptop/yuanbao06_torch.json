@@ -1,0 +1,11 @@
+{
+ "key": "yuanbao06",
+ "backend": "torch",
+ "load_s": 5.302237510681152,
+ "threads": 10,
+ "pairs_per_s_locomo": 2.3096931384260286,
+ "pairs_per_s_limit": 1.1469229764583748,
+ "check_s": 304.6848623752594,
+ "peak_rss_gb": 3.94891264,
+ "truncated": 0
+}

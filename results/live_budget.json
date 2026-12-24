@@ -1,0 +1,10 @@
+{
+ "used": 1915,
+ "limit": 300,
+ "last": "gte_mb, run long|b16|o3",
+ "updated": "2026-12-24 01:45:33",
+ "exception": {
+  "only_for": "long_stream",
+  "total": 3500
+ }
+}

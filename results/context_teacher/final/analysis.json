@@ -1,0 +1,375 @@
+{
+ "A0": {
+  "threshold_z": 2.4853082386145586,
+  "floor": 2.2023369061013924,
+  "reporting_half": {
+   "n_q": 192,
+   "ordinary_precision": 0.6166666666666667,
+   "ordinary_recall": 0.3894736842105263,
+   "ordinary_plus": 120,
+   "explored_recall": 0.04878048780487805,
+   "explored_correct": 2,
+   "explored_gold": 41,
+   "explored_plus": 7,
+   "explored_precision": 0.2857142857142857,
+   "explored_correct_per_q": 0.010416666666666666
+  },
+  "cross": {
+   "n_q": 383,
+   "ordinary_precision": 0.6889952153110048,
+   "ordinary_recall": 0.35294117647058826,
+   "ordinary_plus": 209,
+   "explored_recall": 0.08695652173913043,
+   "explored_correct": 6,
+   "explored_gold": 69,
+   "explored_plus": 11,
+   "explored_precision": 0.5454545454545454,
+   "explored_correct_per_q": 0.015665796344647518
+  },
+  "current_rule_all_q": {
+   "n_q": 383,
+   "ordinary_precision": 0.7597765363128491,
+   "ordinary_recall": 0.3333333333333333,
+   "ordinary_plus": 179,
+   "explored_recall": 0.07246376811594203,
+   "explored_correct": 5,
+   "explored_gold": 69,
+   "explored_plus": 7,
+   "explored_precision": 0.7142857142857143,
+   "explored_correct_per_q": 0.013054830287206266
+  },
+  "current_rule_reporting_half": {
+   "n_q": 192,
+   "ordinary_precision": 0.7303370786516854,
+   "ordinary_recall": 0.34210526315789475,
+   "ordinary_plus": 89,
+   "explored_recall": 0.024390243902439025,
+   "explored_correct": 1,
+   "explored_gold": 41,
+   "explored_plus": 3,
+   "explored_precision": 0.3333333333333333,
+   "explored_correct_per_q": 0.005208333333333333
+  },
+  "gold_rank": {
+   "all": {
+    "n": 477,
+    "mean": 8.725366876310273,
+    "median": 2.0
+   },
+   "explored": {
+    "n": 69,
+    "mean": 34.56521739130435,
+    "median": 17.0
+   }
+  },
+  "by_type_explored_cross": {
+   "context in the neighbouring turn": {
+    "n": 12,
+    "recognised": 2,
+    "median_rank": 6.5
+   },
+   "date": {
+    "n": 4,
+    "recognised": 1,
+    "median_rank": 57.0
+   },
+   "decoy": {
+    "n": 1,
+    "recognised": 0,
+    "median_rank": 48.0
+   },
+   "detail inside a long turn": {
+    "n": 6,
+    "recognised": 1,
+    "median_rank": 4.5
+   },
+   "different words": {
+    "n": 38,
+    "recognised": 2,
+    "median_rank": 28.0
+   },
+   "other": {
+    "n": 5,
+    "recognised": 0,
+    "median_rank": 14.0
+   },
+   "short reply": {
+    "n": 3,
+    "recognised": 0,
+    "median_rank": 38.0
+   }
+  }
+ },
+ "A1": {
+  "threshold_z": 2.600119512343905,
+  "floor": -Infinity,
+  "reporting_half": {
+   "n_q": 192,
+   "ordinary_precision": 0.6640625,
+   "ordinary_recall": 0.4473684210526316,
+   "ordinary_plus": 128,
+   "explored_recall": 0.07317073170731707,
+   "explored_correct": 3,
+   "explored_gold": 41,
+   "explored_plus": 13,
+   "explored_precision": 0.23076923076923078,
+   "explored_correct_per_q": 0.015625
+  },
+  "cross": {
+   "n_q": 383,
+   "ordinary_precision": 0.7100840336134454,
+   "ordinary_recall": 0.41421568627450983,
+   "ordinary_plus": 238,
+   "explored_recall": 0.11594202898550725,
+   "explored_correct": 8,
+   "explored_gold": 69,
+   "explored_plus": 20,
+   "explored_precision": 0.4,
+   "explored_correct_per_q": 0.020887728459530026
+  },
+  "gold_rank": {
+   "all": {
+    "n": 477,
+    "mean": 8.51153039832285,
+    "median": 2.0
+   },
+   "explored": {
+    "n": 69,
+    "mean": 33.34782608695652,
+    "median": 17.0
+   }
+  },
+  "by_type_explored_cross": {
+   "context in the neighbouring turn": {
+    "n": 12,
+    "recognised": 3,
+    "median_rank": 7.0
+   },
+   "date": {
+    "n": 4,
+    "recognised": 1,
+    "median_rank": 74.5
+   },
+   "decoy": {
+    "n": 1,
+    "recognised": 0,
+    "median_rank": 51.0
+   },
+   "detail inside a long turn": {
+    "n": 6,
+    "recognised": 2,
+    "median_rank": 4.0
+   },
+   "different words": {
+    "n": 38,
+    "recognised": 2,
+    "median_rank": 25.5
+   },
+   "other": {
+    "n": 5,
+    "recognised": 0,
+    "median_rank": 16.0
+   },
+   "short reply": {
+    "n": 3,
+    "recognised": 0,
+    "median_rank": 81.0
+   }
+  },
+  "explored_recall_minus_A0_cross_ci": [
+   -0.027036282858200665,
+   0.08955223880597014
+  ],
+  "ordinary_precision_minus_A0_cross_ci": [
+   -0.015217257242809392,
+   0.05732506557089777
+  ],
+  "ordinary_recall_minus_A0_cross_ci": [
+   0.0333312020460358,
+   0.09022645687853838
+  ]
+ },
+ "A2": {
+  "threshold_z": 2.6076747348380542,
+  "floor": -Infinity,
+  "reporting_half": {
+   "n_q": 192,
+   "ordinary_precision": 0.609375,
+   "ordinary_recall": 0.4105263157894737,
+   "ordinary_plus": 128,
+   "explored_recall": 0.07317073170731707,
+   "explored_correct": 3,
+   "explored_gold": 41,
+   "explored_plus": 30,
+   "explored_precision": 0.1,
+   "explored_correct_per_q": 0.015625
+  },
+  "cross": {
+   "n_q": 383,
+   "ordinary_precision": 0.6359447004608295,
+   "ordinary_recall": 0.3382352941176471,
+   "ordinary_plus": 217,
+   "explored_recall": 0.043478260869565216,
+   "explored_correct": 3,
+   "explored_gold": 69,
+   "explored_plus": 38,
+   "explored_precision": 0.07894736842105263,
+   "explored_correct_per_q": 0.007832898172323759
+  },
+  "gold_rank": {
+   "all": {
+    "n": 477,
+    "mean": 8.161425576519916,
+    "median": 2.0
+   },
+   "explored": {
+    "n": 69,
+    "mean": 28.768115942028984,
+    "median": 16.0
+   }
+  },
+  "by_type_explored_cross": {
+   "context in the neighbouring turn": {
+    "n": 12,
+    "recognised": 2,
+    "median_rank": 9.5
+   },
+   "date": {
+    "n": 4,
+    "recognised": 0,
+    "median_rank": 12.0
+   },
+   "decoy": {
+    "n": 1,
+    "recognised": 0,
+    "median_rank": 50.0
+   },
+   "detail inside a long turn": {
+    "n": 6,
+    "recognised": 0,
+    "median_rank": 9.5
+   },
+   "different words": {
+    "n": 38,
+    "recognised": 0,
+    "median_rank": 24.5
+   },
+   "other": {
+    "n": 5,
+    "recognised": 0,
+    "median_rank": 21.0
+   },
+   "short reply": {
+    "n": 3,
+    "recognised": 1,
+    "median_rank": 6.0
+   }
+  },
+  "explored_recall_minus_A0_cross_ci": [
+   -0.1346283783783784,
+   0.03510338345864639
+  ],
+  "ordinary_precision_minus_A0_cross_ci": [
+   -0.11512032553433998,
+   0.011906795619228345
+  ],
+  "ordinary_recall_minus_A0_cross_ci": [
+   -0.05097397420452127,
+   0.021952561273779
+  ]
+ },
+ "A3": {
+  "threshold_z": 2.309839315287466,
+  "floor": 1.9812020242461392,
+  "reporting_half": {
+   "n_q": 192,
+   "ordinary_precision": 0.5454545454545454,
+   "ordinary_recall": 0.5052631578947369,
+   "ordinary_plus": 176,
+   "explored_recall": 0.07317073170731707,
+   "explored_correct": 3,
+   "explored_gold": 41,
+   "explored_plus": 48,
+   "explored_precision": 0.0625,
+   "explored_correct_per_q": 0.015625
+  },
+  "cross": {
+   "n_q": 383,
+   "ordinary_precision": 0.5789473684210527,
+   "ordinary_recall": 0.43137254901960786,
+   "ordinary_plus": 304,
+   "explored_recall": 0.057971014492753624,
+   "explored_correct": 4,
+   "explored_gold": 69,
+   "explored_plus": 64,
+   "explored_precision": 0.0625,
+   "explored_correct_per_q": 0.010443864229765013
+  },
+  "gold_rank": {
+   "all": {
+    "n": 477,
+    "mean": 8.079664570230609,
+    "median": 2.0
+   },
+   "explored": {
+    "n": 69,
+    "mean": 27.942028985507246,
+    "median": 18.0
+   }
+  },
+  "by_type_explored_cross": {
+   "context in the neighbouring turn": {
+    "n": 12,
+    "recognised": 2,
+    "median_rank": 4.5
+   },
+   "date": {
+    "n": 4,
+    "recognised": 1,
+    "median_rank": 13.5
+   },
+   "decoy": {
+    "n": 1,
+    "recognised": 0,
+    "median_rank": 49.0
+   },
+   "detail inside a long turn": {
+    "n": 6,
+    "recognised": 0,
+    "median_rank": 8.5
+   },
+   "different words": {
+    "n": 38,
+    "recognised": 0,
+    "median_rank": 24.5
+   },
+   "other": {
+    "n": 5,
+    "recognised": 0,
+    "median_rank": 21.0
+   },
+   "short reply": {
+    "n": 3,
+    "recognised": 1,
+    "median_rank": 3.0
+   }
+  },
+  "explored_recall_minus_A0_cross_ci": [
+   -0.12503955696202532,
+   0.057699275362318746
+  ],
+  "ordinary_precision_minus_A0_cross_ci": [
+   -0.16522230804711205,
+   -0.052926614498976156
+  ],
+  "ordinary_recall_minus_A0_cross_ci": [
+   0.038183884532333234,
+   0.11893801247547654
+  ]
+ },
+ "team_A0_ordinary_from_teacher_choice_json": {
+  "precision": 0.6949152542372882,
+  "recall": 0.43157894736842106,
+  "correct_plus_per_q": 0.4270833333333333
+ }
+}

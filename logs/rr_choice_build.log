@@ -1,0 +1,24 @@
+  locomo / per_conversation / conv1: 150 tuning questions [0s]
+  locomo / per_conversation / conv2: 81 tuning questions [0s]
+  locomo / per_conversation / conv3: 152 tuning questions [0s]
+  locomo / pooled / pooled: 383 tuning questions [7s]
+  limit / limit / all: 200 tuning questions [82s]
+
+share of tuning questions with a gold chunk in the fused top k (mean recall@k)
+  locomo/per_conversation/10       0.739  (0.686)  n=383
+  locomo/per_conversation/15       0.822  (0.772)  n=383
+  locomo/per_conversation/20       0.875  (0.821)  n=383
+  locomo/per_conversation/30       0.909  (0.864)  n=383
+  locomo/pooled/10                 0.736  (0.673)  n=383
+  locomo/pooled/15                 0.809  (0.753)  n=383
+  locomo/pooled/20                 0.843  (0.793)  n=383
+  locomo/pooled/30                 0.888  (0.845)  n=383
+  limit/limit/10                   1.000  (1.000)  n=200
+  limit/limit/15                   1.000  (1.000)  n=200
+  limit/limit/20                   1.000  (1.000)  n=200
+  limit/limit/30                   1.000  (1.000)  n=200
+  limit/limit/50                   1.000  (1.000)  n=200
+  limit/limit/100                  1.000  (1.000)  n=200
+wrote colab_rr/pairs_work.npz: 15,772 pairs
+wrote colab_rr/pairs_work_limit.npz: 20,000 pairs
+wrote colab_rr/check.npz (500 pairs: 10 LoCoMo questions x 30, 2 LIMIT queries x 100), reranker_zoo.py, colab_rr.py

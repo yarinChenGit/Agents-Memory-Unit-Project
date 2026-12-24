@@ -1,0 +1,10 @@
+{
+ "key": "bge_base",
+ "backend": "torch",
+ "load_s": 4.6488282680511475,
+ "threads": 10,
+ "pairs_per_s_locomo": 23.095751768949093,
+ "pairs_per_s_limit": 7.830302425657097,
+ "peak_rss_gb": 1.221894144,
+ "truncated": 0
+}

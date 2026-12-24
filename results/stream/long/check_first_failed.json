@@ -1,0 +1,64 @@
+{
+ "ref": [],
+ "b__o1": [
+  "explored: 131217 vs 131181",
+  "uncached_skipped: 8318 vs 8354"
+ ],
+ "d__o1": [
+  "explored: 130942 vs 130915",
+  "uncached_skipped: 10218 vs 10245"
+ ],
+ "b__o2": [
+  "H_q q429 r5: 1.0 vs 0.5",
+  "H_q q638 snn_r10: 1.0 vs 0.0",
+  "H_q q687 snn_r10: 1.0 vs 0.0",
+  "H_q q687 fused_r10: 1.0 vs 0.0",
+  "H_q q783 fused_r30: 0.0 vs 0.25",
+  "H_q q796 snn_r10: 1.0 vs 0.75",
+  "H_q q796 fused_r10: 0.5 vs 0.75",
+  "H_q q806 snn_r10: 0.0 vs 0.5",
+  "H_q q917 fused_r10: 0.5 vs 0.0",
+  "H_q q1188 fused_r10: 1.0 vs 0.0",
+  "H_q q1208 snn_r10: 0.0 vs 1.0",
+  "H_q q1211 fused_r10: 0.0 vs 1.0",
+  "H_q q1261 fused_r20: 0.5714285714285714 vs 0.7142857142857143",
+  "H_q q1294 snn_r10: 0.0 vs 0.5",
+  "H_conv q1381 snn_r10: 0.5 vs 1.0",
+  "H_conv q1386 fused_r20: 0.5 vs 0.75",
+  "H_conv q1386 r10: 0.5 vs 0.75",
+  "H_conv q1400 snn_r10: 0.3333333333333333 vs 0.0",
+  "H_conv q1403 fused_r20: 0.25 vs 0.0",
+  "H_conv q1403 fused_r30: 0.5 vs 0.25",
+  "H_conv q1424 fused_r30: 0.0 vs 0.3333333333333333",
+  "H_conv q1436 snn_r10: 0.0 vs 0.25",
+  "H_conv q1463 fused_r10: 1.0 vs 0.0",
+  "H_conv q1465 fused_r30: 0.0 vs 1.0",
+  "H_conv q1496 fused_r10: 0.0 vs 1.0",
+  "H_conv q1532 snn_r10: 0.0 vs 1.0",
+  "H_conv q1534 fused_r20: 1.0 vs 0.0",
+  "H_conv q1534 r5: 1.0 vs 0.0",
+  "H_conv q1534 r10: 1.0 vs 0.0",
+  "plus: 380 vs 374",
+  "wrong_plus: 94 vs 90",
+  "wrong_minus: 18 vs 17",
+  "explored: 131089 vs 131045",
+  "uncached_skipped: 8338 vs 8458",
+  "explored_plus: 25 vs 23",
+  "explored_wrong_plus: 18 vs 16",
+  "explored_gold: 234 vs 238",
+  "q_with_explored_plus: 15 vs 14",
+  "new_gold: {'H_q': 10, 'H_conv': 0} vs {'H_q': 11, 'H_conv': 0}"
+ ],
+ "d__o2": [
+  "explored: 131224 vs 131201",
+  "uncached_skipped: 10231 vs 10254"
+ ],
+ "b__o3": [
+  "explored: 130909 vs 130886",
+  "uncached_skipped: 8742 vs 8765"
+ ],
+ "d__o3": [
+  "explored: 131077 vs 131050",
+  "uncached_skipped: 10568 vs 10596"
+ ]
+}

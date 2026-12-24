@@ -1,0 +1,231 @@
+{
+ "gte_mb": {
+  "found": 6,
+  "of": 69,
+  "found_reporting_half": 2,
+  "of_reporting_half": 41,
+  "gold_rank_median": 17.0,
+  "gold_rank_mean": 34.56521739130435,
+  "ordinary_precision": 0.6889952153110048,
+  "ordinary_recall": 0.35294117647058826,
+  "ordinary_plus": 209,
+  "explored_plus": 11,
+  "explored_precision": 0.5454545454545454,
+  "thresholds": [
+   [
+    2.4853082386145586,
+    2.2023369061013924
+   ],
+   [
+    2.9194308616499898,
+    1.8804890965921026
+   ]
+  ],
+  "by_type": {
+   "date": [
+    1,
+    4
+   ],
+   "different words": [
+    2,
+    38
+   ],
+   "context in the neighbouring turn": [
+    2,
+    12
+   ],
+   "detail inside a long turn": [
+    1,
+    6
+   ],
+   "other": [
+    0,
+    5
+   ],
+   "short reply": [
+    0,
+    3
+   ],
+   "decoy": [
+    0,
+    1
+   ]
+  },
+  "merged_top20": {
+   "hit1": 0.556135770234987,
+   "gain": 0.0,
+   "gain_ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0
+  }
+ },
+ "mem4b": {
+  "found": 6,
+  "of": 69,
+  "found_reporting_half": 3,
+  "of_reporting_half": 41,
+  "gold_rank_median": 10.0,
+  "gold_rank_mean": 19.92753623188406,
+  "ordinary_precision": 0.751937984496124,
+  "ordinary_recall": 0.47549019607843135,
+  "ordinary_plus": 258,
+  "explored_plus": 13,
+  "explored_precision": 0.46153846153846156,
+  "thresholds": [
+   [
+    2.5325584361928195,
+    -0.20962886582888027
+   ],
+   [
+    2.953233533507869,
+    0.2984928314219355
+   ]
+  ],
+  "found_share_gain": 0.0,
+  "found_share_gain_ci": [
+   -0.09334375,
+   0.08695652173913043
+  ],
+  "found_share_gain_ci_fixed_thresholds": [
+   -0.09093521421107627,
+   0.08929237739872059
+  ],
+  "ordinary_precision_gain_ci": [
+   -0.02343558030854795,
+   0.19041263833463615
+  ],
+  "by_type": {
+   "date": [
+    1,
+    4
+   ],
+   "different words": [
+    3,
+    38
+   ],
+   "context in the neighbouring turn": [
+    1,
+    12
+   ],
+   "detail inside a long turn": [
+    1,
+    6
+   ],
+   "other": [
+    0,
+    5
+   ],
+   "short reply": [
+    0,
+    3
+   ],
+   "decoy": [
+    0,
+    1
+   ]
+  },
+  "merged_top20": {
+   "hit1": 0.6370757180156658,
+   "gain": 0.08093994778067885,
+   "gain_ci": [
+    0.044386422976501305,
+    0.1174934725848564
+   ],
+   "p": 4.999750012499375e-05
+  },
+  "conditions": {
+   "found >= 18 of 69": false,
+   "95% interval of the gain above 0": false,
+   "explored +1 precision >= 50%": false,
+   "ordinary +1 precision >= 0.659": true
+  }
+ },
+ "qwen4b": {
+  "found": 4,
+  "of": 69,
+  "found_reporting_half": 1,
+  "of_reporting_half": 41,
+  "gold_rank_median": 17.0,
+  "gold_rank_mean": 27.434782608695652,
+  "ordinary_precision": 0.7090163934426229,
+  "ordinary_recall": 0.42401960784313725,
+  "ordinary_plus": 244,
+  "explored_plus": 13,
+  "explored_precision": 0.3076923076923077,
+  "thresholds": [
+   [
+    2.370728380457531,
+    -Infinity
+   ],
+   [
+    2.483498000053203,
+    -0.4320297584852647
+   ]
+  ],
+  "found_share_gain": -0.028985507246376812,
+  "found_share_gain_ci": [
+   -0.11941791044776119,
+   0.05358349420849404
+  ],
+  "found_share_gain_ci_fixed_thresholds": [
+   -0.12280701754385964,
+   0.05769927536231874
+  ],
+  "ordinary_precision_gain_ci": [
+   -0.09155230935657847,
+   0.1137569357565794
+  ],
+  "by_type": {
+   "date": [
+    1,
+    4
+   ],
+   "different words": [
+    2,
+    38
+   ],
+   "context in the neighbouring turn": [
+    0,
+    12
+   ],
+   "detail inside a long turn": [
+    1,
+    6
+   ],
+   "other": [
+    0,
+    5
+   ],
+   "short reply": [
+    0,
+    3
+   ],
+   "decoy": [
+    0,
+    1
+   ]
+  },
+  "merged_top20": {
+   "hit1": 0.587467362924282,
+   "gain": 0.031331592689295036,
+   "gain_ci": [
+    -0.010443864229765013,
+    0.07049608355091384
+   ],
+   "p": 0.1615919204039798
+  },
+  "conditions": {
+   "found >= 18 of 69": false,
+   "95% interval of the gain above 0": false,
+   "explored +1 precision >= 50%": false,
+   "ordinary +1 precision >= 0.659": true
+  }
+ },
+ "decision": {
+  "pass_all_four": [],
+  "stage2_model": null,
+  "best_is_unverified": false
+ }
+}

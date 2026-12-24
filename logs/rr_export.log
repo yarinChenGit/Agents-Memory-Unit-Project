@@ -1,0 +1,41 @@
+  per_conversation conv1: 419 chunks, 150 questions, 3 SNN seeds [2s]
+  per_conversation conv2: 369 chunks, 81 questions, 3 SNN seeds [1s]
+  per_conversation conv3: 663 chunks, 152 questions, 3 SNN seeds [3s]
+  per_conversation conv4: 629 chunks, 199 questions, 3 SNN seeds [3s]
+  per_conversation conv5: 680 chunks, 178 questions, 3 SNN seeds [3s]
+  per_conversation conv6: 675 chunks, 123 questions, 3 SNN seeds [2s]
+  per_conversation conv7: 689 chunks, 150 questions, 3 SNN seeds [3s]
+  per_conversation conv8: 681 chunks, 191 questions, 3 SNN seeds [3s]
+  per_conversation conv9: 509 chunks, 156 questions, 3 SNN seeds [3s]
+  per_conversation conv10: 568 chunks, 155 questions, 3 SNN seeds [3s]
+  pooled pooled: 5882 chunks, 1535 questions, 3 SNN seeds [57s]
+locomo: benchmark pairs 136,097 [82s]
+  stream pool: BM25 + dense 266,099 pairs [2s]
+  stream pool: SNN tuned seed 1: 316,452 pairs [12s]
+  stream pool: SNN tuned seed 2: 336,829 pairs [22s]
+  stream pool: SNN tuned seed 3: 349,799 pairs [32s]
+  stream pool: SNN tuned seed 4: 359,285 pairs [42s]
+  stream pool: SNN tuned seed 5: 366,967 pairs [52s]
+  stream pool: SNN draft seed 1: 403,373 pairs [56s]
+  stream pool: SNN draft seed 2: 430,216 pairs [60s]
+  stream pool: SNN draft seed 3: 452,012 pairs [64s]
+  stream pool: SNN draft seed 4: 471,237 pairs [68s]
+  stream pool: SNN draft seed 5: 488,169 pairs [72s]
+  stream pool: SNN blank seed 1: 501,643 pairs [86s]
+  stream pool: SNN blank seed 2: 510,838 pairs [96s]
+  stream pool: SNN blank seed 3: 517,499 pairs [107s]
+  stream pool: SNN blank seed 4: 523,141 pairs [119s]
+  stream pool: SNN blank seed 5: 527,427 pairs [131s]
+locomo: stream pool 527,427, union 540,941
+locomo: 540,941 pairs needed, 15,753 cached, 525,188 to score
+  limit all: 46 chunks, 1000 questions, 3 SNN seeds [10s]
+limit_small: benchmark pairs 41,783 [10s]
+limit_small: 41,783 pairs needed, 0 cached, 41,783 to score
+  limit all: 50000 chunks, 1000 questions, 3 SNN seeds [381s]
+limit: benchmark pairs 130,217 [381s]
+limit: 130,217 pairs needed, 9,816 cached, 120,401 to score
+TOTAL to score: 687,372 pairs; T4 fp32 at 87 pairs/s about 2.2 h
+wrote colab_gte/pairs_work.npz (525,188)
+wrote colab_gte/pairs_work_limit_small.npz (41,783)
+wrote colab_gte/pairs_work_limit.npz (120,401)
+wrote colab_gte/check.json (500 cached pairs), reranker_zoo.py, colab_gte.py

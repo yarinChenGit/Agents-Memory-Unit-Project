@@ -1,0 +1,10 @@
+{
+ "check_max_diff": 7.3909759521484375e-06,
+ "gpu": "Tesla T4",
+ "truncated": 0,
+ "run": "heldout",
+ "texts.json": "0058d98aff797edc41b33026dc4fd031973b10bc9bf4386d7194a53526162866",
+ "pairs.npz": "1fdd2f2b4bca293cc8b532c78a5f17a3406bdedf073e54571fc622109c772780",
+ "rev": "f7481e6055501a30fb19d090657df9ec1f79ab2c",
+ "dtype": "float32"
+}

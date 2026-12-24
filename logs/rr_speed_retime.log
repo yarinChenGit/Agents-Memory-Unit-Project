@@ -1,0 +1,7 @@
+{"key": "minilm6", "backend": "torch", "load_s": 3.7510604858398438, "threads": 10, "pairs_per_s_locomo": 217.95510159328492, "pairs_per_s_limit": 92.7536231884058, "peak_rss_gb": 0.531349504, "truncated": 0}
+{"key": "minilm12", "backend": "torch", "load_s": 3.6953301429748535, "threads": 10, "pairs_per_s_locomo": 116.0199039654964, "pairs_per_s_limit": 43.648968261674185, "peak_rss_gb": 0.575135744, "truncated": 0}
+{"key": "gte_mb", "backend": "torch", "load_s": 4.700936555862427, "threads": 10, "pairs_per_s_locomo": 17.703352735685183, "pairs_per_s_limit": 5.795090076861034, "peak_rss_gb": 1.011888128, "truncated": 0}
+{"key": "bge_base", "backend": "torch", "load_s": 4.6488282680511475, "threads": 10, "pairs_per_s_locomo": 23.095751768949093, "pairs_per_s_limit": 7.830302425657097, "peak_rss_gb": 1.221894144, "truncated": 0}
+{"key": "mxbai_xs", "backend": "torch", "load_s": 4.440778732299805, "threads": 10, "pairs_per_s_locomo": 49.87275877198719, "pairs_per_s_limit": 22.712628047781003, "peak_rss_gb": 0.956944384, "truncated": 0}
+{"key": "jina_v2", "backend": "torch", "load_s": 4.480916738510132, "threads": 10, "pairs_per_s_locomo": 22.070055930434584, "pairs_per_s_limit": 7.571063104190314, "peak_rss_gb": 2.26582528, "truncated": 0}
+{"key": "qwen06", "backend": "torch", "load_s": 4.577001571655273, "threads": 10, "pairs_per_s_locomo": 2.2629718751543404, "pairs_per_s_limit": 1.1454174486746531, "peak_rss_gb": 5.040623616, "truncated": 0}

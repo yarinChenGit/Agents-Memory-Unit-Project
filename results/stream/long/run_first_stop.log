@@ -1,0 +1,21 @@
+b o1 pass 1: 46s live 0 (total 128) {'H_q': [0.762, 0.523, 0.811, 0.67], 'H_conv': [0.747, 0.568, 0.832, 0.572]} new {'H_q': 10, 'H_conv': 0} +1 366 wrong 86 expl 22/17 A 4.00 |M|max 0.23 brake 0.426
+   differences: 2 ['explored: 131217 vs 131181', 'uncached_skipped: 8318 vs 8354']
+d o1 pass 1: 47s live 0 (total 128) {'H_q': [0.77, 0.53, 0.836, 0.672], 'H_conv': [0.749, 0.568, 0.826, 0.589]} new {'H_q': 12, 'H_conv': 0} +1 1262 wrong 0 expl 209/0 A 4.00 |M|max 0.49 brake 0.424
+   differences: 2 ['explored: 130944 vs 130915', 'uncached_skipped: 10218 vs 10245']
+b o2 pass 1: 47s live 0 (total 128) {'H_q': [0.761, 0.523, 0.807, 0.696], 'H_conv': [0.734, 0.561, 0.818, 0.585]} new {'H_q': 11, 'H_conv': 0} +1 374 wrong 90 expl 23/16 A 4.00 |M|max 0.19 brake 0.428
+   differences: 2 ['explored: 131075 vs 131045', 'uncached_skipped: 8428 vs 8458']
+d o2 pass 1: 43s live 0 (total 128) {'H_q': [0.779, 0.523, 0.831, 0.658], 'H_conv': [0.759, 0.568, 0.816, 0.569]} new {'H_q': 15, 'H_conv': 1} +1 1271 wrong 0 expl 207/0 A 4.00 |M|max 0.48 brake 0.425
+   differences: 2 ['explored: 131223 vs 131201', 'uncached_skipped: 10232 vs 10254']
+b o3 pass 1: 41s live 0 (total 128) {'H_q': [0.763, 0.53, 0.802, 0.674], 'H_conv': [0.759, 0.568, 0.809, 0.572]} new {'H_q': 9, 'H_conv': 1} +1 386 wrong 90 expl 18/13 A 4.00 |M|max 0.25 brake 0.426
+   differences: 2 ['explored: 130908 vs 130886', 'uncached_skipped: 8743 vs 8765']
+d o3 pass 1: 46s live 0 (total 128) {'H_q': [0.774, 0.53, 0.822, 0.647], 'H_conv': [0.735, 0.561, 0.801, 0.561]} new {'H_q': 11, 'H_conv': 0} +1 1264 wrong 0 expl 213/0 A 4.00 |M|max 0.55 brake 0.427
+   differences: 2 ['explored: 131076 vs 131050', 'uncached_skipped: 10569 vs 10596']
+   b|H_q|fused_r20: 0.76187 vs saved 0.76187, diff +0.00000 ok
+   b|H_conv|fused_r20: 0.74677 vs saved 0.74677, diff +0.00000 ok
+   d|H_q|fused_r20: 0.77418 vs saved 0.77418, diff +0.00000 ok
+   d|H_conv|fused_r20: 0.74749 vs saved 0.74749, diff +0.00000 ok
+CHECK OK {'ref': 0, 'b__o1': 2, 'd__o1': 2, 'b__o2': 2, 'd__o2': 2, 'b__o3': 2, 'd__o3': 2}
+`torch_dtype` is deprecated! Use `dtype` instead!
+b o1 pass 2: 86s live 63 (total 191) {'H_q': [0.758, 0.53, 0.819, 0.676], 'H_conv': [0.749, 0.568, 0.818, 0.549]} new {'H_q': 9, 'H_conv': 0} +1 371 wrong 93 expl 18/18 A 4.00 |M|max 0.33 brake 0.245
+b o1 pass 3: 71s live 91 (total 282) {'H_q': [0.764, 0.537, 0.815, 0.666], 'H_conv': [0.746, 0.568, 0.816, 0.563]} new {'H_q': 8, 'H_conv': 0} +1 366 wrong 79 expl 6/4 A 4.00 |M|max 0.44 brake 0.194
+STOPPED, live limit: 170 of 170 pairs used, 1 more needed; nothing more scored

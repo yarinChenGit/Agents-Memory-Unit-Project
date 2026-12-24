@@ -1,0 +1,62 @@
+{
+ "minilm6/torch": {
+  "max_draw": 7.62939453125e-06,
+  "max_dp": 1.1716367513958659e-06,
+  "order_changes": 0,
+  "corr": 0.9999999999998065
+ },
+ "minilm12/torch": {
+  "max_draw": 8.58306884765625e-06,
+  "max_dp": 1.0903152450336684e-06,
+  "order_changes": 0,
+  "corr": 0.9999999999998003
+ },
+ "gte_mb/torch": {
+  "max_draw": 6.9141387939453125e-06,
+  "max_dp": 1.419577005945527e-06,
+  "order_changes": 1,
+  "corr": 0.9999999999910384
+ },
+ "bge_base/torch": {
+  "max_draw": 2.6702880859375e-05,
+  "max_dp": 2.051294002325399e-06,
+  "order_changes": 1,
+  "corr": 0.9999999999977023
+ },
+ "mxbai_xs/torch": {
+  "max_draw": 1.0967254638671875e-05,
+  "max_dp": 2.3014564616286037e-06,
+  "order_changes": 0,
+  "corr": 0.9999999999994991
+ },
+ "jina_v2/torch": {
+  "max_draw": 6.9141387939453125e-06,
+  "max_dp": 1.2720174404345919e-06,
+  "order_changes": 0,
+  "corr": 0.9999999999984713
+ },
+ "qwen06/torch": {
+  "max_draw": 6.771087646484375e-05,
+  "max_dp": 9.707205751524617e-06,
+  "order_changes": 0,
+  "corr": 0.9999999999900843
+ },
+ "qwen06/torch_int8": {
+  "max_draw": 13.9317626953125,
+  "max_dp": 0.9919844463347847,
+  "order_changes": 12,
+  "corr": 0.5102212942477885
+ },
+ "yuanbao06/torch": {
+  "max_draw": 2.86102294921875e-05,
+  "max_dp": 4.905362131657487e-06,
+  "order_changes": 0,
+  "corr": 0.9999999999947761
+ },
+ "yuanbao06/torch_int8": {
+  "max_draw": 10.704757690429688,
+  "max_dp": 0.9880367384550325,
+  "order_changes": 12,
+  "corr": 0.7488058943605281
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "merged top-20 places taken by chunks from only one list": {
+  "BM25": 11,
+  "dense": 10,
+  "SNN": 3
+ },
+ "missing gold": {
+  "gold": 128,
+  "questions": 90,
+  "of them with no gold at all in the top 20": 48
+ },
+ "one of the 3 turns before it is in the merged top 20": {
+  "gold": 35,
+  "questions": 31,
+  "of them with no gold at all in the top 20": 20
+ },
+ "the turn before it is": {
+  "gold": 17,
+  "questions": 17,
+  "of them with no gold at all in the top 20": 15
+ },
+ "one of the 3 turns after it is": {
+  "gold": 38,
+  "questions": 33,
+  "of them with no gold at all in the top 20": 22
+ },
+ "question gives a full date = the chunk's session date": {
+  "gold": 4,
+  "questions": 4,
+  "of them with no gold at all in the top 20": 4
+ },
+ "all questions that give a full date": 9,
+ "question names exactly one speaker, the chunk is by that speaker": {
+  "gold": 92,
+  "questions": 65,
+  "of them with no gold at all in the top 20": 30
+ },
+ "... and dense rank among that speaker's chunks <= 20": {
+  "gold": 21,
+  "questions": 20,
+  "of them with no gold at all in the top 20": 8
+ },
+ "questions naming exactly one speaker": 345,
+ "gold chunks by the named speaker, share": 0.97,
+ "groups": {
+  "SNN": {
+   "recall@20/50 alone": [
+    0.7423,
+    0.8466
+   ],
+   "missed gold in its top 50": 18.0,
+   "expected from the dense rank": 5.5,
+   "sd": 2.1,
+   "among chunks by a named speaker: found, expected, sd": [
+    16.3,
+    6.5,
+    2.3
+   ]
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "check_max_diff": 7.599592208862305e-06,
+ "work": {
+  "pairs": 525188,
+  "truncated_so_far": 0
+ },
+ "work_limit": {
+  "pairs": 120401,
+  "truncated_so_far": 0
+ },
+ "work_limit_small": {
+  "pairs": 41783,
+  "truncated_so_far": 0
+ },
+ "peak_gpu_gb": 1.054654464,
+ "truncated": 0
+}

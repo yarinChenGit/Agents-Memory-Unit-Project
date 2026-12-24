@@ -1,0 +1,2 @@
+b o1 pass 1: 48s live 0 (total 291) {'H_q': [0.762, 0.523, 0.811, 0.67], 'H_conv': [0.747, 0.568, 0.832, 0.572]} new {'H_q': 10, 'H_conv': 0} +1 366 wrong 86 expl 22/17 A 4.00 |M|max 0.23 brake 0.426
+b o1 pass 1: 46s live 0 (total 291) {'H_q': [0.762, 0.523, 0.811, 0.67], 'H_conv': [0.747, 0.568, 0.832, 0.572]} new {'H_q': 10, 'H_conv': 0} +1 366 wrong 86 expl 22/17 A 4.00 |M|max 0.23 brake 0.426

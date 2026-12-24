@@ -1,0 +1,72 @@
+{
+ "locomo/per_conversation/10": {
+  "any_gold": 0.7389033942558747,
+  "recall": 0.6864664926022629,
+  "n": 383
+ },
+ "locomo/per_conversation/15": {
+  "any_gold": 0.8224543080939948,
+  "recall": 0.7723672758920801,
+  "n": 383
+ },
+ "locomo/per_conversation/20": {
+  "any_gold": 0.8746736292428199,
+  "recall": 0.820757180156658,
+  "n": 383
+ },
+ "locomo/per_conversation/30": {
+  "any_gold": 0.9086161879895561,
+  "recall": 0.8644908616187988,
+  "n": 383
+ },
+ "locomo/pooled/10": {
+  "any_gold": 0.7362924281984334,
+  "recall": 0.6731505657093125,
+  "n": 383
+ },
+ "locomo/pooled/15": {
+  "any_gold": 0.8093994778067886,
+  "recall": 0.7531331592689294,
+  "n": 383
+ },
+ "locomo/pooled/20": {
+  "any_gold": 0.8433420365535248,
+  "recall": 0.7933420365535249,
+  "n": 383
+ },
+ "locomo/pooled/30": {
+  "any_gold": 0.8877284595300261,
+  "recall": 0.8446910356832027,
+  "n": 383
+ },
+ "limit/limit/10": {
+  "any_gold": 1.0,
+  "recall": 1.0,
+  "n": 200
+ },
+ "limit/limit/15": {
+  "any_gold": 1.0,
+  "recall": 1.0,
+  "n": 200
+ },
+ "limit/limit/20": {
+  "any_gold": 1.0,
+  "recall": 1.0,
+  "n": 200
+ },
+ "limit/limit/30": {
+  "any_gold": 1.0,
+  "recall": 1.0,
+  "n": 200
+ },
+ "limit/limit/50": {
+  "any_gold": 1.0,
+  "recall": 1.0,
+  "n": 200
+ },
+ "limit/limit/100": {
+  "any_gold": 1.0,
+  "recall": 1.0,
+  "n": 200
+ }
+}

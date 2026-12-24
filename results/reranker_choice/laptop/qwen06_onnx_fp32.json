@@ -1,0 +1,8 @@
+{
+ "key": "qwen06",
+ "backend": "onnx_fp32",
+ "pairs_per_s_locomo": 1.9022039008707585,
+ "pairs_per_s_limit": 0.8608853781523726,
+ "peak_rss_gb": 4.697575424,
+ "max_draw_vs_torch_60": 2.47955322265625e-05
+}

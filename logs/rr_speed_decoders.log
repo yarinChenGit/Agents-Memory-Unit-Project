@@ -1,0 +1,4 @@
+{"key": "qwen06", "backend": "torch", "load_s": 4.867993593215942, "threads": 10, "pairs_per_s_locomo": 1.486167813559708, "pairs_per_s_limit": 0.8016887961781949, "check_s": 388.5381371974945, "peak_rss_gb": 5.040111616, "truncated": 0}
+{"key": "qwen06", "backend": "torch_int8", "load_s": 12.660152673721313, "threads": 10, "pairs_per_s_locomo": 3.4015738202450927, "pairs_per_s_limit": 1.770371514701798, "check_s": 198.67347884178162, "peak_rss_gb": 6.542405632, "truncated": 0}
+{"key": "yuanbao06", "backend": "torch", "load_s": 5.302237510681152, "threads": 10, "pairs_per_s_locomo": 2.3096931384260286, "pairs_per_s_limit": 1.1469229764583748, "check_s": 304.6848623752594, "peak_rss_gb": 3.94891264, "truncated": 0}
+{"key": "yuanbao06", "backend": "torch_int8", "load_s": 12.262449502944946, "threads": 10, "pairs_per_s_locomo": 3.495294403042569, "pairs_per_s_limit": 1.8576376889193318, "check_s": 189.46180725097656, "peak_rss_gb": 6.219276288, "truncated": 0}

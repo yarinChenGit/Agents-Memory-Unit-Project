@@ -1,0 +1,11 @@
+{
+ "key": "qwen06",
+ "backend": "torch_int8",
+ "load_s": 12.660152673721313,
+ "threads": 10,
+ "pairs_per_s_locomo": 3.4015738202450927,
+ "pairs_per_s_limit": 1.770371514701798,
+ "check_s": 198.67347884178162,
+ "peak_rss_gb": 6.542405632,
+ "truncated": 0
+}
