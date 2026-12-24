@@ -6,12 +6,19 @@ embeddings out.
     embedding store ──────────────┼── BM25 / dense / SNN ── RRF ── cross-encoder ── hits
     feature-neuron SNN ───────────┘          ▲                         │
                                              └──── reward → R-STDP ────┘
+                                                (learning, off by default)
+
+Default reranker: gte_mb on the merged top 20. It reads the chunk's text and,
+if known, the chunk with its date and previous turn (rerank.ContextReranker).
+Give add_chunks a `date` and a `session` per row to use this. The hits always
+carry the original chunk text and its pointer.
 """
 from __future__ import annotations
 
 import json
 import os
 import pickle
+import warnings
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -22,16 +29,28 @@ from .chunk_store import ChunkStore, extract_text, paragraph_chunks, sha256_file
 from .dense import DenseRetriever
 from .embedding_store import EmbeddingStore
 from .fusion import rrf
-from .rerank import TextReranker
-from .reward import reranker_rewards
+from .rerank import DEFAULT_RERANKER, ContextReranker, TextReranker
+from .reward import reranker_rewards, teacher_rewards
 from .snn_memory import FeatureSNNMemory
+
+RERANKERS = {"gte_mb": ContextReranker, "minilm": TextReranker}
+
+
+def _reranker_name(r):
+    """what save() writes: None, "gte_mb", "minilm", or "custom" for any other object"""
+    if r is None:
+        return None
+    if isinstance(r, ContextReranker):
+        return "gte_mb"
+    plain = isinstance(r, TextReranker) and (r.model_name, r.max_length, r._fn) == (DEFAULT_RERANKER, 512, None)
+    return "minilm" if plain else "custom"
 
 
 @dataclass
 class MemoryHit:
     chunk_id: int
     rank: int
-    score: float                 # reranker score (or fused score if no reranker)
+    score: float                 # final reranker score (or fused score if no reranker)
     spike_time: float | None     # SNN first-spike time, None if the SNN did not fire
     sources: dict                # {"bm25": rank, "dense": rank, "snn": rank} (1-based; missing = not in list)
     file_path: str
@@ -48,16 +67,24 @@ class MemoryResult:
     hits: list
     context_embedding: np.ndarray            # L2-normalised softmax(score)-weighted mean of hit embeddings
     snn_fired: list = field(default_factory=list)      # [(chunk_id, spike_time)] for feedback
-    scores: dict = field(default_factory=dict)         # {chunk_id: reranker score} of the shortlist
+    scores: dict = field(default_factory=dict)         # {chunk_id: reranker score}; gte_mb: raw A0 scores
+    judged: list = field(default_factory=list)         # gte_mb only: the chunk ids the teacher judges
 
 
 class MemoryUnit:
-    def __init__(self, folder, dim=1024, source_root=".", embed_fn=None, reranker=None,
-                 snn_params=None, bm25_params=None, n_each=100, rerank_depth=100,
-                 rrf_weights=None, reward_params=None, seed=1):
+    def __init__(self, folder, dim=1024, source_root=".", embed_fn=None, reranker="gte_mb",
+                 snn_params=None, bm25_params=None, n_each=100, rerank_depth=None,
+                 rrf_weights=None, reward_params=None, seed=1, learning=False, teacher_depth=30):
         """folder: where memory.sqlite (and saved state) live.
         embed_fn(texts, is_query) -> float32 array, needed only by ingest_file and
-        by query() without an embedding. reranker: TextReranker (None = no reranking)."""
+        by query() without an embedding.
+        reranker: "gte_mb" (default), "minilm" (the old system: MiniLM and its
+        reward rule), None = no reranking, or an object with TextReranker's score().
+        rerank_depth: how much of the merged list is reranked, and so the most
+        hits a query can return; None = 20 for gte_mb, 100 otherwise.
+        learning: True = every query also teaches the SNN (more pairs to score).
+        teacher_depth: with gte_mb the teacher judges the merged top teacher_depth
+        plus the SNN's top 10. reward_params: settings of the reranker's reward rule."""
         self.folder = Path(folder)
         self.folder.mkdir(parents=True, exist_ok=True)
         self.store = ChunkStore(self.folder / "memory.sqlite", source_root)
@@ -66,8 +93,13 @@ class MemoryUnit:
         self.snn_params = {**(snn_params or {})}
         self.snn = FeatureSNNMemory(dim, seed=seed, **self.snn_params)
         self.dense = None
+        if isinstance(reranker, str):
+            if reranker not in RERANKERS:
+                raise ValueError(f"unknown reranker {reranker!r}: use one of {sorted(RERANKERS)}, None or an object")
+            reranker = RERANKERS[reranker]()
         self.embed_fn, self.reranker = embed_fn, reranker
         self.n_each, self.rerank_depth = n_each, rerank_depth
+        self.learning, self.teacher_depth = learning, teacher_depth
         self.rrf_weights = {"bm25": 1.0, "dense": 1.0, "snn": 1.0, **(rrf_weights or {})}
         self.reward_params = reward_params or {}
         self.seed = seed
@@ -75,7 +107,8 @@ class MemoryUnit:
     # ------------------------------------------------------------ storing
     def add_chunks(self, rows, embeddings) -> list[int]:
         """rows: dicts for ChunkStore.add_chunk (file_path, start_byte, end_byte,
-        section, file_hash, text[, text_path, chunk_id]); embeddings: one per row."""
+        section, file_hash, text[, text_path, chunk_id, date, session]);
+        embeddings: one per row."""
         ids = self.store.add_many(rows)
         texts = [r["text"] for r in rows]
         E = np.asarray(embeddings, dtype=np.float32)
@@ -140,23 +173,32 @@ class MemoryUnit:
         return lists, fired
 
     def query(self, text, embedding=None, top_k=10, retrievers=("bm25", "dense", "snn"),
-              rerank=True, learn=False) -> MemoryResult:
+              rerank=True, learn=None) -> MemoryResult:
+        """learn: True / False overrides the unit's `learning` for this question."""
         if embedding is None:
             embedding = self.embed_fn([text], True)[0]
         embedding = np.asarray(embedding, dtype=np.float32)
         lists, fired = self.retrieve_lists(text, embedding, retrievers)
         names = list(lists)
         fused = rrf([lists[n] for n in names], weights=[self.rrf_weights[n] for n in names])
-        short = [c for c, _ in fused[:self.rerank_depth]]
-        scores = {}
-        if rerank and self.reranker is not None and short:
+        gte = rerank and isinstance(self.reranker, ContextReranker)
+        depth = self.rerank_depth if self.rerank_depth is not None else 20 if gte else 100
+        short = [c for c, _ in fused[:depth]]
+        scores, judged = {}, []
+        if gte and short:
+            rows, extra = {r["chunk_id"]: r for r in self.store.get(short)}, self.store.context(short)
+            total, scores = self.reranker.score(text, [(c, rows[c]["text"], *extra[c]) for c in short])
+            final = sorted(short, key=lambda c: (-total[c], c))
+            final_score = [total[c] for c in final]
+            judged = list(dict.fromkeys([c for c, _ in fused[:self.teacher_depth]] + [c for c, _ in fired[:10]]))
+        elif rerank and self.reranker is not None and short:
             judge = list(dict.fromkeys(short + [c for c, _ in fired[:10]]))
             rows = {r["chunk_id"]: r for r in self.store.get(judge)}
             scores = self.reranker.score(text, [(c, rows[c]["text"]) for c in judge])
             final = sorted(short, key=lambda c: (-scores[c], c))
             final_score = [scores[c] for c in final]
         else:
-            final, final_score = short, [s for _, s in fused[:self.rerank_depth]]
+            final, final_score = short, [s for _, s in fused[:depth]]
         final, final_score = final[:top_k], final_score[:top_k]
         rows = {r["chunk_id"]: r for r in self.store.get(final)}
         spike = dict(fired)
@@ -172,16 +214,24 @@ class MemoryUnit:
             w = np.exp(np.asarray(final_score) - max(final_score))
             ctx = (w[:, None] * np.stack([h.embedding for h in hits])).sum(0) / w.sum()
             ctx = (ctx / max(np.linalg.norm(ctx), 1e-12)).astype(np.float32)
-        result = MemoryResult(hits, ctx, fired, scores)
-        if learn:
+        result = MemoryResult(hits, ctx, fired, scores, judged)
+        if self.learning if learn is None else learn:
             self.feedback(text, embedding, result)
         return result
 
     def feedback(self, text, embedding, result) -> int:
-        """Reranker verdicts -> reward -> R-STDP on word -> address synapses."""
+        """Reranker verdicts -> reward -> R-STDP on word -> address synapses.
+        With gte_mb the judged chunks outside the shortlist are scored here, once."""
         if not result.scores:
             return 0
-        rewards = reranker_rewards(result.scores, [c for c, _ in result.snn_fired], **self.reward_params)
+        fired = [c for c, _ in result.snn_fired]
+        if result.judged:
+            new = self.store.get([c for c in result.judged if c not in result.scores])
+            if new:
+                result.scores.update(self.reranker.raw(text, [(r["chunk_id"], r["text"]) for r in new]))
+            rewards = teacher_rewards({c: result.scores[c] for c in result.judged}, fired, **self.reward_params)
+        else:
+            rewards = reranker_rewards(result.scores, fired, **self.reward_params)
         return self.snn.feedback(text, result.snn_fired, rewards)
 
     # --------------------------------------------------------- persistence
@@ -194,7 +244,8 @@ class MemoryUnit:
         json.dump({"dim": self.emb.dim, "source_root": str(self.store.root), "n_each": self.n_each,
                    "rerank_depth": self.rerank_depth, "rrf_weights": self.rrf_weights,
                    "reward_params": self.reward_params, "seed": self.seed,
-                   "snn_params": self.snn_params,
+                   "snn_params": self.snn_params, "reranker": _reranker_name(self.reranker),
+                   "learning": self.learning, "teacher_depth": self.teacher_depth,
                    "bm25_params": {"k1": self.bm25.k1, "b": self.bm25.b, "stop": self.bm25.stop,
                                    "stem": self.bm25.stem}},
                   open(folder / "config.json", "w"), indent=1)
@@ -204,12 +255,23 @@ class MemoryUnit:
             shutil.copyfile(self.store.db_path, folder / "memory.sqlite")
 
     @classmethod
-    def load(cls, folder, embed_fn=None, reranker=None):
+    def load(cls, folder, embed_fn=None, reranker="saved"):
+        """reranker: "saved" = the one the folder names; anything else (also
+        None) replaces it. Folders from before the name was saved have none."""
         folder = Path(folder)
         cfg = json.load(open(folder / "config.json"))
+        depth = cfg["rerank_depth"]
+        if "reranker" not in cfg and depth == 100:
+            depth = None                                       # the default of that time, still MiniLM's
+        if isinstance(reranker, str) and reranker == "saved":
+            reranker = cfg.get("reranker")
+            if reranker == "custom":
+                warnings.warn(f"{folder} was saved with a reranker object of your own; pass it to load(). "
+                              "Loaded without a reranker")
+                reranker = None
         mu = cls(folder, cfg["dim"], cfg["source_root"], embed_fn, reranker, cfg["snn_params"],
-                 cfg["bm25_params"], cfg["n_each"], cfg["rerank_depth"], cfg["rrf_weights"],
-                 cfg["reward_params"], cfg["seed"])
+                 cfg["bm25_params"], cfg["n_each"], depth, cfg["rrf_weights"],
+                 cfg["reward_params"], cfg["seed"], cfg.get("learning", False), cfg.get("teacher_depth", 30))
         mu.emb = EmbeddingStore.load(folder, "embeddings", mmap=False)
         with open(folder / "state.pkl", "rb") as f:
             st = pickle.load(f)

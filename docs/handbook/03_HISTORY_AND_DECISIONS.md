@@ -24,6 +24,8 @@
 | 24 Dec | Long learning, five passes: no gain by its rule | 02 §15; `docs/LONG_STREAM.md` |
 | 24 Dec | What the SNN adds: a study and three small experiments with plain-search controls | 02 §16 |
 | 24 Dec | Fair LIMIT test: a plain search with the same clues equals the SNN on all 200 tuning queries | 02 §16; `docs/LIMIT_FAIR_TEST_RESULTS.md` |
+| 24 Dec | **gte_mb with A0+A3 built into `MemoryUnit` as the default;** learning off by default, MiniLM kept as an option | 01 §2; `tests/test_default_rerank.py` |
+| 24 Dec | Practice questions written by an LLM: the first pilot fails its check (19 of 30 answered by their chunk, 24 needed). Prompt improved once, rule frozen again | 02 §17; `docs/GENERATED_QUESTIONS_PILOT.md` |
 
 Exact days inside 13–15 December are inferred from file dates.
 

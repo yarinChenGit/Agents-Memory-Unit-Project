@@ -1,0 +1,1985 @@
+{
+ "report": {
+  "model": "Qwen/Qwen3-8B-AWQ",
+  "revision": "4da05a8edb55c6046cce958586c33b61da07bb79",
+  "sampling": {
+   "temperature": 0.7,
+   "top_p": 0.8,
+   "top_k": 20,
+   "max_tokens": 300
+  },
+  "vllm": "0.35.0",
+  "torch": "2.14.0+cu130",
+  "transformers": "5.24.1",
+  "gpu": "Tesla T4",
+  "load_s": 224.54672384262085,
+  "write_s": 25.106972694396973,
+  "prompt_tokens": 34492,
+  "output_tokens": 4731,
+  "cut_off_answers": 0,
+  "chunks": 60,
+  "questions": 280,
+  "files": {
+   "genq.py": "5cd5688086aebd156a838d99e9dd5627daae3220b98b8118621effe4f559f547",
+   "pilot_chunks.json": "d2067c371909f3fb7dbb812983aab09897d68ab081aa6dffea6ab522eb80eb8a"
+  }
+ },
+ "rows": [
+  {
+   "cid": 20,
+   "raw": "DIRECT: What did Melanie learn from her participation in the charity activity?  \nPARAPHRASE: How does Melanie feel she can improve her family's well-being?  \nPARAPHRASE: What insight did Melanie gain about her personal needs?  \nINDIRECT: Why might Melanie be more attentive to her family's needs now?  \nINDIRECT: What change in Melanie's approach could benefit her household?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Melanie learn from her participation in the charity activity?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How does Melanie feel she can improve her family's well-being?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What insight did Melanie gain about her personal needs?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might Melanie be more attentive to her family's needs now?"
+    },
+    {
+     "type": "indirect",
+     "q": "What change in Melanie's approach could benefit her household?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 48,
+   "raw": "DIRECT: Who does Melanie have to support her in her family?  \nPARAPHRASE: What family members help Melanie stay positive?  \nPARAPHRASE: Who provides emotional support to Melanie in her daily life?  \nINDIRECT: Why might Melanie feel encouraged during challenging times?  \nINDIRECT: What kind of relationship does Melanie have with her children?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "Who does Melanie have to support her in her family?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What family members help Melanie stay positive?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "Who provides emotional support to Melanie in her daily life?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might Melanie feel encouraged during challenging times?"
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of relationship does Melanie have with her children?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 71,
+   "raw": "DIRECT: What field is Caroline considering entering to support trans individuals?  \nPARAPHRASE: What kind of support is Caroline aiming to provide for people who identify as transgender?  \nPARAPHRASE: What experience did Caroline have that influenced her interest in helping others?  \nINDIRECT: Why might Caroline feel encouraged after attending a specific training session?  \nINDIRECT: Who might benefit from the kind of support Caroline is interested in offering?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What field is Caroline considering entering to support trans individuals?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What kind of support is Caroline aiming to provide for people who identify as transgender?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What experience did Caroline have that influenced her interest in helping others?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might Caroline feel encouraged after attending a specific training session?"
+    },
+    {
+     "type": "indirect",
+     "q": "Who might benefit from the kind of support Caroline is interested in offering?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 111,
+   "raw": "DIRECT: What is Caroline's intention to contribute to social change?  \nPARAPHRASE: What kind of action is Caroline considering taking to support LGBTQ rights?  \nPARAPHRASE: What does Caroline hope to achieve by working with others in the community?  \nINDIRECT: Why might Caroline feel inspired to take part in advocacy efforts?  \nINDIRECT: Who might Caroline seek out to collaborate with on her initiative?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What is Caroline's intention to contribute to social change?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What kind of action is Caroline considering taking to support LGBTQ rights?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What does Caroline hope to achieve by working with others in the community?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might Caroline feel inspired to take part in advocacy efforts?"
+    },
+    {
+     "type": "indirect",
+     "q": "Who might Caroline seek out to collaborate with on her initiative?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 132,
+   "raw": "DIRECT: What did Caroline encourage Melanie to continue doing?  \nPARAPHRASE: What activity did Caroline say was important for Melanie's well-being?  \nPARAPHRASE: What did Caroline suggest Melanie should focus on maintaining?  \nINDIRECT: Why did Caroline express happiness about Melanie's experience?  \nINDIRECT: What advice did Caroline give to help Melanie stay consistent?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Caroline encourage Melanie to continue doing?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What activity did Caroline say was important for Melanie's well-being?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did Caroline suggest Melanie should focus on maintaining?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why did Caroline express happiness about Melanie's experience?"
+    },
+    {
+     "type": "indirect",
+     "q": "What advice did Caroline give to help Melanie stay consistent?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 144,
+   "raw": "DIRECT: What did Melanie share in response to Caroline's update?  \nPARAPHRASE: What object did Melanie send to show her support for Caroline's decision?  \nPARAPHRASE: What item did Melanie include in the photo she sent?  \nINDIRECT: Why might Melanie have sent a photo of a blue container with flowers?  \nINDIRECT: What might Melanie assume about Caroline's new family?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Melanie share in response to Caroline's update?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What object did Melanie send to show her support for Caroline's decision?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What item did Melanie include in the photo she sent?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might Melanie have sent a photo of a blue container with flowers?"
+    },
+    {
+     "type": "indirect",
+     "q": "What might Melanie assume about Caroline's new family?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 155,
+   "raw": "DIRECT: What emotion did Caroline express after sharing a photo of a rainbow flag?  \nPARAPHRASE: How did Caroline describe the positive feelings she experienced during the event?  \nPARAPHRASE: What did Caroline say about the support she received from others?  \nINDIRECT: Why might Caroline have shared a photo of a symbolic image?  \nINDIRECT: What does Caroline's message suggest about her sense of connection with others?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 1,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": "DIRECT: What emotion did Caroline share after posting an image with symbolic meaning?",
+   "questions": [
+    {
+     "type": "paraphrase",
+     "q": "How did Caroline describe the positive feelings she experienced during the event?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did Caroline say about the support she received from others?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might Caroline have shared a photo of a symbolic image?"
+    },
+    {
+     "type": "indirect",
+     "q": "What does Caroline's message suggest about her sense of connection with others?"
+    },
+    {
+     "type": "direct",
+     "q": "What emotion did Caroline share after posting an image with symbolic meaning?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 183,
+   "raw": "DIRECT: What made Caroline feel proud during their experience?  \nPARAPHRASE: What emotion did Caroline notice in their mentee during the interaction?  \nPARAPHRASE: What did Caroline value most about the support they provided?  \nINDIRECT: Why did Caroline consider their experience meaningful?  \nINDIRECT: What kind of impact did the support have on the person they helped?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What made Caroline feel proud during their experience?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What emotion did Caroline notice in their mentee during the interaction?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did Caroline value most about the support they provided?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why did Caroline consider their experience meaningful?"
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of impact did the support have on the person they helped?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 197,
+   "raw": "DIRECT: What event did Caroline's group participate in recently?  \nPARAPHRASE: What activity did Caroline mention that involved public expression of support?  \nPARAPHRASE: What did Caroline say about the impact of a recent public gathering?  \nINDIRECT: Why might Caroline feel hopeful about future progress?  \nINDIRECT: What kind of public display did many people engage in during the event?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What event did Caroline's group participate in recently?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What activity did Caroline mention that involved public expression of support?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did Caroline say about the impact of a recent public gathering?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might Caroline feel hopeful about future progress?"
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of public display did many people engage in during the event?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 207,
+   "raw": "DIRECT: What did Melanie see in the sky that made her feel connected to something large?  \nPARAPHRASE: What celestial event did Melanie experience on July 20, 2023?  \nPARAPHRASE: What unusual sight did Melanie capture in a photo during the meteor shower?  \nINDIRECT: Why did Caroline respond with admiration to Melanie's message?  \nINDIRECT: What might have made Melanie feel like they were part of something significant?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Melanie see in the sky that made her feel connected to something large?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What celestial event did Melanie experience on July 20, 2023?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What unusual sight did Melanie capture in a photo during the meteor shower?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why did Caroline respond with admiration to Melanie's message?"
+    },
+    {
+     "type": "indirect",
+     "q": "What might have made Melanie feel like they were part of something significant?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 215,
+   "raw": "DIRECT: Where did Melanie and her family enjoy a joyful gathering?  \nPARAPHRASE: What event did Melanie attend that involved entertainment and family?  \nPARAPHRASE: What emotion did Melanie feel while watching her children during a festive occasion?  \nINDIRECT: Why might Melanie feel grateful after a family event?  \nINDIRECT: Who did Melanie share a memorable experience with recently?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "Where did Melanie and her family enjoy a joyful gathering?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What event did Melanie attend that involved entertainment and family?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What emotion did Melanie feel while watching her children during a festive occasion?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might Melanie feel grateful after a family event?"
+    },
+    {
+     "type": "indirect",
+     "q": "Who did Melanie share a memorable experience with recently?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 244,
+   "raw": "DIRECT: Who does Caroline feel is supportive during difficult times?  \nPARAPHRASE: What does Caroline value about Melanie's presence in her life?  \nPARAPHRASE: How does Caroline express gratitude for Melanie's support?  \nINDIRECT: What might Melanie provide that helps Caroline cope with challenges?  \nINDIRECT: Why does Caroline mention feeling grateful in her message?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "Who does Caroline feel is supportive during difficult times?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What does Caroline value about Melanie's presence in her life?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How does Caroline express gratitude for Melanie's support?"
+    },
+    {
+     "type": "indirect",
+     "q": "What might Melanie provide that helps Caroline cope with challenges?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why does Caroline mention feeling grateful in her message?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 248,
+   "raw": "DIRECT: What did Caroline suggest as an alternative to a family outing?  \nPARAPHRASE: What did Caroline propose as a way to spend time together without others?  \nPARAPHRASE: What activity did Caroline mention as a way to spend time in nature?  \nINDIRECT: Why might Caroline suggest spending time alone together?  \nINDIRECT: What did Caroline ask Melanie about in her message?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Caroline suggest as an alternative to a family outing?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did Caroline propose as a way to spend time together without others?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What activity did Caroline mention as a way to spend time in nature?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might Caroline suggest spending time alone together?"
+    },
+    {
+     "type": "indirect",
+     "q": "What did Caroline ask Melanie about in her message?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 258,
+   "raw": "DIRECT: What did Melanie share in a photo related to Oliver?  \nPARAPHRASE: What unusual action did Oliver take with Melanie's belongings?  \nPARAPHRASE: What activity did Melanie describe involving a farm animal?  \nINDIRECT: Why might Melanie think Oliver is amusing?  \nINDIRECT: What kind of animal is associated with the photos shared?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Melanie share in a photo related to Oliver?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What unusual action did Oliver take with Melanie's belongings?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What activity did Melanie describe involving a farm animal?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might Melanie think Oliver is amusing?"
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of animal is associated with the photos shared?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 261,
+   "raw": "DIRECT: What did Melanie share with Caroline in the photo?  \nPARAPHRASE: What artistic skill did Melanie demonstrate in her shared image?  \nPARAPHRASE: What subject did Melanie focus on in her recent artwork?  \nINDIRECT: Why did Caroline express admiration for Melanie's creation?  \nINDIRECT: What aspect of Melanie's work impressed Caroline?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Melanie share with Caroline in the photo?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What artistic skill did Melanie demonstrate in her shared image?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What subject did Melanie focus on in her recent artwork?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why did Caroline express admiration for Melanie's creation?"
+    },
+    {
+     "type": "indirect",
+     "q": "What aspect of Melanie's work impressed Caroline?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 298,
+   "raw": "DIRECT: Who created the drawing of the flowers on the table?  \nPARAPHRASE: Which artist shared a visual representation of a floral arrangement?  \nPARAPHRASE: What medium did Caroline use to capture a moment of beauty?  \nINDIRECT: Why might Caroline feel that art helps her express emotions?  \nINDIRECT: What kind of image did Caroline send to show her appreciation?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "Who created the drawing of the flowers on the table?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "Which artist shared a visual representation of a floral arrangement?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What medium did Caroline use to capture a moment of beauty?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might Caroline feel that art helps her express emotions?"
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of image did Caroline send to show her appreciation?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 316,
+   "raw": "DIRECT: What event is Caroline planning to organize for children?  \nPARAPHRASE: What activity is Caroline excited about that involves children showcasing their abilities?  \nPARAPHRASE: What kind of event will allow children to express themselves in a fun way?  \nINDIRECT: Why might the children involved feel a sense of accomplishment after the event?  \nINDIRECT: What kind of positive emotion might the participants experience during the event?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What event is Caroline planning to organize for children?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What activity is Caroline excited about that involves children showcasing their abilities?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What kind of event will allow children to express themselves in a fun way?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might the children involved feel a sense of accomplishment after the event?"
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of positive emotion might the participants experience during the event?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 386,
+   "raw": "DIRECT: How did the children react during the accident?  \nPARAPHRASE: What did the kids understand about the situation?  \nPARAPHRASE: How did the family help the children cope with the incident?  \nINDIRECT: What might the children have learned from the experience?  \nINDIRECT: What does the family's response suggest about the children's resilience?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "How did the children react during the accident?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did the kids understand about the situation?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How did the family help the children cope with the incident?"
+    },
+    {
+     "type": "indirect",
+     "q": "What might the children have learned from the experience?"
+    },
+    {
+     "type": "indirect",
+     "q": "What does the family's response suggest about the children's resilience?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 388,
+   "raw": "DIRECT: What quality do Melanie's children possess that she admires?  \nPARAPHRASE: How do Melanie's children help her maintain hope during difficult times?  \nPARAPHRASE: What positive trait does Melanie say she would like to have, but feels she lacks?  \nINDIRECT: Why does Melanie feel inspired by the way her children handle challenges?  \nINDIRECT: What kind of support do Melanie's children provide her emotionally?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What quality do Melanie's children possess that she admires?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How do Melanie's children help her maintain hope during difficult times?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What positive trait does Melanie say she would like to have, but feels she lacks?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why does Melanie feel inspired by the way her children handle challenges?"
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of support do Melanie's children provide her emotionally?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 401,
+   "raw": "DIRECT: What does Caroline think about the experience Melanie described?  \nPARAPHRASE: How does Caroline feel about the time Melanie spends with her family?  \nPARAPHRASE: What sensory details does Caroline associate with Melanie's experience?  \nINDIRECT: Why might Melanie enjoy the time she spends in nature with her family?  \nINDIRECT: What does Caroline value about the time Melanie shares with her family?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What does Caroline think about the experience Melanie described?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How does Caroline feel about the time Melanie spends with her family?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What sensory details does Caroline associate with Melanie's experience?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might Melanie enjoy the time she spends in nature with her family?"
+    },
+    {
+     "type": "indirect",
+     "q": "What does Caroline value about the time Melanie shares with her family?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 456,
+   "raw": "DIRECT: What is Jon working on that involves both effort and anticipation?  \nPARAPHRASE: What project is Jon preparing for with a blend of enthusiasm and worry?  \nPARAPHRASE: What is Jon trying to accomplish that requires careful planning?  \nINDIRECT: Why does Jon feel confident about the outcome of his current project?  \nINDIRECT: What is Jon hoping to achieve by investing time and effort into this endeavor?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What is Jon working on that involves both effort and anticipation?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What project is Jon preparing for with a blend of enthusiasm and worry?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What is Jon trying to accomplish that requires careful planning?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why does Jon feel confident about the outcome of his current project?"
+    },
+    {
+     "type": "indirect",
+     "q": "What is Jon hoping to achieve by investing time and effort into this endeavor?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 469,
+   "raw": "DIRECT: What did Gina do to personalize her store?  \nPARAPHRASE: Which elements did Gina select to enhance the store's appearance?  \nPARAPHRASE: How did Gina ensure the store feels welcoming to customers?  \nINDIRECT: Why might customers feel more at ease in Gina's store?  \nINDIRECT: What factor contributed to the store's stylish appearance?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Gina do to personalize her store?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "Which elements did Gina select to enhance the store's appearance?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How did Gina ensure the store feels welcoming to customers?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might customers feel more at ease in Gina's store?"
+    },
+    {
+     "type": "indirect",
+     "q": "What factor contributed to the store's stylish appearance?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 470,
+   "raw": "DIRECT: What is Gina's main goal for her store's atmosphere?  \nPARAPHRASE: What does Gina aim to provide for her visitors in her store?  \nPARAPHRASE: How does Gina hope customers will respond to her store's design?  \nINDIRECT: Why does Gina focus on the store's environment?  \nINDIRECT: What kind of impression does Gina want to leave on her customers?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 1,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": "INDIRECT: What effect does Gina hope her store's design will have on visitors?",
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What is Gina's main goal for her store's atmosphere?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What does Gina aim to provide for her visitors in her store?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How does Gina hope customers will respond to her store's design?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why does Gina focus on the store's environment?"
+    },
+    {
+     "type": "indirect",
+     "q": "What effect does Gina hope her store's design will have on visitors?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 494,
+   "raw": "DIRECT: Who encouraged Jon to keep pursuing his goals?  \nPARAPHRASE: What support did Gina offer Jon as he worked toward his aspirations?  \nPARAPHRASE: How did Gina express confidence in Jon's ability to achieve his goals?  \nINDIRECT: What kind of relationship does Gina have with Jon based on their conversation?  \nINDIRECT: What message did Gina send to Jon to motivate him during his journey?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "Who encouraged Jon to keep pursuing his goals?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What support did Gina offer Jon as he worked toward his aspirations?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How did Gina express confidence in Jon's ability to achieve his goals?"
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of relationship does Gina have with Jon based on their conversation?"
+    },
+    {
+     "type": "indirect",
+     "q": "What message did Gina send to Jon to motivate him during his journey?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 523,
+   "raw": "NONE",
+   "unreadable": 0,
+   "none": true,
+   "written": 0,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [],
+   "dropped": []
+  },
+  {
+   "cid": 547,
+   "raw": "DIRECT: What did Gina say made a big difference for Jon?  \nPARAPHRASE: How did Gina feel about being involved in Jon's success?  \nPARAPHRASE: What did Gina mention about contributing to Jon's goals?  \nINDIRECT: Why did Gina think being there for Jon was meaningful?  \nINDIRECT: What kind of impact did Gina feel she had on Jon's journey?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Gina say made a big difference for Jon?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How did Gina feel about being involved in Jon's success?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did Gina mention about contributing to Jon's goals?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why did Gina think being there for Jon was meaningful?"
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of impact did Gina feel she had on Jon's journey?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 577,
+   "raw": "DIRECT: What did Jon share in response to Gina's message?  \nPARAPHRASE: What location feature is visible in the image Jon sent?  \nPARAPHRASE: What kind of structure is shown in the photo Jon shared?  \nINDIRECT: Why might Gina feel grateful for Jon's support?  \nINDIRECT: What might Jon be implying about his availability?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Jon share in response to Gina's message?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What location feature is visible in the image Jon sent?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What kind of structure is shown in the photo Jon shared?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might Gina feel grateful for Jon's support?"
+    },
+    {
+     "type": "indirect",
+     "q": "What might Jon be implying about his availability?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 580,
+   "raw": "DIRECT: What advice did Gina give to Jon before they parted ways?  \nPARAPHRASE: What encouragement did Gina offer Jon as she said goodby?  \nPARAPHRASE: What positive message did Gina send to Jon before ending the conversation?  \nINDIRECT: Why did Gina feel it was important to send a motivational message?  \nINDIRECT: What kind of support did Gina provide to Jon before they said goodby?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What advice did Gina give to Jon before they parted ways?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What encouragement did Gina offer Jon as she said goodby?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What positive message did Gina send to Jon before ending the conversation?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why did Gina feel it was important to send a motivational message?"
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of support did Gina provide to Jon before they said goodby?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 588,
+   "raw": "DIRECT: What activity does Gina recall being enjoyable in a past setting?  \nPARAPHRASE: What does Gina think is a positive outlet for Jon's emotions?  \nPARAPHRASE: How did Jon feel about others' opinions before embracing dance?  \nINDIRECT: Why might Gina have shared a photo of dancers?  \nINDIRECT: What does Gina believe is important for Jon's well-being?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What activity does Gina recall being enjoyable in a past setting?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What does Gina think is a positive outlet for Jon's emotions?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How did Jon feel about others' opinions before embracing dance?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might Gina have shared a photo of dancers?"
+    },
+    {
+     "type": "indirect",
+     "q": "What does Gina believe is important for Jon's well-being?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 600,
+   "raw": "DIRECT: What does Gina suggest doing to stay motivated during tough times?  \nPARAPHRASE: How does Gina use others to help her stay driven when facing difficulties?  \nPARAPHRASE: What activity does Gina do to release stress during hard times?  \nINDIRECT: Why might Gina feel that setbacks can lead to positive outcomes?  \nINDIRECT: What might Jon be struggling with in his work that Gina is offering help for?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What does Gina suggest doing to stay motivated during tough times?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How does Gina use others to help her stay driven when facing difficulties?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What activity does Gina do to release stress during hard times?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might Gina feel that setbacks can lead to positive outcomes?"
+    },
+    {
+     "type": "indirect",
+     "q": "What might Jon be struggling with in his work that Gina is offering help for?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 641,
+   "raw": "DIRECT: What project is Jon focusing on at the moment?  \nPARAPHRASE: What task is Jon managing with a structured approach?  \nPARAPHRASE: What activity is Jon using to stay on track with his goals?  \nINDIRECT: Why might Jon benefit from a structured way to manage his tasks?  \nINDIRECT: What kind of system is Jon using to stay focused on his goals?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What project is Jon focusing on at the moment?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What task is Jon managing with a structured approach?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What activity is Jon using to stay on track with his goals?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might Jon benefit from a structured way to manage his tasks?"
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of system is Jon using to stay focused on his goals?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 660,
+   "raw": "DIRECT: What purpose is Jon putting the shared item to?  \nPARAPHRASE: How does Jon keep himself focused on personal development?  \nPARAPHRASE: What does Jon do with the item to manage his progress?  \nINDIRECT: Why did Jon share a photo of the item with Gina?  \nINDIRECT: What kind of tool does Jon rely on for self-management?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What purpose is Jon putting the shared item to?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How does Jon keep himself focused on personal development?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What does Jon do with the item to manage his progress?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why did Jon share a photo of the item with Gina?"
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of tool does Jon rely on for self-management?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 691,
+   "raw": "DIRECT: Who supported Jon during his challenging time?  \nPARAPHRASE: How did Gina's presence affect Jon's determination?  \nPARAPHRASE: What assurance did Jon receive from Gina before his challenge?  \nINDIRECT: Why did Jon feel more confident in his ability to succeed?  \nINDIRECT: What kind of relationship does Gina have with Jon?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "Who supported Jon during his challenging time?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How did Gina's presence affect Jon's determination?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What assurance did Jon receive from Gina before his challenge?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why did Jon feel more confident in his ability to succeed?"
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of relationship does Gina have with Jon?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 701,
+   "raw": "DIRECT: What does Jon plan to do the day after his conversation with Gina?  \nPARAPHRASE: What emotion is Jon trying to hold onto after working hard for an event?  \nPARAPHRASE: How does Jon feel about the support he has received from Gina?  \nINDIRECT: Why might Jon be feeling particularly grateful during this time?  \nINDIRECT: Who has been a source of encouragement for Jon in his journey?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What does Jon plan to do the day after his conversation with Gina?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What emotion is Jon trying to hold onto after working hard for an event?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How does Jon feel about the support he has received from Gina?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might Jon be feeling particularly grateful during this time?"
+    },
+    {
+     "type": "indirect",
+     "q": "Who has been a source of encouragement for Jon in his journey?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 705,
+   "raw": "DIRECT: Where is Jon planning to celebrate with Gina?  \nPARAPHRASE: What event is Gina looking forward to attending with Jon?  \nPARAPHRASE: What kind of celebration is Jon excited about happening soon?  \nINDIRECT: Why might Gina feel confident about their upcoming plans?  \nINDIRECT: What kind of occasion is Jon preparing for with Gina?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "Where is Jon planning to celebrate with Gina?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What event is Gina looking forward to attending with Jon?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What kind of celebration is Jon excited about happening soon?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might Gina feel confident about their upcoming plans?"
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of occasion is Jon preparing for with Gina?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 727,
+   "raw": "DIRECT: What message did Gina send to encourage Jon?  \nPARAPHRASE: What visual reminder did Gina share to inspire Jon's persistence?  \nPARAPHRASE: What advice did Gina give to Jon about staying committed?  \nINDIRECT: Why did Gina include a photo in her message to Jon?  \nINDIRECT: What action did Gina suggest Jon take when facing challenges?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What message did Gina send to encourage Jon?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What visual reminder did Gina share to inspire Jon's persistence?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What advice did Gina give to Jon about staying committed?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why did Gina include a photo in her message to Jon?"
+    },
+    {
+     "type": "indirect",
+     "q": "What action did Gina suggest Jon take when facing challenges?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 731,
+   "raw": "DIRECT: What did Gina share in a photo related to her work?  \nPARAPHRASE: What kind of opportunity did Gina receive in the fashion industry?  \nPARAPHRASE: How does Gina feel about the attention she's received?  \nINDIRECT: Why might Gina be feeling overwhelmed with her current situation?  \nINDIRECT: Who might be interested in Gina's work based on her recent experience?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Gina share in a photo related to her work?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What kind of opportunity did Gina receive in the fashion industry?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How does Gina feel about the attention she's received?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might Gina be feeling overwhelmed with her current situation?"
+    },
+    {
+     "type": "indirect",
+     "q": "Who might be interested in Gina's work based on her recent experience?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 746,
+   "raw": "DIRECT: What did Jon share in a photo to show his determination?  \nPARAPHRASE: What visual message did Jon send to show his commitment to his goals?  \nPARAPHRASE: How did Jon express gratitude for Gina's support in his response?  \nINDIRECT: What might Gina have been encouraging Jon to do in her message?  \nINDIRECT: What does Jon's response suggest about his relationship with Gina?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Jon share in a photo to show his determination?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What visual message did Jon send to show his commitment to his goals?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How did Jon express gratitude for Gina's support in his response?"
+    },
+    {
+     "type": "indirect",
+     "q": "What might Gina have been encouraging Jon to do in her message?"
+    },
+    {
+     "type": "indirect",
+     "q": "What does Jon's response suggest about his relationship with Gina?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 769,
+   "raw": "DIRECT: What did Jon express about working with Gina?  \nPARAPHRASE: What did Jon say about their partnership being successful?  \nPARAPHRASE: What did Jon mention as a goal for their work together?  \nINDIRECT: Why did Jon mention looking forward to their work?  \nINDIRECT: What did Jon imply about the potential of their project?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Jon express about working with Gina?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did Jon say about their partnership being successful?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did Jon mention as a goal for their work together?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why did Jon mention looking forward to their work?"
+    },
+    {
+     "type": "indirect",
+     "q": "What did Jon imply about the potential of their project?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 780,
+   "raw": "DIRECT: What did Gina mention about the importance of a creative space for dancers?  \nPARAPHRASE: How did Gina feel during her dance class with friends?  \nPARAPHRASE: What does Jon hope will happen with his studio in the future?  \nINDIRECT: Why did Gina share a photo of dancers in ballet costumes?  \nINDIRECT: What does Jon value about his studio's purpose?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Gina mention about the importance of a creative space for dancers?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How did Gina feel during her dance class with friends?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What does Jon hope will happen with his studio in the future?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why did Gina share a photo of dancers in ballet costumes?"
+    },
+    {
+     "type": "indirect",
+     "q": "What does Jon value about his studio's purpose?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 789,
+   "raw": "DIRECT: Where did John go on his recent trip with family?  \nPARAPHRASE: What activity did John participate in with relatives recently?  \nPARAPHRASE: Who joined John on his recent journey?  \nINDIRECT: Why did John mention returning from a trip recently?  \nINDIRECT: What kind of event did John recently attend with family?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "Where did John go on his recent trip with family?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What activity did John participate in with relatives recently?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "Who joined John on his recent journey?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why did John mention returning from a trip recently?"
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of event did John recently attend with family?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 802,
+   "raw": "DIRECT: What did Maria suggest John do to help with his next step?  \nPARAPHRASE: Who can John consult to gain assistance and beneficial suggestions?  \nPARAPHRASE: What action did Maria encourage John to take for his upcoming plan?  \nINDIRECT: Why might John need to connect with people in his community?  \nINDIRECT: What kind of help could John receive from those in his area?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Maria suggest John do to help with his next step?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "Who can John consult to gain assistance and beneficial suggestions?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What action did Maria encourage John to take for his upcoming plan?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might John need to connect with people in his community?"
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of help could John receive from those in his area?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 851,
+   "raw": "DIRECT: What unexpected event did John experience on his way home in January 2023?  \nPARAPHRASE: What happened to John's vehicle that caused him to share a photo?  \nPARAPHRASE: How did John feel after facing an unexpected problem on his commute?  \nINDIRECT: Why might John have shared a photo of a personal item after his accident?  \nINDIRECT: What might John need to do to recover from the incident he described?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What unexpected event did John experience on his way home in January 2023?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What happened to John's vehicle that caused him to share a photo?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How did John feel after facing an unexpected problem on his commute?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might John have shared a photo of a personal item after his accident?"
+    },
+    {
+     "type": "indirect",
+     "q": "What might John need to do to recover from the incident he described?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 852,
+   "raw": "DIRECT: What message does John's tattoo display?  \nPARAPHRASE: What advice does John's tattoo offer during challenging moments?  \nPARAPHRASE: What lesson does John want to keep in mind when facing difficulties?  \nINDIRECT: Why did John choose to get this particular tattoo?  \nINDIRECT: How does John plan to cope with future hardships?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What message does John's tattoo display?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What advice does John's tattoo offer during challenging moments?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What lesson does John want to keep in mind when facing difficulties?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why did John choose to get this particular tattoo?"
+    },
+    {
+     "type": "indirect",
+     "q": "How does John plan to cope with future hardships?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 883,
+   "raw": "DIRECT: What inspired Maria to begin her volunteer work?  \nPARAPHRASE: Who in Maria's family encouraged her to help others?  \nPARAPHRASE: How did Maria's relative influence her decision to volunteer?  \nINDIRECT: What emotion does Maria feel when she helps others?  \nINDIRECT: What kind of effect does Maria's volunteering have on others?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What inspired Maria to begin her volunteer work?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "Who in Maria's family encouraged her to help others?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How did Maria's relative influence her decision to volunteer?"
+    },
+    {
+     "type": "indirect",
+     "q": "What emotion does Maria feel when she helps others?"
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of effect does Maria's volunteering have on others?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 983,
+   "raw": "DIRECT: What activity did Maria do that affected her recently?  \nPARAPHRASE: What recent experience made Maria feel connected to others?  \nPARAPHRASE: What did Maria do that made her feel fulfilled in the past week?  \nINDIRECT: Why might Maria feel motivated to help others?  \nINDIRECT: What kind of event helped Maria feel a sense of purpose?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 1,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": "INDIRECT: What kind of event gave Maria a feeling of fulfillment?  \nINDIRECT: What kind of event made Maria feel like her efforts mattered?",
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What activity did Maria do that affected her recently?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What recent experience made Maria feel connected to others?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did Maria do that made her feel fulfilled in the past week?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might Maria feel motivated to help others?"
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of event gave Maria a feeling of fulfillment?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 1015,
+   "raw": "NONE",
+   "unreadable": 0,
+   "none": true,
+   "written": 0,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [],
+   "dropped": []
+  },
+  {
+   "cid": 1037,
+   "raw": "NONE",
+   "unreadable": 0,
+   "none": true,
+   "written": 0,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [],
+   "dropped": []
+  },
+  {
+   "cid": 1054,
+   "raw": "DIRECT: What was Maria's favorite dessert at the gathering?  \nPARAPHRASE: Which treat did Maria enjoy after completing community service?  \nPARAPHRASE: What sweet dish did Maria mention as a source of happiness?  \nINDIRECT: Why did Maria feel a sense of contentment after her activities?  \nINDIRECT: What activity did Maria engage in before enjoying the dessert?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What was Maria's favorite dessert at the gathering?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "Which treat did Maria enjoy after completing community service?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What sweet dish did Maria mention as a source of happiness?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why did Maria feel a sense of contentment after her activities?"
+    },
+    {
+     "type": "indirect",
+     "q": "What activity did Maria engage in before enjoying the dessert?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 1121,
+   "raw": "DIRECT: Did John agree to help Maria with her event?  \nPARAPHRASE: What did John say he would do to support Maria's initiative?  \nPARAPHRASE: How does John plan to find more people to assist with the event?  \nINDIRECT: What attitude does John show toward Maria's request?  \nINDIRECT: What outcome does John hope to achieve by finding more volunteers?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "Did John agree to help Maria with her event?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did John say he would do to support Maria's initiative?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How does John plan to find more people to assist with the event?"
+    },
+    {
+     "type": "indirect",
+     "q": "What attitude does John show toward Maria's request?"
+    },
+    {
+     "type": "indirect",
+     "q": "What outcome does John hope to achieve by finding more volunteers?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 1129,
+   "raw": "DIRECT: What emotion did the photo evoke in Maria?  \nPARAPHRASE: How did the image help Maria find calm in her life?  \nPARAPHRASE: What positive feeling did Maria experience from the photo?  \nINDIRECT: Why did John respond with a message of encouragement?  \nINDIRECT: What kind of moments does John suggest should be valued?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What emotion did the photo evoke in Maria?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How did the image help Maria find calm in her life?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What positive feeling did Maria experience from the photo?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why did John respond with a message of encouragement?"
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of moments does John suggest should be valued?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 1196,
+   "raw": "DIRECT: What memory did Maria share about a trip to Florida?  \nPARAPHRASE: What emotion did Maria feel while taking a photo with her family?  \nPARAPHRASE: What kind of experience did Maria describe that made her feel thankful?  \nINDIRECT: Why might John have shared a photo of a different location?  \nINDIRECT: What kind of feeling did John express about the shared photo?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What memory did Maria share about a trip to Florida?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What emotion did Maria feel while taking a photo with her family?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What kind of experience did Maria describe that made her feel thankful?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might John have shared a photo of a different location?"
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of feeling did John express about the shared photo?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 1241,
+   "raw": "DIRECT: What did Maria admire about John's actions?  \nPARAPHRASE: What did Maria notice John doing that impressed her?  \nPARAPHRASE: How did Maria respond to John's public stance?  \nINDIRECT: Why did Maria express approval of John's behavior?  \nINDIRECT: What kind of action did John take that Maria noticed?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Maria admire about John's actions?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did Maria notice John doing that impressed her?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How did Maria respond to John's public stance?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why did Maria express approval of John's behavior?"
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of action did John take that Maria noticed?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 1276,
+   "raw": "DIRECT: What did Maria agree to do with John?  \nPARAPHRASE: How can small efforts lead to meaningful change in the community?  \nPARAPHRASE: What kind of impact can helping others have on a neighborhood?  \nINDIRECT: Why might John and Maria be working together on a community project?  \nINDIRECT: What kind of influence can individuals have on their surroundings?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Maria agree to do with John?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How can small efforts lead to meaningful change in the community?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What kind of impact can helping others have on a neighborhood?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might John and Maria be working together on a community project?"
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of influence can individuals have on their surroundings?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 1293,
+   "raw": "DIRECT: What did John think about Maria's suggestion for connecting with others?  \nPARAPHRASE: How did John feel about the idea of making time for enjoyable experiences?  \nPARAPHRASE: What did John believe about making time for enjoyable activities?  \nINDIRECT: Why might John think it's important to make time for enjoyable activities?  \nINDIRECT: What might John suggest to someone who wants to enjoy life more?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did John think about Maria's suggestion for connecting with others?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How did John feel about the idea of making time for enjoyable experiences?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did John believe about making time for enjoyable activities?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might John think it's important to make time for enjoyable activities?"
+    },
+    {
+     "type": "indirect",
+     "q": "What might John suggest to someone who wants to enjoy life more?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 1321,
+   "raw": "DIRECT: What did John share in a photo to illustrate his experience?  \nPARAPHRASE: What did John say about the impact of his new role on his perspective?  \nPARAPHRASE: What did John and others do during their initial experience in the new job?  \nINDIRECT: Why did John say his experience has been rewarding despite the challenges?  \nINDIRECT: What kind of activity did John and others participate in during their early days?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did John share in a photo to illustrate his experience?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did John say about the impact of his new role on his perspective?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did John and others do during their initial experience in the new job?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why did John say his experience has been rewarding despite the challenges?"
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of activity did John and others participate in during their early days?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 1349,
+   "raw": "DIRECT: Who praised John for his efforts in educating children about veterans?  \nPARAPHRASE: What did Maria commend John for in terms of his work with youth?  \nPARAPHRASE: How did Maria express her approval of John's activities?  \nINDIRECT: What might John be hoping to achieve through his educational efforts?  \nINDIRECT: Why might Maria believe John's work is essential for society?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "Who praised John for his efforts in educating children about veterans?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did Maria commend John for in terms of his work with youth?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How did Maria express her approval of John's activities?"
+    },
+    {
+     "type": "indirect",
+     "q": "What might John be hoping to achieve through his educational efforts?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why might Maria believe John's work is essential for society?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 1369,
+   "raw": "NONE",
+   "unreadable": 0,
+   "none": true,
+   "written": 0,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [],
+   "dropped": []
+  },
+  {
+   "cid": 1414,
+   "raw": "DIRECT: What is the name of Maria's new puppy?  \nPARAPHRASE: Which new pet has brought joy to Maria's life recently?  \nPARAPHRASE: How does the new pet interact with the existing animals?  \nINDIRECT: Why did Maria share a photo of the new pet?  \nINDIRECT: What positive effect has the new pet had on Maria's daily routine?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 1,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": "DIRECT: What is the title of Maria's new puppy?  \nPARAPHRASE: Which new pet has brought joy to Maria's life recently?  \nPARAPHRASE: How does the new pet interact with the existing animals?  \nINDIRECT: Why did Maria share a photo of the new pet?  \nINDIRECT: What positive effect has the new pet had on Maria's daily routine?",
+   "questions": [
+    {
+     "type": "paraphrase",
+     "q": "Which new pet has brought joy to Maria's life recently?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "How does the new pet interact with the existing animals?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why did Maria share a photo of the new pet?"
+    },
+    {
+     "type": "indirect",
+     "q": "What positive effect has the new pet had on Maria's daily routine?"
+    },
+    {
+     "type": "direct",
+     "q": "What is the title of Maria's new puppy?"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "cid": 1428,
+   "raw": "DIRECT: What family event is shown in the shared photo?  \nPARAPHRASE: What kind of gathering did John's family participate in recently?  \nPARAPHRASE: What kind of bonding moment did John's family experience recently?  \nINDIRECT: Why did John mention his family as supportive during difficult times?  \nINDIRECT: What kind of shared experience did John's family have recently?",
+   "unreadable": 0,
+   "none": false,
+   "written": 5,
+   "rewritten": 0,
+   "dropped_copy": 0,
+   "dropped_duplicate": 0,
+   "retry_raw": null,
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What family event is shown in the shared photo?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What kind of gathering did John's family participate in recently?"
+    },
+    {
+     "type": "paraphrase",
+     "q": "What kind of bonding moment did John's family experience recently?"
+    },
+    {
+     "type": "indirect",
+     "q": "Why did John mention his family as supportive during difficult times?"
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of shared experience did John's family have recently?"
+    }
+   ],
+   "dropped": []
+  }
+ ]
+}

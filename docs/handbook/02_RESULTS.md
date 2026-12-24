@@ -12,6 +12,7 @@
 | Stream learning (§5–8) | **current**; confirmation in §8, teacher exploration in §14, five passes in §15 | `results/stream/` |
 | Teacher exploration (§14) | **current**; no gain with the real teacher | `results/stream/explore_summary.json` |
 | Reranking the top 20 with context (§13) | **confirmed on held-out questions (24 December): A0+A3 is adopted for LoCoMo**; the comparison of formats is on tuning questions | `results/heldout/`, `results/context_rerank/` |
+| Practice questions written by an LLM (§17) | **first pilot failed its check** (24 December); no retrieval result exists | `docs/GENERATED_QUESTIONS_PILOT.md` |
 | θ experiments (§9) | valid, exploration only | `results/theta_0.2/`, `results/theta_0.4/` |
 | Every "+ rerank" row with MiniLM (§10) | **superseded** | `docs/HYBRID_RESULTS.md`, `HYBRID_TABLES.md`, `proggres.md` |
 | A/B learning with the MiniLM reward (§10) | **superseded** by the stream experiments | `results/*_learning*.json` |
@@ -406,7 +407,7 @@ One run, with the rule frozen before (`docs/PLAN_HELDOUT.md`). Mean of SNN seeds
 | | recall@5 | 0.696 | 0.712 | +0.016 [+0.009, +0.024] ✓ | < .001 |
 | | recall@10 | 0.737 | 0.743 | +0.006 [+0.002, +0.011] ✓ | .008 |
 
-- **All four conditions pass in both settings, so by the rule A0+A3 replaces A0 for LoCoMo-type memories.** The default code (`MemoryUnit`) is not changed yet.
+- **All four conditions pass in both settings, so by the rule A0+A3 replaces A0 for LoCoMo-type memories.** It was built into `MemoryUnit` the same day: the same top 10 as this run on 50 of 50 sampled questions, in both settings (`tests/test_default_rerank.py`).
 - **hit@1, same change in all 3 seeds:** 63 questions fixed and 16 broken per conversation; 61 and 16 pooled. Another 17 and 11 questions change in only one or two seeds.
 - hit@1 rises in each of the 7 conversations.
 - **Speed condition:** passed on the approved retest (4.00 s); the first timing had failed (5.35 s). Always report both.
@@ -558,3 +559,24 @@ Source: `results/stream/long/summary.json`, `docs/LONG_STREAM.md` (`hybrid_memor
 - The gate leans on LoCoMo's style: 97% of the right chunks are by the named speaker. The effect on the final answer was not tested.
 
 Sources: `docs/SNN_UNIQUE.md`, `docs/NIGHT_EXPERIMENTS_RESULTS.md`, `results/snn_unique/`, `results/night/`. Reviews: `docs/REVIEW_SNN_UNIQUE.md`, `docs/REVIEW_NIGHT_EXPERIMENTS.md`.
+
+## 17. Practice questions written by an LLM (24 December): first pilot failed
+
+**Idea.** An open LLM (Qwen3-8B-AWQ, on Colab) writes about 5 questions for each stored chunk. The SNN practises on them; a control only adds them to BM25 and dense. The LLM never sees LoCoMo's real questions. The rule was fixed first: `docs/PLAN_GENERATED_QUESTIONS.md`.
+
+**First pilot: 60 chunks, 280 questions. A separate reviewer judged 30 of them.**
+
+| check | found | needed | |
+|---|---|---|---|
+| answered by their own chunk | 19 of 30 (95% interval 46% to 78%) | at least 24 | **failed** |
+| copy a distinctive word | 1 of 30 | at most 3 | passed |
+
+- 7 verdicts were unsure. Counting all of them as good gives 22, so the check fails either way.
+- 8 of the 11 unanswered questions asked about the previous message, because the chunk was only a reaction. 22 of 30 did not point clearly to their own chunk.
+- Part of the cause was the prompt: one of its own examples relied on the previous message.
+- Time: 25 s of writing for 60 chunks, 7 min 14 s with setup.
+- **This says nothing about retrieval.** No real question was used, nothing was scored, the SNN learned nothing.
+
+By the rule the prompt may be improved once. Version 2 of the prompt and rule was frozen before a second pilot (`colab_genq/FROZEN_2.json`); a second fail ends the experiment. **The second pilot has not run yet:** Colab gave no free GPU on 24 December.
+
+Sources: `docs/GENERATED_QUESTIONS_PILOT.md`, `docs/REVIEW_GENERATED_QUESTIONS_PILOT.md`, `colab_genq/out/`.

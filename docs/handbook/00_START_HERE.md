@@ -14,7 +14,7 @@ The research question: can a brain-style associative memory be a good retrieval 
 
 | topic | where it stands | detail |
 |---|---|---|
-| Answering reranker | gte_mb at depth 20; replaced MiniLM-L6 | 02 §4 |
+| Answering reranker | gte_mb at depth 20; replaced MiniLM-L6. **Default in `MemoryUnit` since 24 December**, with context (A0+A3) where a chunk has a date or a previous turn | 02 §4, 01 §2 |
 | Full LIMIT, recall@2 | proposed system 0.961; BM25 + dense 0.919; difference +0.042, p < .001 | 02 §2 |
 | LoCoMo per conversation | hit@1 0.561 vs 0.556, a tie; recall@5 +0.018 and recall@10 +0.023, both significant | 02 §1 |
 | LoCoMo pooled | hit@1 0.554 vs 0.559; a tie on all three metrics | 02 §1 |
@@ -25,7 +25,7 @@ The research question: can a brain-style associative memory be a good retrieval 
 | Best learning result | With the oracle (gold-label) teacher, fused recall@20 +0.030, p .0005. With the real teacher +0.010, not significant | 02 §8 |
 | Unseen conversation | No transfer to the fused list or the answer | 02 §8 |
 | Learning for five passes | No gain shown over one pass | 02 §15 |
-| Reranking with context (A0+A3) | **confirmed on 1,152 held-out LoCoMo questions:** hit@1 .561 → .604 per conversation, .554 → .597 pooled (✓). 4.00 s per question on a rested laptop, 5.35 s right after heavy work. Adopted for LoCoMo by the rule; not yet in the default code | 02 §13 |
+| Reranking with context (A0+A3) | **confirmed on 1,152 held-out LoCoMo questions:** hit@1 .561 → .604 per conversation, .554 → .597 pooled (✓). 4.00 s per question on a rested laptop, 5.35 s right after heavy work. Adopted for LoCoMo by the rule and built into `MemoryUnit` | 02 §13 |
 | **What the SNN adds on LoCoMo** | about the same as a plain third list from the same embedding, without neurons (tuning questions) | 02 §16 |
 
 Sources: `results/gte_mb/tests.json`, `results/stream/pilot_summary.json`, `results/stream/confirm_summary.json` (all checked).
@@ -36,7 +36,7 @@ Sources: `results/gte_mb/tests.json`, `results/stream/pilot_summary.json`, `resu
 
 ## Three things that catch newcomers
 
-1. **The live class still uses the old parts.** `MemoryUnit` in `hybrid_memory/memory_unit.py` uses the old reward rule, and `TextReranker` defaults to MiniLM. gte_mb and the new teacher are wired only into the experiment code. See 04 §2.
+1. **`MemoryUnit` changed on 24 December.** It now reranks the top 20 with gte_mb and A0+A3, and learning is off by default. `reranker="minilm"` gives the old behaviour. The old benchmark scripts (`hybrid_benchmark`, `learning`) still use MiniLM, so the old tables can be reproduced. See 01 §2 and 04 §2.
 2. **Many docs are from the MiniLM era (2–3 December).** Their retrieval-only numbers still hold. Their "+ rerank" and learning numbers are superseded.
 3. **Conversation numbers differ by one between docs.** Code and the newer docs count from 0, older docs from 1. See 05, "Conversation numbering".
 
@@ -83,10 +83,10 @@ Status: **current** = trust it; **partly** = some parts superseded; **superseded
 | `docs/traces/trace_learn_limit_oracle.txt` | the same with the oracle reward | valid example |
 | `docs/traces/trace_learn_locomo.txt` | one learning step on LoCoMo, old reranker reward | **superseded** teacher; update rule valid |
 | `docs/traces/trace_learn_locomo_oracle.txt` | the same with the oracle reward | valid example |
-| `CLAUDE.md` | agent notes: pointers to this handbook, TPAM code, data, commands | **current** (updated 23 December) |
+| `CLAUDE.md` | agent notes: pointers to this handbook, TPAM code, data, commands | **current** (updated 24 December) |
 | `PROMPT_2_build_the_hybrid_SNN_memory.md` (git HEAD) | the build specification of the hybrid | history; the design intent is still useful |
 | `TPAM_SNN_project_summary.pdf` (git HEAD) | the TPAM phase: design, steps, results | history |
 | `promet1.pdf` (git HEAD) | first briefing, image-only PDF | history |
-| `README.md` (root) | layout, setup, data and run commands | **partly**: setup valid; findings are MiniLM-era |
+| `README.md` (root) | layout, setup, use of `MemoryUnit`, data and run commands | **current** (updated 24 December); its run commands rebuild the MiniLM-era tables |
 
 **Not found:** `docs/presentation_2026-12-15.pdf`, which the recap cites. The slide deck in the second row has the same date and content, so it is very probably the same file under another name (inferred, not confirmed).

@@ -15,6 +15,12 @@ SQLite table `chunks`, columns in this exact order (extras after them):
 * text_path  the file the offsets refer to: = file_path for plain text, the
              extracted-text sidecar for binary formats (PDF, DOCX).
 * file_hash  SHA-256 hex of the source file (file_path, not the sidecar).
+
+Chunks of a conversation can also have a date and a session. They are kept in
+a small table of their own, `context` (chunk_id, date, session, prev_id), made
+at the first write that needs it, so older stores stay as they are. prev_id is
+the previous turn: the last live chunk stored before it with the same file_path
+and session.
 """
 from __future__ import annotations
 
@@ -44,6 +50,10 @@ CREATE TABLE IF NOT EXISTS chunks (
 CREATE INDEX IF NOT EXISTS chunks_file ON chunks(file_path);
 CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT);
 """
+
+CONTEXT_SCHEMA = (
+    "CREATE TABLE IF NOT EXISTS context (chunk_id INTEGER PRIMARY KEY, date TEXT, session TEXT, prev_id INTEGER)",
+    "CREATE INDEX IF NOT EXISTS context_session ON context(session)")
 
 
 def sha256_file(path) -> str:
@@ -85,10 +95,12 @@ class ChunkStore:
 
     # --------------------------------------------------------------- write
     def add_chunk(self, file_path, start_byte, end_byte, section, file_hash, text,
-                  text_path=None, chunk_id=None, commit=True) -> int:
+                  text_path=None, chunk_id=None, commit=True, date=None, session=None) -> int:
         """Insert one chunk; returns its chunk_id. chunk_id may be given
         explicitly (benchmarks that must match an existing numbering) but must
-        be >= next_id, so ids are never reused."""
+        be >= next_id, so ids are never reused. date (text, as the reranker
+        should read it) and session are optional; only a chunk with a session
+        gets a previous turn."""
         nid = self.next_id
         if chunk_id is None:
             chunk_id = nid
@@ -98,10 +110,22 @@ class ChunkStore:
             f"INSERT INTO chunks ({', '.join(COLUMNS)}) VALUES (?,?,?,?,?,?,?,?,?,?)",
             (int(chunk_id), file_path, int(start_byte), int(end_byte), section, file_hash, text,
              text_path or file_path, 0, time.time()))
+        if date is not None or session is not None:
+            self._add_context(int(chunk_id), file_path, date, session)
         self._set_meta("next_id", int(chunk_id) + 1)
         if commit:
             self.con.commit()
         return int(chunk_id)
+
+    def _add_context(self, chunk_id, file_path, date, session):
+        for sql in CONTEXT_SCHEMA:
+            self.con.execute(sql)
+        prev = self.con.execute(                              # CROSS JOIN: walk back through the session
+            "SELECT c.chunk_id FROM context x CROSS JOIN chunks c ON c.chunk_id = x.chunk_id "
+            "WHERE x.session=? AND c.file_path=? AND c.deleted=0 ORDER BY x.chunk_id DESC LIMIT 1",
+            (session, file_path)).fetchone()                  # session None matches nothing
+        self.con.execute("INSERT INTO context (chunk_id, date, session, prev_id) VALUES (?,?,?,?)",
+                         (chunk_id, date, session, prev and prev[0]))
 
     def add_many(self, rows):
         """rows: iterable of dicts with add_chunk's arguments. One transaction."""
@@ -134,6 +158,21 @@ class ChunkStore:
             for row in self.con.execute(q, part):
                 out[row[0]] = dict(zip(COLUMNS, row))
         return [out[c] for c in ids if c in out]
+
+    def context(self, chunk_ids) -> dict:
+        """{chunk_id: (date, text of the previous turn)}; None for what is
+        missing, also when the previous turn was deleted."""
+        out = {int(c): (None, None) for c in chunk_ids}
+        if self.con.execute("SELECT 1 FROM sqlite_master WHERE name='context'").fetchone() is None:
+            return out                                        # no chunk here ever had a date or session
+        ids = list(out)
+        for start in range(0, len(ids), 900):
+            part = ids[start:start + 900]
+            for c, date, prev in self.con.execute(
+                    "SELECT x.chunk_id, x.date, p.text FROM context x LEFT JOIN chunks p "
+                    f"ON p.chunk_id = x.prev_id AND p.deleted=0 WHERE x.chunk_id IN ({','.join('?' * len(part))})", part):
+                out[c] = (date, prev)
+        return out
 
     def iter_live(self):
         for row in self.con.execute(f"SELECT {', '.join(COLUMNS)} FROM chunks WHERE deleted=0 "

@@ -7,9 +7,10 @@ STORE   chunk -> pointer table (text, file, bytes) + embedding + BM25 + SNN wiri
 
 ASK     question + its embedding
           |-- BM25  --\
-          |-- dense ---> RRF -> fused list -> gte_mb reranks the top 20 -> answer chunks
+          |-- dense ---> RRF -> fused list -> gte_mb (A0+A3) reranks the top 20 -> answer chunks
           |-- SNN   --/
-LEARN   fused top 30 or 100 + SNN top 10 -> teacher (+1 / -1) -> SNN synapses change
+LEARN   (off by default)
+        fused top 30 or 100 + SNN top 10 -> teacher (+1 / -1) -> SNN synapses change
 ```
 
 ## 1. Storing a chunk
@@ -23,6 +24,8 @@ Storing is one-shot: each chunk is written once, with no training and no refitti
 2. **Embedding** (`embedding_store.py`). Row i holds the BGE-large-en-v1.5 vector (1,024 numbers) of chunk i.
 3. **BM25 index** (`bm25.py`). Our own Okapi BM25.
 4. **SNN wiring** (`snn_memory.py`). The chunk gets one **address neuron**, with index = `chunk_id`. Synapses go from its feature neurons to that neuron.
+
+**Date and previous turn (optional, since 24 December).** `add_chunks` accepts a `date` and a `session` per chunk. They go to a small separate table (`context`), made only when first needed, so older stores stay unchanged. The previous turn is the last live chunk stored before it with the same file and session. `ingest_file` sets neither.
 
 The SNN stores **no chunk text**, only IDs, weights and feature vocabularies (`tests/test_hybrid_memory.py`, `test_snn_stores_no_text`).
 
@@ -58,6 +61,21 @@ What a chunk is: on LoCoMo one conversation turn; on LIMIT one document; for a f
 ### Reranking
 gte_mb (`Alibaba-NLP/gte-reranker-modernbert-base`, revision f7481e6, fp32, max length 512) reads the question with each of the **fused top 20** and sets the final order. Laptop time per question: 1.13 s on LoCoMo, 3.45 s on LIMIT (`docs/RERANKER_CHOICE.md` §4; checked against pairs/s in `results/reranker_choice/laptop/gte_mb_torch.json`).
 
+**With context (A0+A3), the default in `MemoryUnit`** (`rerank.py`, `ContextReranker`). gte_mb reads each of the 20 chunks twice:
+
+| | what it reads |
+|---|---|
+| A0 | the chunk's text |
+| A3 | `[date] [Before] previous turn, first 60 words \| the chunk's text` |
+
+- Final score = mean of the two z-scores over the 20 chunks; ties go to the smaller `chunk_id`. Same as the held-out check (02 §13).
+- A missing date or previous turn is left out. A chunk with neither has only A0 and is scored once. If no chunk has context (LIMIT, files), this is plain gte_mb.
+- If a pair is longer than 512 tokens, the previous turn is shortened first, never the chunk because of its context.
+- The hits always carry the original text and its pointer. A query returns at most 20 hits unless `rerank_depth` is raised.
+- Time for reranking on LoCoMo: 4.00 s per question on a rested laptop, 5.35 s right after heavy work (02 §13). Not measured again through `MemoryUnit`.
+- Other choices: `reranker="minilm"` (the old system: MiniLM, depth 100, the old reward rule), `None`, or an object of your own.
+- The tuned search settings below are **not** built in; pass them in, as `tests/test_default_rerank.py` does.
+
 ### Tuned settings (`tuning/locomo.json`, `limit.json`, `limit_small.json`)
 
 | setting | n_pop | pop_k | group_norm | gains entity / concept / population | θ | SNN RRF weight | BM25 k1 / b |
@@ -72,7 +90,7 @@ gte_mb (`Alibaba-NLP/gte-reranker-modernbert-base`, revision f7481e6, fp32, max 
 
 ## 3. The teacher rule (current)
 
-Code: `rr_teacher_final.py`. Values: `results/reranker_choice/teacher_final.json` (checked).
+Code: `rr_teacher_final.py`, and the same rule for `MemoryUnit` in `reward.py` (`teacher_rewards`). `MemoryUnit` uses it only with `learning=True` or `query(learn=True)`; the judged set is the fused top `teacher_depth` (30 by default; use 100 for LIMIT) plus the SNN's top 10, always on the raw A0 scores. Values: `results/reranker_choice/teacher_final.json` (checked).
 
 - **Judged set:** the fused top 30 (LoCoMo) or top 100 (LIMIT), plus the SNN's own top 10.
 - gte_mb scores every judged chunk. `z` = the raw score, z-scored within that question's judged set.
@@ -126,24 +144,24 @@ A 1,024 × 1,024 matrix A shifts the **question's** embedding before the sparse 
 | (c) alone | η 0.05, g_A 0.1 | η 0.5, g_A 3 |
 | SNN fusion weight | tuned 0.5 | ×2 in the "x2" conditions |
 
-No learning setting has been adopted as a default. The benchmarks in 02 §1–3 use **no learning**.
+No learning setting has been adopted as a default, and learning is off in `MemoryUnit`, because it has not improved the answers (02 §5, §8). The benchmarks in 02 §1–3 use **no learning**.
 
 ## 5. Code map
 
 ### Storage and retrieval
 | file | what it does |
 |---|---|
-| `chunk_store.py` | SQLite pointer table: add, get, read from source, mark deleted |
+| `chunk_store.py` | SQLite pointer table: add, get, read from source, mark deleted; date and previous turn (`context`) |
 | `prepare_sources.py` | writes the LoCoMo and LIMIT source files and work folders |
 | `embedding_store.py` | the embedding matrix, row = chunk_id |
 | `bm25.py`, `dense.py` | the two standard searches |
 | `snn_memory.py` | `FeatureSNNMemory`: features, wiring, spikes, `feedback`, `simulate_lif` check |
 | `retrievers.py` | builds the three searches; draft defaults `SNN_DEFAULTS`; ablations |
 | `fusion.py` | RRF |
-| `rerank.py` | MiniLM reranker with disk cache (`BenchReranker`) and at run time (`TextReranker`) |
+| `rerank.py` | `ContextReranker`: gte_mb with A0+A3, the default of `MemoryUnit`. MiniLM with disk cache (`BenchReranker`) and at run time (`TextReranker`) |
 | `reranker_zoo.py` | all nine candidate rerankers behind one interface, pinned revisions, per-model caches |
-| `reward.py` | the old reward rule and the oracle |
-| `memory_unit.py` | `MemoryUnit`, the agent-facing class: `ingest_file`, `add_chunks`, `query`, `feedback`, `save`, `load`. **Still uses the old reward rule** (04 §2) |
+| `reward.py` | the gte_mb teacher rule for `MemoryUnit` (`teacher_rewards`), the old MiniLM rule, the oracle |
+| `memory_unit.py` | `MemoryUnit`, the agent-facing class: `ingest_file`, `add_chunks`, `query`, `feedback`, `save`, `load`. Default: gte_mb with A0+A3 on the top 20, learning off |
 
 ### Reranker and teacher choice
 | file | what it does |

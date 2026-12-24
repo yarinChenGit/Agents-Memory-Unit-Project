@@ -22,8 +22,9 @@
 
 ## 2. Known issues
 
-1. **The live-scoring budget covers `LiveCache` only** (all stream runs). It is a total across runs and models, counted in `results/live_budget.json` (`live_budget.py`, added 23 December). **Two gaps, still open:**
+1. **The live-scoring budget covers `LiveCache` only** (all stream runs). It is a total across runs and models, counted in `results/live_budget.json` (`live_budget.py`, added 23 December). **Three gaps, still open:**
    - The MiniLM code in `rerank.py` (`BenchReranker`, used by the old benchmarks, and `TextReranker`, used by `MemoryUnit`) scores on the laptop without counting.
+   - `ContextReranker`, the new default of `MemoryUnit`, scores gte_mb pairs without counting: up to 40 per question, more with learning on.
    - `rr_speed.py` (the speed test) calls the scorer directly and is not counted either.
 
    Before the budget existed:
@@ -31,9 +32,13 @@
    - The miss log holds 3,224 gte_mb pairs over all runs so far, tuning included (checked). `live_gte_mb.npz` holds 3,190 pairs.
 
    Since then, teacher exploration (23 December) has used 121 of the 300 pairs; both counts above are 121 higher now.
-2. **`MemoryUnit` is not up to date.** Its `feedback` calls the old reward rule, `TextReranker` defaults to MiniLM, its default rerank depth is 100, and it uses the plain SNN, not `PlasticSNN`. gte_mb@20 and the new teacher exist only in the experiment code (seen in `memory_unit.py`, `rerank.py`).
+2. **`MemoryUnit` is up to date since 24 December** (gte_mb, A0+A3, new teacher rule, learning off). Still open:
+   - It uses the plain SNN, not `PlasticSNN`, so only word learning is available.
+   - `ingest_file` sets no date or session, so chunks from files are reranked with A0 alone.
+   - The speed through `MemoryUnit`, learning with the real model and other SNN seeds were not tested.
+   - `reward_params` written for the old rule raise an error with gte_mb and learning on.
 3. **Three old files were removed on purpose** (`PROMPT_2_build_the_hybrid_SNN_memory.md`, `TPAM_SNN_project_summary.pdf`, `promet1.pdf`). No code reads them, and `README.md` no longer lists them.
-4. **All work since 3 December is uncommitted:** the reranker, teacher and stream code, their results and docs, and this handbook (`git status`).
+4. **Work up to the held-out check is committed** (`b9d3131`, 24 December). The new default code and the generated-questions work are not (`git status`).
 5. **The word group ignores η on LoCoMo**, because `group_norm` divides it by its own maximum. Tuning η for (b) there is pointless (checked: identical rows in `logs/stream_tune_within.log`).
 6. **The teacher gives mostly −1 on LoCoMo:** about 9 for every correct +1 (`docs/RERANKER_CHOICE.md` §10).
 7. **OneDrive can lock files.** The first timing run died with a `PermissionError` while saving (`logs/stream_time.log`).
@@ -112,4 +117,4 @@ The supervisors' feedback is not recorded: the recap says "[to be added]".
 |---|---|---|
 | 21 | Conversation numbers | older docs and the memory names `conv1`–`conv10` count from 1; code, `RECAP`, `PLAN` and `STREAM_RESULTS.md` count from 0 (05) |
 | 22 | Learning scores in tuning | `tuning/locomo_learning.json` shows 0.845 → 0.848, the walkthrough §6 shows 0.835 → 0.841. No conflict: the JSON value equals the mean of the two halves A′ and B′ in `logs/learning_tune_locomo.log` |
-| 23 | Number of tests | `CLAUDE.md` and `HYBRID_RESULTS.md` say 14. That was before `tests/test_plastic.py`; now 25, with `tests/test_live_budget.py` |
+| 23 | Number of tests | `CLAUDE.md` and `HYBRID_RESULTS.md` say 14. That was before `tests/test_plastic.py`; then 25, with `tests/test_live_budget.py`; now 45, with `tests/test_default_rerank.py` (one of them runs the real model and only when asked) |

@@ -3,11 +3,13 @@
 *Updated 24 December 2026 by the manager.*
 
 ## Running
-Nothing.
+Nothing. **Second pilot of the generated questions: ready and frozen, not run.** Colab refused a free GPU four times on 24 December (usage limit).
 
 ## Finished
 | what | result | questions |
 |---|---|---|
+| **Generated questions, pilot** | **failed its check:** 19 of 30 questions are answered by their own chunk, 24 were needed. Version 2 of prompt and rule is frozen (`colab_genq/FROZEN_2.json`); if the second pilot fails too, the experiment ends. `docs/GENERATED_QUESTIONS_PILOT.md` | none used |
+| **New default in `MemoryUnit`** | **built and tested, not committed:** gte_mb with A0+A3 on the top 20, learning off, MiniLM as an option. Same top 10 as the held-out run (50 of 50, both settings) and as gte_mb alone on LIMIT (50 of 50). Real model: 100 pairs outside the live budget, largest difference 0.000005 | 50 held-out for equality only, 50 LIMIT tuning |
 | **Held-out check of A0+A3** | **passed in both settings, run once:** hit@1 .561 → .604 per conversation, .554 → .597 pooled (✓). A0+A3 is adopted for LoCoMo by the rule. Reviewed: `docs/REVIEW_HELDOUT.md` | 1,152 held-out |
 | **Laptop timing of A0+A3** | **Final: 4.00 s per question on average, within the 5 s limit** (valid retest after 30 quiet minutes). First timing, right after a long job: 5.35 s | 12 tuning |
 | **Long learning, five passes** | **no gain by its rule** (pass 5 - pass 1: -.003, p .68). 1,794 live pairs. Reviewed | H_q and conversation 9, exploratory |
@@ -21,10 +23,10 @@ Nothing.
 ## Open
 - The speaker gate's effect on the final answer (`docs/PLAN_NEXT_TESTS.md`, draft).
 - LongMemEval: the user said wait; nothing downloaded. MemReranker-4B: plan only.
-- A0+A3 is adopted, but the default code (`MemoryUnit`, `TextReranker`) does not use it yet. Changing it needs the user's OK.
+- `ingest_file` sets no date or session, so chunks from files get A0 alone. The speed through `MemoryUnit` was not measured.
 
 ## Waiting for the user
-1. Should A0+A3 with gte_mb be built into the default code?
+1. Commit of the new default code. Second pilot: how to get a GPU (wait, or another way).
 2. Decisions 2, 4, 6 and 7 at the end of `docs/NIGHT_LOG_2026-12-24.md`.
 
 ## Live-scoring budget

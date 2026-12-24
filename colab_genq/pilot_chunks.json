@@ -1,0 +1,927 @@
+[
+ {
+  "cid": 20,
+  "conv": 0,
+  "date": "1:14 pm on 25 May, 2023",
+  "prev": "Caroline: That charity race sounds great, Mel! Making a difference & raising awareness for mental health is super rewarding - I'm really proud of you for taking part!",
+  "text": "Melanie: Thanks, Caroline! The event was really thought-provoking. I'm starting to realize that self-care is really important. It's a journey for me, but when I look after myself, I'm able to better look after my family.",
+  "forbidden": [
+   "able",
+   "better",
+   "event",
+   "realize",
+   "self-care",
+   "starting",
+   "thought-provoking"
+  ]
+ },
+ {
+  "cid": 48,
+  "conv": 0,
+  "date": "7:55 pm on 9 June, 2023",
+  "prev": "Caroline: Yeah, I'm really lucky to have them. They've been there through everything, I've known these friends for 4 years, since I moved from my home country. Their love and help have been so important especially after that tough breakup. I'm super thankful. Who supports you, Mel?",
+  "text": "Melanie: I'm lucky to have my husband and kids; they keep me motivated. [shares a photo: a photo of a man and a little girl standing in front of a waterfall]",
+  "forbidden": [
+   "front",
+   "girl",
+   "husband",
+   "little",
+   "motivated",
+   "standing",
+   "waterfall"
+  ]
+ },
+ {
+  "cid": 71,
+  "conv": 0,
+  "date": "10:37 am on 27 June, 2023",
+  "prev": "Caroline: I'm still figuring out the details, but I'm thinking of working with trans people, helping them accept themselves and supporting their mental health. Last Friday, I went to an LGBTQ+ counseling workshop and it was really enlightening. They talked about different therapeutic methods and how to best work with trans people. Seeing how passionate these pros were about making a safe space for people like me was amazing.",
+  "text": "Melanie: Woah, Caroline, it sounds like you're doing some impressive work. It's inspiring to see your dedication to helping others. What motivated you to pursue counseling?",
+  "forbidden": [
+   "dedication",
+   "impressive",
+   "motivated",
+   "pursue",
+   "woah"
+  ]
+ },
+ {
+  "cid": 111,
+  "conv": 0,
+  "date": "4:33 pm on 12 July, 2023",
+  "prev": "Caroline: Yeah, it's true! Having people who back you makes such a huge difference. It's great to see how far LGBTQ rights have come, but there's still plenty of progress to be made. I wanna help make a difference.",
+  "text": "Melanie: Wow, Caroline. We've come so far, but there's more to do. Your drive to help is awesome! What's your plan to pitch in?",
+  "forbidden": [
+   "come",
+   "drive",
+   "far",
+   "pitch",
+   "plan",
+   "there's",
+   "we've"
+  ]
+ },
+ {
+  "cid": 132,
+  "conv": 0,
+  "date": "4:33 pm on 12 July, 2023",
+  "prev": "Melanie: Thanks, Caroline! This has been great for my mental health. I'm gonna keep it up.",
+  "text": "Caroline: Awesome, Melanie! Mental health's a priority, so make sure you take care of yourself.",
+  "forbidden": [
+   "health's",
+   "priority"
+  ]
+ },
+ {
+  "cid": 144,
+  "conv": 0,
+  "date": "1:51 pm on 15 July, 2023",
+  "prev": "Caroline: That photo is stunning! So glad you bonded over our love of nature. Last Friday I went to a council meeting for adoption. It was inspiring and emotional - so many people wanted to create loving homes for children in need. It made me even more determined to adopt.",
+  "text": "Melanie: Wow, Caroline, way to go! Your future fam will get a kick out of having you. What do you think of these? [shares a photo: a photo of a blue vase with a bouquet of sunflowers and roses]",
+  "forbidden": [
+   "bouquet",
+   "future",
+   "kick",
+   "roses",
+   "sunflowers",
+   "think",
+   "vase"
+  ]
+ },
+ {
+  "cid": 155,
+  "conv": 0,
+  "date": "1:51 pm on 15 July, 2023",
+  "prev": "Melanie: Wow, what an experience! How did it make you feel?",
+  "text": "Caroline: I felt so proud and grateful - the vibes were amazing and it was comforting to know I'm not alone and have a great community around me. [shares a photo: a photo of a rainbow flag on a pole on a carpet]",
+  "forbidden": [
+   "alone",
+   "carpet",
+   "comforting",
+   "flag",
+   "grateful",
+   "know",
+   "pole",
+   "rainbow",
+   "vibes"
+  ]
+ },
+ {
+  "cid": 183,
+  "conv": 0,
+  "date": "2:31 pm on 17 July, 2023",
+  "prev": "Melanie: Wow! What's the best part you remember from it?",
+  "text": "Caroline: Seeing my mentee's face light up when they saw the support was the best! Such a special moment.",
+  "forbidden": [
+   "face",
+   "light",
+   "mentee's",
+   "moment",
+   "saw"
+  ]
+ },
+ {
+  "cid": 197,
+  "conv": 0,
+  "date": "8:56 pm on 20 July, 2023",
+  "prev": "Melanie: Wow, Caroline, your group sounds awesome! Supporting each other and making good things happen - that's so inspiring! Have you been part of any events or campaigns lately?",
+  "text": "Caroline: Last weekend our city held a pride parade! So many people marched through the streets waving flags, holding signs and celebrating love and diversity. I missed it but it was a powerful reminder that we are not alone in this fight for equality and inclusivity. Change is possible!",
+  "forbidden": [
+   "alone",
+   "celebrating",
+   "change",
+   "city",
+   "diversity",
+   "equality",
+   "fight",
+   "flags",
+   "held",
+   "inclusivity",
+   "marched",
+   "missed",
+   "parade",
+   "possible",
+   "powerful",
+   "reminder",
+   "signs",
+   "streets",
+   "waving",
+   "weekend"
+  ]
+ },
+ {
+  "cid": 207,
+  "conv": 0,
+  "date": "8:56 pm on 20 July, 2023",
+  "prev": "Melanie: The sky was so clear and filled with stars, and the meteor shower was amazing - it felt like we were part of something huge and awe-inspiring. [shares a photo: a photo of a plane flying in the sky with a trail of smoke coming out of it]",
+  "text": "Caroline: Wow, Mel. That must've been breathtaking!",
+  "forbidden": [
+   "breathtaking",
+   "must've"
+  ]
+ },
+ {
+  "cid": 215,
+  "conv": 0,
+  "date": "2:24 pm on 14 August, 2023",
+  "prev": null,
+  "text": "Melanie: Hey Caroline! Last night was amazing! We celebrated my daughter's birthday with a concert surrounded by music, joy and the warm summer breeze. Seeing my kids' smiles was so awesome, and I'm so thankful for our special moments together.",
+  "forbidden": [
+   "birthday",
+   "breeze",
+   "celebrated",
+   "concert",
+   "daughter's",
+   "kids'",
+   "music",
+   "night",
+   "smiles",
+   "summer",
+   "surrounded",
+   "warm"
+  ]
+ },
+ {
+  "cid": 244,
+  "conv": 0,
+  "date": "1:50 pm on 17 August, 2023",
+  "prev": "Melanie: Yeah, same here Caroline. You make life's struggles more bearable.",
+  "text": "Caroline: Thanks, Melanie! It means a lot having you in my corner. Appreciate our friendship!",
+  "forbidden": [
+   "corner",
+   "friendship",
+   "means"
+  ]
+ },
+ {
+  "cid": 248,
+  "conv": 0,
+  "date": "1:50 pm on 17 August, 2023",
+  "prev": "Melanie: That was a blast! So much fun with the whole gang! Wanna do a family outing this summer?",
+  "text": "Caroline: Right, it was so much fun! We could do a family outting, or wanna plan something special for this summer, just us two? It'd be a great chance to catch up and explore nature! What do you think?",
+  "forbidden": [
+   "catch",
+   "chance",
+   "explore",
+   "it'd",
+   "outting",
+   "plan",
+   "right",
+   "summer",
+   "think",
+   "wanna"
+  ]
+ },
+ {
+  "cid": 258,
+  "conv": 0,
+  "date": "3:31 pm on 23 August, 2023",
+  "prev": "Caroline: He's so cute! What’s the funniest thing Oliver's done? And sure, check out this pic of him eating parsley! Veggies are his fave! [shares a photo: a photography of a guinea in a cage with hay and hay]",
+  "text": "Melanie: Oliver's hilarious! He hid his bone in my slipper once! Cute, right? Almost as silly as when I got to feed a horse a carrot.  [shares a photo: a photo of a person holding a carrot in front of a horse]",
+  "forbidden": [
+   "almost",
+   "bone",
+   "carrot",
+   "cute",
+   "feed",
+   "front",
+   "hid",
+   "hilarious",
+   "horse",
+   "oliver's",
+   "right",
+   "silly",
+   "slipper"
+  ]
+ },
+ {
+  "cid": 261,
+  "conv": 0,
+  "date": "3:31 pm on 23 August, 2023",
+  "prev": "Melanie: Wow, that sounds great - I agree, they're awesome. Here's a photo of my horse painting I did recently. [shares a photo: a photo of a horse painted on a wooden wall]",
+  "text": "Caroline: Wow, Melanie, that's amazing! Love all the details and how you got the horse's grace and strength. Do you like painting animals?",
+  "forbidden": [
+   "animals",
+   "details",
+   "grace",
+   "horse's"
+  ]
+ },
+ {
+  "cid": 298,
+  "conv": 0,
+  "date": "1:33 pm on 25 August, 2023",
+  "prev": "Caroline: Thanks, Mel! Art gives me so much joy. It helps me show my feelings and freeze gorgeous moments, like a bouquet of flowers.  [shares a photo: a photo of a drawing of a bunch of flowers on a table]",
+  "text": "Melanie: Wow, did you make that? It looks so real!",
+  "forbidden": []
+ },
+ {
+  "cid": 316,
+  "conv": 0,
+  "date": "3:19 pm on 28 August, 2023",
+  "prev": "Melanie: That's great news, Caroline! Love seeing your dedication to helping others. Any specific projects or activities you're looking forward to there?",
+  "text": "Caroline: We're putting together a talent show for the kids next month. I'm looking forward to seeing how much fun everyone has and how proud they'll feel of their talents!",
+  "forbidden": [
+   "everyone",
+   "forward",
+   "month",
+   "next",
+   "putting",
+   "talent",
+   "talents",
+   "they'll",
+   "we're"
+  ]
+ },
+ {
+  "cid": 386,
+  "conv": 0,
+  "date": "6:55 pm on 20 October, 2023",
+  "prev": "Caroline: The kids look so cute, Mel! I bet they bring lots of joy. How did they handle the accident?",
+  "text": "Melanie: Thanks! They were scared but we reassured them and explained their brother would be OK. They're tough kids.",
+  "forbidden": [
+   "brother",
+   "explained",
+   "reassured",
+   "scared"
+  ]
+ },
+ {
+  "cid": 388,
+  "conv": 0,
+  "date": "6:55 pm on 20 October, 2023",
+  "prev": "Caroline: Kids are amazingly resilient in tough situations. They have an amazing ability to bounce back.",
+  "text": "Melanie: They're really amazing. Wish I was that resilient too. But they give me the strength to keep going.",
+  "forbidden": [
+   "resilient",
+   "wish"
+  ]
+ },
+ {
+  "cid": 401,
+  "conv": 0,
+  "date": "6:55 pm on 20 October, 2023",
+  "prev": "Melanie: It's a chance to be present and together. We bond over stories, campfires and nature. It's so peaceful waking up to the sound of birds and the smell of fresh air - it always refreshes my soul.",
+  "text": "Caroline: That's so peaceful and calming, Melanie! I can picture waking up to nature. It's great that you get to spend quality, tranquil time with your family.",
+  "forbidden": [
+   "calming",
+   "peaceful",
+   "picture",
+   "quality",
+   "spend",
+   "tranquil",
+   "waking"
+  ]
+ },
+ {
+  "cid": 456,
+  "conv": 1,
+  "date": "2:32 pm on 29 January, 2023",
+  "prev": "Gina: Sounds great! Marley's perfect; it's got the right amount of grip and movement. Can't wait to see your dance studio done!",
+  "text": "Jon: Yeah, can't wait to see it done! Looking for the right place and getting everything ready has been a mix of exciting and nerve-wracking, but I'm determined to make it work. It'll be worth it!",
+  "forbidden": [
+   "done",
+   "everything",
+   "exciting",
+   "getting",
+   "looking",
+   "mix",
+   "nerve-wracking",
+   "ready"
+  ]
+ },
+ {
+  "cid": 469,
+  "conv": 1,
+  "date": "12:48 am on 1 February, 2023",
+  "prev": "Gina: Thanks! It took a bit of time but I wanted to make the place look like my own style and make my customers feel cozy. I chose furniture that looks great and is comfy too. The chandelier adds a nice glam feel while matching the style of the store.",
+  "text": "Jon: Your store looks great - your customers will be so comfy.",
+  "forbidden": [
+   "comfy"
+  ]
+ },
+ {
+  "cid": 470,
+  "conv": 1,
+  "date": "12:48 am on 1 February, 2023",
+  "prev": "Jon: Your store looks great - your customers will be so comfy.",
+  "text": "Gina: Thanks! Making my spot comfortable and inviting for my customers is key. I want 'em to feel like they're in a cool oasis. Just creating an experience that'll make 'em wanna come back.",
+  "forbidden": [
+   "comfortable",
+   "creating",
+   "em",
+   "experience",
+   "feel",
+   "inviting",
+   "making",
+   "oasis",
+   "that'll",
+   "they're",
+   "wanna",
+   "want"
+  ]
+ },
+ {
+  "cid": 494,
+  "conv": 1,
+  "date": "10:43 am on 4 February, 2023",
+  "prev": "Jon: Thanks! I'm going for my dreams!",
+  "text": "Gina: Absolutely Jon. I'm always here to cheer you on. Make your dreams happen - keep going and believe in yourself. You got this!",
+  "forbidden": [
+   "absolutely",
+   "cheer"
+  ]
+ },
+ {
+  "cid": 523,
+  "conv": 1,
+  "date": "2:35 pm on 16 March, 2023",
+  "prev": "Gina: Thanks, Jon! Appreciate your offer. Since I lost my job at Door Dash, things have been tough. But here's some good news - I've got something to share!",
+  "text": "Jon: Wow, that's awesome! Can't wait to hear it!",
+  "forbidden": []
+ },
+ {
+  "cid": 547,
+  "conv": 1,
+  "date": "7:28 pm on 23 March, 2023",
+  "prev": "Jon: Thanks for being there for me! It's really made a huge difference and it feels great.",
+  "text": "Gina: Glad I could help, Jon! It's nice to be part of something positive. Supporting your dreams is awesome!",
+  "forbidden": [
+   "part",
+   "supporting"
+  ]
+ },
+ {
+  "cid": 577,
+  "conv": 1,
+  "date": "1:26 pm on 3 April, 2023",
+  "prev": "Gina: Thanks, Jon! Appreciate the kind words. <3",
+  "text": "Jon: Sure, I am always there for you! [shares a photo: a photo of a street light on a sidewalk in front of a building]",
+  "forbidden": [
+   "building",
+   "front",
+   "light",
+   "sidewalk",
+   "street"
+  ]
+ },
+ {
+  "cid": 580,
+  "conv": 1,
+  "date": "1:26 pm on 3 April, 2023",
+  "prev": "Jon: Thanks! I won't quit on my dreams. Your words really motivate me. Bye!",
+  "text": "Gina: Bye Jon! You got this! Believe in yourself and keep pushing. Take care!",
+  "forbidden": [
+   "bye",
+   "care"
+  ]
+ },
+ {
+  "cid": 588,
+  "conv": 1,
+  "date": "10:33 am on 9 April, 2023",
+  "prev": "Jon: Thanks a bunch, Gina! You seriously rock. Dancing for me is like a way to express myself and find my happy place. I used to be scared to death of what people would think, but I learnt that my own happiness is the most important thing. It's been tough but also the best thing ever!",
+  "text": "Gina: Yeah, I do remember those dance classes! I used to love spending time in the studio. That photo looks awesome, brings back lots of memories. It's nice to know, dance is still your happy place. [shares a photo: a photo of a group of young women in ballet attire]",
+  "forbidden": [
+   "attire",
+   "ballet",
+   "brings",
+   "classes",
+   "know",
+   "memories",
+   "spending",
+   "still",
+   "used",
+   "women"
+  ]
+ },
+ {
+  "cid": 600,
+  "conv": 1,
+  "date": "11:24 am on 25 April, 2023",
+  "prev": "Jon: Wow, you're awesome for going for it! Setbacks can help us reach our potential, right? I'm having trouble with my business project. Any advice on staying motivated even when times are tough?",
+  "text": "Gina: Yeah Jon! Challenges are awesome for learning and growth. To stay motivated, I think of the big goal and why I'm doing it. I also get help from people who support me. And of course, I dance it out. Do you need advice on anything in particular?",
+  "forbidden": [
+   "big",
+   "challenges",
+   "course",
+   "goal",
+   "growth",
+   "learning",
+   "particular",
+   "think"
+  ]
+ },
+ {
+  "cid": 641,
+  "conv": 1,
+  "date": "7:18 pm on 27 May, 2023",
+  "prev": "Jon: Thanks, Gina! It helps me keep track of ideas and milestones. Gives me a visual of my progress and keeps me organized.",
+  "text": "Gina: Nice idea! Having something visual can help with organizing and motivation. What're you working on currently?",
+  "forbidden": [
+   "currently",
+   "idea",
+   "motivation",
+   "organizing",
+   "visual",
+   "what're"
+  ]
+ },
+ {
+  "cid": 660,
+  "conv": 1,
+  "date": "8:29 pm on 13 June, 2023",
+  "prev": "Gina: Nice one, Jon! How've you been using it?",
+  "text": "Jon: I'm using it to stay organized and motivated. It sets goals, tracks my achievements and helps me find areas to improve. [shares a photo: a photo of a notebook with a calendar on it]",
+  "forbidden": [
+   "achievements",
+   "areas",
+   "calendar",
+   "find",
+   "improve",
+   "notebook",
+   "organized",
+   "sets",
+   "tracks",
+   "using"
+  ]
+ },
+ {
+  "cid": 691,
+  "conv": 1,
+  "date": "9:38 pm on 16 June, 2023",
+  "prev": "Gina: Go, Jon! I'm here for you. Keep going!",
+  "text": "Jon: Knowing you've got my back really helps keep me going. I won't let you down!",
+  "forbidden": [
+   "knowing"
+  ]
+ },
+ {
+  "cid": 701,
+  "conv": 1,
+  "date": "10:04 am on 19 June, 2023",
+  "prev": "Gina: Wow, Jon, you must be so excited! You've come so far since we last talked, and tomorrow's gonna be a blast! All those long nights were worth it - so take some time to savor it. Capture the joy and thrill that dance brings - it's magical!",
+  "text": "Jon: Tomorrow's gonna be an awesome night and I'm not gonna forget a second of it. I put so much into this and I want to savor all the good vibes. Thanks for always having my back. You're the best!",
+  "forbidden": [
+   "forget",
+   "night",
+   "put",
+   "savor",
+   "second",
+   "tomorrow's",
+   "vibes",
+   "want"
+  ]
+ },
+ {
+  "cid": 705,
+  "conv": 1,
+  "date": "10:04 am on 19 June, 2023",
+  "prev": "Gina: I'll be right by your side, Jon. Let's live it up and make some great memories tomorrow. So excited! [shares a photo: a photo of a group of people in a dance studio]",
+  "text": "Jon: Yeah! Let's make some awesome memories tomorrow at the grand opening! [shares a photo: a photo of a man in a native costume is giving another man a high five]",
+  "forbidden": [
+   "another",
+   "costume",
+   "five",
+   "giving",
+   "grand",
+   "high",
+   "man",
+   "memories",
+   "native",
+   "tomorrow"
+  ]
+ },
+ {
+  "cid": 727,
+  "conv": 1,
+  "date": "2:15 pm on 21 June, 2023",
+  "prev": "Jon: Thanks, Gina! Seeing my goals written down on paper really helps keep me motivated and focused on what I have to do. I know it won't be easy, but I'm sure it'll pay off. Thanks for the support!",
+  "text": "Gina: No worries, Jon! When things get rough, keep persevering and keep working hard. You'll get there! Don't quit! [shares a photo: a photo of a sign that says never give up never give up never]",
+  "forbidden": [
+   "persevering",
+   "rough",
+   "says",
+   "sign",
+   "worries",
+   "you'll"
+  ]
+ },
+ {
+  "cid": 731,
+  "conv": 1,
+  "date": "1:25 pm on 9 July, 2023",
+  "prev": null,
+  "text": "Gina: Hey Jon! Long time no chat! How's the dance studio? Last week was wild, I got noticed by fashion editors and it's been amazing but kinda scary. Everything's exciting but it's a lot of pressure to keep going up! [shares a photo: a photo of a mannequin in a room with a wood wall]",
+  "forbidden": [
+   "chat",
+   "editors",
+   "everything's",
+   "exciting",
+   "kinda",
+   "long",
+   "mannequin",
+   "noticed",
+   "pressure",
+   "room",
+   "scary",
+   "wall",
+   "week",
+   "wild",
+   "wood"
+  ]
+ },
+ {
+  "cid": 746,
+  "conv": 1,
+  "date": "1:25 pm on 9 July, 2023",
+  "prev": "Gina: You got this, Jon! Don't let the bumps in the road bring you down. Keep going and make your dreams a reality! I'm rooting for you!",
+  "text": "Jon: Thanks, Gina! Your belief in me means the world. I'm not gonna let anything or anyone stop me. I'll keep pushing and make my dreams come true. Thanks for being a great friend. You rock! [shares a photo: a photo of a chalkboard with a quote written on it]",
+  "forbidden": [
+   "anyone",
+   "belief",
+   "chalkboard",
+   "friend",
+   "quote",
+   "rock",
+   "stop",
+   "true",
+   "world",
+   "written"
+  ]
+ },
+ {
+  "cid": 769,
+  "conv": 1,
+  "date": "5:44 pm on 21 July, 2023",
+  "prev": "Gina: Thanks, Jon! You're awesome. Let's get to work and make your studio shine!",
+  "text": "Jon: Definitely, Gina! Let's make our collaboration awesome and bring some dance magic to the world. Can't wait to see what we can do together!",
+  "forbidden": [
+   "bring",
+   "collaboration",
+   "magic",
+   "world"
+  ]
+ },
+ {
+  "cid": 780,
+  "conv": 1,
+  "date": "6:46 pm on 23 July, 2023",
+  "prev": "Gina: Hah, yeah!) But really having a creative space for dancers is so important. Last Friday at dance class with a group of friends I felt it. Your studio will be a go-to spot for self-expression. Keep up the good work and don't forget your passion for dance. [shares a photo: a photo of three girls in ballet costumes sitting on a desk]",
+  "text": "Jon: Thanks, Gina! Your words of encouragement keep me motivated. Can't wait 'til my studio starts welcoming dancers of all ages and backgrounds!",
+  "forbidden": [
+   "ages",
+   "backgrounds",
+   "starts",
+   "til",
+   "welcoming"
+  ]
+ },
+ {
+  "cid": 789,
+  "conv": 2,
+  "date": "11:01 am on 17 December, 2022",
+  "prev": "Maria: Hey John! Long time no see! What's up?",
+  "text": "John: Hey Maria! Good to see you. Just got back from a family road trip yesterday, it was fun! Anything exciting happening for you?",
+  "forbidden": [
+   "exciting",
+   "happening",
+   "road",
+   "yesterday"
+  ]
+ },
+ {
+  "cid": 802,
+  "conv": 2,
+  "date": "11:01 am on 17 December, 2022",
+  "prev": "John: I'm gonna chat with local leaders and organizations, get support and gather ideas for my next move.",
+  "text": "Maria: Sounds good, John. Let's get support and great ideas from local leaders and organizations. Keep me posted on how your campaign is going.",
+  "forbidden": [
+   "campaign",
+   "ideas",
+   "leaders",
+   "local",
+   "organizations",
+   "posted"
+  ]
+ },
+ {
+  "cid": 851,
+  "conv": 2,
+  "date": "7:06 pm on 9 January, 2023",
+  "prev": "John: Hey Maria, I've been busy with work and family, but last week I had an unexpected incident on my way home. It reminded me how life can throw unexpected troubles our way. [shares a photo: a photo of a car with a broken windshield and a broken windshield]",
+  "text": "Maria: Oh John, that sounds tough. I'm glad you're alright. Life does throw us some surprises, doesn't it?\n\n [shares a photo: a photo of a tattoo with a quote on it]",
+  "forbidden": [
+   "alright",
+   "doesn't",
+   "quote",
+   "surprises",
+   "tattoo",
+   "throw"
+  ]
+ },
+ {
+  "cid": 852,
+  "conv": 2,
+  "date": "7:06 pm on 9 January, 2023",
+  "prev": "Maria: Oh John, that sounds tough. I'm glad you're alright. Life does throw us some surprises, doesn't it?\n\n [shares a photo: a photo of a tattoo with a quote on it]",
+  "text": "John: Thanks, Maria. This is a reminder to stay strong during tough times.",
+  "forbidden": [
+   "reminder",
+   "strong"
+  ]
+ },
+ {
+  "cid": 883,
+  "conv": 2,
+  "date": "1:17 pm on 28 January, 2023",
+  "prev": "Maria: I started volunteering to help make a difference. My aunt believed in volunteering, and used to help my family out when we were struggling, so I'm inspired by her. It makes me happy knowing I can brighten somebody's day.",
+  "text": "John: Wow, Maria. That's amazing! I can imagine it's incredibly rewarding. Is there a particular moment that stands out to you as the most impactful?",
+  "forbidden": [
+   "imagine",
+   "impactful",
+   "incredibly",
+   "moment",
+   "particular",
+   "stands"
+  ]
+ },
+ {
+  "cid": 983,
+  "conv": 2,
+  "date": "12:24 am on 7 April, 2023",
+  "prev": "John: Thanks, Maria! I'm gonna keep it up. Not only for the physical benefits, but also for the peace of mind and mindfulness it brings. It's part of my daily routine now. Have you tried anything new lately that's had an impact on you?",
+  "text": "Maria: Last weekend I did something new that had an impact on me. I participated in a 5K charity run for a homeless shelter. It was awesome being surrounded by people all there for the same cause. There's something special about the energy and sense of unity. It was truly rewarding and reminded me why I'm passionate about charity work.",
+  "forbidden": [
+   "5k",
+   "cause",
+   "charity",
+   "energy",
+   "participated",
+   "passionate",
+   "reminded",
+   "run",
+   "sense",
+   "special",
+   "surrounded",
+   "there's",
+   "truly",
+   "unity",
+   "weekend"
+  ]
+ },
+ {
+  "cid": 1015,
+  "conv": 2,
+  "date": "7:34 pm on 18 April, 2023",
+  "prev": "Maria: Hey John, glad to hear you're fired up about something! Blogging can really make a difference. I agree that education and infrastructure are key to our community's growth.",
+  "text": "John: Thanks, Maria! It's been great to talk to someone who understands the importance of these issues. Digging deeper into the political system has been eye-opening, so I'm researching policies and writing about my thoughts and ideas. Hoping to raise awareness and start conversations to create positive change.",
+  "forbidden": [
+   "awareness",
+   "conversations",
+   "create",
+   "deeper",
+   "digging",
+   "eye-opening",
+   "hoping",
+   "ideas",
+   "importance",
+   "issues",
+   "policies",
+   "political",
+   "raise",
+   "researching",
+   "someone",
+   "start",
+   "system",
+   "thoughts",
+   "understands",
+   "writing"
+  ]
+ },
+ {
+  "cid": 1037,
+  "conv": 2,
+  "date": "3:18 pm on 4 May, 2023",
+  "prev": "John: Hey Maria! Long time no see! Tons has gone down since then!",
+  "text": "Maria: Hey John! Nice to hear from you. What's new with you?",
+  "forbidden": []
+ },
+ {
+  "cid": 1054,
+  "conv": 2,
+  "date": "3:18 pm on 4 May, 2023",
+  "prev": "Maria: Thanks, John! It had lots of great things like salads, sandwiches, and homemade desserts. My favorite is the amazing banana split sundae - I enjoy it after a day of volunteering. It's a little moment of joy in life - balance is key!",
+  "text": "John: Mm, yum! A bit of joy is definitely important. How do you find balance in your life?",
+  "forbidden": [
+   "balance",
+   "bit",
+   "mm",
+   "yum"
+  ]
+ },
+ {
+  "cid": 1121,
+  "conv": 2,
+  "date": "1:24 pm on 25 May, 2023",
+  "prev": "Maria: Thanks, John! Your help is really appreciated. If you know anyone who might be interested in volunteering for the event, let me know. We can do this!",
+  "text": "John: Yep, Maria! I'll ask around to see if anyone I know wants to help. We'll find some awesome people for the cause. Let's make a change!",
+  "forbidden": [
+   "anyone",
+   "ask",
+   "cause",
+   "wants",
+   "we'll"
+  ]
+ },
+ {
+  "cid": 1129,
+  "conv": 2,
+  "date": "1:24 pm on 25 May, 2023",
+  "prev": "Maria: Yeah, John! They give me peace and make me appreciate life.",
+  "text": "John: Glad the photo made you feel that way, Maria. Cherish those little moments!",
+  "forbidden": [
+   "cherish"
+  ]
+ },
+ {
+  "cid": 1196,
+  "conv": 2,
+  "date": "7:20 pm on 16 June, 2023",
+  "prev": "Maria: Yeah, John! I have a picture from a vacation in Florida. The colors were amazing, and I had a feeling of gratitude just sitting there with my family. It's in moments like these we make the best memories, ya know? [shares a photo: a photography of a sunset over a body of water with a bird flying in the distance]",
+  "text": "John: Wow, Maria! That photo is so stunning. The colors there are so vivid - it must have been amazing! Trips like these are great - always full of amazing memories! Here's one from our vacation! [shares a photo: a photo of two children playing in the ocean waves]",
+  "forbidden": [
+   "children",
+   "colors",
+   "full",
+   "ocean",
+   "playing",
+   "stunning",
+   "trips",
+   "vacation",
+   "vivid",
+   "waves"
+  ]
+ },
+ {
+  "cid": 1241,
+  "conv": 2,
+  "date": "8:43 pm on 3 July, 2023",
+  "prev": "John: I've always had a great respect for our military and wanted to show my support. I think it's important to stand up for what we believe in.",
+  "text": "Maria: Wow, John! It's great to see you standing up for your beliefs.",
+  "forbidden": [
+   "beliefs"
+  ]
+ },
+ {
+  "cid": 1276,
+  "conv": 2,
+  "date": "6:29 pm on 7 July, 2023",
+  "prev": "John: Definitely, little steps count! We can really make a difference together - let's do it!",
+  "text": "Maria: Yep, let's create a positivity ripple! Little acts of kindness and helping hands can really transform lives. Let's keep improving our community.",
+  "forbidden": [
+   "acts",
+   "create",
+   "hands",
+   "improving",
+   "lives",
+   "positivity",
+   "ripple",
+   "transform"
+  ]
+ },
+ {
+  "cid": 1293,
+  "conv": 2,
+  "date": "3:34 pm on 17 July, 2023",
+  "prev": "Maria: Wow, great idea! Connecting with others and discovering fun activities is always awesome. It's really cool how you adapted it for your family and friends!",
+  "text": "John: Thanks, Maria! I couldn't agree more. Life's too short, let's have some fun!",
+  "forbidden": [
+   "agree",
+   "couldn't",
+   "life's",
+   "short"
+  ]
+ },
+ {
+  "cid": 1321,
+  "conv": 2,
+  "date": "1:59 pm on 31 July, 2023",
+  "prev": "Maria: Wow John, joining the fire brigade? That's great! How's it been so far?",
+  "text": "John: Thanks, Maria! It's been tough, but really rewarding. The training was intense and taxing, but it changed my view on helping others. Last Sunday we had our first call-out, and it was intense. We responded to a situation and our team worked together to help those in need. Seeing their relief was awesome. [shares a photo: a photo of a firefighter's gear laid out on the floor]",
+  "forbidden": [
+   "call-out",
+   "changed",
+   "firefighter's",
+   "first",
+   "floor",
+   "gear",
+   "intense",
+   "laid",
+   "relief",
+   "responded",
+   "situation",
+   "sunday",
+   "taxing",
+   "team",
+   "training",
+   "view",
+   "worked"
+  ]
+ },
+ {
+  "cid": 1349,
+  "conv": 2,
+  "date": "6:20 pm on 3 August, 2023",
+  "prev": "Maria: Yeah John, it's super important to teach kids about veterans and what they did for us. You're doing a great thing - we need more people like you!",
+  "text": "John: Thanks, Maria. Appreciate your support. It's amazing what teamwork can accomplish!",
+  "forbidden": [
+   "accomplish",
+   "teamwork"
+  ]
+ },
+ {
+  "cid": 1369,
+  "conv": 2,
+  "date": "5:19 pm on 5 August, 2023",
+  "prev": "Maria: No worries, John. I'm here to support you. If there's anything else I can do, just let me know.",
+  "text": "John: Thanks, Maria. Your support means a lot to me. If I need anything, I'll be sure to reach out.",
+  "forbidden": [
+   "reach"
+  ]
+ },
+ {
+  "cid": 1414,
+  "conv": 2,
+  "date": "3:14 pm on 13 August, 2023",
+  "prev": "John: Wow, Maria, how cute! What's her name? Do she and your other dog get along?",
+  "text": "Maria: Her name is Shadow! She's full of energy and always puts a smile on my face. She's been a great addition to my life. They get along great. [shares a photo: a photo of a dog sitting in the grass with a leash]",
+  "forbidden": [
+   "addition",
+   "along",
+   "dog",
+   "energy",
+   "face",
+   "full",
+   "grass",
+   "leash",
+   "name",
+   "puts",
+   "shadow",
+   "she's",
+   "smile"
+  ]
+ },
+ {
+  "cid": 1428,
+  "conv": 2,
+  "date": "3:14 pm on 13 August, 2023",
+  "prev": "John: Yeah, my family is awesome - me, the missus, and the kids. Even when times are hard, they always have my back. Best thing ever, really. [shares a photo: a photo of a family posing for a picture in the park]",
+  "text": "Maria: That picture is so cute! What activities do you all enjoy doing together?",
+  "forbidden": [
+   "activities",
+   "cute",
+   "enjoy"
+  ]
+ }
+]
