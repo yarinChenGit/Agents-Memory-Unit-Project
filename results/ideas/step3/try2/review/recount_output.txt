@@ -1,0 +1,76 @@
+
+== rewrites
+kept rewrites by kind                                      mine [377, 382, 383, 383, 383]          saved [377, 382, 383, 383, 383]          ok
+dropped: 7; nearly the same by my own check: 7; in both: 7
+lists built [9s]
+
+== today
+recall@20 of today's system                                mine 0.81558                            saved 0.81558                            ok
+
+== ceiling
+missing: chunks                                            mine [128, 136, 129]                    saved [128, 136, 129]                    ok
+   gain                                                    mine 0.18442                            saved 0.18442                            ok
+1 brought in by a rewrite: chunks                          mine [24, 35, 25]                       saved [24, 35, 25]                       ok
+   gain                                                    mine 0.04398                            saved 0.04398                            ok
+2 of (1), also a right chunk of another question: chunks   mine [9, 18, 13]                        saved [9, 18, 13]                        ok
+   gain                                                    mine 0.01704                            saved 0.01704                            ok
+
+== REWRITE-AT-QUERY
+recall@20, x1                                              mine 0.80466                            saved 0.80466                            ok
+recall@20, R2                                              mine 0.80941                            saved 0.80941                            ok
+chosen options                                             mine [R2, R2, x1]                       saved [R2, R2, x1]                       ok
+gain                                                       mine -0.01172                           saved -0.01172                           ok
+interval                                                   mine [-0.02263, -0.00178]               saved [-0.02263, -0.00178]               ok
+p                                                          mine 0.02710                            saved 0.02710                            ok
+
+== IDEA's teacher, test group 0 [12s]
+T_POS                                                      mine 2.95016                            saved 2.95016                            ok
+FLOOR                                                      mine 1.87933                            saved 1.87933                            ok
+T_NEG                                                      mine 5.52553                            saved 5.52553                            ok
+fitted on (questions x seeds)                              mine 915                                saved 915                                ok
++1 per question                                            mine 0.52568                            saved 0.52568                            ok
++1 right                                                   mine 0.72973                            saved 0.72973                            ok
+right chunks that got +1                                   mine 0.34752                            saved 0.34752                            ok
+-1 per question                                            mine 2.99016                            saved 2.99016                            ok
+-1 on right chunks                                         mine 0.00548                            saved 0.00548                            ok
+thresholds, test group 1                                   mine [2.64182, 1.93428, 5.52553]        saved [2.64182, 1.93428, 5.52553]        ok
+thresholds, test group 2                                   mine [2.61987, 1.95724, 5.29408]        saved [2.61987, 1.95724, 5.29408]        ok
+thresholds, test group 3                                   mine [2.95816, 1.87810, 5.52553]        saved [2.95816, 1.87810, 5.52553]        ok
+thresholds, test group 4                                   mine [2.62611, -inf, 5.52553]           saved [2.62611, -inf, 5.52553]           ok
+
+== IDEA learned again: conversation 1, seed 1, main test
+word links, gain 1: equal lists                            mine 81                                 saved 81                                 ok
+word links, gain 1: recall@20 after x1                     mine 0.75021                            saved 0.75021                            ok
+word links, gain 0.1: equal lists                          mine 81                                 saved 81                                 ok
+word links, gain 0.1: recall@20 after x1                   mine 0.72037                            saved 0.72037                            ok
+(the 'saved' recall here is counted from the saved lists)
+
+== IDEA against S0, main test, from the saved lists [12s]
+word links, gain 0.1, x1                                   mine 0.81466                            saved 0.81466                            ok
+word links, gain 0.1, R2                                   mine 0.81456                            saved 0.81456                            ok
+word links, gain 0.3, x1                                   mine 0.81387                            saved 0.81387                            ok
+word links, gain 0.3, R2                                   mine 0.80905                            saved 0.80905                            ok
+word links, gain 1, x1                                     mine 0.80582                            saved 0.80582                            ok
+word links, gain 1, R2                                     mine 0.79524                            saved 0.79524                            ok
+associations, gain 3, x1                                   mine 0.80292                            saved 0.80292                            ok
+associations, gain 3, R2                                   mine 0.79687                            saved 0.79687                            ok
+associations, gain 9, x1                                   mine 0.77686                            saved 0.77686                            ok
+associations, gain 9, R2                                   mine 0.76561                            saved 0.76561                            ok
+associations, gain 30, x1                                  mine 0.77019                            saved 0.77019                            ok
+associations, gain 30, R2                                  mine 0.76137                            saved 0.76137                            ok
+chosen for conversation 0                                  mine word links, gain 1, x1             saved word links, gain 1, x1             ok
+chosen for conversation 1                                  mine word links, gain 0.1, x1           saved word links, gain 0.1, x1           ok
+chosen for conversation 2                                  mine word links, gain 0.1, x1           saved word links, gain 0.1, x1           ok
+recall@20 of IDEA                                          mine 0.80328                            saved 0.80328                            ok
+   conversation 0                                          mine 0.78148                            saved 0.78148                            ok
+   conversation 1                                          mine 0.72654                            saved 0.72654                            ok
+   conversation 2                                          mine 0.86568                            saved 0.86568                            ok
+gain                                                       mine -0.01230                           saved -0.01230                           ok
+interval                                                   mine [-0.02507, -0.00041]               saved [-0.02507, -0.00041]               ok
+p                                                          mine 0.05689                            saved 0.05689                            ok
+verdict word                                               mine HARMFUL                            saved HARMFUL                            ok
+(a) without marked questions: gain                         mine -0.01186                           saved -0.01186                           ok
+(a) interval                                               mine [-0.02600, 0.00061]                saved [-0.02600, 0.00061]                ok
+(a) p                                                      mine 0.08579                            saved 0.08579                            ok
+
+ALL NUMBERS AGREE [13s]

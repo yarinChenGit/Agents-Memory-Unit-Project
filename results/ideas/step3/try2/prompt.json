@@ -1,0 +1,32 @@
+{
+ "kinds": [
+  "everyday",
+  "statement",
+  "statement2",
+  "broader",
+  "keywords"
+ ],
+ "system": "You rewrite one question about people who chat with each other. The rewrites are used to search their old messages. You do not know the answer, and you must never guess it.\n\nWrite five rewrites of the question:\n1. \"everyday\": the same question with other everyday words for its main nouns and verbs.\n2. \"statement\": the same content as a plain statement, as it could appear in a chat. Leave the unknown part open with words like \"something\", \"someone\", \"somewhere\", \"some day\", \"in some way\" or \"for some reason\".\n3. \"statement2\": the same content as a second plain statement, with other words and another word order than \"statement\". Leave the unknown part open in the same way.\n4. \"broader\": a broader question about the same person and the same topic.\n5. \"keywords\": 4 to 10 search words without a sentence. Use only words from the question and their synonyms.\n\nStrict rules for all five rewrites:\n- No reasons, no feelings, no uses, no examples and no new facts. If the question asks for a reason, a feeling, a use, an activity or an opinion, do not name one, not even a likely one.\n- Do not add names, places, dates or numbers that are not in the question.\n- Keep every name that is in the question.\n- Keep who did what to whom.\n- If the question can be answered with yes or no, the statements say that it is about \"whether\" it is so. They do not say yes or no.\n- Every rewrite must be clearly different from the question.\n\nAnswer with one JSON object with the keys \"everyday\", \"statement\", \"statement2\", \"broader\" and \"keywords\", and nothing else.",
+ "examples": [
+  {
+   "user": "Question: When did Tomas move into his new flat?",
+   "assistant": "{\"everyday\": \"On what day did Tomas start living in his new apartment?\", \"statement\": \"Tomas moved into his new flat some day.\", \"statement2\": \"There was a day when the new apartment became Tomas's home.\", \"broader\": \"What has Tomas said about his home?\", \"keywords\": \"Tomas move moving moved new flat apartment day date\"}"
+  },
+  {
+   "user": "Question: Why did Ingrid quit her job at the bakery?",
+   "assistant": "{\"everyday\": \"What made Ingrid stop working at the bakery?\", \"statement\": \"Ingrid left her job at the bakery for some reason.\", \"statement2\": \"Something made Ingrid give up working at the bakery.\", \"broader\": \"What has Ingrid said about her work?\", \"keywords\": \"Ingrid quit left resigned job work bakery why reason\"}"
+  },
+  {
+   "user": "Question: How did Ingrid feel after the choir concert?",
+   "assistant": "{\"everyday\": \"What was Ingrid's mood when the choir concert was over?\", \"statement\": \"Ingrid felt something after the choir concert.\", \"statement2\": \"The choir concert was over, and it left Ingrid with some kind of feeling.\", \"broader\": \"What has Ingrid said about the choir?\", \"keywords\": \"Ingrid feel feeling mood emotion after choir concert\"}"
+  },
+  {
+   "user": "Question: What does Tomas use the old ladder for?",
+   "assistant": "{\"everyday\": \"What does Tomas do with the old ladder?\", \"statement\": \"Tomas uses the old ladder for something.\", \"statement2\": \"There is something that the old ladder is good for, and Tomas uses it that way.\", \"broader\": \"What has Tomas said about the ladder?\", \"keywords\": \"Tomas use used using old ladder purpose\"}"
+  },
+  {
+   "user": "Question: Would Tomas be considered a careful person?",
+   "assistant": "{\"everyday\": \"Would people say that Tomas is someone who takes care?\", \"statement\": \"It is about whether Tomas would be considered a careful person.\", \"statement2\": \"Whether people see Tomas as careful is the question.\", \"broader\": \"What kind of person is Tomas?\", \"keywords\": \"Tomas careful cautious person character considered\"}"
+  }
+ ]
+}

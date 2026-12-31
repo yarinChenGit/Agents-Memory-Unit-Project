@@ -1,0 +1,26 @@
+main   missing for the original question            131.0
+main   found by a rewrite                           28.0
+main   +1                                           2.3
+main   link learned                                 2.3
+main   right chunk of a test question               1.0
+main   missing there today                          0.3
+main   now in its top 20                            0.0
+main   now in the top 20                            9.7
+main   no link from this question                   102.7
+main   link learned, not in the SNN's 50            11.3
+main   in the SNN's 50, below 20                    1.3
+main   in the SNN's top 20, lost in the merge       6.0
+second missing for the original question            131.0
+second found by a rewrite                           28.0
+second +1                                           1.7
+second link learned                                 1.7
+second right chunk of a test question               1.7
+second missing there today                          0.7
+second now in its top 20                            0.3
+second now in the top 20                            18.3
+second no link from this question                   74.0
+second link learned, not in the SNN's 50            28.3
+second in the SNN's 50, below 20                    5.3
+second in the SNN's top 20, lost in the merge       12.0
+wrote results/ideas/step3/try2/learn_chain.json
+[50s]

@@ -1,0 +1,8601 @@
+{
+ "rules_sha256": "6a6393f97d5b57c80380b48480d3d59ba9cc689664004a51bc30f1cf7f75b488",
+ "wrong +1 (73% on new candidates in the earlier exploration test)": {
+  "IDEA": {
+   "new candidates": {
+    "seed 1": {
+     "+1": 8,
+     "wrong": 2,
+     "share wrong": 0.25
+    },
+    "seed 2": {
+     "+1": 18,
+     "wrong": 8,
+     "share wrong": 0.4444444444444444
+    },
+    "seed 3": {
+     "+1": 16,
+     "wrong": 8,
+     "share wrong": 0.5
+    },
+    "pooled": {
+     "+1": 42,
+     "wrong": 18,
+     "share wrong": 0.42857142857142855
+    }
+   },
+   "all": {
+    "seed 1": {
+     "+1": 949,
+     "wrong": 299,
+     "share wrong": 0.3150684931506849
+    },
+    "seed 2": {
+     "+1": 952,
+     "wrong": 303,
+     "share wrong": 0.3182773109243697
+    },
+    "seed 3": {
+     "+1": 966,
+     "wrong": 309,
+     "share wrong": 0.3198757763975155
+    },
+    "pooled": {
+     "+1": 2867,
+     "wrong": 911,
+     "share wrong": 0.3177537495640042
+    }
+   }
+  },
+  "NO-REWRITE": {
+   "new candidates": {
+    "seed 1": {
+     "+1": 4,
+     "wrong": 0,
+     "share wrong": 0.0
+    },
+    "seed 2": {
+     "+1": 5,
+     "wrong": 5,
+     "share wrong": 1.0
+    },
+    "seed 3": {
+     "+1": 5,
+     "wrong": 1,
+     "share wrong": 0.2
+    },
+    "pooled": {
+     "+1": 14,
+     "wrong": 6,
+     "share wrong": 0.42857142857142855
+    }
+   },
+   "all": {
+    "seed 1": {
+     "+1": 975,
+     "wrong": 281,
+     "share wrong": 0.2882051282051282
+    },
+    "seed 2": {
+     "+1": 956,
+     "wrong": 275,
+     "share wrong": 0.28765690376569036
+    },
+    "seed 3": {
+     "+1": 941,
+     "wrong": 262,
+     "share wrong": 0.2784272051009564
+    },
+    "pooled": {
+     "+1": 2872,
+     "wrong": 818,
+     "share wrong": 0.28481894150417825
+    }
+   }
+  },
+  "ORACLE": {
+   "new candidates": {
+    "seed 1": {
+     "+1": 96,
+     "wrong": 0,
+     "share wrong": 0.0
+    },
+    "seed 2": {
+     "+1": 140,
+     "wrong": 0,
+     "share wrong": 0.0
+    },
+    "seed 3": {
+     "+1": 100,
+     "wrong": 0,
+     "share wrong": 0.0
+    },
+    "pooled": {
+     "+1": 336,
+     "wrong": 0,
+     "share wrong": 0.0
+    }
+   },
+   "all": {
+    "seed 1": {
+     "+1": 1672,
+     "wrong": 0,
+     "share wrong": 0.0
+    },
+    "seed 2": {
+     "+1": 1684,
+     "wrong": 0,
+     "share wrong": 0.0
+    },
+    "seed 3": {
+     "+1": 1680,
+     "wrong": 0,
+     "share wrong": 0.0
+    },
+    "pooled": {
+     "+1": 5036,
+     "wrong": 0,
+     "share wrong": 0.0
+    }
+   }
+  }
+ },
+ "main": {
+  "the learning chain (in at least one test group)": {
+   "missing for the original question": {
+    "per seed": [
+     128,
+     136,
+     129
+    ],
+    "mean": 131.0
+   },
+   "found by a rewrite": {
+    "per seed": [
+     24,
+     35,
+     25
+    ],
+    "mean": 28.0
+   },
+   "+1": {
+    "per seed": [
+     2,
+     3,
+     2
+    ],
+    "mean": 2.3333333333333335
+   },
+   "link learned": {
+    "per seed": [
+     2,
+     3,
+     2
+    ],
+    "mean": 2.3333333333333335
+   },
+   "right chunk of a test question": {
+    "per seed": [
+     0,
+     2,
+     1
+    ],
+    "mean": 1.0
+   },
+   "missing there today": {
+    "per seed": [
+     0,
+     1,
+     0
+    ],
+    "mean": 0.3333333333333333
+   },
+   "now in its top 20": {
+    "per seed": [
+     0,
+     0,
+     0
+    ],
+    "mean": 0.0
+   }
+  },
+  "where the chunks missing today are": {
+   "all": {
+    "now in the top 20": {
+     "per seed": [
+      8,
+      13,
+      8
+     ],
+     "mean": 9.666666666666666
+    },
+    "no link from this question": {
+     "per seed": [
+      102,
+      103,
+      103
+     ],
+     "mean": 102.66666666666667
+    },
+    "link learned, not in the SNN's 50": {
+     "per seed": [
+      11,
+      12,
+      11
+     ],
+     "mean": 11.333333333333334
+    },
+    "in the SNN's 50, below 20": {
+     "per seed": [
+      1,
+      2,
+      1
+     ],
+     "mean": 1.3333333333333333
+    },
+    "in the SNN's top 20, lost in the merge": {
+     "per seed": [
+      6,
+      6,
+      6
+     ],
+     "mean": 6.0
+    }
+   },
+   "one right chunk": {
+    "now in the top 20": {
+     "per seed": [
+      1,
+      4,
+      1
+     ],
+     "mean": 2.0
+    },
+    "no link from this question": {
+     "per seed": [
+      30,
+      31,
+      29
+     ],
+     "mean": 30.0
+    },
+    "link learned, not in the SNN's 50": {
+     "per seed": [
+      2,
+      3,
+      3
+     ],
+     "mean": 2.6666666666666665
+    },
+    "in the SNN's 50, below 20": {
+     "per seed": [
+      0,
+      0,
+      0
+     ],
+     "mean": 0.0
+    },
+    "in the SNN's top 20, lost in the merge": {
+     "per seed": [
+      0,
+      0,
+      0
+     ],
+     "mean": 0.0
+    }
+   },
+   "several": {
+    "now in the top 20": {
+     "per seed": [
+      7,
+      9,
+      7
+     ],
+     "mean": 7.666666666666667
+    },
+    "no link from this question": {
+     "per seed": [
+      72,
+      72,
+      74
+     ],
+     "mean": 72.66666666666667
+    },
+    "link learned, not in the SNN's 50": {
+     "per seed": [
+      9,
+      9,
+      8
+     ],
+     "mean": 8.666666666666666
+    },
+    "in the SNN's 50, below 20": {
+     "per seed": [
+      1,
+      2,
+      1
+     ],
+     "mean": 1.3333333333333333
+    },
+    "in the SNN's top 20, lost in the merge": {
+     "per seed": [
+      6,
+      6,
+      6
+     ],
+     "mean": 6.0
+    }
+   }
+  },
+  "seconds per question": {
+   "today's SNN": 0.0008449492602262939,
+   "IDEA's SNN": 0.0009557093994778358
+  },
+  "chunks missing today": [
+   {
+    "q": 13,
+    "chunk": 70,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": 33,
+    "SNN rank now": 3,
+    "merged rank now": 16
+   },
+   {
+    "q": 19,
+    "chunk": 97,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 26,
+    "SNN rank now": 24,
+    "merged rank now": 33
+   },
+   {
+    "q": 38,
+    "chunk": 185,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 33,
+    "SNN rank now": null,
+    "merged rank now": 25
+   },
+   {
+    "q": 69,
+    "chunk": 118,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 24,
+    "SNN rank now": null,
+    "merged rank now": 62
+   },
+   {
+    "q": 73,
+    "chunk": 380,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 73,
+    "chunk": 386,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 16,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 87,
+    "chunk": 32,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 88,
+    "chunk": 50,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 5,
+    "SNN rank now": 7,
+    "merged rank now": 21
+   },
+   {
+    "q": 104,
+    "chunk": 126,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 7,
+    "SNN rank now": 15,
+    "merged rank now": 51
+   },
+   {
+    "q": 4,
+    "chunk": 4,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 36,
+    "chunk": 190,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 21,
+    "SNN rank now": 29,
+    "merged rank now": 21
+   },
+   {
+    "q": 41,
+    "chunk": 204,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": 17,
+    "SNN rank now": 10,
+    "merged rank now": 14
+   },
+   {
+    "q": 45,
+    "chunk": 45,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 97
+   },
+   {
+    "q": 45,
+    "chunk": 232,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 1,
+    "merged rank now": 4
+   },
+   {
+    "q": 53,
+    "chunk": 140,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 29,
+    "SNN rank now": null,
+    "merged rank now": 71
+   },
+   {
+    "q": 53,
+    "chunk": 275,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 33,
+    "SNN rank now": 44,
+    "merged rank now": 34
+   },
+   {
+    "q": 57,
+    "chunk": 232,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 9,
+    "merged rank now": 3
+   },
+   {
+    "q": 64,
+    "chunk": 337,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 25,
+    "SNN rank now": null,
+    "merged rank now": 47
+   },
+   {
+    "q": 67,
+    "chunk": 111,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 67,
+    "chunk": 268,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 67,
+    "chunk": 351,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 137,
+    "chunk": 371,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 29,
+    "SNN rank now": 35,
+    "merged rank now": 87
+   },
+   {
+    "q": 11,
+    "chunk": 60,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 9,
+    "SNN rank now": 2,
+    "merged rank now": 30
+   },
+   {
+    "q": 27,
+    "chunk": 116,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 46,
+    "chunk": 245,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 54,
+    "chunk": 58,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 38
+   },
+   {
+    "q": 68,
+    "chunk": 318,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 48
+   },
+   {
+    "q": 76,
+    "chunk": 125,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 12,
+    "SNN rank now": 8,
+    "merged rank now": 43
+   },
+   {
+    "q": 79,
+    "chunk": 404,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": null,
+    "SNN rank now": 5,
+    "merged rank now": 31
+   },
+   {
+    "q": 79,
+    "chunk": 406,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 44,
+    "SNN rank now": 48,
+    "merged rank now": 25
+   },
+   {
+    "q": 83,
+    "chunk": 25,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 47,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 140,
+    "chunk": 378,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 49
+   },
+   {
+    "q": 147,
+    "chunk": 388,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 1,
+    "chunk": 11,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 105
+   },
+   {
+    "q": 33,
+    "chunk": 37,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 37,
+    "chunk": 17,
+    "seed": 1,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 37,
+    "chunk": 48,
+    "seed": 1,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": 11,
+    "SNN rank now": null,
+    "merged rank now": 56
+   },
+   {
+    "q": 37,
+    "chunk": 95,
+    "seed": 1,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 77
+   },
+   {
+    "q": 37,
+    "chunk": 138,
+    "seed": 1,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 37,
+    "chunk": 140,
+    "seed": 1,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 37,
+    "chunk": 174,
+    "seed": 1,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 65
+   },
+   {
+    "q": 49,
+    "chunk": 11,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 75,
+    "chunk": 382,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": 42,
+    "SNN rank now": 8,
+    "merged rank now": 10
+   },
+   {
+    "q": 14,
+    "chunk": 39,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 23
+   },
+   {
+    "q": 15,
+    "chunk": 11,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 15,
+    "chunk": 17,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 15,
+    "chunk": 174,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 24,
+    "chunk": 79,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 31,
+    "chunk": 35,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "now in the top 20",
+    "SNN rank today": 31,
+    "SNN rank now": 8,
+    "merged rank now": 13
+   },
+   {
+    "q": 31,
+    "chunk": 151,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 80
+   },
+   {
+    "q": 42,
+    "chunk": 222,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": 27,
+    "SNN rank now": 29,
+    "merged rank now": 24
+   },
+   {
+    "q": 42,
+    "chunk": 226,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": 21,
+    "SNN rank now": 25,
+    "merged rank now": 67
+   },
+   {
+    "q": 114,
+    "chunk": 189,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 13,
+    "SNN rank now": 17,
+    "merged rank now": 26
+   },
+   {
+    "q": 13,
+    "chunk": 70,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": 37,
+    "SNN rank now": 8,
+    "merged rank now": 20
+   },
+   {
+    "q": 19,
+    "chunk": 97,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 37,
+    "SNN rank now": 32,
+    "merged rank now": 37
+   },
+   {
+    "q": 38,
+    "chunk": 185,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "now in the top 20",
+    "SNN rank today": 40,
+    "SNN rank now": 37,
+    "merged rank now": 16
+   },
+   {
+    "q": 69,
+    "chunk": 118,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 24,
+    "SNN rank now": null,
+    "merged rank now": 66
+   },
+   {
+    "q": 73,
+    "chunk": 380,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 73,
+    "chunk": 386,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 7,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 87,
+    "chunk": 32,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 103,
+    "chunk": 120,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "now in the top 20",
+    "SNN rank today": 30,
+    "SNN rank now": 34,
+    "merged rank now": 20
+   },
+   {
+    "q": 104,
+    "chunk": 126,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 15,
+    "SNN rank now": 21,
+    "merged rank now": 58
+   },
+   {
+    "q": 4,
+    "chunk": 4,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 36,
+    "chunk": 190,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 28,
+    "SNN rank now": 40,
+    "merged rank now": 27
+   },
+   {
+    "q": 45,
+    "chunk": 45,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 100
+   },
+   {
+    "q": 45,
+    "chunk": 232,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 2,
+    "merged rank now": 4
+   },
+   {
+    "q": 53,
+    "chunk": 140,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 25,
+    "SNN rank now": null,
+    "merged rank now": 73
+   },
+   {
+    "q": 53,
+    "chunk": 275,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 35,
+    "SNN rank now": 49,
+    "merged rank now": 31
+   },
+   {
+    "q": 57,
+    "chunk": 232,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 12,
+    "merged rank now": 4
+   },
+   {
+    "q": 64,
+    "chunk": 337,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 19,
+    "SNN rank now": null,
+    "merged rank now": 44
+   },
+   {
+    "q": 67,
+    "chunk": 111,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 67,
+    "chunk": 268,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 67,
+    "chunk": 351,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 98,
+    "chunk": 72,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 30
+   },
+   {
+    "q": 137,
+    "chunk": 371,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 11,
+    "chunk": 60,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 12,
+    "SNN rank now": 11,
+    "merged rank now": 43
+   },
+   {
+    "q": 27,
+    "chunk": 116,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 46,
+    "chunk": 245,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 68,
+    "chunk": 318,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 40,
+    "SNN rank now": null,
+    "merged rank now": 45
+   },
+   {
+    "q": 76,
+    "chunk": 125,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 22,
+    "SNN rank now": 9,
+    "merged rank now": 44
+   },
+   {
+    "q": 79,
+    "chunk": 404,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": null,
+    "SNN rank now": 9,
+    "merged rank now": 36
+   },
+   {
+    "q": 79,
+    "chunk": 406,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 40
+   },
+   {
+    "q": 83,
+    "chunk": 25,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 17,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 86,
+    "chunk": 31,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 4,
+    "SNN rank now": null,
+    "merged rank now": 35
+   },
+   {
+    "q": 140,
+    "chunk": 378,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 40,
+    "SNN rank now": 47,
+    "merged rank now": 25
+   },
+   {
+    "q": 147,
+    "chunk": 388,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 1,
+    "chunk": 11,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 104
+   },
+   {
+    "q": 33,
+    "chunk": 37,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 37,
+    "chunk": 17,
+    "seed": 2,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 37,
+    "chunk": 48,
+    "seed": 2,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": 11,
+    "SNN rank now": null,
+    "merged rank now": 54
+   },
+   {
+    "q": 37,
+    "chunk": 95,
+    "seed": 2,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 79
+   },
+   {
+    "q": 37,
+    "chunk": 138,
+    "seed": 2,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 37,
+    "chunk": 140,
+    "seed": 2,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 37,
+    "chunk": 174,
+    "seed": 2,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 68
+   },
+   {
+    "q": 49,
+    "chunk": 11,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": 47,
+    "SNN rank now": 50,
+    "merged rank now": 108
+   },
+   {
+    "q": 14,
+    "chunk": 39,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 20
+   },
+   {
+    "q": 15,
+    "chunk": 11,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 15,
+    "chunk": 17,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 15,
+    "chunk": 174,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 24,
+    "chunk": 79,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 31,
+    "chunk": 35,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "now in the top 20",
+    "SNN rank today": 29,
+    "SNN rank now": 7,
+    "merged rank now": 14
+   },
+   {
+    "q": 31,
+    "chunk": 151,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 45,
+    "SNN rank now": 48,
+    "merged rank now": 39
+   },
+   {
+    "q": 42,
+    "chunk": 222,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": 9,
+    "SNN rank now": null,
+    "merged rank now": 51
+   },
+   {
+    "q": 42,
+    "chunk": 226,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": 41,
+    "SNN rank now": 44,
+    "merged rank now": 90
+   },
+   {
+    "q": 48,
+    "chunk": 232,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 59
+   },
+   {
+    "q": 114,
+    "chunk": 189,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 25,
+    "SNN rank now": 25,
+    "merged rank now": 27
+   },
+   {
+    "q": 135,
+    "chunk": 365,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 15
+   },
+   {
+    "q": 13,
+    "chunk": 70,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": 25,
+    "SNN rank now": 8,
+    "merged rank now": 15
+   },
+   {
+    "q": 19,
+    "chunk": 97,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 26,
+    "SNN rank now": 23,
+    "merged rank now": 36
+   },
+   {
+    "q": 38,
+    "chunk": 185,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 42,
+    "SNN rank now": null,
+    "merged rank now": 27
+   },
+   {
+    "q": 69,
+    "chunk": 118,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 21,
+    "SNN rank now": null,
+    "merged rank now": 62
+   },
+   {
+    "q": 73,
+    "chunk": 380,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 73,
+    "chunk": 386,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 42,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 87,
+    "chunk": 32,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 104,
+    "chunk": 126,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 4,
+    "SNN rank now": 14,
+    "merged rank now": 52
+   },
+   {
+    "q": 4,
+    "chunk": 4,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 36,
+    "chunk": 190,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 36,
+    "SNN rank now": 47,
+    "merged rank now": 29
+   },
+   {
+    "q": 41,
+    "chunk": 204,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": 10,
+    "SNN rank now": 5,
+    "merged rank now": 12
+   },
+   {
+    "q": 45,
+    "chunk": 45,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 100
+   },
+   {
+    "q": 45,
+    "chunk": 232,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": 44,
+    "SNN rank now": 1,
+    "merged rank now": 3
+   },
+   {
+    "q": 53,
+    "chunk": 140,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 27,
+    "SNN rank now": 41,
+    "merged rank now": 32
+   },
+   {
+    "q": 53,
+    "chunk": 275,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 37,
+    "SNN rank now": null,
+    "merged rank now": 80
+   },
+   {
+    "q": 57,
+    "chunk": 232,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 11,
+    "merged rank now": 3
+   },
+   {
+    "q": 64,
+    "chunk": 337,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 28,
+    "SNN rank now": null,
+    "merged rank now": 46
+   },
+   {
+    "q": 67,
+    "chunk": 111,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 67,
+    "chunk": 268,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 67,
+    "chunk": 351,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 98,
+    "chunk": 72,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 49,
+    "SNN rank now": null,
+    "merged rank now": 31
+   },
+   {
+    "q": 137,
+    "chunk": 371,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 22,
+    "SNN rank now": 31,
+    "merged rank now": 76
+   },
+   {
+    "q": 11,
+    "chunk": 60,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 11,
+    "SNN rank now": 14,
+    "merged rank now": 53
+   },
+   {
+    "q": 27,
+    "chunk": 116,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 46,
+    "chunk": 245,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 54,
+    "chunk": 58,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 42,
+    "SNN rank now": null,
+    "merged rank now": 31
+   },
+   {
+    "q": 68,
+    "chunk": 318,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 39,
+    "SNN rank now": null,
+    "merged rank now": 41
+   },
+   {
+    "q": 76,
+    "chunk": 125,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 4,
+    "SNN rank now": 4,
+    "merged rank now": 35
+   },
+   {
+    "q": 79,
+    "chunk": 404,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": null,
+    "SNN rank now": 7,
+    "merged rank now": 39
+   },
+   {
+    "q": 79,
+    "chunk": 406,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 43,
+    "SNN rank now": null,
+    "merged rank now": 42
+   },
+   {
+    "q": 83,
+    "chunk": 25,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 140,
+    "chunk": 378,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 48
+   },
+   {
+    "q": 147,
+    "chunk": 388,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 1,
+    "chunk": 11,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 104
+   },
+   {
+    "q": 33,
+    "chunk": 37,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 37,
+    "chunk": 17,
+    "seed": 3,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 37,
+    "chunk": 48,
+    "seed": 3,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": 13,
+    "SNN rank now": null,
+    "merged rank now": 55
+   },
+   {
+    "q": 37,
+    "chunk": 95,
+    "seed": 3,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 79
+   },
+   {
+    "q": 37,
+    "chunk": 138,
+    "seed": 3,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 37,
+    "chunk": 140,
+    "seed": 3,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 37,
+    "chunk": 174,
+    "seed": 3,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": 41,
+    "SNN rank now": 33,
+    "merged rank now": 36
+   },
+   {
+    "q": 49,
+    "chunk": 11,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 15,
+    "chunk": 11,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 15,
+    "chunk": 17,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 48,
+    "SNN rank now": 43,
+    "merged rank now": 96
+   },
+   {
+    "q": 15,
+    "chunk": 174,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 24,
+    "chunk": 79,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 31,
+    "chunk": 35,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "now in the top 20",
+    "SNN rank today": 23,
+    "SNN rank now": 7,
+    "merged rank now": 13
+   },
+   {
+    "q": 31,
+    "chunk": 151,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 46,
+    "SNN rank now": 46,
+    "merged rank now": 36
+   },
+   {
+    "q": 42,
+    "chunk": 222,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "now in the top 20",
+    "SNN rank today": 8,
+    "SNN rank now": 11,
+    "merged rank now": 20
+   },
+   {
+    "q": 42,
+    "chunk": 226,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": 37,
+    "SNN rank now": 38,
+    "merged rank now": 82
+   },
+   {
+    "q": 114,
+    "chunk": 189,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 22,
+    "SNN rank now": 26,
+    "merged rank now": 30
+   },
+   {
+    "q": 159,
+    "chunk": 693,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 24
+   },
+   {
+    "q": 181,
+    "chunk": 420,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 181,
+    "chunk": 705,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 193,
+    "chunk": 443,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 197,
+    "chunk": 464,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 24
+   },
+   {
+    "q": 206,
+    "chunk": 533,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 206,
+    "chunk": 534,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 152,
+    "chunk": 424,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "in the SNN's 50, below 20",
+    "SNN rank today": 48,
+    "SNN rank now": 47,
+    "merged rank now": 94
+   },
+   {
+    "q": 152,
+    "chunk": 425,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 43,
+    "SNN rank now": 35,
+    "merged rank now": 29
+   },
+   {
+    "q": 155,
+    "chunk": 454,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 10,
+    "SNN rank now": 9,
+    "merged rank now": 28
+   },
+   {
+    "q": 194,
+    "chunk": 444,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 224,
+    "chunk": 701,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 160,
+    "chunk": 500,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 43
+   },
+   {
+    "q": 173,
+    "chunk": 500,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 52
+   },
+   {
+    "q": 173,
+    "chunk": 653,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 27,
+    "SNN rank now": 20,
+    "merged rank now": 32
+   },
+   {
+    "q": 173,
+    "chunk": 717,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 17,
+    "SNN rank now": 16,
+    "merged rank now": 29
+   },
+   {
+    "q": 179,
+    "chunk": 693,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": 38,
+    "SNN rank now": 12,
+    "merged rank now": 15
+   },
+   {
+    "q": 190,
+    "chunk": 426,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "now in the top 20",
+    "SNN rank today": 1,
+    "SNN rank now": 2,
+    "merged rank now": 18
+   },
+   {
+    "q": 192,
+    "chunk": 437,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 47
+   },
+   {
+    "q": 195,
+    "chunk": 446,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 46,
+    "SNN rank now": 45,
+    "merged rank now": 84
+   },
+   {
+    "q": 207,
+    "chunk": 542,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 177,
+    "chunk": 432,
+    "seed": 1,
+    "right chunks": 5,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 177,
+    "chunk": 686,
+    "seed": 1,
+    "right chunks": 5,
+    "where": "no link from this question",
+    "SNN rank today": 47,
+    "SNN rank now": 43,
+    "merged rank now": 37
+   },
+   {
+    "q": 210,
+    "chunk": 585,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 36,
+    "SNN rank now": 36,
+    "merged rank now": 37
+   },
+   {
+    "q": 225,
+    "chunk": 704,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 153,
+    "chunk": 420,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 153,
+    "chunk": 421,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 153,
+    "chunk": 422,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 153,
+    "chunk": 447,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 154,
+    "chunk": 420,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 167,
+    "chunk": 421,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 32,
+    "SNN rank now": 26,
+    "merged rank now": 41
+   },
+   {
+    "q": 168,
+    "chunk": 422,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 174,
+    "chunk": 558,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 25
+   },
+   {
+    "q": 174,
+    "chunk": 595,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 26
+   },
+   {
+    "q": 175,
+    "chunk": 656,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 1,
+    "SNN rank now": 3,
+    "merged rank now": 23
+   },
+   {
+    "q": 222,
+    "chunk": 699,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 230,
+    "chunk": 764,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 159,
+    "chunk": 693,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 24
+   },
+   {
+    "q": 181,
+    "chunk": 420,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 181,
+    "chunk": 705,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 193,
+    "chunk": 443,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 197,
+    "chunk": 464,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 26
+   },
+   {
+    "q": 206,
+    "chunk": 533,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 206,
+    "chunk": 534,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 152,
+    "chunk": 424,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 152,
+    "chunk": 425,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 52
+   },
+   {
+    "q": 155,
+    "chunk": 454,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 11,
+    "SNN rank now": 5,
+    "merged rank now": 24
+   },
+   {
+    "q": 166,
+    "chunk": 595,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 50,
+    "merged rank now": 14
+   },
+   {
+    "q": 194,
+    "chunk": 444,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 224,
+    "chunk": 701,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 173,
+    "chunk": 500,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 49
+   },
+   {
+    "q": 173,
+    "chunk": 653,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 10,
+    "SNN rank now": 7,
+    "merged rank now": 27
+   },
+   {
+    "q": 173,
+    "chunk": 717,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 8,
+    "SNN rank now": 13,
+    "merged rank now": 31
+   },
+   {
+    "q": 179,
+    "chunk": 693,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": 39,
+    "SNN rank now": 13,
+    "merged rank now": 13
+   },
+   {
+    "q": 190,
+    "chunk": 426,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 13,
+    "SNN rank now": 11,
+    "merged rank now": 25
+   },
+   {
+    "q": 192,
+    "chunk": 437,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 47
+   },
+   {
+    "q": 195,
+    "chunk": 446,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 28,
+    "SNN rank now": 27,
+    "merged rank now": 61
+   },
+   {
+    "q": 207,
+    "chunk": 542,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 177,
+    "chunk": 432,
+    "seed": 2,
+    "right chunks": 5,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 177,
+    "chunk": 686,
+    "seed": 2,
+    "right chunks": 5,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 58
+   },
+   {
+    "q": 210,
+    "chunk": 585,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 32,
+    "SNN rank now": 27,
+    "merged rank now": 27
+   },
+   {
+    "q": 225,
+    "chunk": 704,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 153,
+    "chunk": 420,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 153,
+    "chunk": 421,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 153,
+    "chunk": 422,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 153,
+    "chunk": 447,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 154,
+    "chunk": 420,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 167,
+    "chunk": 421,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 46,
+    "SNN rank now": 41,
+    "merged rank now": 45
+   },
+   {
+    "q": 168,
+    "chunk": 422,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 168,
+    "chunk": 526,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 51
+   },
+   {
+    "q": 174,
+    "chunk": 558,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 24
+   },
+   {
+    "q": 174,
+    "chunk": 595,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 26
+   },
+   {
+    "q": 222,
+    "chunk": 699,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 230,
+    "chunk": 764,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 38,
+    "SNN rank now": 32,
+    "merged rank now": 66
+   },
+   {
+    "q": 159,
+    "chunk": 693,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 21
+   },
+   {
+    "q": 181,
+    "chunk": 420,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 181,
+    "chunk": 705,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 193,
+    "chunk": 443,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 197,
+    "chunk": 464,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 25
+   },
+   {
+    "q": 206,
+    "chunk": 533,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 206,
+    "chunk": 534,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 152,
+    "chunk": 424,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 152,
+    "chunk": 425,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 49
+   },
+   {
+    "q": 155,
+    "chunk": 454,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 13,
+    "SNN rank now": 11,
+    "merged rank now": 28
+   },
+   {
+    "q": 166,
+    "chunk": 595,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 23
+   },
+   {
+    "q": 194,
+    "chunk": 444,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 224,
+    "chunk": 701,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 160,
+    "chunk": 500,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 44
+   },
+   {
+    "q": 173,
+    "chunk": 500,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 51
+   },
+   {
+    "q": 173,
+    "chunk": 558,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 50,
+    "merged rank now": 17
+   },
+   {
+    "q": 173,
+    "chunk": 653,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 5,
+    "SNN rank now": 4,
+    "merged rank now": 25
+   },
+   {
+    "q": 173,
+    "chunk": 717,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 13,
+    "SNN rank now": 27,
+    "merged rank now": 31
+   },
+   {
+    "q": 190,
+    "chunk": 426,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "now in the top 20",
+    "SNN rank today": 4,
+    "SNN rank now": 3,
+    "merged rank now": 19
+   },
+   {
+    "q": 192,
+    "chunk": 437,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 46
+   },
+   {
+    "q": 195,
+    "chunk": 446,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 29,
+    "SNN rank now": 28,
+    "merged rank now": 63
+   },
+   {
+    "q": 207,
+    "chunk": 542,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 177,
+    "chunk": 432,
+    "seed": 3,
+    "right chunks": 5,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 177,
+    "chunk": 686,
+    "seed": 3,
+    "right chunks": 5,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 57
+   },
+   {
+    "q": 210,
+    "chunk": 585,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 34,
+    "SNN rank now": 33,
+    "merged rank now": 30
+   },
+   {
+    "q": 225,
+    "chunk": 704,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 153,
+    "chunk": 420,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 153,
+    "chunk": 421,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 153,
+    "chunk": 422,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 153,
+    "chunk": 447,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 154,
+    "chunk": 420,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 167,
+    "chunk": 421,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 43,
+    "SNN rank now": 37,
+    "merged rank now": 46
+   },
+   {
+    "q": 168,
+    "chunk": 422,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 42,
+    "SNN rank now": 43,
+    "merged rank now": 94
+   },
+   {
+    "q": 168,
+    "chunk": 526,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 38,
+    "SNN rank now": null,
+    "merged rank now": 48
+   },
+   {
+    "q": 174,
+    "chunk": 558,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 24
+   },
+   {
+    "q": 174,
+    "chunk": 595,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 25
+   },
+   {
+    "q": 175,
+    "chunk": 656,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 2,
+    "SNN rank now": 2,
+    "merged rank now": 22
+   },
+   {
+    "q": 222,
+    "chunk": 699,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 230,
+    "chunk": 764,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 30,
+    "SNN rank now": 29,
+    "merged rank now": 65
+   },
+   {
+    "q": 261,
+    "chunk": 1145,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": 20,
+    "SNN rank now": 20,
+    "merged rank now": 30
+   },
+   {
+    "q": 295,
+    "chunk": 882,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 25,
+    "SNN rank now": 8,
+    "merged rank now": 40
+   },
+   {
+    "q": 295,
+    "chunk": 1001,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 295,
+    "chunk": 1338,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 295,
+    "chunk": 1447,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 306,
+    "chunk": 919,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 4,
+    "SNN rank now": 43,
+    "merged rank now": 106
+   },
+   {
+    "q": 362,
+    "chunk": 1318,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 238,
+    "chunk": 846,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 241,
+    "chunk": 913,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 242,
+    "chunk": 895,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 24,
+    "SNN rank now": 22,
+    "merged rank now": 29
+   },
+   {
+    "q": 242,
+    "chunk": 917,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 37
+   },
+   {
+    "q": 242,
+    "chunk": 1235,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 17,
+    "SNN rank now": 16,
+    "merged rank now": 43
+   },
+   {
+    "q": 242,
+    "chunk": 1342,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 23,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 245,
+    "chunk": 949,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 78
+   },
+   {
+    "q": 263,
+    "chunk": 1116,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 272,
+    "chunk": 1260,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 64
+   },
+   {
+    "q": 276,
+    "chunk": 914,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 276,
+    "chunk": 1283,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 349,
+    "chunk": 1240,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 7,
+    "SNN rank now": 4,
+    "merged rank now": 21
+   },
+   {
+    "q": 234,
+    "chunk": 804,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 234,
+    "chunk": 836,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 22,
+    "SNN rank now": 28,
+    "merged rank now": 63
+   },
+   {
+    "q": 260,
+    "chunk": 1118,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 49,
+    "SNN rank now": 39,
+    "merged rank now": 68
+   },
+   {
+    "q": 323,
+    "chunk": 1042,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 14,
+    "SNN rank now": 14,
+    "merged rank now": 24
+   },
+   {
+    "q": 236,
+    "chunk": 846,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 31
+   },
+   {
+    "q": 237,
+    "chunk": 804,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 237,
+    "chunk": 1173,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 86
+   },
+   {
+    "q": 259,
+    "chunk": 963,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 259,
+    "chunk": 1017,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 5,
+    "SNN rank now": 5,
+    "merged rank now": 42
+   },
+   {
+    "q": 280,
+    "chunk": 1316,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 281,
+    "chunk": 817,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 33,
+    "SNN rank now": 33,
+    "merged rank now": 76
+   },
+   {
+    "q": 281,
+    "chunk": 836,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 281,
+    "chunk": 854,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 36,
+    "SNN rank now": 30,
+    "merged rank now": 69
+   },
+   {
+    "q": 281,
+    "chunk": 1323,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 27,
+    "SNN rank now": 24,
+    "merged rank now": 21
+   },
+   {
+    "q": 287,
+    "chunk": 1371,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 57
+   },
+   {
+    "q": 275,
+    "chunk": 1355,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 338,
+    "chunk": 1145,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 353,
+    "chunk": 1267,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 365,
+    "chunk": 1345,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 12,
+    "SNN rank now": 11,
+    "merged rank now": 25
+   },
+   {
+    "q": 261,
+    "chunk": 1145,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": 33,
+    "SNN rank now": 32,
+    "merged rank now": 36
+   },
+   {
+    "q": 295,
+    "chunk": 882,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 35,
+    "SNN rank now": 11,
+    "merged rank now": 42
+   },
+   {
+    "q": 295,
+    "chunk": 1001,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "in the SNN's 50, below 20",
+    "SNN rank today": null,
+    "SNN rank now": 50,
+    "merged rank now": 106
+   },
+   {
+    "q": 295,
+    "chunk": 1338,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "in the SNN's 50, below 20",
+    "SNN rank today": null,
+    "SNN rank now": 30,
+    "merged rank now": 66
+   },
+   {
+    "q": 295,
+    "chunk": 1447,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 306,
+    "chunk": 919,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 2,
+    "SNN rank now": 7,
+    "merged rank now": 37
+   },
+   {
+    "q": 362,
+    "chunk": 1318,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 238,
+    "chunk": 846,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 28,
+    "SNN rank now": 20,
+    "merged rank now": 58
+   },
+   {
+    "q": 241,
+    "chunk": 913,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 242,
+    "chunk": 895,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 38,
+    "SNN rank now": 35,
+    "merged rank now": 32
+   },
+   {
+    "q": 242,
+    "chunk": 917,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 35
+   },
+   {
+    "q": 242,
+    "chunk": 1235,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 18,
+    "SNN rank now": 17,
+    "merged rank now": 41
+   },
+   {
+    "q": 242,
+    "chunk": 1342,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 32,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 245,
+    "chunk": 949,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 77
+   },
+   {
+    "q": 263,
+    "chunk": 1116,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 263,
+    "chunk": 1151,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": 46,
+    "merged rank now": 22
+   },
+   {
+    "q": 272,
+    "chunk": 1260,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 64
+   },
+   {
+    "q": 276,
+    "chunk": 914,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 276,
+    "chunk": 1283,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 30,
+    "SNN rank now": 29,
+    "merged rank now": 76
+   },
+   {
+    "q": 234,
+    "chunk": 804,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 234,
+    "chunk": 836,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 19,
+    "SNN rank now": 24,
+    "merged rank now": 61
+   },
+   {
+    "q": 260,
+    "chunk": 1118,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": 45,
+    "merged rank now": 80
+   },
+   {
+    "q": 268,
+    "chunk": 1096,
+    "seed": 2,
+    "right chunks": 5,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 20
+   },
+   {
+    "q": 323,
+    "chunk": 1042,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 20,
+    "SNN rank now": 17,
+    "merged rank now": 25
+   },
+   {
+    "q": 236,
+    "chunk": 846,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 33
+   },
+   {
+    "q": 237,
+    "chunk": 804,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 237,
+    "chunk": 1082,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "now in the top 20",
+    "SNN rank today": 29,
+    "SNN rank now": 7,
+    "merged rank now": 16
+   },
+   {
+    "q": 237,
+    "chunk": 1173,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 85
+   },
+   {
+    "q": 259,
+    "chunk": 963,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 259,
+    "chunk": 1017,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 5,
+    "SNN rank now": 5,
+    "merged rank now": 38
+   },
+   {
+    "q": 266,
+    "chunk": 1152,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 26,
+    "SNN rank now": 29,
+    "merged rank now": 23
+   },
+   {
+    "q": 280,
+    "chunk": 1316,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 281,
+    "chunk": 817,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 281,
+    "chunk": 836,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 281,
+    "chunk": 854,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 31,
+    "SNN rank now": 38,
+    "merged rank now": 85
+   },
+   {
+    "q": 287,
+    "chunk": 1371,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 58
+   },
+   {
+    "q": 380,
+    "chunk": 1411,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 46,
+    "merged rank now": 19
+   },
+   {
+    "q": 240,
+    "chunk": 882,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 18,
+    "SNN rank now": 17,
+    "merged rank now": 21
+   },
+   {
+    "q": 271,
+    "chunk": 1252,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 36
+   },
+   {
+    "q": 275,
+    "chunk": 1355,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 278,
+    "chunk": 791,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 31,
+    "SNN rank now": 24,
+    "merged rank now": 22
+   },
+   {
+    "q": 338,
+    "chunk": 1145,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 350,
+    "chunk": 1262,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 37,
+    "SNN rank now": 30,
+    "merged rank now": 24
+   },
+   {
+    "q": 353,
+    "chunk": 1267,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 365,
+    "chunk": 1345,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 5,
+    "SNN rank now": 8,
+    "merged rank now": 25
+   },
+   {
+    "q": 261,
+    "chunk": 1145,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": 42,
+    "SNN rank now": 38,
+    "merged rank now": 35
+   },
+   {
+    "q": 295,
+    "chunk": 882,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 42,
+    "SNN rank now": 8,
+    "merged rank now": 43
+   },
+   {
+    "q": 295,
+    "chunk": 1001,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 295,
+    "chunk": 1338,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "in the SNN's 50, below 20",
+    "SNN rank today": null,
+    "SNN rank now": 43,
+    "merged rank now": 86
+   },
+   {
+    "q": 295,
+    "chunk": 1447,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 306,
+    "chunk": 919,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 6,
+    "SNN rank now": 29,
+    "merged rank now": 75
+   },
+   {
+    "q": 362,
+    "chunk": 1318,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 238,
+    "chunk": 846,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 49,
+    "SNN rank now": 41,
+    "merged rank now": 99
+   },
+   {
+    "q": 241,
+    "chunk": 913,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 242,
+    "chunk": 895,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 16,
+    "SNN rank now": 13,
+    "merged rank now": 26
+   },
+   {
+    "q": 242,
+    "chunk": 917,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 37
+   },
+   {
+    "q": 242,
+    "chunk": 1235,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 23,
+    "SNN rank now": 21,
+    "merged rank now": 48
+   },
+   {
+    "q": 242,
+    "chunk": 1342,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 40,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 245,
+    "chunk": 949,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 38,
+    "SNN rank now": 37,
+    "merged rank now": 29
+   },
+   {
+    "q": 263,
+    "chunk": 1116,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 272,
+    "chunk": 1260,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 22,
+    "SNN rank now": 20,
+    "merged rank now": 28
+   },
+   {
+    "q": 276,
+    "chunk": 914,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 276,
+    "chunk": 1283,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 234,
+    "chunk": 804,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 234,
+    "chunk": 836,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 260,
+    "chunk": 1118,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 323,
+    "chunk": 1042,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 15,
+    "SNN rank now": 13,
+    "merged rank now": 22
+   },
+   {
+    "q": 236,
+    "chunk": 846,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 39
+   },
+   {
+    "q": 237,
+    "chunk": 804,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 237,
+    "chunk": 1173,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 86
+   },
+   {
+    "q": 259,
+    "chunk": 963,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 259,
+    "chunk": 1017,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 5,
+    "SNN rank now": 4,
+    "merged rank now": 41
+   },
+   {
+    "q": 280,
+    "chunk": 1316,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 281,
+    "chunk": 817,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 49,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 281,
+    "chunk": 836,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 281,
+    "chunk": 854,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 30,
+    "SNN rank now": 33,
+    "merged rank now": 73
+   },
+   {
+    "q": 281,
+    "chunk": 1323,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 56
+   },
+   {
+    "q": 287,
+    "chunk": 1371,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 56
+   },
+   {
+    "q": 271,
+    "chunk": 1252,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 37
+   },
+   {
+    "q": 275,
+    "chunk": 1355,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 278,
+    "chunk": 791,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 35,
+    "SNN rank now": 32,
+    "merged rank now": 25
+   },
+   {
+    "q": 338,
+    "chunk": 1145,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 353,
+    "chunk": 1267,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 365,
+    "chunk": 1345,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 10,
+    "SNN rank now": 12,
+    "merged rank now": 28
+   }
+  ]
+ },
+ "second": {
+  "the learning chain (in at least one test group)": {
+   "missing for the original question": {
+    "per seed": [
+     128,
+     136,
+     129
+    ],
+    "mean": 131.0
+   },
+   "found by a rewrite": {
+    "per seed": [
+     24,
+     35,
+     25
+    ],
+    "mean": 28.0
+   },
+   "+1": {
+    "per seed": [
+     1,
+     2,
+     2
+    ],
+    "mean": 1.6666666666666667
+   },
+   "link learned": {
+    "per seed": [
+     1,
+     2,
+     2
+    ],
+    "mean": 1.6666666666666667
+   },
+   "right chunk of a test question": {
+    "per seed": [
+     1,
+     2,
+     2
+    ],
+    "mean": 1.6666666666666667
+   },
+   "missing there today": {
+    "per seed": [
+     0,
+     1,
+     1
+    ],
+    "mean": 0.6666666666666666
+   },
+   "now in its top 20": {
+    "per seed": [
+     0,
+     1,
+     0
+    ],
+    "mean": 0.3333333333333333
+   }
+  },
+  "where the chunks missing today are": {
+   "all": {
+    "now in the top 20": {
+     "per seed": [
+      20,
+      19,
+      16
+     ],
+     "mean": 18.333333333333332
+    },
+    "no link from this question": {
+     "per seed": [
+      71,
+      74,
+      77
+     ],
+     "mean": 74.0
+    },
+    "link learned, not in the SNN's 50": {
+     "per seed": [
+      27,
+      30,
+      28
+     ],
+     "mean": 28.333333333333332
+    },
+    "in the SNN's 50, below 20": {
+     "per seed": [
+      6,
+      4,
+      6
+     ],
+     "mean": 5.333333333333333
+    },
+    "in the SNN's top 20, lost in the merge": {
+     "per seed": [
+      11,
+      14,
+      11
+     ],
+     "mean": 12.0
+    }
+   },
+   "one right chunk": {
+    "now in the top 20": {
+     "per seed": [
+      4,
+      9,
+      3
+     ],
+     "mean": 5.333333333333333
+    },
+    "no link from this question": {
+     "per seed": [
+      23,
+      23,
+      24
+     ],
+     "mean": 23.333333333333332
+    },
+    "link learned, not in the SNN's 50": {
+     "per seed": [
+      7,
+      8,
+      7
+     ],
+     "mean": 7.333333333333333
+    },
+    "in the SNN's 50, below 20": {
+     "per seed": [
+      1,
+      1,
+      1
+     ],
+     "mean": 1.0
+    },
+    "in the SNN's top 20, lost in the merge": {
+     "per seed": [
+      0,
+      0,
+      2
+     ],
+     "mean": 0.6666666666666666
+    }
+   },
+   "several": {
+    "now in the top 20": {
+     "per seed": [
+      16,
+      10,
+      13
+     ],
+     "mean": 13.0
+    },
+    "no link from this question": {
+     "per seed": [
+      48,
+      51,
+      53
+     ],
+     "mean": 50.666666666666664
+    },
+    "link learned, not in the SNN's 50": {
+     "per seed": [
+      20,
+      22,
+      21
+     ],
+     "mean": 21.0
+    },
+    "in the SNN's 50, below 20": {
+     "per seed": [
+      5,
+      3,
+      5
+     ],
+     "mean": 4.333333333333333
+    },
+    "in the SNN's top 20, lost in the merge": {
+     "per seed": [
+      11,
+      14,
+      9
+     ],
+     "mean": 11.333333333333334
+    }
+   }
+  },
+  "seconds per question": {
+   "today's SNN": 0.0008880861618799259,
+   "IDEA's SNN": 0.0015736531766751946
+  },
+  "chunks missing today": [
+   {
+    "q": 13,
+    "chunk": 70,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 7,
+    "merged rank now": 20
+   },
+   {
+    "q": 19,
+    "chunk": 97,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 28,
+    "SNN rank now": 28,
+    "merged rank now": 29
+   },
+   {
+    "q": 38,
+    "chunk": 185,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 40,
+    "SNN rank now": null,
+    "merged rank now": 40
+   },
+   {
+    "q": 73,
+    "chunk": 380,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 73,
+    "chunk": 386,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 5,
+    "SNN rank now": 43,
+    "merged rank now": 102
+   },
+   {
+    "q": 87,
+    "chunk": 32,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 104,
+    "chunk": 126,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 16,
+    "SNN rank now": 14,
+    "merged rank now": 49
+   },
+   {
+    "q": 4,
+    "chunk": 4,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 41,
+    "chunk": 204,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": 30,
+    "SNN rank now": 12,
+    "merged rank now": 15
+   },
+   {
+    "q": 45,
+    "chunk": 45,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": null,
+    "SNN rank now": 18,
+    "merged rank now": 59
+   },
+   {
+    "q": 45,
+    "chunk": 232,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 2,
+    "merged rank now": 13
+   },
+   {
+    "q": 53,
+    "chunk": 140,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 32,
+    "SNN rank now": null,
+    "merged rank now": 33
+   },
+   {
+    "q": 53,
+    "chunk": 275,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": 31,
+    "SNN rank now": 34,
+    "merged rank now": 12
+   },
+   {
+    "q": 64,
+    "chunk": 337,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 22,
+    "SNN rank now": 32,
+    "merged rank now": 24
+   },
+   {
+    "q": 67,
+    "chunk": 111,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 67,
+    "chunk": 268,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 67,
+    "chunk": 351,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 137,
+    "chunk": 371,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 11,
+    "chunk": 47,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 21,
+    "merged rank now": 8
+   },
+   {
+    "q": 11,
+    "chunk": 60,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 12,
+    "SNN rank now": 20,
+    "merged rank now": 61
+   },
+   {
+    "q": 27,
+    "chunk": 116,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 46,
+    "chunk": 245,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 54,
+    "chunk": 58,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 32
+   },
+   {
+    "q": 68,
+    "chunk": 318,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 38
+   },
+   {
+    "q": 76,
+    "chunk": 125,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 21,
+    "SNN rank now": 12,
+    "merged rank now": 49
+   },
+   {
+    "q": 79,
+    "chunk": 404,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 6,
+    "merged rank now": 17
+   },
+   {
+    "q": 79,
+    "chunk": 406,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": 35,
+    "SNN rank now": 43,
+    "merged rank now": 18
+   },
+   {
+    "q": 83,
+    "chunk": 25,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 20,
+    "SNN rank now": 41,
+    "merged rank now": 100
+   },
+   {
+    "q": 147,
+    "chunk": 388,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 1,
+    "chunk": 11,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 35,
+    "SNN rank now": null,
+    "merged rank now": 40
+   },
+   {
+    "q": 7,
+    "chunk": 31,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 17,
+    "SNN rank now": null,
+    "merged rank now": 112
+   },
+   {
+    "q": 33,
+    "chunk": 37,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 37,
+    "chunk": 17,
+    "seed": 1,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 37,
+    "chunk": 95,
+    "seed": 1,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 87
+   },
+   {
+    "q": 37,
+    "chunk": 138,
+    "seed": 1,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": 23,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 37,
+    "chunk": 140,
+    "seed": 1,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 37,
+    "chunk": 174,
+    "seed": 1,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 92
+   },
+   {
+    "q": 49,
+    "chunk": 11,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 66
+   },
+   {
+    "q": 49,
+    "chunk": 260,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": 48,
+    "SNN rank now": null,
+    "merged rank now": 43
+   },
+   {
+    "q": 139,
+    "chunk": 376,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "now in the top 20",
+    "SNN rank today": 3,
+    "SNN rank now": 6,
+    "merged rank now": 17
+   },
+   {
+    "q": 14,
+    "chunk": 39,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 90
+   },
+   {
+    "q": 15,
+    "chunk": 11,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 15,
+    "chunk": 17,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 15,
+    "chunk": 174,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 24,
+    "chunk": 79,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 31,
+    "chunk": 35,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 14,
+    "merged rank now": 11
+   },
+   {
+    "q": 31,
+    "chunk": 151,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 66
+   },
+   {
+    "q": 42,
+    "chunk": 222,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "now in the top 20",
+    "SNN rank today": 20,
+    "SNN rank now": 25,
+    "merged rank now": 14
+   },
+   {
+    "q": 42,
+    "chunk": 226,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": 12,
+    "SNN rank now": 16,
+    "merged rank now": 26
+   },
+   {
+    "q": 114,
+    "chunk": 189,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 8,
+    "SNN rank now": 40,
+    "merged rank now": 23
+   },
+   {
+    "q": 13,
+    "chunk": 70,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": 39,
+    "SNN rank now": 9,
+    "merged rank now": 20
+   },
+   {
+    "q": 19,
+    "chunk": 97,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 44,
+    "SNN rank now": 35,
+    "merged rank now": 38
+   },
+   {
+    "q": 38,
+    "chunk": 185,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 47
+   },
+   {
+    "q": 73,
+    "chunk": 380,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": 48,
+    "merged rank now": 110
+   },
+   {
+    "q": 73,
+    "chunk": 386,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 6,
+    "SNN rank now": 36,
+    "merged rank now": 88
+   },
+   {
+    "q": 87,
+    "chunk": 32,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 104,
+    "chunk": 126,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 12,
+    "SNN rank now": 13,
+    "merged rank now": 46
+   },
+   {
+    "q": 120,
+    "chunk": 237,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "now in the top 20",
+    "SNN rank today": 6,
+    "SNN rank now": 29,
+    "merged rank now": 16
+   },
+   {
+    "q": 4,
+    "chunk": 4,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 41,
+    "chunk": 204,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 13,
+    "SNN rank now": null,
+    "merged rank now": 76
+   },
+   {
+    "q": 45,
+    "chunk": 45,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": null,
+    "SNN rank now": 16,
+    "merged rank now": 54
+   },
+   {
+    "q": 45,
+    "chunk": 232,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 2,
+    "merged rank now": 12
+   },
+   {
+    "q": 53,
+    "chunk": 140,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 34,
+    "SNN rank now": null,
+    "merged rank now": 32
+   },
+   {
+    "q": 53,
+    "chunk": 275,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 41,
+    "SNN rank now": null,
+    "merged rank now": 36
+   },
+   {
+    "q": 57,
+    "chunk": 289,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": 48,
+    "SNN rank now": 5,
+    "merged rank now": 6
+   },
+   {
+    "q": 64,
+    "chunk": 337,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 18,
+    "SNN rank now": null,
+    "merged rank now": 44
+   },
+   {
+    "q": 67,
+    "chunk": 111,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 67,
+    "chunk": 268,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 67,
+    "chunk": 351,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 98,
+    "chunk": 72,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 7,
+    "merged rank now": 3
+   },
+   {
+    "q": 137,
+    "chunk": 371,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 11,
+    "chunk": 47,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 30
+   },
+   {
+    "q": 11,
+    "chunk": 60,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 26,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 27,
+    "chunk": 116,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 46,
+    "chunk": 245,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 54,
+    "chunk": 58,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 35
+   },
+   {
+    "q": 68,
+    "chunk": 318,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 34
+   },
+   {
+    "q": 76,
+    "chunk": 125,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 12,
+    "SNN rank now": 12,
+    "merged rank now": 52
+   },
+   {
+    "q": 79,
+    "chunk": 404,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": null,
+    "SNN rank now": 13,
+    "merged rank now": 24
+   },
+   {
+    "q": 79,
+    "chunk": 406,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 50,
+    "SNN rank now": null,
+    "merged rank now": 36
+   },
+   {
+    "q": 83,
+    "chunk": 25,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 7,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 140,
+    "chunk": 378,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 43
+   },
+   {
+    "q": 147,
+    "chunk": 388,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 1,
+    "chunk": 11,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 37
+   },
+   {
+    "q": 7,
+    "chunk": 31,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 42,
+    "SNN rank now": null,
+    "merged rank now": 111
+   },
+   {
+    "q": 33,
+    "chunk": 37,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 37,
+    "chunk": 17,
+    "seed": 2,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 37,
+    "chunk": 95,
+    "seed": 2,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 88
+   },
+   {
+    "q": 37,
+    "chunk": 138,
+    "seed": 2,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 37,
+    "chunk": 140,
+    "seed": 2,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 37,
+    "chunk": 174,
+    "seed": 2,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 94
+   },
+   {
+    "q": 49,
+    "chunk": 11,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": 49,
+    "SNN rank now": null,
+    "merged rank now": 69
+   },
+   {
+    "q": 49,
+    "chunk": 260,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 42
+   },
+   {
+    "q": 14,
+    "chunk": 39,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 90
+   },
+   {
+    "q": 15,
+    "chunk": 11,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 15,
+    "chunk": 17,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 15,
+    "chunk": 174,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 24,
+    "chunk": 79,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 31,
+    "chunk": 35,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "now in the top 20",
+    "SNN rank today": 34,
+    "SNN rank now": 9,
+    "merged rank now": 10
+   },
+   {
+    "q": 31,
+    "chunk": 151,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 40,
+    "SNN rank now": 42,
+    "merged rank now": 44
+   },
+   {
+    "q": 42,
+    "chunk": 226,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": 18,
+    "SNN rank now": 26,
+    "merged rank now": 31
+   },
+   {
+    "q": 48,
+    "chunk": 232,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 12,
+    "merged rank now": 6
+   },
+   {
+    "q": 114,
+    "chunk": 189,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 8,
+    "SNN rank now": null,
+    "merged rank now": 52
+   },
+   {
+    "q": 135,
+    "chunk": 365,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 36,
+    "SNN rank now": null,
+    "merged rank now": 31
+   },
+   {
+    "q": 13,
+    "chunk": 70,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 50,
+    "SNN rank now": 10,
+    "merged rank now": 26
+   },
+   {
+    "q": 19,
+    "chunk": 65,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 26,
+    "SNN rank now": null,
+    "merged rank now": 43
+   },
+   {
+    "q": 19,
+    "chunk": 97,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 10,
+    "SNN rank now": 15,
+    "merged rank now": 25
+   },
+   {
+    "q": 38,
+    "chunk": 185,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 45
+   },
+   {
+    "q": 73,
+    "chunk": 380,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 73,
+    "chunk": 386,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 15,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 87,
+    "chunk": 32,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 104,
+    "chunk": 126,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 8,
+    "SNN rank now": 8,
+    "merged rank now": 30
+   },
+   {
+    "q": 3,
+    "chunk": 25,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "now in the top 20",
+    "SNN rank today": 14,
+    "SNN rank now": 1,
+    "merged rank now": 10
+   },
+   {
+    "q": 4,
+    "chunk": 4,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 41,
+    "chunk": 204,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 10,
+    "SNN rank now": null,
+    "merged rank now": 76
+   },
+   {
+    "q": 45,
+    "chunk": 45,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": null,
+    "SNN rank now": 17,
+    "merged rank now": 54
+   },
+   {
+    "q": 45,
+    "chunk": 232,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 2,
+    "merged rank now": 12
+   },
+   {
+    "q": 53,
+    "chunk": 140,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 38,
+    "SNN rank now": 47,
+    "merged rank now": 21
+   },
+   {
+    "q": 53,
+    "chunk": 275,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 36,
+    "SNN rank now": 44,
+    "merged rank now": 23
+   },
+   {
+    "q": 64,
+    "chunk": 337,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 24,
+    "SNN rank now": null,
+    "merged rank now": 43
+   },
+   {
+    "q": 67,
+    "chunk": 111,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 67,
+    "chunk": 268,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 67,
+    "chunk": 351,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 137,
+    "chunk": 371,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 11,
+    "chunk": 47,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 22,
+    "merged rank now": 7
+   },
+   {
+    "q": 11,
+    "chunk": 60,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 4,
+    "SNN rank now": 41,
+    "merged rank now": 100
+   },
+   {
+    "q": 27,
+    "chunk": 116,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 46,
+    "chunk": 245,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 54,
+    "chunk": 58,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 42
+   },
+   {
+    "q": 68,
+    "chunk": 318,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 38
+   },
+   {
+    "q": 76,
+    "chunk": 125,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 5,
+    "SNN rank now": 7,
+    "merged rank now": 38
+   },
+   {
+    "q": 79,
+    "chunk": 404,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": null,
+    "SNN rank now": 8,
+    "merged rank now": 21
+   },
+   {
+    "q": 83,
+    "chunk": 25,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 29,
+    "SNN rank now": 4,
+    "merged rank now": 31
+   },
+   {
+    "q": 140,
+    "chunk": 378,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 39
+   },
+   {
+    "q": 147,
+    "chunk": 388,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 1,
+    "chunk": 11,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 42
+   },
+   {
+    "q": 7,
+    "chunk": 31,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 33,
+    "SNN rank now": null,
+    "merged rank now": 109
+   },
+   {
+    "q": 7,
+    "chunk": 47,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 8,
+    "merged rank now": 8
+   },
+   {
+    "q": 33,
+    "chunk": 37,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 37,
+    "chunk": 17,
+    "seed": 3,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 37,
+    "chunk": 48,
+    "seed": 3,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": 18,
+    "SNN rank now": null,
+    "merged rank now": 69
+   },
+   {
+    "q": 37,
+    "chunk": 95,
+    "seed": 3,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 86
+   },
+   {
+    "q": 37,
+    "chunk": 138,
+    "seed": 3,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 37,
+    "chunk": 140,
+    "seed": 3,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 37,
+    "chunk": 174,
+    "seed": 3,
+    "right chunks": 6,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 89
+   },
+   {
+    "q": 49,
+    "chunk": 11,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 68
+   },
+   {
+    "q": 49,
+    "chunk": 260,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 44
+   },
+   {
+    "q": 139,
+    "chunk": 376,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 1,
+    "SNN rank now": 3,
+    "merged rank now": 21
+   },
+   {
+    "q": 14,
+    "chunk": 39,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 90
+   },
+   {
+    "q": 15,
+    "chunk": 11,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 15,
+    "chunk": 17,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 15,
+    "chunk": 174,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 24,
+    "chunk": 79,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 31,
+    "chunk": 35,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "now in the top 20",
+    "SNN rank today": 35,
+    "SNN rank now": 8,
+    "merged rank now": 10
+   },
+   {
+    "q": 31,
+    "chunk": 151,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 69
+   },
+   {
+    "q": 42,
+    "chunk": 226,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": 26,
+    "SNN rank now": 33,
+    "merged rank now": 31
+   },
+   {
+    "q": 114,
+    "chunk": 189,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 5,
+    "SNN rank now": 23,
+    "merged rank now": 24
+   },
+   {
+    "q": 159,
+    "chunk": 693,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 30
+   },
+   {
+    "q": 181,
+    "chunk": 420,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 193,
+    "chunk": 443,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 42,
+    "SNN rank now": 40,
+    "merged rank now": 80
+   },
+   {
+    "q": 206,
+    "chunk": 533,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 206,
+    "chunk": 534,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 35
+   },
+   {
+    "q": 223,
+    "chunk": 700,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 35,
+    "SNN rank now": 25,
+    "merged rank now": 26
+   },
+   {
+    "q": 152,
+    "chunk": 424,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 18,
+    "SNN rank now": 13,
+    "merged rank now": 49
+   },
+   {
+    "q": 155,
+    "chunk": 454,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 11,
+    "SNN rank now": 7,
+    "merged rank now": 27
+   },
+   {
+    "q": 194,
+    "chunk": 444,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 224,
+    "chunk": 701,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 160,
+    "chunk": 500,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 44
+   },
+   {
+    "q": 173,
+    "chunk": 500,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 54
+   },
+   {
+    "q": 173,
+    "chunk": 653,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "in the SNN's 50, below 20",
+    "SNN rank today": 46,
+    "SNN rank now": 36,
+    "merged rank now": 39
+   },
+   {
+    "q": 173,
+    "chunk": 717,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 20,
+    "SNN rank now": 11,
+    "merged rank now": 24
+   },
+   {
+    "q": 179,
+    "chunk": 693,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "in the SNN's 50, below 20",
+    "SNN rank today": null,
+    "SNN rank now": 44,
+    "merged rank now": 23
+   },
+   {
+    "q": 192,
+    "chunk": 437,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 52
+   },
+   {
+    "q": 195,
+    "chunk": 446,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 207,
+    "chunk": 542,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 220,
+    "chunk": 695,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 35
+   },
+   {
+    "q": 177,
+    "chunk": 432,
+    "seed": 1,
+    "right chunks": 5,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 177,
+    "chunk": 686,
+    "seed": 1,
+    "right chunks": 5,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 65
+   },
+   {
+    "q": 210,
+    "chunk": 585,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 28
+   },
+   {
+    "q": 225,
+    "chunk": 704,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 72
+   },
+   {
+    "q": 153,
+    "chunk": 420,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 153,
+    "chunk": 421,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 153,
+    "chunk": 422,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 153,
+    "chunk": 447,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 154,
+    "chunk": 420,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 53
+   },
+   {
+    "q": 168,
+    "chunk": 422,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 168,
+    "chunk": 526,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 36,
+    "SNN rank now": null,
+    "merged rank now": 64
+   },
+   {
+    "q": 174,
+    "chunk": 558,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 53
+   },
+   {
+    "q": 174,
+    "chunk": 595,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 30
+   },
+   {
+    "q": 175,
+    "chunk": 656,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 1,
+    "SNN rank now": 1,
+    "merged rank now": 24
+   },
+   {
+    "q": 222,
+    "chunk": 699,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 53
+   },
+   {
+    "q": 230,
+    "chunk": 764,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 48,
+    "SNN rank now": 44,
+    "merged rank now": 85
+   },
+   {
+    "q": 159,
+    "chunk": 693,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 30
+   },
+   {
+    "q": 181,
+    "chunk": 420,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 193,
+    "chunk": 443,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 206,
+    "chunk": 533,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 206,
+    "chunk": 534,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 34
+   },
+   {
+    "q": 223,
+    "chunk": 700,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 33,
+    "SNN rank now": 24,
+    "merged rank now": 26
+   },
+   {
+    "q": 152,
+    "chunk": 424,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 16,
+    "SNN rank now": 14,
+    "merged rank now": 48
+   },
+   {
+    "q": 155,
+    "chunk": 454,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 16,
+    "SNN rank now": 11,
+    "merged rank now": 27
+   },
+   {
+    "q": 194,
+    "chunk": 444,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 224,
+    "chunk": 701,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 160,
+    "chunk": 500,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 47,
+    "merged rank now": 19
+   },
+   {
+    "q": 173,
+    "chunk": 500,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 55
+   },
+   {
+    "q": 173,
+    "chunk": 558,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 25
+   },
+   {
+    "q": 173,
+    "chunk": 653,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 17,
+    "SNN rank now": 12,
+    "merged rank now": 23
+   },
+   {
+    "q": 173,
+    "chunk": 717,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 13,
+    "SNN rank now": 29,
+    "merged rank now": 31
+   },
+   {
+    "q": 179,
+    "chunk": 693,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "in the SNN's 50, below 20",
+    "SNN rank today": null,
+    "SNN rank now": 36,
+    "merged rank now": 22
+   },
+   {
+    "q": 190,
+    "chunk": 426,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "now in the top 20",
+    "SNN rank today": 8,
+    "SNN rank now": 3,
+    "merged rank now": 20
+   },
+   {
+    "q": 192,
+    "chunk": 437,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 50
+   },
+   {
+    "q": 195,
+    "chunk": 446,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 207,
+    "chunk": 542,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 220,
+    "chunk": 695,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 36
+   },
+   {
+    "q": 177,
+    "chunk": 432,
+    "seed": 2,
+    "right chunks": 5,
+    "where": "no link from this question",
+    "SNN rank today": 49,
+    "SNN rank now": 38,
+    "merged rank now": 67
+   },
+   {
+    "q": 177,
+    "chunk": 686,
+    "seed": 2,
+    "right chunks": 5,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 61
+   },
+   {
+    "q": 210,
+    "chunk": 585,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 47,
+    "merged rank now": 16
+   },
+   {
+    "q": 225,
+    "chunk": 704,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 70
+   },
+   {
+    "q": 153,
+    "chunk": 420,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 153,
+    "chunk": 421,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 153,
+    "chunk": 422,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 153,
+    "chunk": 447,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 154,
+    "chunk": 420,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 57
+   },
+   {
+    "q": 167,
+    "chunk": 526,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 17,
+    "SNN rank now": 20,
+    "merged rank now": 28
+   },
+   {
+    "q": 168,
+    "chunk": 422,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 43,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 168,
+    "chunk": 526,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 63
+   },
+   {
+    "q": 174,
+    "chunk": 558,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 54
+   },
+   {
+    "q": 174,
+    "chunk": 595,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 30
+   },
+   {
+    "q": 222,
+    "chunk": 699,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 53
+   },
+   {
+    "q": 230,
+    "chunk": 764,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 23,
+    "SNN rank now": 20,
+    "merged rank now": 48
+   },
+   {
+    "q": 159,
+    "chunk": 693,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 30
+   },
+   {
+    "q": 181,
+    "chunk": 420,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 193,
+    "chunk": 443,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 197,
+    "chunk": 464,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 24
+   },
+   {
+    "q": 206,
+    "chunk": 533,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 206,
+    "chunk": 534,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 36
+   },
+   {
+    "q": 223,
+    "chunk": 700,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 29,
+    "SNN rank now": 23,
+    "merged rank now": 25
+   },
+   {
+    "q": 152,
+    "chunk": 424,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 28,
+    "SNN rank now": 36,
+    "merged rank now": 82
+   },
+   {
+    "q": 155,
+    "chunk": 454,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 16,
+    "SNN rank now": 8,
+    "merged rank now": 28
+   },
+   {
+    "q": 194,
+    "chunk": 444,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 224,
+    "chunk": 701,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 160,
+    "chunk": 500,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 41
+   },
+   {
+    "q": 173,
+    "chunk": 500,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 57
+   },
+   {
+    "q": 173,
+    "chunk": 558,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 23
+   },
+   {
+    "q": 173,
+    "chunk": 717,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 22,
+    "SNN rank now": 31,
+    "merged rank now": 32
+   },
+   {
+    "q": 179,
+    "chunk": 693,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": 46,
+    "SNN rank now": 31,
+    "merged rank now": 20
+   },
+   {
+    "q": 190,
+    "chunk": 426,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 2,
+    "SNN rank now": 2,
+    "merged rank now": 21
+   },
+   {
+    "q": 192,
+    "chunk": 437,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 52
+   },
+   {
+    "q": 195,
+    "chunk": 446,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 207,
+    "chunk": 542,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 38,
+    "SNN rank now": 35,
+    "merged rank now": 77
+   },
+   {
+    "q": 220,
+    "chunk": 695,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "in the SNN's 50, below 20",
+    "SNN rank today": null,
+    "SNN rank now": 48,
+    "merged rank now": 21
+   },
+   {
+    "q": 177,
+    "chunk": 432,
+    "seed": 3,
+    "right chunks": 5,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 177,
+    "chunk": 686,
+    "seed": 3,
+    "right chunks": 5,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 64
+   },
+   {
+    "q": 210,
+    "chunk": 585,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 31
+   },
+   {
+    "q": 225,
+    "chunk": 704,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 76
+   },
+   {
+    "q": 153,
+    "chunk": 420,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 153,
+    "chunk": 421,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 153,
+    "chunk": 422,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 153,
+    "chunk": 447,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 154,
+    "chunk": 420,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 53
+   },
+   {
+    "q": 168,
+    "chunk": 422,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 29,
+    "SNN rank now": 33,
+    "merged rank now": 74
+   },
+   {
+    "q": 168,
+    "chunk": 526,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": 30,
+    "SNN rank now": null,
+    "merged rank now": 67
+   },
+   {
+    "q": 174,
+    "chunk": 558,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 55
+   },
+   {
+    "q": 174,
+    "chunk": 595,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 26
+   },
+   {
+    "q": 222,
+    "chunk": 699,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 52
+   },
+   {
+    "q": 230,
+    "chunk": 764,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 12,
+    "SNN rank now": 11,
+    "merged rank now": 43
+   },
+   {
+    "q": 261,
+    "chunk": 804,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 12
+   },
+   {
+    "q": 261,
+    "chunk": 1145,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": 50,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 295,
+    "chunk": 882,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 23,
+    "SNN rank now": 8,
+    "merged rank now": 36
+   },
+   {
+    "q": 295,
+    "chunk": 1001,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 295,
+    "chunk": 1338,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": 38,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 295,
+    "chunk": 1447,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 306,
+    "chunk": 919,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 6,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 313,
+    "chunk": 957,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 13
+   },
+   {
+    "q": 362,
+    "chunk": 1318,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 238,
+    "chunk": 846,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 241,
+    "chunk": 913,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 242,
+    "chunk": 895,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "now in the top 20",
+    "SNN rank today": 12,
+    "SNN rank now": 7,
+    "merged rank now": 14
+   },
+   {
+    "q": 242,
+    "chunk": 917,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 23
+   },
+   {
+    "q": 242,
+    "chunk": 1235,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 24,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 242,
+    "chunk": 1342,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 31,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 245,
+    "chunk": 949,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "in the SNN's 50, below 20",
+    "SNN rank today": null,
+    "SNN rank now": 44,
+    "merged rank now": 106
+   },
+   {
+    "q": 263,
+    "chunk": 1116,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 263,
+    "chunk": 1151,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 99
+   },
+   {
+    "q": 272,
+    "chunk": 1260,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 276,
+    "chunk": 914,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 276,
+    "chunk": 1283,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "in the SNN's 50, below 20",
+    "SNN rank today": null,
+    "SNN rank now": 35,
+    "merged rank now": 93
+   },
+   {
+    "q": 298,
+    "chunk": 799,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 3,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 317,
+    "chunk": 992,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 23,
+    "merged rank now": 5
+   },
+   {
+    "q": 234,
+    "chunk": 804,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 234,
+    "chunk": 836,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 27,
+    "SNN rank now": 18,
+    "merged rank now": 53
+   },
+   {
+    "q": 268,
+    "chunk": 1096,
+    "seed": 1,
+    "right chunks": 5,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 25,
+    "merged rank now": 14
+   },
+   {
+    "q": 268,
+    "chunk": 1281,
+    "seed": 1,
+    "right chunks": 5,
+    "where": "now in the top 20",
+    "SNN rank today": 31,
+    "SNN rank now": 12,
+    "merged rank now": 17
+   },
+   {
+    "q": 381,
+    "chunk": 1429,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "now in the top 20",
+    "SNN rank today": 19,
+    "SNN rank now": 31,
+    "merged rank now": 20
+   },
+   {
+    "q": 236,
+    "chunk": 846,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 32
+   },
+   {
+    "q": 237,
+    "chunk": 804,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 237,
+    "chunk": 1082,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "now in the top 20",
+    "SNN rank today": 26,
+    "SNN rank now": 2,
+    "merged rank now": 11
+   },
+   {
+    "q": 237,
+    "chunk": 1173,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": null,
+    "SNN rank now": 5,
+    "merged rank now": 27
+   },
+   {
+    "q": 259,
+    "chunk": 963,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 259,
+    "chunk": 1017,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 5,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 266,
+    "chunk": 1152,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 95
+   },
+   {
+    "q": 280,
+    "chunk": 1316,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 281,
+    "chunk": 817,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 281,
+    "chunk": 836,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 281,
+    "chunk": 854,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 281,
+    "chunk": 1323,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 26,
+    "merged rank now": 7
+   },
+   {
+    "q": 368,
+    "chunk": 1351,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 39
+   },
+   {
+    "q": 240,
+    "chunk": 882,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 16,
+    "SNN rank now": 14,
+    "merged rank now": 21
+   },
+   {
+    "q": 271,
+    "chunk": 1252,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "in the SNN's 50, below 20",
+    "SNN rank today": 36,
+    "SNN rank now": 34,
+    "merged rank now": 26
+   },
+   {
+    "q": 275,
+    "chunk": 1299,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 6,
+    "merged rank now": 7
+   },
+   {
+    "q": 275,
+    "chunk": 1355,
+    "seed": 1,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 278,
+    "chunk": 974,
+    "seed": 1,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": 50,
+    "SNN rank now": null,
+    "merged rank now": 52
+   },
+   {
+    "q": 293,
+    "chunk": 1388,
+    "seed": 1,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 15,
+    "SNN rank now": 1,
+    "merged rank now": 21
+   },
+   {
+    "q": 338,
+    "chunk": 1145,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 58
+   },
+   {
+    "q": 350,
+    "chunk": 1262,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "in the SNN's 50, below 20",
+    "SNN rank today": 35,
+    "SNN rank now": 49,
+    "merged rank now": 26
+   },
+   {
+    "q": 353,
+    "chunk": 1267,
+    "seed": 1,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 261,
+    "chunk": 804,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 13
+   },
+   {
+    "q": 261,
+    "chunk": 1145,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 295,
+    "chunk": 882,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 34,
+    "SNN rank now": 6,
+    "merged rank now": 34
+   },
+   {
+    "q": 295,
+    "chunk": 1001,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 38,
+    "SNN rank now": 10,
+    "merged rank now": 41
+   },
+   {
+    "q": 295,
+    "chunk": 1338,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": null,
+    "SNN rank now": 2,
+    "merged rank now": 24
+   },
+   {
+    "q": 295,
+    "chunk": 1447,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 306,
+    "chunk": 919,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": 13,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 313,
+    "chunk": 957,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 16
+   },
+   {
+    "q": 362,
+    "chunk": 1318,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 238,
+    "chunk": 846,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 241,
+    "chunk": 913,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 242,
+    "chunk": 895,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "now in the top 20",
+    "SNN rank today": 29,
+    "SNN rank now": 18,
+    "merged rank now": 18
+   },
+   {
+    "q": 242,
+    "chunk": 917,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 23
+   },
+   {
+    "q": 242,
+    "chunk": 1235,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 36,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 242,
+    "chunk": 1342,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 32,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 245,
+    "chunk": 949,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": null,
+    "SNN rank now": 16,
+    "merged rank now": 46
+   },
+   {
+    "q": 263,
+    "chunk": 1116,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 263,
+    "chunk": 1151,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 106
+   },
+   {
+    "q": 272,
+    "chunk": 1260,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 276,
+    "chunk": 914,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 276,
+    "chunk": 1283,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 38,
+    "SNN rank now": 18,
+    "merged rank now": 57
+   },
+   {
+    "q": 298,
+    "chunk": 799,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 3,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 317,
+    "chunk": 992,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 18,
+    "merged rank now": 3
+   },
+   {
+    "q": 234,
+    "chunk": 804,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "in the SNN's 50, below 20",
+    "SNN rank today": null,
+    "SNN rank now": 45,
+    "merged rank now": 103
+   },
+   {
+    "q": 234,
+    "chunk": 836,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 16,
+    "SNN rank now": 16,
+    "merged rank now": 53
+   },
+   {
+    "q": 268,
+    "chunk": 1096,
+    "seed": 2,
+    "right chunks": 5,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 30,
+    "merged rank now": 16
+   },
+   {
+    "q": 268,
+    "chunk": 1281,
+    "seed": 2,
+    "right chunks": 5,
+    "where": "now in the top 20",
+    "SNN rank today": 26,
+    "SNN rank now": 10,
+    "merged rank now": 18
+   },
+   {
+    "q": 381,
+    "chunk": 1429,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "in the SNN's 50, below 20",
+    "SNN rank today": 17,
+    "SNN rank now": 33,
+    "merged rank now": 21
+   },
+   {
+    "q": 236,
+    "chunk": 846,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 33
+   },
+   {
+    "q": 237,
+    "chunk": 804,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 237,
+    "chunk": 1082,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "now in the top 20",
+    "SNN rank today": 45,
+    "SNN rank now": 3,
+    "merged rank now": 11
+   },
+   {
+    "q": 237,
+    "chunk": 1173,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": null,
+    "SNN rank now": 7,
+    "merged rank now": 32
+   },
+   {
+    "q": 259,
+    "chunk": 963,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 259,
+    "chunk": 1017,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 6,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 266,
+    "chunk": 1152,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": 40,
+    "SNN rank now": null,
+    "merged rank now": 96
+   },
+   {
+    "q": 280,
+    "chunk": 1316,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 281,
+    "chunk": 817,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 281,
+    "chunk": 836,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 281,
+    "chunk": 854,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": 45,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 316,
+    "chunk": 986,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 20,
+    "merged rank now": 12
+   },
+   {
+    "q": 368,
+    "chunk": 1351,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 41
+   },
+   {
+    "q": 240,
+    "chunk": 882,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 15,
+    "SNN rank now": 7,
+    "merged rank now": 21
+   },
+   {
+    "q": 271,
+    "chunk": 1252,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 55
+   },
+   {
+    "q": 275,
+    "chunk": 1299,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 9,
+    "merged rank now": 7
+   },
+   {
+    "q": 275,
+    "chunk": 1355,
+    "seed": 2,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 278,
+    "chunk": 974,
+    "seed": 2,
+    "right chunks": 4,
+    "where": "in the SNN's 50, below 20",
+    "SNN rank today": 18,
+    "SNN rank now": 34,
+    "merged rank now": 21
+   },
+   {
+    "q": 293,
+    "chunk": 1388,
+    "seed": 2,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 24,
+    "SNN rank now": 2,
+    "merged rank now": 23
+   },
+   {
+    "q": 338,
+    "chunk": 1145,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 62
+   },
+   {
+    "q": 350,
+    "chunk": 1262,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": 38,
+    "SNN rank now": null,
+    "merged rank now": 51
+   },
+   {
+    "q": 353,
+    "chunk": 1267,
+    "seed": 2,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 261,
+    "chunk": 804,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 14
+   },
+   {
+    "q": 261,
+    "chunk": 1145,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 295,
+    "chunk": 882,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 27,
+    "SNN rank now": 7,
+    "merged rank now": 35
+   },
+   {
+    "q": 295,
+    "chunk": 1001,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 295,
+    "chunk": 1338,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": null,
+    "SNN rank now": 5,
+    "merged rank now": 31
+   },
+   {
+    "q": 295,
+    "chunk": 1447,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 306,
+    "chunk": 919,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": 21,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 313,
+    "chunk": 957,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 18
+   },
+   {
+    "q": 362,
+    "chunk": 1318,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 238,
+    "chunk": 846,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 238,
+    "chunk": 887,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 27
+   },
+   {
+    "q": 241,
+    "chunk": 913,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 242,
+    "chunk": 895,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "now in the top 20",
+    "SNN rank today": 13,
+    "SNN rank now": 15,
+    "merged rank now": 17
+   },
+   {
+    "q": 242,
+    "chunk": 917,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 23
+   },
+   {
+    "q": 242,
+    "chunk": 1235,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 50,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 242,
+    "chunk": 1342,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 32,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 245,
+    "chunk": 949,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "in the SNN's 50, below 20",
+    "SNN rank today": null,
+    "SNN rank now": 32,
+    "merged rank now": 81
+   },
+   {
+    "q": 263,
+    "chunk": 1116,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 263,
+    "chunk": 1151,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "in the SNN's 50, below 20",
+    "SNN rank today": 49,
+    "SNN rank now": 39,
+    "merged rank now": 22
+   },
+   {
+    "q": 272,
+    "chunk": 1260,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 46,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 276,
+    "chunk": 914,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 276,
+    "chunk": 1283,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 298,
+    "chunk": 799,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "no link from this question",
+    "SNN rank today": 1,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 317,
+    "chunk": 992,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 37,
+    "merged rank now": 9
+   },
+   {
+    "q": 234,
+    "chunk": 804,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 234,
+    "chunk": 836,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 268,
+    "chunk": 1096,
+    "seed": 3,
+    "right chunks": 5,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 30,
+    "merged rank now": 14
+   },
+   {
+    "q": 268,
+    "chunk": 1281,
+    "seed": 3,
+    "right chunks": 5,
+    "where": "now in the top 20",
+    "SNN rank today": 33,
+    "SNN rank now": 9,
+    "merged rank now": 16
+   },
+   {
+    "q": 236,
+    "chunk": 846,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 31
+   },
+   {
+    "q": 237,
+    "chunk": 804,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 237,
+    "chunk": 1082,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "now in the top 20",
+    "SNN rank today": 12,
+    "SNN rank now": 2,
+    "merged rank now": 12
+   },
+   {
+    "q": 237,
+    "chunk": 1173,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": null,
+    "SNN rank now": 5,
+    "merged rank now": 28
+   },
+   {
+    "q": 259,
+    "chunk": 963,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 259,
+    "chunk": 1017,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "no link from this question",
+    "SNN rank today": 4,
+    "SNN rank now": 16,
+    "merged rank now": 49
+   },
+   {
+    "q": 266,
+    "chunk": 1152,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": 26,
+    "SNN rank now": null,
+    "merged rank now": 95
+   },
+   {
+    "q": 280,
+    "chunk": 1316,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 281,
+    "chunk": 817,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "in the SNN's 50, below 20",
+    "SNN rank today": 49,
+    "SNN rank now": 40,
+    "merged rank now": 110
+   },
+   {
+    "q": 281,
+    "chunk": 836,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "in the SNN's 50, below 20",
+    "SNN rank today": null,
+    "SNN rank now": 44,
+    "merged rank now": 121
+   },
+   {
+    "q": 281,
+    "chunk": 854,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": 46,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 281,
+    "chunk": 1323,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 37,
+    "merged rank now": 9
+   },
+   {
+    "q": 368,
+    "chunk": 1351,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 45
+   },
+   {
+    "q": 240,
+    "chunk": 882,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "now in the top 20",
+    "SNN rank today": 17,
+    "SNN rank now": 8,
+    "merged rank now": 16
+   },
+   {
+    "q": 271,
+    "chunk": 1252,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 57
+   },
+   {
+    "q": 275,
+    "chunk": 1299,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "now in the top 20",
+    "SNN rank today": null,
+    "SNN rank now": 6,
+    "merged rank now": 8
+   },
+   {
+    "q": 275,
+    "chunk": 1355,
+    "seed": 3,
+    "right chunks": 3,
+    "where": "no link from this question",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   },
+   {
+    "q": 278,
+    "chunk": 974,
+    "seed": 3,
+    "right chunks": 4,
+    "where": "in the SNN's 50, below 20",
+    "SNN rank today": 21,
+    "SNN rank now": 25,
+    "merged rank now": 21
+   },
+   {
+    "q": 293,
+    "chunk": 1388,
+    "seed": 3,
+    "right chunks": 2,
+    "where": "in the SNN's top 20, lost in the merge",
+    "SNN rank today": 25,
+    "SNN rank now": 3,
+    "merged rank now": 23
+   },
+   {
+    "q": 338,
+    "chunk": 1145,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": 60
+   },
+   {
+    "q": 353,
+    "chunk": 1267,
+    "seed": 3,
+    "right chunks": 1,
+    "where": "link learned, not in the SNN's 50",
+    "SNN rank today": null,
+    "SNN rank now": null,
+    "merged rank now": null
+   }
+  ]
+ }
+}

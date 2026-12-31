@@ -1,0 +1,10 @@
+{
+ "per_conversation": {
+  "missing_pairs": 328,
+  "file": "results/ideas/missing_S0_per_conversation.csv"
+ },
+ "pooled": {
+  "missing_pairs": 76,
+  "file": "results/ideas/missing_S0_pooled.csv"
+ }
+}

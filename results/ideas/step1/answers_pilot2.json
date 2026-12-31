@@ -1,0 +1,408 @@
+[
+ {
+  "id": 310,
+  "fields": {
+   "who": true,
+   "event": true
+  },
+  "message": true,
+  "relations": [
+   true,
+   true
+  ],
+  "note": ""
+ },
+ {
+  "id": 1145,
+  "fields": {
+   "event": true,
+   "time": true
+  },
+  "message": true,
+  "relations": [
+   true
+  ],
+  "note": ""
+ },
+ {
+  "id": 97,
+  "fields": {
+   "event": true,
+   "cause": true,
+   "result": true
+  },
+  "message": true,
+  "relations": [
+   true,
+   true
+  ],
+  "note": ""
+ },
+ {
+  "id": 1340,
+  "fields": {
+   "event": true,
+   "cause": false
+  },
+  "message": true,
+  "relations": [
+   true
+  ],
+  "note": "cause: 'it's been tough' is set against her motivation ('but'), it is not the reason for it."
+ },
+ {
+  "id": 1094,
+  "fields": {},
+  "message": true,
+  "relations": [],
+  "note": ""
+ },
+ {
+  "id": 585,
+  "fields": {
+   "event": true
+  },
+  "message": true,
+  "relations": [
+   true,
+   true,
+   true
+  ],
+  "note": ""
+ },
+ {
+  "id": 1227,
+  "fields": {
+   "event": true
+  },
+  "message": false,
+  "relations": [],
+  "note": "message: only a question/request that tells nothing new about anybody; fields should be empty."
+ },
+ {
+  "id": 784,
+  "fields": {
+   "event": true
+  },
+  "message": true,
+  "relations": [],
+  "note": ""
+ },
+ {
+  "id": 1103,
+  "fields": {},
+  "message": true,
+  "relations": [],
+  "note": ""
+ },
+ {
+  "id": 1063,
+  "fields": {
+   "event": true
+  },
+  "message": true,
+  "relations": [],
+  "note": ""
+ },
+ {
+  "id": 720,
+  "fields": {
+   "event": true,
+   "result": false,
+   "time": false
+  },
+  "message": true,
+  "relations": [
+   true
+  ],
+  "note": "result: staying determined is said against 'it's been tough', not as a result of the networking events. time: 'yesterday' from 21 June 2023 is 2023-06-20, not 2023-06-02."
+ },
+ {
+  "id": 934,
+  "fields": {},
+  "message": true,
+  "relations": [],
+  "note": ""
+ },
+ {
+  "id": 616,
+  "fields": {
+   "event": true
+  },
+  "message": true,
+  "relations": [
+   true
+  ],
+  "note": ""
+ },
+ {
+  "id": 493,
+  "fields": {
+   "event": true,
+   "cause": false
+  },
+  "message": true,
+  "relations": [],
+  "note": "cause: he thanks Gina, but does not say her praise is why he goes for his dreams."
+ },
+ {
+  "id": 1314,
+  "fields": {
+   "event": true
+  },
+  "message": true,
+  "relations": [
+   true
+  ],
+  "note": ""
+ },
+ {
+  "id": 988,
+  "fields": {
+   "event": true
+  },
+  "message": false,
+  "relations": [],
+  "note": "message: the main thing told is what the sign says ('Always look on the bright side of life'); event leaves it out."
+ },
+ {
+  "id": 306,
+  "fields": {},
+  "message": true,
+  "relations": [],
+  "note": ""
+ },
+ {
+  "id": 372,
+  "fields": {
+   "event": true
+  },
+  "message": true,
+  "relations": [
+   true
+  ],
+  "note": ""
+ },
+ {
+  "id": 777,
+  "fields": {
+   "who": true,
+   "event": true
+  },
+  "message": true,
+  "relations": [
+   true
+  ],
+  "note": ""
+ },
+ {
+  "id": 1294,
+  "fields": {},
+  "message": true,
+  "relations": [],
+  "note": ""
+ },
+ {
+  "id": 109,
+  "fields": {},
+  "message": true,
+  "relations": [],
+  "note": ""
+ },
+ {
+  "id": 248,
+  "fields": {
+   "event": true,
+   "time": true
+  },
+  "message": true,
+  "relations": [],
+  "note": ""
+ },
+ {
+  "id": 943,
+  "fields": {},
+  "message": true,
+  "relations": [],
+  "note": ""
+ },
+ {
+  "id": 586,
+  "fields": {
+   "event": true
+  },
+  "message": false,
+  "relations": [],
+  "note": "message: only praise and encouragement; fields should be empty."
+ },
+ {
+  "id": 1288,
+  "fields": {
+   "event": true,
+   "result": true
+  },
+  "message": true,
+  "relations": [
+   true,
+   true
+  ],
+  "note": ""
+ },
+ {
+  "id": 1021,
+  "fields": {
+   "who": true,
+   "event": true,
+   "cause": false,
+   "result": true,
+   "time": false
+  },
+  "message": true,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "cause: he says it was great to connect and swap ideas, not that this was why they went. time: 'last month' from 18 April 2023 is 2023-03, not 2023-04."
+ },
+ {
+  "id": 389,
+  "fields": {
+   "event": true
+  },
+  "message": false,
+  "relations": [],
+  "note": "message: only agrees with Melanie in general words; tells nothing new about anybody; fields should be empty."
+ },
+ {
+  "id": 1219,
+  "fields": {
+   "event": true,
+   "time": true
+  },
+  "message": true,
+  "relations": [
+   true
+  ],
+  "note": ""
+ },
+ {
+  "id": 1039,
+  "fields": {},
+  "message": true,
+  "relations": [],
+  "note": ""
+ },
+ {
+  "id": 847,
+  "fields": {
+   "event": true
+  },
+  "message": false,
+  "relations": [],
+  "note": "message: only a polite reply and agreement that nature is beautiful; fields should be empty."
+ },
+ {
+  "id": 916,
+  "fields": {
+   "event": true,
+   "cause": true,
+   "result": false
+  },
+  "message": true,
+  "relations": [],
+  "note": "result: that the work is rewarding is a general remark, not said to have come from the realization."
+ },
+ {
+  "id": 154,
+  "fields": {},
+  "message": true,
+  "relations": [],
+  "note": ""
+ },
+ {
+  "id": 324,
+  "fields": {
+   "event": true
+  },
+  "message": true,
+  "relations": [
+   true
+  ],
+  "note": ""
+ },
+ {
+  "id": 593,
+  "fields": {
+   "event": true
+  },
+  "message": true,
+  "relations": [],
+  "note": ""
+ },
+ {
+  "id": 904,
+  "fields": {
+   "event": true,
+   "cause": true
+  },
+  "message": true,
+  "relations": [
+   true
+  ],
+  "note": ""
+ },
+ {
+  "id": 150,
+  "fields": {
+   "who": true,
+   "event": true
+  },
+  "message": true,
+  "relations": [
+   true,
+   true
+  ],
+  "note": ""
+ },
+ {
+  "id": 110,
+  "fields": {
+   "event": true,
+   "cause": false,
+   "result": true
+  },
+  "message": true,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "cause: she does not say that having supporters is why she wants to help; the reason near it is that there is still progress to be made."
+ },
+ {
+  "id": 332,
+  "fields": {},
+  "message": true,
+  "relations": [],
+  "note": ""
+ },
+ {
+  "id": 276,
+  "fields": {
+   "event": true
+  },
+  "message": false,
+  "relations": [
+   true
+  ],
+  "note": "message: only praise and a question; the finished painting is news from Caroline's previous message; fields should be empty."
+ },
+ {
+  "id": 1193,
+  "fields": {
+   "event": true
+  },
+  "message": false,
+  "relations": [],
+  "note": "message: only agrees with John in general words about balance; tells nothing new about anybody; fields should be empty."
+ }
+]

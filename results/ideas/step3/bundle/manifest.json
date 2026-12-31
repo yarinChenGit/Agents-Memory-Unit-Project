@@ -1,0 +1,8 @@
+{
+ "step": "3 rewrites",
+ "files": {
+  "questions.json": "4243eb4f84fb6e8860c7e611a76f7852d746c1b6c960c8486e3d504418e9aefb",
+  "rewrite.py": "80102eb78748fa7d1045727f3aea8335c30292ecd65481338cb909fc49d308cc",
+  "prompt.json": "a1d381594e4a737e85e174ea4971a357bed46362383b8e867961e680ea082425"
+ }
+}

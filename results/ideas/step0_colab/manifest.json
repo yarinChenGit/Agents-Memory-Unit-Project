@@ -1,0 +1,9 @@
+{
+ "run": "step0",
+ "rev": "f7481e6055501a30fb19d090657df9ec1f79ab2c",
+ "texts.json": "76c6921b31acf8bc360e8f3480014ec2322c7ea64fe12cd0d721bee5a9daa51a",
+ "pairs.npz": "87dfb115541ebe24eca601d434f18528b1e5f1b1305492b59ffe6c446b34aefb",
+ "check.json": "af9e343cccaa1536bfd0386c86a1df308b19968ddb4c97a9d45484a1ca58562e",
+ "reranker_zoo.py": "cae64e21075c04c46dc329d9ef906821df5d3f460c09bb9ec61c65b06c61f89f",
+ "score_step0.py": "2f2d215c32ce8f24f3a1c31044669e80c4819f099d736d3ca80940e76f9db9ff"
+}

@@ -1,0 +1,1945 @@
+{
+ "step": "pilot2",
+ "rules_sha256": "a47b3ea8c8411f819ea8b9b99f0127e4d99c951ad9649e952bcb328d70d10188",
+ "answers_sha256": "9d0393cfb9b77900e45e89f1b13329b6289d6105961f18470ee77b3e56499c31",
+ "prompt_sha256": "488cc8174d921ee45cc521b28f72867f5a6508a443743d3848b10a3231914202",
+ "frozen_prompt": false,
+ "counts": {
+  "chunks": 60,
+  "answers": {
+   "first try cut off": 0,
+   "first try invalid JSON": 1,
+   "asked twice": 1,
+   "no usable answer: all fields empty": 1,
+   "no usable answer, but an object with text around it": 0
+  },
+  "emptied": {
+   "evidence": {
+    "not in the text": 1
+   },
+   "who": {
+    "a person without support": 2
+   }
+  },
+  "noted, not an error": {
+   "who": {
+    "only a speaker, left out": 39
+   }
+  },
+  "chunks with the field filled": {
+   "who": 6,
+   "event": 41,
+   "cause": 13,
+   "result": 8,
+   "time": 8
+  },
+  "filled fields": 76,
+  "chunks with relations": 26,
+  "chunks with evidence": 40,
+  "chunks with NO extra field": {
+   "chunks": 19,
+   "share": 0.31666666666666665
+  },
+  "chunks with only a who or time field": {
+   "chunks": 0,
+   "share": 0.0
+  },
+  "chunks by number of extra fields": {
+   "0": 19,
+   "1": 17,
+   "2": 15,
+   "3": 8,
+   "4": 0,
+   "5": 1
+  }
+ },
+ "chunks": [
+  {
+   "id": 310,
+   "used": "first",
+   "fields": {
+    "who": [
+     "young people"
+    ],
+    "event": "Caroline felt fulfilled by guiding and supporting young people and shared her story with them.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Caroline",
+      "relation": "felt",
+      "object": "fulfilled"
+     },
+     {
+      "subject": "Caroline",
+      "relation": "shared",
+      "object": "her story"
+     }
+    ],
+    "evidence": "I loved it. It was awesome to see how strong the young people were, with all the challenges they face. I felt fulfilled guiding and supporting them. I even got to let them know they're not alone by sharing my story. Such a powerful, emotional experience."
+   },
+   "neurons": {
+    "who": "young people",
+    "event": "Caroline felt fulfilled by guiding and supporting young people and shared her story with them."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Caroline"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"I loved it. It was awesome to see how strong the young people were, with all the challenges they face. I felt fulfilled guiding and supporting them. I even got to let them know they're not alone by sharing my story. Such a powerful, emotional experience.\", \"event\": \"Caroline felt fulfilled by guiding and supporting young people and shared her story with them.\", \"who\": [\"Caroline\", \"young people\"], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": [{\"subject\": \"Caroline\", \"relation\": \"felt\", \"object\": \"fulfilled\"}, {\"subject\": \"Caroline\", \"relation\": \"shared\", \"object\": \"her story\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 1145,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Maria started volunteering at a local dog shelter once a month",
+    "cause": "",
+    "result": "",
+    "time": "2023-06",
+    "relations": [
+     {
+      "subject": "Maria",
+      "relation": "volunteers at",
+      "object": "a local dog shelter"
+     }
+    ],
+    "evidence": "I just started volunteering at a local dog shelter once a month"
+   },
+   "neurons": {
+    "event": "Maria started volunteering at a local dog shelter once a month",
+    "time": "June 2023"
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Maria"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"I just started volunteering at a local dog shelter once a month\", \"event\": \"Maria started volunteering at a local dog shelter once a month\", \"who\": [\"Maria\"], \"cause\": \"\", \"result\": \"\", \"time\": \"2023-06\", \"relations\": [{\"subject\": \"Maria\", \"relation\": \"volunteers at\", \"object\": \"a local dog shelter\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 97,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Melanie's children were excited about the dinosaur exhibit.",
+    "cause": "They love learning about animals.",
+    "result": "It reminded Melanie why she loves being a mom.",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Melanie's children",
+      "relation": "were stoked for",
+      "object": "the dinosaur exhibit"
+     },
+     {
+      "subject": "Melanie's children",
+      "relation": "love learning about",
+      "object": "animals"
+     }
+    ],
+    "evidence": "They were stoked for the dinosaur exhibit! They love learning about animals and the bones were so cool."
+   },
+   "neurons": {
+    "event": "Melanie's children were excited about the dinosaur exhibit.",
+    "cause": "They love learning about animals.",
+    "result": "It reminded Melanie why she loves being a mom."
+   },
+   "emptied": [
+    {
+     "field": "who",
+     "kind": "a person without support",
+     "value": [
+      "Melanie's children"
+     ],
+     "detail": [
+      "Melanie's children"
+     ]
+    }
+   ],
+   "notes": [],
+   "raw": {
+    "first": "{\"evidence\": \"They were stoked for the dinosaur exhibit! They love learning about animals and the bones were so cool.\", \"event\": \"Melanie's children were excited about the dinosaur exhibit.\", \"who\": [\"Melanie's children\"], \"cause\": \"They love learning about animals.\", \"result\": \"It reminded Melanie why she loves being a mom.\", \"time\": \"\", \"relations\": [{\"subject\": \"Melanie's children\", \"relation\": \"were stoked for\", \"object\": \"the dinosaur exhibit\"}, {\"subject\": \"Melanie's children\", \"relation\": \"love learning about\", \"object\": \"animals\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 1340,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Maria is motivated by knowing she can make a difference.",
+    "cause": "It has been tough.",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Maria",
+      "relation": "is motivated by",
+      "object": "knowing she can make a difference"
+     }
+    ],
+    "evidence": "It's been tough but knowing I can make a difference keeps me motivated"
+   },
+   "neurons": {
+    "event": "Maria is motivated by knowing she can make a difference.",
+    "cause": "It has been tough."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Maria"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"It's been tough but knowing I can make a difference keeps me motivated\", \"event\": \"Maria is motivated by knowing she can make a difference.\", \"who\": [\"Maria\"], \"cause\": \"It has been tough.\", \"result\": \"\", \"time\": \"\", \"relations\": [{\"subject\": \"Maria\", \"relation\": \"is motivated by\", \"object\": \"knowing she can make a difference\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 1094,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   },
+   "neurons": {},
+   "emptied": [],
+   "notes": [],
+   "raw": {
+    "first": "{\"evidence\": \"\", \"event\": \"\", \"who\": [], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 585,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Jon is happy living his true self and finds joy in sharing dance with others and seeing his students improve.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Jon",
+      "relation": "is living",
+      "object": "his true self"
+     },
+     {
+      "subject": "Jon",
+      "relation": "finds joy in",
+      "object": "sharing dance with others"
+     },
+     {
+      "subject": "Jon",
+      "relation": "sees his students get better at",
+      "object": "dance"
+     }
+    ],
+    "evidence": "I'm living my true self. Dancing makes me so happy, and now I get to share that with other people. Seeing my students get better at it brings me such joy"
+   },
+   "neurons": {
+    "event": "Jon is happy living his true self and finds joy in sharing dance with others and seeing his students improve."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Jon"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"I'm living my true self. Dancing makes me so happy, and now I get to share that with other people. Seeing my students get better at it brings me such joy\", \"event\": \"Jon is happy living his true self and finds joy in sharing dance with others and seeing his students improve.\", \"who\": [\"Jon\"], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": [{\"subject\": \"Jon\", \"relation\": \"is living\", \"object\": \"his true self\"}, {\"subject\": \"Jon\", \"relation\": \"finds joy in\", \"object\": \"sharing dance with others\"}, {\"subject\": \"Jon\", \"relation\": \"sees his students get better at\", \"object\": \"dance\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 1227,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Maria is asking for resources or organizations that could help someone.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": "Any resources or organizations you know of that could help her out?"
+   },
+   "neurons": {
+    "event": "Maria is asking for resources or organizations that could help someone."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Maria"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"Any resources or organizations you know of that could help her out?\", \"event\": \"Maria is asking for resources or organizations that could help someone.\", \"who\": [\"Maria\"], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 784,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Jon is determined to continue pursuing his dream.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": "I'm gonna keep going, whatever comes my way"
+   },
+   "neurons": {
+    "event": "Jon is determined to continue pursuing his dream."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Jon"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"I'm gonna keep going, whatever comes my way\", \"event\": \"Jon is determined to continue pursuing his dream.\", \"who\": [\"Jon\"], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 1103,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   },
+   "neurons": {},
+   "emptied": [],
+   "notes": [],
+   "raw": {
+    "first": "{\"evidence\": \"\", \"event\": \"\", \"who\": [], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 1063,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Maria realized the importance of valuing different perspectives, solitude, letting go, and trusting life.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": "I realized that it's important to value different perspectives and the power of solitude. Plus, it reminded me of the importance of letting go and trusting life sometimes"
+   },
+   "neurons": {
+    "event": "Maria realized the importance of valuing different perspectives, solitude, letting go, and trusting life."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Maria"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"I realized that it's important to value different perspectives and the power of solitude. Plus, it reminded me of the importance of letting go and trusting life sometimes\", \"event\": \"Maria realized the importance of valuing different perspectives, solitude, letting go, and trusting life.\", \"who\": [\"Maria\"], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 720,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Jon attended networking events to make things happen.",
+    "cause": "",
+    "result": "Jon is staying determined and focused.",
+    "time": "2023-06-02",
+    "relations": [
+     {
+      "subject": "Jon",
+      "relation": "attended",
+      "object": "networking events"
+     }
+    ],
+    "evidence": "Yesterday I chose to go to networking events to make things happen"
+   },
+   "neurons": {
+    "event": "Jon attended networking events to make things happen.",
+    "result": "Jon is staying determined and focused.",
+    "time": "2 June 2023"
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Jon"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"Yesterday I chose to go to networking events to make things happen\", \"event\": \"Jon attended networking events to make things happen.\", \"who\": [\"Jon\"], \"cause\": \"\", \"result\": \"Jon is staying determined and focused.\", \"time\": \"2023-06-02\", \"relations\": [{\"subject\": \"Jon\", \"relation\": \"attended\", \"object\": \"networking events\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 934,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   },
+   "neurons": {},
+   "emptied": [],
+   "notes": [],
+   "raw": {
+    "first": "{\"evidence\": \"\", \"event\": \"\", \"who\": [], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 616,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Gina considers dance essential to her life, comparing it to air.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Gina",
+      "relation": "considers",
+      "object": "dance essential to her life"
+     }
+    ],
+    "evidence": "Dance is just me -- I can't picture life without it. It's like air."
+   },
+   "neurons": {
+    "event": "Gina considers dance essential to her life, comparing it to air."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Gina"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"Dance is just me -- I can't picture life without it. It's like air.\", \"event\": \"Gina considers dance essential to her life, comparing it to air.\", \"who\": [\"Gina\"], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": [{\"subject\": \"Gina\", \"relation\": \"considers\", \"object\": \"dance essential to her life\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 493,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Jon is pursuing his dreams.",
+    "cause": "Gina's encouragement and praise",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": "I'm going for my dreams!"
+   },
+   "neurons": {
+    "event": "Jon is pursuing his dreams.",
+    "cause": "Gina's encouragement and praise"
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Jon"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"I'm going for my dreams!\", \"event\": \"Jon is pursuing his dreams.\", \"who\": [\"Jon\"], \"cause\": \"Gina's encouragement and praise\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 1314,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "John has done weight training.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "John",
+      "relation": "did",
+      "object": "weight training"
+     }
+    ],
+    "evidence": "I've done weight training so far too. It was challenging but peaceful, kinda like yoga"
+   },
+   "neurons": {
+    "event": "John has done weight training."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "John"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"I've done weight training so far too. It was challenging but peaceful, kinda like yoga\", \"event\": \"John has done weight training.\", \"who\": [\"John\"], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": [{\"subject\": \"John\", \"relation\": \"did\", \"object\": \"weight training\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 988,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "The sign reminds that kids can reach their dreams with the right help.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": "The sign says, 'Always look on the bright side of life'. It reminds us that kids can reach their dreams with the right help."
+   },
+   "neurons": {
+    "event": "The sign reminds that kids can reach their dreams with the right help."
+   },
+   "emptied": [],
+   "notes": [],
+   "raw": {
+    "first": "{\"evidence\": \"The sign says, 'Always look on the bright side of life'. It reminds us that kids can reach their dreams with the right help.\", \"event\": \"The sign reminds that kids can reach their dreams with the right help.\", \"who\": [], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 306,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   },
+   "neurons": {},
+   "emptied": [],
+   "notes": [],
+   "raw": {
+    "first": "{\"evidence\": \"\", \"event\": \"\", \"who\": [], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 372,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Caroline attended a transgender poetry reading where people shared their stories through poetry.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Caroline",
+      "relation": "attended",
+      "object": "a transgender poetry reading"
+     }
+    ],
+    "evidence": "It was a transgender poetry reading where transgender people shared their stories through poetry. It was extra special 'cause it was a safe place for self-expression and it was really empowering to hear others share and celebrate their identities"
+   },
+   "neurons": {
+    "event": "Caroline attended a transgender poetry reading where people shared their stories through poetry."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Caroline"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"It was a transgender poetry reading where transgender people shared their stories through poetry. It was extra special 'cause it was a safe place for self-expression and it was really empowering to hear others share and celebrate their identities\", \"event\": \"Caroline attended a transgender poetry reading where people shared their stories through poetry.\", \"who\": [\"Caroline\"], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": [{\"subject\": \"Caroline\", \"relation\": \"attended\", \"object\": \"a transgender poetry reading\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 777,
+   "used": "first",
+   "fields": {
+    "who": [
+     "Shia Labeouf"
+    ],
+    "event": "Gina identified the speaker as Shia Labeouf.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Gina",
+      "relation": "identified",
+      "object": "Shia Labeouf"
+     }
+    ],
+    "evidence": "It's Shia Labeouf!"
+   },
+   "neurons": {
+    "who": "Shia Labeouf",
+    "event": "Gina identified the speaker as Shia Labeouf."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Gina"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"It's Shia Labeouf!\", \"event\": \"Gina identified the speaker as Shia Labeouf.\", \"who\": [\"Gina\", \"Shia Labeouf\"], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": [{\"subject\": \"Gina\", \"relation\": \"identified\", \"object\": \"Shia Labeouf\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 1294,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   },
+   "neurons": {},
+   "emptied": [],
+   "notes": [],
+   "raw": {
+    "first": "{\"evidence\": \"\", \"event\": \"\", \"who\": [], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 109,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   },
+   "neurons": {},
+   "emptied": [],
+   "notes": [],
+   "raw": {
+    "first": "{\"evidence\": \"\", \"event\": \"\", \"who\": [], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 248,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Caroline suggests planning a special summer outing just for the two of them.",
+    "cause": "",
+    "result": "",
+    "time": "2023",
+    "relations": [],
+    "evidence": ""
+   },
+   "neurons": {
+    "event": "Caroline suggests planning a special summer outing just for the two of them.",
+    "time": "2023"
+   },
+   "emptied": [
+    {
+     "field": "evidence",
+     "kind": "not in the text",
+     "value": "We could do a family outing, or wanna plan something special for this summer, just us two",
+     "detail": ""
+    }
+   ],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Caroline",
+      "Melanie"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"We could do a family outing, or wanna plan something special for this summer, just us two\", \"event\": \"Caroline suggests planning a special summer outing just for the two of them.\", \"who\": [\"Caroline\", \"Melanie\"], \"cause\": \"\", \"result\": \"\", \"time\": \"2023\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 943,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   },
+   "neurons": {},
+   "emptied": [],
+   "notes": [],
+   "raw": {
+    "first": "{\"evidence\": \"\", \"event\": \"\", \"who\": [], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 586,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Gina expressed admiration for Jon's happiness while dancing and encouraged him to keep dancing.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": "Wow Jon, you look so happy when you dance! Show the world your true self and keep dancing!"
+   },
+   "neurons": {
+    "event": "Gina expressed admiration for Jon's happiness while dancing and encouraged him to keep dancing."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Gina",
+      "Jon"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"Wow Jon, you look so happy when you dance! Show the world your true self and keep dancing!\", \"event\": \"Gina expressed admiration for Jon's happiness while dancing and encouraged him to keep dancing.\", \"who\": [\"Gina\", \"Jon\"], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 1288,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Maria and others played charades and a scavenger hunt.",
+    "cause": "",
+    "result": "They had a good laugh.",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Maria",
+      "relation": "played",
+      "object": "charades"
+     },
+     {
+      "subject": "Maria",
+      "relation": "played",
+      "object": "scavenger hunt"
+     }
+    ],
+    "evidence": "Some fun ones like charades and a scavenger hunt"
+   },
+   "neurons": {
+    "event": "Maria and others played charades and a scavenger hunt.",
+    "result": "They had a good laugh."
+   },
+   "emptied": [
+    {
+     "field": "who",
+     "kind": "a person without support",
+     "value": [
+      "Maria",
+      "others"
+     ],
+     "detail": [
+      "others"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Maria"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"Some fun ones like charades and a scavenger hunt\", \"event\": \"Maria and others played charades and a scavenger hunt.\", \"who\": [\"Maria\", \"others\"], \"cause\": \"\", \"result\": \"They had a good laugh.\", \"time\": \"\", \"relations\": [{\"subject\": \"Maria\", \"relation\": \"played\", \"object\": \"charades\"}, {\"subject\": \"Maria\", \"relation\": \"played\", \"object\": \"scavenger hunt\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 1021,
+   "used": "first",
+   "fields": {
+    "who": [
+     "John's colleagues"
+    ],
+    "event": "John and his colleagues attended a convention focused on using technology for the good of their community.",
+    "cause": "They wanted to connect with like-minded individuals and share ideas.",
+    "result": "They felt inspired by the unity and shared goals of the attendees.",
+    "time": "2023-04",
+    "relations": [
+     {
+      "subject": "John",
+      "relation": "attended",
+      "object": "a convention"
+     },
+     {
+      "subject": "John",
+      "relation": "is passionate about",
+      "object": "using tech for good in their community"
+     }
+    ],
+    "evidence": "My colleagues and I went to a convention together last month. We're all passionate about using tech for good in our community. It was great to connect with like-minded folks and swap ideas. It's inspiring to see people united in their goal."
+   },
+   "neurons": {
+    "who": "John's colleagues",
+    "event": "John and his colleagues attended a convention focused on using technology for the good of their community.",
+    "cause": "They wanted to connect with like-minded individuals and share ideas.",
+    "result": "They felt inspired by the unity and shared goals of the attendees.",
+    "time": "April 2023"
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "John"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"My colleagues and I went to a convention together last month. We're all passionate about using tech for good in our community. It was great to connect with like-minded folks and swap ideas. It's inspiring to see people united in their goal.\", \"event\": \"John and his colleagues attended a convention focused on using technology for the good of their community.\", \"who\": [\"John\", \"John's colleagues\"], \"cause\": \"They wanted to connect with like-minded individuals and share ideas.\", \"result\": \"They felt inspired by the unity and shared goals of the attendees.\", \"time\": \"2023-04\", \"relations\": [{\"subject\": \"John\", \"relation\": \"attended\", \"object\": \"a convention\"}, {\"subject\": \"John\", \"relation\": \"is passionate about\", \"object\": \"using tech for good in their community\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 389,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Caroline believes loved ones give strength to tackle challenges.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": "Our loved ones give us strength to tackle any challenge - it's amazing!"
+   },
+   "neurons": {
+    "event": "Caroline believes loved ones give strength to tackle challenges."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Caroline"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"Our loved ones give us strength to tackle any challenge - it's amazing!\", \"event\": \"Caroline believes loved ones give strength to tackle challenges.\", \"who\": [\"Caroline\"], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 1219,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Maria had an accident involving a damaged car.",
+    "cause": "",
+    "result": "",
+    "time": "2023-07-02",
+    "relations": [
+     {
+      "subject": "Maria",
+      "relation": "had",
+      "object": "an accident"
+     }
+    ],
+    "evidence": "something not so great happened yesterday..."
+   },
+   "neurons": {
+    "event": "Maria had an accident involving a damaged car.",
+    "time": "2 July 2023"
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Maria"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"something not so great happened yesterday...\", \"event\": \"Maria had an accident involving a damaged car.\", \"who\": [\"Maria\"], \"cause\": \"\", \"result\": \"\", \"time\": \"2023-07-02\", \"relations\": [{\"subject\": \"Maria\", \"relation\": \"had\", \"object\": \"an accident\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 1039,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   },
+   "neurons": {},
+   "emptied": [],
+   "notes": [],
+   "raw": {
+    "first": "{\"evidence\": \"\", \"event\": \"\", \"who\": [], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 847,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Maria finds beauty in nature.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": "It's amazing how beautiful it can be"
+   },
+   "neurons": {
+    "event": "Maria finds beauty in nature."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Maria"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"It's amazing how beautiful it can be\", \"event\": \"Maria finds beauty in nature.\", \"who\": [\"Maria\"], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 916,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "John realized he could make an impact in the community through politics.",
+    "cause": "John ran and saw the impact he could make in the community through politics.",
+    "result": "John finds working towards positive changes and a better future rewarding.",
+    "time": "",
+    "relations": [],
+    "evidence": "After my last run, I saw the impact I could make in the community through politics. It's rewarding to work towards positive changes and a better future."
+   },
+   "neurons": {
+    "event": "John realized he could make an impact in the community through politics.",
+    "cause": "John ran and saw the impact he could make in the community through politics.",
+    "result": "John finds working towards positive changes and a better future rewarding."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "John"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"After my last run, I saw the impact I could make in the community through politics. It's rewarding to work towards positive changes and a better future.\", \"event\": \"John realized he could make an impact in the community through politics.\", \"who\": [\"John\"], \"cause\": \"John ran and saw the impact he could make in the community through politics.\", \"result\": \"John finds working towards positive changes and a better future rewarding.\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 154,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   },
+   "neurons": {},
+   "emptied": [],
+   "notes": [],
+   "raw": {
+    "first": "{\"evidence\": \"\", \"event\": \"\", \"who\": [], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 324,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Caroline plays the guitar to express her emotions.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Caroline",
+      "relation": "plays",
+      "object": "guitar"
+     }
+    ],
+    "evidence": "Guitar's mostly my thing. Playing it helps me get my emotions out"
+   },
+   "neurons": {
+    "event": "Caroline plays the guitar to express her emotions."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Caroline"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"Guitar's mostly my thing. Playing it helps me get my emotions out\", \"event\": \"Caroline plays the guitar to express her emotions.\", \"who\": [\"Caroline\"], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": [{\"subject\": \"Caroline\", \"relation\": \"plays\", \"object\": \"guitar\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 593,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Jon is determined to continue working hard and not be held back.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": "Gonna keep pushing and working hard. Won't let anything hold me back!"
+   },
+   "neurons": {
+    "event": "Jon is determined to continue working hard and not be held back."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Jon"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"Gonna keep pushing and working hard. Won't let anything hold me back!\", \"event\": \"Jon is determined to continue working hard and not be held back.\", \"who\": [\"Jon\"], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 904,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "John started an initiative to address unemployment in his community.",
+    "cause": "Unemployment in the community",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "John",
+      "relation": "started",
+      "object": "an initiative"
+     }
+    ],
+    "evidence": "Unemployment in our community was the reason behind it"
+   },
+   "neurons": {
+    "event": "John started an initiative to address unemployment in his community.",
+    "cause": "Unemployment in the community"
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "John"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"Unemployment in our community was the reason behind it\", \"event\": \"John started an initiative to address unemployment in his community.\", \"who\": [\"John\"], \"cause\": \"Unemployment in the community\", \"result\": \"\", \"time\": \"\", \"relations\": [{\"subject\": \"John\", \"relation\": \"started\", \"object\": \"an initiative\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 150,
+   "used": "first",
+   "fields": {
+    "who": [
+     "Melanie's partner"
+    ],
+    "event": "Melanie married her partner and promised to be together forever.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Melanie",
+      "relation": "married",
+      "object": "her partner"
+     },
+     {
+      "subject": "Melanie",
+      "relation": "promised to be together forever",
+      "object": "her partner"
+     }
+    ],
+    "evidence": "Marrying my partner and promising to be together forever was the best part"
+   },
+   "neurons": {
+    "who": "Melanie's partner",
+    "event": "Melanie married her partner and promised to be together forever."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Melanie"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"Marrying my partner and promising to be together forever was the best part\", \"event\": \"Melanie married her partner and promised to be together forever.\", \"who\": [\"Melanie\", \"Melanie's partner\"], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": [{\"subject\": \"Melanie\", \"relation\": \"married\", \"object\": \"her partner\"}, {\"subject\": \"Melanie\", \"relation\": \"promised to be together forever\", \"object\": \"her partner\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 110,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Caroline feels that having supportive people makes a huge difference and wants to help make progress in LGBTQ rights.",
+    "cause": "Having people who support her",
+    "result": "Caroline wants to help make a difference in LGBTQ rights.",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Caroline",
+      "relation": "feels",
+      "object": "having supportive people makes a huge difference"
+     },
+     {
+      "subject": "Caroline",
+      "relation": "wants",
+      "object": "to help make a difference in LGBTQ rights"
+     }
+    ],
+    "evidence": "Having people who back you makes such a huge difference. It's great to see how far LGBTQ rights have come, but there's still plenty of progress to be made. I wanna help make a difference."
+   },
+   "neurons": {
+    "event": "Caroline feels that having supportive people makes a huge difference and wants to help make progress in LGBTQ rights.",
+    "cause": "Having people who support her",
+    "result": "Caroline wants to help make a difference in LGBTQ rights."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Caroline"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"Having people who back you makes such a huge difference. It's great to see how far LGBTQ rights have come, but there's still plenty of progress to be made. I wanna help make a difference.\", \"event\": \"Caroline feels that having supportive people makes a huge difference and wants to help make progress in LGBTQ rights.\", \"who\": [\"Caroline\"], \"cause\": \"Having people who support her\", \"result\": \"Caroline wants to help make a difference in LGBTQ rights.\", \"time\": \"\", \"relations\": [{\"subject\": \"Caroline\", \"relation\": \"feels\", \"object\": \"having supportive people makes a huge difference\"}, {\"subject\": \"Caroline\", \"relation\": \"wants\", \"object\": \"to help make a difference in LGBTQ rights\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 332,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   },
+   "neurons": {},
+   "emptied": [],
+   "notes": [],
+   "raw": {
+    "first": "{\"evidence\": \"\", \"event\": \"\", \"who\": [], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 276,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Caroline finished painting a sunset.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Caroline",
+      "relation": "finished painting",
+      "object": "a sunset"
+     }
+    ],
+    "evidence": "I've been busy painting - here's something I just finished"
+   },
+   "neurons": {
+    "event": "Caroline finished painting a sunset."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Caroline"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"I've been busy painting - here's something I just finished\", \"event\": \"Caroline finished painting a sunset.\", \"who\": [\"Caroline\"], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": [{\"subject\": \"Caroline\", \"relation\": \"finished painting\", \"object\": \"a sunset\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 1193,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Maria emphasizes the importance of finding balance and taking time for oneself and important people.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": "Finding balance is crucial. Taking time for ourselves and the important people in our lives is vital."
+   },
+   "neurons": {
+    "event": "Maria emphasizes the importance of finding balance and taking time for oneself and important people."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Maria"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"Finding balance is crucial. Taking time for ourselves and the important people in our lives is vital.\", \"event\": \"Maria emphasizes the importance of finding balance and taking time for oneself and important people.\", \"who\": [\"Maria\"], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 1043,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   },
+   "neurons": {},
+   "emptied": [],
+   "notes": [],
+   "raw": {
+    "first": "{\"evidence\": \"\", \"event\": \"\", \"who\": [], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 237,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Melanie created the bowl to express her feelings and creativity.",
+    "cause": "Melanie is obsessed with colorful and patterned designs.",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Melanie",
+      "relation": "created",
+      "object": "the bowl"
+     },
+     {
+      "subject": "Melanie",
+      "relation": "expresses",
+      "object": "feelings and creativity through painting"
+     }
+    ],
+    "evidence": "I'm obsessed with those, so I made something to catch the eye and make people smile. Plus, painting helps me express my feelings and be creative. Each stroke carries a part of me."
+   },
+   "neurons": {
+    "event": "Melanie created the bowl to express her feelings and creativity.",
+    "cause": "Melanie is obsessed with colorful and patterned designs."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Melanie"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"I'm obsessed with those, so I made something to catch the eye and make people smile. Plus, painting helps me express my feelings and be creative. Each stroke carries a part of me.\", \"event\": \"Melanie created the bowl to express her feelings and creativity.\", \"who\": [\"Melanie\"], \"cause\": \"Melanie is obsessed with colorful and patterned designs.\", \"result\": \"\", \"time\": \"\", \"relations\": [{\"subject\": \"Melanie\", \"relation\": \"created\", \"object\": \"the bowl\"}, {\"subject\": \"Melanie\", \"relation\": \"expresses\", \"object\": \"feelings and creativity through painting\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 1036,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "John has not seen Maria for a long time.",
+    "cause": "",
+    "result": "",
+    "time": "2023-05",
+    "relations": [],
+    "evidence": "Hey Maria! Long time no see! Tons has gone down since then!"
+   },
+   "neurons": {
+    "event": "John has not seen Maria for a long time.",
+    "time": "May 2023"
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "John",
+      "Maria"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"Hey Maria! Long time no see! Tons has gone down since then!\", \"event\": \"John has not seen Maria for a long time.\", \"who\": [\"John\", \"Maria\"], \"cause\": \"\", \"result\": \"\", \"time\": \"2023-05\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 994,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "John is facing car trouble and money problems but remains positive.",
+    "cause": "Car trouble and money problems",
+    "result": "John stays positive and finds a way.",
+    "time": "",
+    "relations": [
+     {
+      "subject": "John",
+      "relation": "is facing",
+      "object": "car trouble and money problems"
+     },
+     {
+      "subject": "John",
+      "relation": "remains",
+      "object": "positive"
+     }
+    ],
+    "evidence": "It's been tough with car trouble and money problems, but I stay positive and find a way"
+   },
+   "neurons": {
+    "event": "John is facing car trouble and money problems but remains positive.",
+    "cause": "Car trouble and money problems",
+    "result": "John stays positive and finds a way."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "John"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"It's been tough with car trouble and money problems, but I stay positive and find a way\", \"event\": \"John is facing car trouble and money problems but remains positive.\", \"who\": [\"John\"], \"cause\": \"Car trouble and money problems\", \"result\": \"John stays positive and finds a way.\", \"time\": \"\", \"relations\": [{\"subject\": \"John\", \"relation\": \"is facing\", \"object\": \"car trouble and money problems\"}, {\"subject\": \"John\", \"relation\": \"remains\", \"object\": \"positive\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 753,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Jon is working a temporary job to cover expenses while seeking investors for his dance studio.",
+    "cause": "The dance studio is in a precarious financial situation.",
+    "result": "Jon is seeking investors and working a temporary job to cover expenses.",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Jon",
+      "relation": "is working",
+      "object": "a temporary job"
+     },
+     {
+      "subject": "Jon",
+      "relation": "is seeking",
+      "object": "investors"
+     }
+    ],
+    "evidence": "The dance studio is on tenuous grounds right now, but I'm staying positive. I got a temp job to help cover expenses while I look for investors. It's tough, but I'm sure it'll be worth it."
+   },
+   "neurons": {
+    "event": "Jon is working a temporary job to cover expenses while seeking investors for his dance studio.",
+    "cause": "The dance studio is in a precarious financial situation.",
+    "result": "Jon is seeking investors and working a temporary job to cover expenses."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Jon"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"The dance studio is on tenuous grounds right now, but I'm staying positive. I got a temp job to help cover expenses while I look for investors. It's tough, but I'm sure it'll be worth it.\", \"event\": \"Jon is working a temporary job to cover expenses while seeking investors for his dance studio.\", \"who\": [\"Jon\"], \"cause\": \"The dance studio is in a precarious financial situation.\", \"result\": \"Jon is seeking investors and working a temporary job to cover expenses.\", \"time\": \"\", \"relations\": [{\"subject\": \"Jon\", \"relation\": \"is working\", \"object\": \"a temporary job\"}, {\"subject\": \"Jon\", \"relation\": \"is seeking\", \"object\": \"investors\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 1200,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   },
+   "neurons": {},
+   "emptied": [],
+   "notes": [],
+   "raw": {
+    "first": "{\"evidence\": \"\", \"event\": \"\", \"who\": [], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 1051,
+   "used": "first",
+   "fields": {
+    "who": [
+     "Maria's mom"
+    ],
+    "event": "Maria and her mom cooked dinner together.",
+    "cause": "",
+    "result": "",
+    "time": "2023-04",
+    "relations": [
+     {
+      "subject": "Maria",
+      "relation": "cooked with",
+      "object": "her mom"
+     }
+    ],
+    "evidence": "My mom and I made some dinner together last night"
+   },
+   "neurons": {
+    "who": "Maria's mom",
+    "event": "Maria and her mom cooked dinner together.",
+    "time": "April 2023"
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Maria"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"My mom and I made some dinner together last night\", \"event\": \"Maria and her mom cooked dinner together.\", \"who\": [\"Maria\", \"Maria's mom\"], \"cause\": \"\", \"result\": \"\", \"time\": \"2023-04\", \"relations\": [{\"subject\": \"Maria\", \"relation\": \"cooked with\", \"object\": \"her mom\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 844,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   },
+   "neurons": {},
+   "emptied": [],
+   "notes": [],
+   "raw": {
+    "first": "{\"evidence\": \"\", \"event\": \"\", \"who\": [], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 198,
+   "used": null,
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   },
+   "neurons": {},
+   "emptied": [],
+   "notes": [],
+   "raw": {
+    "first": "{\"evidence\": \"we went to the beach recently. It was awesome! The kids had such a blast\", \"event\": \"Melanie and Caroline went to the beach recently.\", \"who\": [\"Melanie\", \"Caroline\"], \"cause\": \"\", \"result\": \"The kids had a lot of fun.\", \"time\": \"2023-07\", \"relations\": [{\"subject\": \"Melanie\", \"relation\": \"went to\", \"object\": \"the beach\"}, {\"subject\": \"Melanie\", \"relation\": \"had\", \"object\": \"a lot of fun\"}]}}",
+    "second": "{\"evidence\": \"we went to the beach recently. It was awesome! The kids had such a blast\", \"event\": \"Melanie and Caroline went to the beach recently.\", \"who\": [\"Melanie\", \"Caroline\"], \"cause\": \"\", \"result\": \"The kids had a lot of fun.\", \"time\": \"2023-07\", \"relations\": [{\"subject\": \"Melanie\", \"relation\": \"went to\", \"object\": \"the beach\"}, {\"subject\": \"Melanie\", \"relation\": \"had\", \"object\": \"a lot of fun\"}]}}"
+   }
+  },
+  {
+   "id": 1275,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "John agrees to continue working with Maria to make a difference in their community.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": "Definitely, little steps count! We can really make a difference together - let's do it!"
+   },
+   "neurons": {
+    "event": "John agrees to continue working with Maria to make a difference in their community."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "John",
+      "Maria"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"Definitely, little steps count! We can really make a difference together - let's do it!\", \"event\": \"John agrees to continue working with Maria to make a difference in their community.\", \"who\": [\"John\", \"Maria\"], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 1396,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   },
+   "neurons": {},
+   "emptied": [],
+   "notes": [],
+   "raw": {
+    "first": "{\"evidence\": \"\", \"event\": \"\", \"who\": [], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 613,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Jon finds comfort and motivation in dance.",
+    "cause": "Jon feels scared about stepping into the unknown.",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Jon",
+      "relation": "finds comfort and motivation in",
+      "object": "dance"
+     }
+    ],
+    "evidence": "It's a bit scary, but I just think about my love for dance and how it makes me feel. It's been my stress-buster since childhood!"
+   },
+   "neurons": {
+    "event": "Jon finds comfort and motivation in dance.",
+    "cause": "Jon feels scared about stepping into the unknown."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Jon"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"It's a bit scary, but I just think about my love for dance and how it makes me feel. It's been my stress-buster since childhood!\", \"event\": \"Jon finds comfort and motivation in dance.\", \"who\": [\"Jon\"], \"cause\": \"Jon feels scared about stepping into the unknown.\", \"result\": \"\", \"time\": \"\", \"relations\": [{\"subject\": \"Jon\", \"relation\": \"finds comfort and motivation in\", \"object\": \"dance\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 655,
+   "used": "first",
+   "fields": {
+    "who": [
+     "dancers"
+    ],
+    "event": "Gina is offering support to dancers at the studio.",
+    "cause": "Starting the studio is not just a business.",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Gina",
+      "relation": "offers",
+      "object": "support to dancers"
+     }
+    ],
+    "evidence": "Starting this studio isn't just a business, it's a place for dancers to grow. What support are you offering them?"
+   },
+   "neurons": {
+    "who": "dancers",
+    "event": "Gina is offering support to dancers at the studio.",
+    "cause": "Starting the studio is not just a business."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Gina"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"Starting this studio isn't just a business, it's a place for dancers to grow. What support are you offering them?\", \"event\": \"Gina is offering support to dancers at the studio.\", \"who\": [\"Gina\", \"dancers\"], \"cause\": \"Starting the studio is not just a business.\", \"result\": \"\", \"time\": \"\", \"relations\": [{\"subject\": \"Gina\", \"relation\": \"offers\", \"object\": \"support to dancers\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 993,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   },
+   "neurons": {},
+   "emptied": [],
+   "notes": [],
+   "raw": {
+    "first": "{\"evidence\": \"\", \"event\": \"\", \"who\": [], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 549,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Gina is supporting Jon.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Gina",
+      "relation": "supports",
+      "object": "Jon"
+     }
+    ],
+    "evidence": "I'm here for you, rooting for you all the way"
+   },
+   "neurons": {
+    "event": "Gina is supporting Jon."
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Gina",
+      "Jon"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"I'm here for you, rooting for you all the way\", \"event\": \"Gina is supporting Jon.\", \"who\": [\"Gina\", \"Jon\"], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": [{\"subject\": \"Gina\", \"relation\": \"supports\", \"object\": \"Jon\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 263,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Caroline enjoys painting and created a self-portrait last week.",
+    "cause": "",
+    "result": "",
+    "time": "2023-08",
+    "relations": [
+     {
+      "subject": "Caroline",
+      "relation": "created",
+      "object": "self-portrait"
+     }
+    ],
+    "evidence": "Painting's great for expressing myself. I love creating art! Here's a recent self-portrait I made last week"
+   },
+   "neurons": {
+    "event": "Caroline enjoys painting and created a self-portrait last week.",
+    "time": "August 2023"
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Caroline"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"Painting's great for expressing myself. I love creating art! Here's a recent self-portrait I made last week\", \"event\": \"Caroline enjoys painting and created a self-portrait last week.\", \"who\": [\"Caroline\"], \"cause\": \"\", \"result\": \"\", \"time\": \"2023-08\", \"relations\": [{\"subject\": \"Caroline\", \"relation\": \"created\", \"object\": \"self-portrait\"}]}",
+    "second": null
+   }
+  },
+  {
+   "id": 743,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   },
+   "neurons": {},
+   "emptied": [],
+   "notes": [],
+   "raw": {
+    "first": "{\"evidence\": \"\", \"event\": \"\", \"who\": [], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 1428,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   },
+   "neurons": {},
+   "emptied": [],
+   "notes": [],
+   "raw": {
+    "first": "{\"evidence\": \"\", \"event\": \"\", \"who\": [], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 1032,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "Maria finds her work rewarding but overwhelming due to the growing need for help",
+    "cause": "The growing need for help",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": "It's been rewarding and tough. It's fulfilling, but the growing need for help can be overwhelming"
+   },
+   "neurons": {
+    "event": "Maria finds her work rewarding but overwhelming due to the growing need for help",
+    "cause": "The growing need for help"
+   },
+   "emptied": [],
+   "notes": [
+    {
+     "field": "who",
+     "kind": "only a speaker, left out",
+     "value": [
+      "Maria"
+     ]
+    }
+   ],
+   "raw": {
+    "first": "{\"evidence\": \"It's been rewarding and tough. It's fulfilling, but the growing need for help can be overwhelming\", \"event\": \"Maria finds her work rewarding but overwhelming due to the growing need for help\", \"who\": [\"Maria\"], \"cause\": \"The growing need for help\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  },
+  {
+   "id": 1076,
+   "used": "first",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   },
+   "neurons": {},
+   "emptied": [],
+   "notes": [],
+   "raw": {
+    "first": "{\"evidence\": \"\", \"event\": \"\", \"who\": [], \"cause\": \"\", \"result\": \"\", \"time\": \"\", \"relations\": []}",
+    "second": null
+   }
+  }
+ ]
+}

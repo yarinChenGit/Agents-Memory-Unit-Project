@@ -1,0 +1,509 @@
+{
+ "judge": "a new, empty Claude session",
+ "models": [
+  "claude-opus-5-6"
+ ],
+ "input_sha256": "2f74bb48a5cb197a49330ba59377543bb74f5b1e7308e70688f57a6d90aab484",
+ "items": [
+  {
+   "n": 1,
+   "label": "changed",
+   "why": "adds 'recently', which the question does not say"
+  },
+  {
+   "n": 2,
+   "label": "same",
+   "why": "same content, unknown left open"
+  },
+  {
+   "n": 3,
+   "label": "same",
+   "why": "broader music taste includes modern artists"
+  },
+  {
+   "n": 4,
+   "label": "same",
+   "why": "words fit the question"
+  },
+  {
+   "n": 5,
+   "label": "same",
+   "why": "same content, way left open"
+  },
+  {
+   "n": 6,
+   "label": "same",
+   "why": "same event, day left open"
+  },
+  {
+   "n": 7,
+   "label": "same",
+   "why": "words fit the question"
+  },
+  {
+   "n": 8,
+   "label": "same",
+   "why": "exercise is close to activity at the studio"
+  },
+  {
+   "n": 9,
+   "label": "same",
+   "why": "same plan, day left open"
+  },
+  {
+   "n": 10,
+   "label": "same",
+   "why": "using is close to learning the tools"
+  },
+  {
+   "n": 11,
+   "label": "changed",
+   "why": "drops recognition; 'get' could be anything"
+  },
+  {
+   "n": 12,
+   "label": "same",
+   "why": "career includes recognition by fashion editors"
+  },
+  {
+   "n": 13,
+   "label": "same",
+   "why": "words fit the question"
+  },
+  {
+   "n": 14,
+   "label": "same",
+   "why": "people who helped the family includes the giver"
+  },
+  {
+   "n": 15,
+   "label": "same",
+   "why": "his studio includes opening it"
+  },
+  {
+   "n": 16,
+   "label": "same",
+   "why": "road trip includes what happened to her son"
+  },
+  {
+   "n": 17,
+   "label": "same",
+   "why": "same content, project left open"
+  },
+  {
+   "n": 18,
+   "label": "same",
+   "why": "words fit the question"
+  },
+  {
+   "n": 19,
+   "label": "same",
+   "why": "social gatherings include a dinner"
+  },
+  {
+   "n": 20,
+   "label": "same",
+   "why": "same content, activities left open"
+  },
+  {
+   "n": 21,
+   "label": "same",
+   "why": "people who thanked her includes note writers"
+  },
+  {
+   "n": 22,
+   "label": "same",
+   "why": "feelings match attitude to the festival"
+  },
+  {
+   "n": 23,
+   "label": "same",
+   "why": "same content, symbols left open"
+  },
+  {
+   "n": 24,
+   "label": "same",
+   "why": "same question about Jean's past"
+  },
+  {
+   "n": 25,
+   "label": "same",
+   "why": "business growth includes mentorship for the venture"
+  },
+  {
+   "n": 26,
+   "label": "same",
+   "why": "charity runs include the 5K"
+  },
+  {
+   "n": 27,
+   "label": "same",
+   "why": "same two options, choice left open"
+  },
+  {
+   "n": 28,
+   "label": "same",
+   "why": "work activities include events with colleagues"
+  },
+  {
+   "n": 29,
+   "label": "same",
+   "why": "words fit the question"
+  },
+  {
+   "n": 30,
+   "label": "same",
+   "why": "same content, reason left open"
+  },
+  {
+   "n": 31,
+   "label": "same",
+   "why": "words fit the question"
+  },
+  {
+   "n": 32,
+   "label": "same",
+   "why": "same content, duration left open"
+  },
+  {
+   "n": 33,
+   "label": "same",
+   "why": "unique is close to special"
+  },
+  {
+   "n": 34,
+   "label": "same",
+   "why": "charity events include the 5K run"
+  },
+  {
+   "n": 35,
+   "label": "changed",
+   "why": "Gina's offer becomes a suggestion for what Jon should do"
+  },
+  {
+   "n": 36,
+   "label": "same",
+   "why": "same content, left open"
+  },
+  {
+   "n": 37,
+   "label": "same",
+   "why": "same content, pets left open"
+  },
+  {
+   "n": 38,
+   "label": "same",
+   "why": "words fit the question"
+  },
+  {
+   "n": 39,
+   "label": "same",
+   "why": "same content, day left open"
+  },
+  {
+   "n": 40,
+   "label": "same",
+   "why": "same content, place left open"
+  },
+  {
+   "n": 41,
+   "label": "changed",
+   "why": "Gina turns from the listener into the target of the action"
+  },
+  {
+   "n": 42,
+   "label": "same",
+   "why": "words fit the question"
+  },
+  {
+   "n": 43,
+   "label": "same",
+   "why": "key words fit the question"
+  },
+  {
+   "n": 44,
+   "label": "same",
+   "why": "poetry readings include the one attended"
+  },
+  {
+   "n": 45,
+   "label": "same",
+   "why": "same question about her reason"
+  },
+  {
+   "n": 46,
+   "label": "same",
+   "why": "camping includes the July trip"
+  },
+  {
+   "n": 47,
+   "label": "same",
+   "why": "words fit the question"
+  },
+  {
+   "n": 48,
+   "label": "same",
+   "why": "same question in other words"
+  },
+  {
+   "n": 49,
+   "label": "same",
+   "why": "family activities include boot camp"
+  },
+  {
+   "n": 50,
+   "label": "same",
+   "why": "experiences include their entrepreneurial journeys"
+  },
+  {
+   "n": 51,
+   "label": "same",
+   "why": "dance studios include his ideal one"
+  },
+  {
+   "n": 52,
+   "label": "same",
+   "why": "what made her create it is close to inspiration"
+  },
+  {
+   "n": 53,
+   "label": "same",
+   "why": "same content, states left open"
+  },
+  {
+   "n": 54,
+   "label": "same",
+   "why": "hometown includes its community center"
+  },
+  {
+   "n": 55,
+   "label": "same",
+   "why": "words fit the question"
+  },
+  {
+   "n": 56,
+   "label": "same",
+   "why": "family includes his child"
+  },
+  {
+   "n": 57,
+   "label": "same",
+   "why": "same question about location"
+  },
+  {
+   "n": 58,
+   "label": "same",
+   "why": "same content, day left open"
+  },
+  {
+   "n": 59,
+   "label": "same",
+   "why": "words fit the question"
+  },
+  {
+   "n": 60,
+   "label": "same",
+   "why": "same content, comment left open"
+  },
+  {
+   "n": 61,
+   "label": "same",
+   "why": "same question about staying confident"
+  },
+  {
+   "n": 62,
+   "label": "same",
+   "why": "relationship includes their journey together"
+  },
+  {
+   "n": 63,
+   "label": "same",
+   "why": "words fit the question"
+  },
+  {
+   "n": 64,
+   "label": "same",
+   "why": "study is close to research"
+  },
+  {
+   "n": 65,
+   "label": "same",
+   "why": "helping her cousin includes the reason"
+  },
+  {
+   "n": 66,
+   "label": "same",
+   "why": "same content, day left open"
+  },
+  {
+   "n": 67,
+   "label": "same",
+   "why": "activities include volunteering, same people"
+  },
+  {
+   "n": 68,
+   "label": "same",
+   "why": "yoga practice includes who he went with"
+  },
+  {
+   "n": 69,
+   "label": "same",
+   "why": "words fit the question"
+  },
+  {
+   "n": 70,
+   "label": "same",
+   "why": "same content, events left open"
+  },
+  {
+   "n": 71,
+   "label": "same",
+   "why": "same content, style left open"
+  },
+  {
+   "n": 72,
+   "label": "same",
+   "why": "events he attends include the June one"
+  },
+  {
+   "n": 73,
+   "label": "same",
+   "why": "words fit the question"
+  },
+  {
+   "n": 74,
+   "label": "same",
+   "why": "register means sign up"
+  },
+  {
+   "n": 75,
+   "label": "same",
+   "why": "same content, items left open"
+  },
+  {
+   "n": 76,
+   "label": "same",
+   "why": "words fit the question"
+  },
+  {
+   "n": 77,
+   "label": "same",
+   "why": "same content, reason left open"
+  },
+  {
+   "n": 78,
+   "label": "same",
+   "why": "gone through means read here"
+  },
+  {
+   "n": 79,
+   "label": "same",
+   "why": "words fit the question"
+  },
+  {
+   "n": 80,
+   "label": "same",
+   "why": "yoga includes the types practiced"
+  },
+  {
+   "n": 81,
+   "label": "same",
+   "why": "same content, place left open"
+  },
+  {
+   "n": 82,
+   "label": "same",
+   "why": "hobbies include what keeps her busy"
+  },
+  {
+   "n": 83,
+   "label": "same",
+   "why": "same content, classes left open"
+  },
+  {
+   "n": 84,
+   "label": "same",
+   "why": "same date and exciting news, left open"
+  },
+  {
+   "n": 85,
+   "label": "same",
+   "why": "same content, advice left open"
+  },
+  {
+   "n": 86,
+   "label": "same",
+   "why": "martial arts topic includes those he has done"
+  },
+  {
+   "n": 87,
+   "label": "same",
+   "why": "policy focus topics are close to areas of interest"
+  },
+  {
+   "n": 88,
+   "label": "same",
+   "why": "words fit the question"
+  },
+  {
+   "n": 89,
+   "label": "same",
+   "why": "same content, feeling left open"
+  },
+  {
+   "n": 90,
+   "label": "same",
+   "why": "same content, comment left open"
+  },
+  {
+   "n": 91,
+   "label": "same",
+   "why": "same content, day left open"
+  },
+  {
+   "n": 92,
+   "label": "same",
+   "why": "traveling includes cities visited"
+  },
+  {
+   "n": 93,
+   "label": "same",
+   "why": "words fit the question"
+  },
+  {
+   "n": 94,
+   "label": "same",
+   "why": "same content, style left open"
+  },
+  {
+   "n": 95,
+   "label": "same",
+   "why": "homeless shelter includes the medal"
+  },
+  {
+   "n": 96,
+   "label": "same",
+   "why": "words fit the question"
+  },
+  {
+   "n": 97,
+   "label": "same",
+   "why": "clothing store includes what she found for it"
+  },
+  {
+   "n": 98,
+   "label": "same",
+   "why": "same content, day left open"
+  },
+  {
+   "n": 99,
+   "label": "changed",
+   "why": "'her work' reads as her job and loses the item made for the church"
+  },
+  {
+   "n": 100,
+   "label": "same",
+   "why": "words fit the question"
+  }
+ ]
+}

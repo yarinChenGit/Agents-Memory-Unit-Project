@@ -1,0 +1,441 @@
+[
+ {
+  "n": 1,
+  "question": "How has John's fitness improved since starting boot camps with his family?",
+  "rewrites": {
+   "everyday": "What changes have you seen in John's health since he began family boot camps?",
+   "statement": "John has improved his fitness for some reason since starting boot camps with his family.",
+   "first_person": "John: My fitness has gotten better since we started doing boot camps together as a family.",
+   "broader": "What has John been doing to stay healthy and active?",
+   "keywords": "John fitness boot camps family improvement health exercise"
+  }
+ },
+ {
+  "n": 2,
+  "question": "When did Maria join a gym?",
+  "rewrites": {
+   "everyday": "On what day did Maria start going to the gym?",
+   "statement": "Maria joined a gym some day and has been going regularly since.",
+   "first_person": "Maria: I joined a gym, and it's been a good change for me.",
+   "broader": "What has Maria been doing to stay healthy?",
+   "keywords": "Maria gym joined started going health fitness exercise"
+  }
+ },
+ {
+  "n": 3,
+  "question": "What career path has Caroline decided to persue?",
+  "rewrites": {
+   "everyday": "Which job is Caroline planning to go into?",
+   "statement": "Caroline has decided to pursue some career path.",
+   "first_person": "Caroline: I've decided on a career path, and I'm ready to start.",
+   "broader": "What are Caroline's goals and interests in life?",
+   "keywords": "Caroline career path pursue job career goals interests"
+  }
+ },
+ {
+  "n": 4,
+  "question": "When did Jon start reading \"The Lean Startup\"?",
+  "rewrites": {
+   "everyday": "On what day did Jon begin reading 'The Lean Startup' book?",
+   "statement": "Jon started reading 'The Lean Startup' some day and has been going through it.",
+   "first_person": "Jon: I started reading 'The Lean Startup' and it's been an eye-opening experience.",
+   "broader": "What books has Jon been reading lately?",
+   "keywords": "Jon reading started book The Lean Startup"
+  }
+ },
+ {
+  "n": 5,
+  "question": "How does Melanie prioritize self-care?",
+  "rewrites": {
+   "everyday": "What are Melanie's main ways of taking care of herself?",
+   "statement": "Melanie prioritizes self-care in some way that works for her.",
+   "first_person": "Melanie: I try to make time for self-care, and it helps me stay balanced.",
+   "broader": "What are Melanie's habits and routines for maintaining well-being?",
+   "keywords": "Melanie self-care prioritize well-being habits routines balance"
+  }
+ },
+ {
+  "n": 6,
+  "question": "When did Jon start expanding his studio's social media presence?",
+  "rewrites": {
+   "everyday": "On what day did Jon begin growing his studio's social media reach?",
+   "statement": "Jon started expanding his studio's social media presence some day.",
+   "first_person": "Jon: I've been working on expanding my studio's social media presence lately.",
+   "broader": "What has Jon been doing to grow his studio's online presence?",
+   "keywords": "Jon studio social media expanding presence growth reach"
+  }
+ },
+ {
+  "n": 7,
+  "question": "Why did Jon decide to start his dance studio?",
+  "rewrites": {
+   "everyday": "What made Jon begin his dance studio business?",
+   "statement": "Jon started his dance studio for some reason.",
+   "first_person": "Jon: I decided to start my dance studio because I wanted to share my passion.",
+   "broader": "What inspired Jon to pursue a career in dance?",
+   "keywords": "Jon dance studio start reason passion business inspiration"
+  }
+ },
+ {
+  "n": 8,
+  "question": "What does Melanie do with her family on hikes?",
+  "rewrites": {
+   "everyday": "What activities does Melanie do with her family while they are on a hike?",
+   "statement": "Melanie does something with her family during their hikes.",
+   "first_person": "Melanie: We do a lot of things together on our hikes, like taking photos and sharing stories.",
+   "broader": "What are Melanie's family traditions and outdoor activities?",
+   "keywords": "Melanie family hikes activities traditions outdoor time"
+  }
+ },
+ {
+  "n": 9,
+  "question": "How did Melanie's son handle the accident?",
+  "rewrites": {
+   "everyday": "What did Melanie's son do after the accident happened?",
+   "statement": "Melanie's son handled the accident in some way.",
+   "first_person": "Melanie's son: I didn't know how to deal with the accident at first.",
+   "broader": "What has Melanie's son been through recently?",
+   "keywords": "Melanie son accident handling situation reaction dealing"
+  }
+ },
+ {
+  "n": 10,
+  "question": "Who have written notes of gratitude to Maria?",
+  "rewrites": {
+   "everyday": "Which people have left messages of thanks for Maria?",
+   "statement": "Someone has written notes of gratitude to Maria.",
+   "broader": "Who has shown appreciation to Maria in different ways?",
+   "keywords": "notes gratitude Maria written people appreciation thank"
+  }
+ },
+ {
+  "n": 11,
+  "question": "What do sunflowers represent according to Caroline?",
+  "rewrites": {
+   "everyday": "What does Caroline think sunflowers stand for?",
+   "statement": "Caroline says sunflowers represent something, but she hasn't explained it yet.",
+   "first_person": "Caroline: Sunflowers mean something to me, but I haven't told anyone what it is yet.",
+   "broader": "What are Caroline's views on symbols and meanings?",
+   "keywords": "Caroline sunflowers represent meaning symbol thought idea"
+  }
+ },
+ {
+  "n": 12,
+  "question": "What is Gina's favorite style of dance?",
+  "rewrites": {
+   "everyday": "Which type of dance does Gina like the most?",
+   "statement": "Gina has a favorite style of dance, but it's something she hasn't shared yet.",
+   "first_person": "Gina: I love dancing, and there's one style that really speaks to me.",
+   "broader": "What kinds of activities does Gina enjoy?",
+   "keywords": "Gina dance style favorite type preference activity"
+  }
+ },
+ {
+  "n": 13,
+  "question": "What writing classes has Maria taken?",
+  "rewrites": {
+   "everyday": "Which classes has Maria enrolled in for writing?",
+   "statement": "Maria has taken some writing classes, but I don't know which ones.",
+   "first_person": "Maria: I've taken a few writing classes, but I'm not sure which ones they were.",
+   "broader": "What has Maria learned about writing and creativity?",
+   "keywords": "Maria writing classes courses learning education creativity"
+  }
+ },
+ {
+  "n": 14,
+  "question": "Where did Caroline move from 4 years ago?",
+  "rewrites": {
+   "everyday": "Which city did Caroline come from four years ago?",
+   "statement": "Caroline moved from somewhere four years ago.",
+   "first_person": "Caroline: I moved from somewhere four years ago, and it's been a long time since I've been there.",
+   "broader": "What has Caroline's life been like since moving?",
+   "keywords": "Caroline moved from location city place four years ago"
+  }
+ },
+ {
+  "n": 15,
+  "question": "Would Caroline be considered religious?",
+  "rewrites": {
+   "everyday": "Is Caroline someone who follows a religion regularly?",
+   "statement": "It is about whether Caroline would be considered religious by others.",
+   "first_person": "Caroline: I believe in something, but I'm not sure if that makes me religious.",
+   "broader": "What are Caroline's beliefs and values?",
+   "keywords": "Caroline religious belief faith spirituality considered religion"
+  }
+ },
+ {
+  "n": 16,
+  "question": "What events has Caroline participated in to help children?",
+  "rewrites": {
+   "everyday": "Which activities has Caroline taken part in to assist kids?",
+   "statement": "Caroline has taken part in some events to help children.",
+   "first_person": "Caroline: I've been involved in a few events to help children, and it's been rewarding.",
+   "broader": "What kind of activities has Caroline been involved in?",
+   "keywords": "Caroline events children help assist participate volunteer"
+  }
+ },
+ {
+  "n": 17,
+  "question": "Why did John feel inspired to join the military after the visit to the hospital?",
+  "rewrites": {
+   "everyday": "What made John want to enlist in the military after his visit to the hospital?",
+   "statement": "John felt inspired to join the military for some reason after visiting the hospital.",
+   "first_person": "John: After visiting the hospital, I felt something inside me change, and I knew I had to join the military.",
+   "broader": "What experiences have shaped John's decision to join the military?",
+   "keywords": "John inspired military hospital visit reason feelings decision"
+  }
+ },
+ {
+  "n": 18,
+  "question": "When was Jon in Paris?",
+  "rewrites": {
+   "everyday": "On which trip did Jon visit Paris?",
+   "statement": "Jon was in Paris somewhere and had a good time.",
+   "first_person": "Jon: I was in Paris once, and it was an unforgettable experience.",
+   "broader": "What places has Jon traveled to recently?",
+   "keywords": "Jon Paris trip visit location time stay"
+  }
+ },
+ {
+  "n": 19,
+  "question": "How is Gina's store doing?",
+  "rewrites": {
+   "everyday": "What's the current state of Gina's shop?",
+   "statement": "Gina's store is doing something, but it's not clear what exactly.",
+   "first_person": "Gina: I'm trying to figure out how my store is doing these days.",
+   "broader": "What challenges is Gina facing with her business?",
+   "keywords": "Gina store business doing status condition"
+  }
+ },
+ {
+  "n": 20,
+  "question": "What job might Maria pursue in the future?",
+  "rewrites": {
+   "everyday": "What kind of work could Maria do in the future?",
+   "statement": "Maria might pursue some job in the future.",
+   "first_person": "Maria: I'm thinking about what kind of job I might do in the future.",
+   "broader": "What are Maria's interests and goals for her career?",
+   "keywords": "Maria job future career pursue work interests goals"
+  }
+ },
+ {
+  "n": 21,
+  "question": "What kind of counseling and mental health services is Caroline interested in pursuing?",
+  "rewrites": {
+   "everyday": "Which type of therapy or support is Caroline looking into?",
+   "statement": "Caroline is interested in some kind of counseling or mental health services.",
+   "first_person": "Caroline: I'm thinking about trying some counseling or mental health services.",
+   "broader": "What are Caroline's thoughts on mental health and support?",
+   "keywords": "Caroline counseling mental health services therapy support interest"
+  }
+ },
+ {
+  "n": 22,
+  "question": "What event did John participate in to show support for veterans' rights?",
+  "rewrites": {
+   "everyday": "Which activity did John take part in to back up veterans' rights?",
+   "statement": "John took part in some event to show support for veterans' rights.",
+   "first_person": "John: I joined an event to show my support for veterans' rights.",
+   "broader": "What causes does John support through his actions?",
+   "keywords": "John event veterans rights support participation cause action"
+  }
+ },
+ {
+  "n": 23,
+  "question": "What event is Maria getting ready for at the shelter on May 25, 2023?",
+  "rewrites": {
+   "everyday": "What activity is Maria planning to do at the shelter on May 25, 2023?",
+   "statement": "Maria is preparing for some event at the shelter on May 25, 2023.",
+   "first_person": "Maria: I'm getting ready for an event at the shelter on May 25, 2023.",
+   "broader": "What kind of events does Maria organize at the shelter?",
+   "keywords": "Maria event shelter May 25 2023 prepare activity organize"
+  }
+ },
+ {
+  "n": 24,
+  "question": "What do Jon and Gina both have in common?",
+  "rewrites": {
+   "everyday": "What shared thing do Jon and Gina both have?",
+   "statement": "Jon and Gina have something in common that is not obvious.",
+   "first_person": "Jon: I think Gina and I have something in common, but I'm not sure what it is.",
+   "broader": "What are Jon and Gina's shared interests or experiences?",
+   "keywords": "Jon Gina common thing shared interests experiences"
+  }
+ },
+ {
+  "n": 25,
+  "question": "What activities has Maria done with her church friends?",
+  "rewrites": {
+   "everyday": "What kinds of things has Maria done with her church group?",
+   "statement": "Maria has done some activities with her church friends.",
+   "first_person": "Maria: I've done a few things with my church friends over the years.",
+   "broader": "What has Maria been involved in with her church community?",
+   "keywords": "Maria activities church friends group events involvement"
+  }
+ },
+ {
+  "n": 26,
+  "question": "Would John be considered a patriotic person?",
+  "rewrites": {
+   "everyday": "Is John someone who is seen as loving his country?",
+   "statement": "It is about whether John would be considered a patriotic person.",
+   "first_person": "John: I try to do things that show I care about my country.",
+   "broader": "What values does John hold and how do they affect his actions?",
+   "keywords": "John patriotic person country love values actions"
+  }
+ },
+ {
+  "n": 27,
+  "question": "How does Gina describe the studio that Jon has opened?",
+  "rewrites": {
+   "everyday": "What does Gina say about the studio that Jon started?",
+   "statement": "Gina describes the studio that Jon has opened in some way.",
+   "first_person": "Gina: I think the studio that Jon has opened is really something special.",
+   "broader": "What are Gina's opinions about Jon's new projects?",
+   "keywords": "Gina describe studio Jon opened art space creativity project"
+  }
+ },
+ {
+  "n": 28,
+  "question": "Who inspired Maria to start volunteering?",
+  "rewrites": {
+   "everyday": "Which person motivated Maria to begin helping out in the community?",
+   "statement": "Maria was inspired by someone to start volunteering.",
+   "first_person": "Maria: Someone inspired me to start volunteering, and it changed my life.",
+   "broader": "What influences have shaped Maria's charitable actions?",
+   "keywords": "Maria inspired volunteer person motivation start helping"
+  }
+ },
+ {
+  "n": 29,
+  "question": "What might John's degree be in?",
+  "rewrites": {
+   "everyday": "In what field is John likely to have studied?",
+   "statement": "John's degree could be in something related to his interests or career goals.",
+   "first_person": "John: I'm not sure what my degree will be in, but I have some ideas.",
+   "broader": "What are John's academic and career interests?",
+   "keywords": "John degree field study career interests education"
+  }
+ },
+ {
+  "n": 30,
+  "question": "Would Melanie be more interested in going to a national park or a theme park?",
+  "rewrites": {
+   "everyday": "Which type of place would Melanie prefer to visit, a national park or a theme park?",
+   "statement": "Melanie might be more interested in going to a national park or a theme park for some reason.",
+   "first_person": "Melanie: I'm not sure if I'd prefer a national park or a theme park, but I think I'd like to visit one.",
+   "broader": "What kind of places does Melanie enjoy visiting?",
+   "keywords": "Melanie national park theme park interest preference visit location"
+  }
+ },
+ {
+  "n": 31,
+  "question": "How does Jon use the clipboard with a notepad attached to it?",
+  "rewrites": {
+   "everyday": "What's the way Jon uses the clipboard that has a notepad on it?",
+   "statement": "Jon uses the clipboard with a notepad attached to it for some purpose.",
+   "first_person": "Jon: I use this clipboard with a notepad attached to it for keeping track of things.",
+   "broader": "What tools does Jon rely on for organizing his work?",
+   "keywords": "Jon clipboard notepad tool organize work keep track"
+  }
+ },
+ {
+  "n": 32,
+  "question": "When did Melanie go to the pottery workshop?",
+  "rewrites": {
+   "everyday": "On what day did Melanie visit the pottery studio?",
+   "statement": "Melanie went to the pottery workshop some day.",
+   "first_person": "Melanie: I went to the pottery workshop, and it was a great experience.",
+   "broader": "What activities has Melanie been doing lately?",
+   "keywords": "Melanie pottery workshop visit day studio activity"
+  }
+ },
+ {
+  "n": 33,
+  "question": "Why did Melanie choose to use colors and patterns in her pottery project?",
+  "rewrites": {
+   "everyday": "What made Melanie decide to use colors and patterns in her pottery work?",
+   "statement": "Melanie used colors and patterns in her pottery project for some reason.",
+   "first_person": "Melanie: I chose to use colors and patterns in my pottery project because I wanted to express something.",
+   "broader": "What inspires Melanie's creative choices in her art?",
+   "keywords": "Melanie colors patterns pottery project art inspiration choice"
+  }
+ },
+ {
+  "n": 34,
+  "question": "What are some changes Caroline has faced during her transition journey?",
+  "rewrites": {
+   "everyday": "What new things has Caroline experienced during her transition process?",
+   "statement": "Caroline has faced some changes during her transition journey.",
+   "first_person": "Caroline: I've had to deal with a lot of changes during my transition.",
+   "broader": "What has been the impact of Caroline's transition on her life?",
+   "keywords": "Caroline transition changes journey experience process life"
+  }
+ },
+ {
+  "n": 35,
+  "question": "How did Melanie feel while watching the meteor shower?",
+  "rewrites": {
+   "everyday": "What was Melanie's experience like during the meteor shower?",
+   "statement": "Melanie felt something while watching the meteor shower.",
+   "first_person": "Melanie: Watching the meteor shower, I felt a mix of awe and wonder.",
+   "broader": "What kind of experiences does Melanie have with nature?",
+   "keywords": "Melanie feelings emotion experience meteor shower awe wonder"
+  }
+ },
+ {
+  "n": 36,
+  "question": "What did Mel and her kids make during the pottery workshop?",
+  "rewrites": {
+   "everyday": "What craft did Mel and her children create in the pottery class?",
+   "statement": "Mel and her kids made something during the pottery workshop.",
+   "first_person": "Mel: My kids and I made something fun during the pottery workshop.",
+   "broader": "What activities do Mel and her kids enjoy doing together?",
+   "keywords": "Mel kids pottery workshop make craft activity create"
+  }
+ },
+ {
+  "n": 37,
+  "question": "When did John get his degree?",
+  "rewrites": {
+   "everyday": "On what day did John receive his degree?",
+   "statement": "John got his degree some day and is now officially graduated.",
+   "first_person": "John: I finally got my degree, and it feels like a big step forward.",
+   "broader": "What has John been working towards recently?",
+   "keywords": "John degree graduation day education completed finished"
+  }
+ },
+ {
+  "n": 38,
+  "question": "Would Melanie likely enjoy the song \"The Four Seasons\" by Vivaldi?",
+  "rewrites": {
+   "everyday": "Does Melanie probably like the song 'The Four Seasons' by Vivaldi?",
+   "statement": "It is about whether Melanie would enjoy listening to 'The Four Seasons' by Vivaldi.",
+   "first_person": "Melanie: I'm not sure if I'd like 'The Four Seasons' by Vivaldi, but I'll give it a try.",
+   "broader": "What kind of music does Melanie prefer?",
+   "keywords": "Melanie enjoy song The Four Seasons Vivaldi music preference"
+  }
+ },
+ {
+  "n": 39,
+  "question": "When did John have his first firefighter call-out?",
+  "rewrites": {
+   "everyday": "On what day did John get his first call to respond as a firefighter?",
+   "statement": "John had his first firefighter call-out some day and was able to respond.",
+   "first_person": "John: I had my first call-out as a firefighter, and it was a big moment for me.",
+   "broader": "What experiences has John had in his firefighting career?",
+   "keywords": "John firefighter first call-out response day experience"
+  }
+ },
+ {
+  "n": 40,
+  "question": "What is John currently doing as a volunteer in August 2023?",
+  "rewrites": {
+   "everyday": "What activity is John involved in as a volunteer in August 2023?",
+   "statement": "John is doing something as a volunteer in August 2023.",
+   "first_person": "John: I'm currently volunteering in August 2023, and it's been a meaningful experience.",
+   "broader": "What has John been doing with his time as a volunteer recently?",
+   "keywords": "John volunteer August 2023 activity current work volunteering"
+  }
+ }
+]

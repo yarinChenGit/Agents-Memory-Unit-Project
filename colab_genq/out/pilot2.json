@@ -1,0 +1,1653 @@
+{
+ "report": {
+  "model": "Qwen/Qwen3-8B-AWQ",
+  "revision": "4da05a8edb55c6046cce958586c33b61da07bb79",
+  "sampling": {
+   "temperature": 0.7,
+   "top_p": 0.8,
+   "top_k": 20,
+   "max_tokens": 450
+  },
+  "vllm": "0.35.0",
+  "torch": "2.14.0+cu130",
+  "transformers": "5.24.1",
+  "gpu": "Tesla T4",
+  "load_s": 228.05437803268433,
+  "write_s": 117.14290976524353,
+  "prompt_tokens": 137567,
+  "output_tokens": 11664,
+  "cut_off_answers": 0,
+  "chunks": 60,
+  "questions": 122,
+  "chunk_status": {
+   "has questions": 38,
+   "all deleted by the LLM in step 2": 20,
+   "all dropped by the script": 1,
+   "none written": 1
+  },
+  "files": {
+   "genq2.py": "ff8496c7af2e2663592471af367efa055d949d6df033e12e9483d04d069d7eca",
+   "pilot2_chunks.json": "27746275de5f84a990dbfa9292f67c565aa4bc7ca68928f500ddc07402271840"
+  }
+ },
+ "rows": [
+  {
+   "cid": 14,
+   "raw": "FACT: Caroline praised Melanie's painting and said it is a good way to show feelings.  \nDIRECT: What did Caroline say about Melanie's painting? | \"The colors really blend nicely\"  \nPARAPHRASE: How did Caroline describe the painting Melanie shared? | \"Painting looks like a great outlet for expressing yourself\"  \nINDIRECT: Why did Caroline think painting is useful? | \"Painting looks like a great outlet for expressing yourself\"",
+   "raw2": "DIRECT: What did Caroline say about Melanie's painting? | \"The colors really blend nicely\"  \nPARAPHRASE: How did Caroline describe the painting Melanie shared? | \"Painting looks like a great outlet for expressing yourself\"  \nINDIRECT: Why did Caroline think painting is useful? | \"Painting looks like a great outlet for expressing yourself\"",
+   "written": 3,
+   "unreadable": 0,
+   "kept_by_llm": 3,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Caroline say about Melanie's painting?",
+     "quote": "\"The colors really blend nicely\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "How did Caroline describe the painting Melanie shared?",
+     "quote": "\"Painting looks like a great outlet for expressing yourself\""
+    },
+    {
+     "type": "indirect",
+     "q": "Why did Caroline think painting is useful?",
+     "quote": "\"Painting looks like a great outlet for expressing yourself\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 33,
+   "raw": "FACT: Caroline is in the process of creating a family for children and is committed to providing them with a loving home.  \nDIRECT: What is Caroline currently working on with the children? | \"Creating a family for those kids\"  \nPARAPHRASE: What is Caroline's goal in taking in the children? | \"make sure these kids have a safe and loving home\"  \nINDIRECT: What does Caroline hope to achieve by creating a family for the children? | \"make sure these kids have a safe and loving home\"",
+   "raw2": "NONE",
+   "written": 3,
+   "unreadable": 0,
+   "kept_by_llm": 0,
+   "dropped": [],
+   "questions": [],
+   "first_problems": {
+    "quote": 1
+   },
+   "status": "all deleted by the LLM in step 2"
+  },
+  {
+   "cid": 50,
+   "raw": "FACT: Melanie has been married for five years and recalls the day she wore a wedding dress.  \nDIRECT: How long has Melanie been married? | \"5 years already!\"  \nPARAPHRASE: What memory is Melanie recalling in her message? | \"I put this dress on\"  \nINDIRECT: What does Melanie's message suggest about her feelings toward marriage? | \"Time flies- feels like just yesterday\"  \nINDIRECT: What does Melanie's message imply about the passage of time? | \"Time flies- feels like just yesterday\"",
+   "raw2": "DIRECT: How long has Melanie been married? | \"5 years already!\"  \nPARAPHRASE: What memory is Melanie recalling in her message? | \"I put this dress on\"  \nINDIRECT: What does Melanie's message suggest about her feelings toward marriage? | \"Time flies- feels like just yesterday\"  \nINDIRECT: What does Melanie's message imply about the passage of time? | \"Time flies- feels like just yesterday\"",
+   "written": 4,
+   "unreadable": 0,
+   "kept_by_llm": 4,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "How long has Melanie been married?",
+     "quote": "\"5 years already!\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "What memory is Melanie recalling in her message?",
+     "quote": "\"I put this dress on\""
+    },
+    {
+     "type": "indirect",
+     "q": "What does Melanie's message suggest about her feelings toward marriage?",
+     "quote": "\"Time flies- feels like just yesterday\""
+    },
+    {
+     "type": "indirect",
+     "q": "What does Melanie's message imply about the passage of time?",
+     "quote": "\"Time flies- feels like just yesterday\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 62,
+   "raw": "FACT: Caroline has a hand-painted bowl that was made for her by a friend on her 18th birthday.  \nDIRECT: What object does Caroline say has sentimental value? | \"my hand-painted bowl\"  \nPARAPHRASE: What item was created for Caroline by someone else? | \"made for my 18th birthday\"  \nINDIRECT: What memory is connected to the bowl Caroline treasures? | \"it reminds me of art and self-expression\"  \nINDIRECT: What event led to the creation of the bowl Caroline values? | \"my 18th birthday\"",
+   "raw2": "DIRECT: What object does Caroline say has sentimental value? | \"my hand-painted bowl\"  \nPARAPHRASE: What item was created for Caroline by someone else? | \"made for my 18th birthday\"  \nINDIRECT: What memory is connected to the bowl Caroline treasures? | \"it reminds me of art and self-expression\"  \nINDIRECT: What event led to the creation of the bowl Caroline values? | \"my 18th birthday\"",
+   "written": 4,
+   "unreadable": 0,
+   "kept_by_llm": 4,
+   "dropped": [
+    {
+     "type": "direct",
+     "q": "What object does Caroline say has sentimental value?",
+     "quote": "\"my hand-painted bowl\"",
+     "why": [
+      "copy"
+     ]
+    },
+    {
+     "type": "paraphrase",
+     "q": "What item was created for Caroline by someone else?",
+     "quote": "\"made for my 18th birthday\"",
+     "why": [
+      "quote"
+     ]
+    },
+    {
+     "type": "indirect",
+     "q": "What memory is connected to the bowl Caroline treasures?",
+     "quote": "\"it reminds me of art and self-expression\"",
+     "why": [
+      "copy"
+     ]
+    },
+    {
+     "type": "indirect",
+     "q": "What event led to the creation of the bowl Caroline values?",
+     "quote": "\"my 18th birthday\"",
+     "why": [
+      "copy"
+     ]
+    }
+   ],
+   "questions": [],
+   "first_problems": {
+    "copy": 3,
+    "quote": 1
+   },
+   "status": "all dropped by the script"
+  },
+  {
+   "cid": 70,
+   "raw": "FACT: Caroline expressed an interest in helping trans individuals accept themselves and improve their mental health, and attended an LGBTQ+ counseling event last week.  \nDIRECT: What cause is Caroline interested in pursuing in her counseling work? | \"helping them accept themselves and supporting their mental health\"  \nPARAPHRASE: What did Caroline learn about from attending a recent event? | \"how to best work with trans people\"  \nINDIRECT: What experience made Caroline feel inspired about her potential counseling work? | \"Seeing how passionate these pros were about making a safe space for people like me\"  \nINDIRECT: What recent activity helped Caroline gain insight into her counseling goals? | \"I went to an LGBTQ+ counseling workshop\"",
+   "raw2": "DIRECT: What cause is Caroline interested in pursuing in her counseling work? | \"helping them accept themselves and supporting their mental health\"  \nPARAPHRASE: What did Caroline learn about from attending a recent event? | \"how to best work with trans people\"  \nINDIRECT: What experience made Caroline feel inspired about her potential counseling work? | \"Seeing how passionate these pros were about making a safe space for people like me\"  \nINDIRECT: What recent activity helped Caroline gain insight into her counseling goals? | \"I went to an LGBTQ+ counseling workshop\"",
+   "written": 4,
+   "unreadable": 0,
+   "kept_by_llm": 4,
+   "dropped": [
+    {
+     "type": "direct",
+     "q": "What cause is Caroline interested in pursuing in her counseling work?",
+     "quote": "\"helping them accept themselves and supporting their mental health\"",
+     "why": [
+      "copy"
+     ]
+    },
+    {
+     "type": "indirect",
+     "q": "What experience made Caroline feel inspired about her potential counseling work?",
+     "quote": "\"Seeing how passionate these pros were about making a safe space for people like me\"",
+     "why": [
+      "copy"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "type": "paraphrase",
+     "q": "What did Caroline learn about from attending a recent event?",
+     "quote": "\"how to best work with trans people\""
+    },
+    {
+     "type": "indirect",
+     "q": "What recent activity helped Caroline gain insight into her counseling goals?",
+     "quote": "\"I went to an LGBTQ+ counseling workshop\""
+    }
+   ],
+   "first_problems": {
+    "copy": 2
+   },
+   "status": "has questions"
+  },
+  {
+   "cid": 110,
+   "raw": "FACT: Caroline believes LGBTQ rights have advanced but feels there is more work to be done in supporting the community.  \nDIRECT: What does Caroline think about the advancement of LGBTQ rights? | \"It's great to see how far LGBTQ rights have come\"  \nPARAPHRASE: What does Caroline believe is needed in addition to what has been achieved for LGBTQ rights? | \"there's still plenty of progress to be made\"  \nINDIRECT: What does Caroline want to contribute to the LGBTQ community? | \"I wanna help make a difference\"  \nINDIRECT: What does Caroline think about the role of community support for LGBTQ individuals? | \"Having people who back you makes such a huge difference\"",
+   "raw2": "DIRECT: What does Caroline think about the advancement of LGBTQ rights? | \"It's great to see how far LGBTQ rights have come\"  \n→ uses forbidden words: rights  \n→ revised: What does Caroline think about the advancement of LGBTQ issues? | \"It's great to see how far LGBTQ rights have come\"  \n\nPARAPHRASE: What does Caroline believe is needed in addition to what has been achieved for LGBTQ rights? | \"there's still plenty of progress to be made\"  \n→ uses forbidden words: rights  \n→ revised: What does Caroline believe is needed in addition to what has been achieved for LGBTQ issues? | \"there's still plenty of progress to be made\"  \n\nINDIRECT: What does Caroline want to contribute to the LGBTQ community? | \"I wanna help make a difference\"  \n\nINDIRECT: What does Caroline think about the role of community support for LGBTQ individuals? | \"Having people who back you makes such a huge difference\"  \n→ uses forbidden words: back  \n→ revised: What does Caroline think about the role of community support for LGBTQ individuals? | \"Having people who support you makes such a huge difference\"  \n\nDIRECT: What does Caroline think about the advancement of LGBTQ issues? | \"It's great to see how far LGBTQ rights have come\"  \n→ revised: What does Caroline think about the advancement of LGBTQ issues? | \"It's great to see how far LGBTQ rights have come\"  \n\nPARAPHRASE: What does Caroline believe is needed in addition to what has been achieved for LGBTQ issues? | \"there's still plenty of progress to be made\"  \n\nINDIRECT: What does Caroline want to contribute to the LGBTQ community? | \"I wanna help make a difference\"  \n→ revised: What does Caroline want to contribute to the LGBTQ community? | \"I wanna help make a difference\"  \n\nINDIRECT: What does Caroline think about the role of community support for LGBTQ individuals? | \"Having people who support you makes such a huge difference\"",
+   "written": 4,
+   "unreadable": 8,
+   "kept_by_llm": 8,
+   "dropped": [
+    {
+     "type": "direct",
+     "q": "What does Caroline think about the advancement of LGBTQ rights?",
+     "quote": "\"It's great to see how far LGBTQ rights have come\"",
+     "why": [
+      "copy"
+     ]
+    },
+    {
+     "type": "paraphrase",
+     "q": "What does Caroline believe is needed in addition to what has been achieved for LGBTQ rights?",
+     "quote": "\"there's still plenty of progress to be made\"",
+     "why": [
+      "copy"
+     ]
+    },
+    {
+     "type": "indirect",
+     "q": "What does Caroline want to contribute to the LGBTQ community?",
+     "quote": "\"I wanna help make a difference\"",
+     "why": [
+      "duplicate"
+     ]
+    },
+    {
+     "type": "indirect",
+     "q": "What does Caroline think about the role of community support for LGBTQ individuals?",
+     "quote": "\"Having people who support you makes such a huge difference\"",
+     "why": [
+      "quote",
+      "duplicate"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "type": "indirect",
+     "q": "What does Caroline want to contribute to the LGBTQ community?",
+     "quote": "\"I wanna help make a difference\""
+    },
+    {
+     "type": "indirect",
+     "q": "What does Caroline think about the role of community support for LGBTQ individuals?",
+     "quote": "\"Having people who back you makes such a huge difference\""
+    },
+    {
+     "type": "direct",
+     "q": "What does Caroline think about the advancement of LGBTQ issues?",
+     "quote": "\"It's great to see how far LGBTQ rights have come\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "What does Caroline believe is needed in addition to what has been achieved for LGBTQ issues?",
+     "quote": "\"there's still plenty of progress to be made\""
+    }
+   ],
+   "first_problems": {
+    "copy": 2
+   },
+   "status": "has questions"
+  },
+  {
+   "cid": 135,
+   "raw": "FACT: Caroline reached out to Mel after a period of time and mentioned that there had been a lot going on.\nDIRECT: What did Caroline say was happening with Mel since their last conversation? | \"Been a busy week since we talked\"\nPARAPHRASE: What did Caroline mention about the time between their last conversation and now? | \"Been a busy week since we talked\"\nINDIRECT: What might have caused Caroline to reach out to Mel at this time? | \"Been a busy week since we talked\"",
+   "raw2": "DIRECT: What did Caroline say was happening with Mel since their last conversation? | \"Been a busy week since we talked\"  \nPARAPHRASE: What did Caroline mention about the time between their last conversation and now? | \"Been a busy week since we talked\"  \nINDIRECT: What might have caused Caroline to reach out to Mel at this time? | \"Been a busy week since we talked\"",
+   "written": 3,
+   "unreadable": 0,
+   "kept_by_llm": 3,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Caroline say was happening with Mel since their last conversation?",
+     "quote": "\"Been a busy week since we talked\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did Caroline mention about the time between their last conversation and now?",
+     "quote": "\"Been a busy week since we talked\""
+    },
+    {
+     "type": "indirect",
+     "q": "What might have caused Caroline to reach out to Mel at this time?",
+     "quote": "\"Been a busy week since we talked\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 203,
+   "raw": "FACT: Caroline expressed admiration for Melanie's family camping trips and asked for the best memory.  \nDIRECT: What did Caroline say about Melanie's family camping trips? | \"Wow, Mel, that's awesome!\"  \nPARAPHRASE: What did Caroline ask Melanie about their camping trips? | \"What's your best camping memory?\"  \nINDIRECT: What did Caroline express about Melanie's family camping trips? | \"Wow, Mel, that's awesome!\"",
+   "raw2": "DIRECT: What did Caroline say about Melanie's family camping trips? | \"Wow, Mel, that's awesome!\"  \nPARAPHRASE: What did Caroline ask Melanie about their camping trips? | \"What's your best camping memory?\"  \nINDIRECT: What did Caroline express about Melanie's family camping trips? | \"Wow, Mel, that's awesome!\"",
+   "written": 3,
+   "unreadable": 0,
+   "kept_by_llm": 3,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Caroline say about Melanie's family camping trips?",
+     "quote": "\"Wow, Mel, that's awesome!\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did Caroline ask Melanie about their camping trips?",
+     "quote": "\"What's your best camping memory?\""
+    },
+    {
+     "type": "indirect",
+     "q": "What did Caroline express about Melanie's family camping trips?",
+     "quote": "\"Wow, Mel, that's awesome!\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 209,
+   "raw": "FACT: Caroline responded positively to Melanie's message about a meaningful experience and asked for more examples of life-affirming moments.  \nDIRECT: What did Caroline say about Melanie's experience at the beach? | \"That's great, Mel!\"  \nPARAPHRASE: What did Caroline ask Melanie about after seeing her photo? | \"What other good memories do you have that make you feel thankful for life?\"  \nINDIRECT: What emotion did Melanie express in her message about the beach? | \"I felt tiny and in awe of the universe\"",
+   "raw2": "NONE",
+   "written": 3,
+   "unreadable": 0,
+   "kept_by_llm": 0,
+   "dropped": [],
+   "questions": [],
+   "first_problems": {
+    "quote": 1
+   },
+   "status": "all deleted by the LLM in step 2"
+  },
+  {
+   "cid": 232,
+   "raw": "FACT: Caroline had a difficult experience during a hike where a group of people expressed views that conflicted with her beliefs.  \nDIRECT: What happened during Caroline's hike that made her feel conflicted? | \"I had a not-so-great experience on a hike. I ran into a group of religious conservatives who said something that really upset me.\"  \nPARAPHRASE: What did Caroline encounter on her hike that made her reflect on her values? | \"a group of religious conservatives who said something that really upset me\"  \nINDIRECT: What gave Caroline comfort after her negative experience on the hike? | \"It's been so helpful to have people around me who accept and support me\"  \nINDIRECT: What did Caroline's experience on the hike make her consider? | \"how much work we still have to do for LGBTQ rights\"",
+   "raw2": "NONE",
+   "written": 4,
+   "unreadable": 0,
+   "kept_by_llm": 0,
+   "dropped": [],
+   "questions": [],
+   "first_problems": {
+    "copy": 4
+   },
+   "status": "all deleted by the LLM in step 2"
+  },
+  {
+   "cid": 241,
+   "raw": "FACT: Melanie found something that brings her a lot of joy and believes it's important to surround herself with things that make her happy.  \nDIRECT: What did Melanie find that makes her so happy? | \"something that makes you so happy\"  \nPARAPHRASE: What does Melanie believe is important to have in life? | \"things that bring us joy\"  \nINDIRECT: Why does Melanie think life is worth living? | \"when we have things that make us happy\"  \nINDIRECT: What does Melanie think is important in life? | \"Surrounding ourselves with things that bring us joy\"",
+   "raw2": "NONE",
+   "written": 4,
+   "unreadable": 0,
+   "kept_by_llm": 0,
+   "dropped": [],
+   "questions": [],
+   "first_problems": {
+    "quote": 3,
+    "copy": 1
+   },
+   "status": "all deleted by the LLM in step 2"
+  },
+  {
+   "cid": 254,
+   "raw": "FACT: Melanie expressed pride in Caroline for applying to adoption agencies and asked about her pets.  \nDIRECT: What did Melanie say to Caroline about her application to adoption agencies? | \"Caroline, congrats! So proud of you for taking this step\"  \nPARAPHRASE: What did Melanie ask Caroline about besides how she felt about applying to adoption agencies? | \"do you have any pets?\"  \nINDIRECT: What did Caroline do that made Melanie proud? | \"I applied to adoption agencies\"  \nINDIRECT: What did Caroline say about her readiness for adoption? | \"I think I'm ready to give all my love to a child\"",
+   "raw2": "PARAPHRASE: What did Melanie ask Caroline about besides how she felt about applying to adoption agencies? | \"do you have any pets?\"  \nINDIRECT: What did Caroline do that made Melanie proud? | \"I applied to adoption agencies\"  \nINDIRECT: What did Caroline say about her readiness for adoption? | \"I think I'm ready to give all my love to a child\"",
+   "written": 4,
+   "unreadable": 0,
+   "kept_by_llm": 3,
+   "dropped": [
+    {
+     "type": "indirect",
+     "q": "What did Caroline do that made Melanie proud?",
+     "quote": "\"I applied to adoption agencies\"",
+     "why": [
+      "quote"
+     ]
+    },
+    {
+     "type": "indirect",
+     "q": "What did Caroline say about her readiness for adoption?",
+     "quote": "\"I think I'm ready to give all my love to a child\"",
+     "why": [
+      "quote"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "type": "paraphrase",
+     "q": "What did Melanie ask Caroline about besides how she felt about applying to adoption agencies?",
+     "quote": "\"do you have any pets?\""
+    }
+   ],
+   "first_problems": {
+    "quote": 2
+   },
+   "status": "has questions"
+  },
+  {
+   "cid": 264,
+   "raw": "FACT: Melanie complimented Caroline's painting and asked about her emotional experience while creating it.  \nDIRECT: What did Melanie say about Caroline's painting? | \"Caroline, that's great! The blue's really powerful, huh?\"  \nPARAPHRASE: What emotion did Melanie ask Caroline about regarding her artwork? | \"How'd you feel while painting it?\"  \nINDIRECT: What did Melanie notice about the painting that made her comment? | \"The blue's really powerful\"",
+   "raw2": "DIRECT: What did Melanie say about Caroline's painting? | \"Caroline, that's great! The blue's really powerful, huh?\"  \nPARAPHRASE: What emotion did Melanie ask Caroline about regarding her artwork? | \"How'd you feel while painting it?\"  \nINDIRECT: What did Melanie notice about the painting that made her comment? | \"The blue's really powerful\"",
+   "written": 3,
+   "unreadable": 0,
+   "kept_by_llm": 3,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Melanie say about Caroline's painting?",
+     "quote": "\"Caroline, that's great! The blue's really powerful, huh?\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "What emotion did Melanie ask Caroline about regarding her artwork?",
+     "quote": "\"How'd you feel while painting it?\""
+    },
+    {
+     "type": "indirect",
+     "q": "What did Melanie notice about the painting that made her comment?",
+     "quote": "\"The blue's really powerful\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 268,
+   "raw": "FACT: Melanie expressed admiration for Caroline's commitment to authenticity and LGBTQ rights, and wished her success in her adoption journey.  \nDIRECT: What did Melanie say about Caroline's values? | \"You really care about being real and helping others\"  \nPARAPHRASE: How did Melanie respond to Caroline's talk about living authentically? | \"Wow, Caroline! That's amazing. You really care about being real and helping others\"  \nINDIRECT: What is Caroline working towards according to Melanie's message? | \"helping others to do the same\"  \nINDIRECT: What is Melanie hoping for Caroline's future? | \"Wishing you the best on your adoption journey!\"",
+   "raw2": "DIRECT: What did Melanie say about Caroline's values? | \"You really care about being real and helping others\"  \nPARAPHRASE: How did Melanie respond to Caroline's talk about living authentically? | \"Wow, Caroline! That's amazing. You really care about being real and helping others\"  \nINDIRECT: What is Caroline working towards according to Melanie's message? | \"helping others to do the same\"  \nINDIRECT: What is Melanie hoping for Caroline's future? | \"Wishing you the best on your adoption journey!\"",
+   "written": 4,
+   "unreadable": 0,
+   "kept_by_llm": 4,
+   "dropped": [
+    {
+     "type": "indirect",
+     "q": "What is Caroline working towards according to Melanie's message?",
+     "quote": "\"helping others to do the same\"",
+     "why": [
+      "quote"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Melanie say about Caroline's values?",
+     "quote": "\"You really care about being real and helping others\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "How did Melanie respond to Caroline's talk about living authentically?",
+     "quote": "\"Wow, Caroline! That's amazing. You really care about being real and helping others\""
+    },
+    {
+     "type": "indirect",
+     "q": "What is Melanie hoping for Caroline's future?",
+     "quote": "\"Wishing you the best on your adoption journey!\""
+    }
+   ],
+   "first_problems": {
+    "quote": 1
+   },
+   "status": "has questions"
+  },
+  {
+   "cid": 307,
+   "raw": "FACT: Melanie recently spent time with her children at a recreational area and shared a photo of a place with play equipment.  \nDIRECT: Where did Melanie take her children on a recent outing? | \"a park\"  \nPARAPHRASE: What activity did Melanie's children engage in that involved physical movement? | \"exploring and playing\"  \nINDIRECT: What did Melanie's photo show that relates to her recent activity with her children? | \"a playground with a climbing net and a slide\"  \nINDIRECT: What did Melanie observe about the passage of time during her recent outing? | \"Time flies, huh?\"",
+   "raw2": "DIRECT: Where did Melanie take her children on a recent outing? | \"a park\"  \nPARAPHRASE: What activity did Melanie's children engage in that involved physical movement? | \"exploring and playing\"  \nINDIRECT: What did Melanie's photo show that relates to her recent activity with her children? | \"a playground with a climbing net and a slide\"  \nINDIRECT: What did Melanie observe about the passage of time during her recent outing? | \"Time flies, huh?\"",
+   "written": 4,
+   "unreadable": 0,
+   "kept_by_llm": 4,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "Where did Melanie take her children on a recent outing?",
+     "quote": "\"a park\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "What activity did Melanie's children engage in that involved physical movement?",
+     "quote": "\"exploring and playing\""
+    },
+    {
+     "type": "indirect",
+     "q": "What did Melanie's photo show that relates to her recent activity with her children?",
+     "quote": "\"a playground with a climbing net and a slide\""
+    },
+    {
+     "type": "indirect",
+     "q": "What did Melanie observe about the passage of time during her recent outing?",
+     "quote": "\"Time flies, huh?\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 328,
+   "raw": "FACT: Caroline finds inspiration in the song \"Brave\" by Sara Bareilles and reflects on her personal growth when she listens to it.  \nDIRECT: Which song does Caroline say has personal meaning for her? | \"Brave\" by Sara Bareilles\"  \nPARAPHRASE: What song reminds Caroline of her personal growth? | \"Brave\" by Sara Bareilles\"  \nINDIRECT: What does Caroline associate with listening to this song? | \"the paths I've taken and the progress I've made\"  \nINDIRECT: What emotion does Caroline say is connected to this song? | \"being courageous and fighting for what's right\"",
+   "raw2": "DIRECT: Which song does Caroline say has personal meaning for her? | \"Brave\" by Sara Bareilles\"  \nPARAPHRASE: What song reminds Caroline of her personal growth? | \"Brave\" by Sara Bareilles\"  \nINDIRECT: What does Caroline associate with listening to this song? | \"the paths I've taken and the progress I've made\"  \nINDIRECT: What emotion does Caroline say is connected to this song? | \"being courageous and fighting for what's right\"",
+   "written": 4,
+   "unreadable": 0,
+   "kept_by_llm": 4,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "Which song does Caroline say has personal meaning for her?",
+     "quote": "\"Brave\" by Sara Bareilles\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "What song reminds Caroline of her personal growth?",
+     "quote": "\"Brave\" by Sara Bareilles\""
+    },
+    {
+     "type": "indirect",
+     "q": "What does Caroline associate with listening to this song?",
+     "quote": "\"the paths I've taken and the progress I've made\""
+    },
+    {
+     "type": "indirect",
+     "q": "What emotion does Caroline say is connected to this song?",
+     "quote": "\"being courageous and fighting for what's right\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 350,
+   "raw": "FACT: Caroline saw a sign at the café that indicated someone was unable to leave.  \nDIRECT: What did Caroline notice at the café that made her ask about it? | \"that sign\"  \nPARAPHRASE: What did the café display that made Caroline curious? | \"a sign posted on a door stating that someone is not being able to leave\"  \nINDIRECT: What situation at the café led Caroline to ask about the sign? | \"someone is not being able to leave\"  \nINDIRECT: What was the purpose of the sign Caroline saw at the café? | \"someone is not being able to leave\"",
+   "raw2": "CAROLINE: Whoa, Mel, that sign looks serious. Did anything happen?  \nDIRECT: What did Caroline notice at the café that made her ask about it? | \"that sign\"  \nPARAPHRASE: What did the café display that made Caroline curious? | \"a sign posted on a door stating that someone is not being able to leave\"  \nINDIRECT: What situation at the café led Caroline to ask about the sign? | \"someone is not being able to leave\"  \nINDIRECT: What was the purpose of the sign Caroline saw at the café? | \"someone is not being able to leave\"",
+   "written": 4,
+   "unreadable": 1,
+   "kept_by_llm": 4,
+   "dropped": [
+    {
+     "type": "paraphrase",
+     "q": "What did the café display that made Caroline curious?",
+     "quote": "\"a sign posted on a door stating that someone is not being able to leave\"",
+     "why": [
+      "quote"
+     ]
+    },
+    {
+     "type": "indirect",
+     "q": "What situation at the café led Caroline to ask about the sign?",
+     "quote": "\"someone is not being able to leave\"",
+     "why": [
+      "copy",
+      "quote"
+     ]
+    },
+    {
+     "type": "indirect",
+     "q": "What was the purpose of the sign Caroline saw at the café?",
+     "quote": "\"someone is not being able to leave\"",
+     "why": [
+      "copy",
+      "quote"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Caroline notice at the café that made her ask about it?",
+     "quote": "\"that sign\""
+    }
+   ],
+   "first_problems": {
+    "quote": 3,
+    "copy": 2
+   },
+   "status": "has questions"
+  },
+  {
+   "cid": 409,
+   "raw": "FACT: Melanie expressed support for Caroline's goal of providing a safe and loving home for children.  \nDIRECT: What did Melanie say about Caroline's goal of creating a safe and loving home for children? | \"I totally agree, Caroline. Everyone deserves that.\"  \nPARAPHRASE: How did Melanie respond to Caroline's dream of offering a safe and loving environment for children? | \"It's awesome to see how passionate you are about helping these kids.\"  \nINDIRECT: What did Melanie say about the importance of love and acceptance for children? | \"Everyone deserves that\"",
+   "raw2": "DIRECT: What did Melanie say about Caroline's goal of creating a safe and loving home for children? | \"I totally agree, Caroline. Everyone deserves that.\"  \nPARAPHRASE: How did Melanie respond to Caroline's dream of offering a safe and loving environment for children? | \"It's awesome to see how passionate you are about helping these kids.\"  \nINDIRECT: What did Melanie say about the importance of love and acceptance for children? | \"Everyone deserves that\"",
+   "written": 3,
+   "unreadable": 0,
+   "kept_by_llm": 3,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Melanie say about Caroline's goal of creating a safe and loving home for children?",
+     "quote": "\"I totally agree, Caroline. Everyone deserves that.\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "How did Melanie respond to Caroline's dream of offering a safe and loving environment for children?",
+     "quote": "\"It's awesome to see how passionate you are about helping these kids.\""
+    },
+    {
+     "type": "indirect",
+     "q": "What did Melanie say about the importance of love and acceptance for children?",
+     "quote": "\"Everyone deserves that\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 410,
+   "raw": "FACT: Caroline has completed a long journey to find self-acceptance and is now able to give love and support to others.  \nDIRECT: What has Caroline recently become able to do for others? | \"I'm ready to offer love and support to those who need it\"  \nPARAPHRASE: What has Caroline achieved that allows her to help others? | \"Finding self-acceptance was a long process\"  \nINDIRECT: What change in Caroline has made her able to help others? | \"Finding self-acceptance was a long process\"  \nINDIRECT: What has Caroline been working toward for a long time? | \"Finding self-acceptance was a long process\"",
+   "raw2": "DIRECT: What has Caroline recently become able to do for others? | \"I'm ready to offer love and support to those who need it\"  \nPARAPHRASE: What has Caroline achieved that allows her to help others? | \"Finding self-acceptance was a long process\"  \nINDIRECT: What change in Caroline has made her able to help others? | \"Finding self-acceptance was a long process\"  \nINDIRECT: What has Caroline been working toward for a long time? | \"Finding self-acceptance was a long process\"",
+   "written": 4,
+   "unreadable": 0,
+   "kept_by_llm": 4,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What has Caroline recently become able to do for others?",
+     "quote": "\"I'm ready to offer love and support to those who need it\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "What has Caroline achieved that allows her to help others?",
+     "quote": "\"Finding self-acceptance was a long process\""
+    },
+    {
+     "type": "indirect",
+     "q": "What change in Caroline has made her able to help others?",
+     "quote": "\"Finding self-acceptance was a long process\""
+    },
+    {
+     "type": "indirect",
+     "q": "What has Caroline been working toward for a long time?",
+     "quote": "\"Finding self-acceptance was a long process\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 411,
+   "raw": "FACT: Melanie acknowledged Caroline's journey to self-acceptance and praised her for offering love and support to others.  \nDIRECT: What did Melanie say about Caroline's journey to self-acceptance? | \"Finding self-acceptance was a long process, but now I'm ready to offer love and support to those who need it\"  \nPARAPHRASE: How did Melanie respond to Caroline's talk about self-acceptance? | \"You're so strong and inspiring\"  \nINDIRECT: What did Melanie say about the impact of Caroline's journey? | \"It's empowering to make a positive difference in someone's life\"",
+   "raw2": "NONE",
+   "written": 3,
+   "unreadable": 0,
+   "kept_by_llm": 0,
+   "dropped": [],
+   "questions": [],
+   "first_problems": {
+    "quote": 2
+   },
+   "status": "all deleted by the LLM in step 2"
+  },
+  {
+   "cid": 420,
+   "raw": "FACT: Jon recently left his job and is planning to start his own business.  \nDIRECT: What change has Jon recently experienced in his career? | \"Lost my job as a banker yesterday\"  \nPARAPHRASE: What new path is Jon considering after leaving his previous role? | \"starting my own business\"  \nINDIRECT: What led Jon to consider a new direction in his career? | \"I'm gonna take a shot at starting my own business\"  \nINDIRECT: What was Jon's previous occupation before this recent change? | \"as a banker\"",
+   "raw2": "DIRECT: What change has Jon recently experienced in his career? | \"Lost my job as a banker yesterday\"  \nPARAPHRASE: What new path is Jon considering after leaving his previous role? | \"starting my own business\"  \nINDIRECT: What led Jon to consider a new direction in his career? | \"I'm gonna take a shot at starting my own business\"  \nINDIRECT: What was Jon's previous occupation before this recent change? | \"as a banker\"",
+   "written": 4,
+   "unreadable": 0,
+   "kept_by_llm": 4,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What change has Jon recently experienced in his career?",
+     "quote": "\"Lost my job as a banker yesterday\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "What new path is Jon considering after leaving his previous role?",
+     "quote": "\"starting my own business\""
+    },
+    {
+     "type": "indirect",
+     "q": "What led Jon to consider a new direction in his career?",
+     "quote": "\"I'm gonna take a shot at starting my own business\""
+    },
+    {
+     "type": "indirect",
+     "q": "What was Jon's previous occupation before this recent change?",
+     "quote": "\"as a banker\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 423,
+   "raw": "FACT: Gina expressed approval of Jon's new venture and asked about his motivation for starting a dance studio.  \nDIRECT: What did Gina say about Jon's new dance studio? | \"That's cool, Jon!\"  \nPARAPHRASE: What question did Gina ask Jon about his dance studio? | \"What got you into this biz?\"  \nINDIRECT: What did Gina think of Jon's decision to start a dance studio? | \"That's cool, Jon!\"",
+   "raw2": "DIRECT: What did Gina say about Jon's new dance studio? | \"That's cool, Jon!\"  \nPARAPHRASE: What question did Gina ask Jon about his dance studio? | \"What got you into this biz?\"  \nINDIRECT: What did Gina think of Jon's decision to start a dance studio? | \"That's cool, Jon!\"",
+   "written": 3,
+   "unreadable": 0,
+   "kept_by_llm": 3,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Gina say about Jon's new dance studio?",
+     "quote": "\"That's cool, Jon!\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "What question did Gina ask Jon about his dance studio?",
+     "quote": "\"What got you into this biz?\""
+    },
+    {
+     "type": "indirect",
+     "q": "What did Gina think of Jon's decision to start a dance studio?",
+     "quote": "\"That's cool, Jon!\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 430,
+   "raw": "FACT: Jon is excited about planning a dance session with Gina and is eager to show his dancing skills.  \nDIRECT: What did Jon say about planning a dance session with Gina? | \"Wanna see my moves next Fri? Can't wait!\"  \nPARAPHRASE: What did Jon express about his enthusiasm for a dance session with Gina? | \"Wanna see my moves next Fri? Can't wait!\"  \nINDIRECT: What does Jon's message suggest about his relationship with Gina? | \"Wanna see my moves next Fri? Can't wait!\"",
+   "raw2": "Jon is excited about planning a dance session with Gina and is eager to show his dancing skills.  \nDIRECT: What did Jon say about planning a dance session with Gina? | \"Wanna see my moves next Fri? Can't wait!\"  \nPARAPHRASE: What did Jon express about his enthusiasm for a dance session with Gina? | \"Wanna see my moves next Fri? Can't wait!\"  \nINDIRECT: What does Jon's message suggest about his relationship with Gina? | \"Wanna see my moves next Fri? Can't wait!\"",
+   "written": 3,
+   "unreadable": 1,
+   "kept_by_llm": 3,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Jon say about planning a dance session with Gina?",
+     "quote": "\"Wanna see my moves next Fri? Can't wait!\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did Jon express about his enthusiasm for a dance session with Gina?",
+     "quote": "\"Wanna see my moves next Fri? Can't wait!\""
+    },
+    {
+     "type": "indirect",
+     "q": "What does Jon's message suggest about his relationship with Gina?",
+     "quote": "\"Wanna see my moves next Fri? Can't wait!\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 432,
+   "raw": "FACT: Jon is excited about an upcoming event and shared a photo of someone dancing.  \nDIRECT: What did Jon share in his message to show his excitement about the event? | \"a photography of a man in a suit is performing a dance\"  \nPARAPHRASE: Who is the subject of the photo Jon shared? | \"a man in a suit is performing a dance\"  \nINDIRECT: What emotion does Jon express in his message? | \"I'm excited too! This is gonna be great!\"  \nINDIRECT: What activity is the person in the photo engaged in? | \"a man in a suit is performing a dance\"",
+   "raw2": "NONE",
+   "written": 4,
+   "unreadable": 0,
+   "kept_by_llm": 0,
+   "dropped": [],
+   "questions": [],
+   "first_problems": {
+    "name": 1
+   },
+   "status": "all deleted by the LLM in step 2"
+  },
+  {
+   "cid": 433,
+   "raw": "FACT: Gina is expressing excitement about Jon's recent acquisition.\nDIRECT: What did Jon get that made Gina excited? | \"What did you get?\"\nPARAPHRASE: What new item did Jon acquire that Gina is excited about? | \"What did you get?\"\nINDIRECT: What event led Gina to ask Jon about his recent purchase? | \"Wow, I'm excited too! This is gonna be great!\"",
+   "raw2": "NONE",
+   "written": 3,
+   "unreadable": 0,
+   "kept_by_llm": 0,
+   "dropped": [],
+   "questions": [],
+   "first_problems": {
+    "quote": 1
+   },
+   "status": "all deleted by the LLM in step 2"
+  },
+  {
+   "cid": 434,
+   "raw": "FACT: Jon won a dance competition last year and is eager to share his experience with others.  \nDIRECT: What did Jon win last year that made him excited to share with others? | \"that pic's from when my dance crew took home first in a local comp last year\"  \nPARAPHRASE: What event did Jon recently talk about that made him enthusiastic? | \"that pic's from when my dance crew took home first in a local comp last year\"  \nINDIRECT: What made Jon excited to share his experience with others? | \"It was amazing up on that stage!\"",
+   "raw2": "NONE",
+   "written": 3,
+   "unreadable": 0,
+   "kept_by_llm": 0,
+   "dropped": [],
+   "questions": [],
+   "first_problems": {
+    "copy": 1
+   },
+   "status": "all deleted by the LLM in step 2"
+  },
+  {
+   "cid": 474,
+   "raw": "FACT: Gina is running a store and Jon owns a dance studio.  \nDIRECT: What business is Gina currently managing? | \"your store\"  \nPARAPHRASE: What is Jon's current venture? | \"your dance studio\"  \nINDIRECT: What advice did Gina give to Jon? | \"You're gonna do great with your dance studio, just keep going and stay positive!\"",
+   "raw2": "NONE",
+   "written": 3,
+   "unreadable": 0,
+   "kept_by_llm": 0,
+   "dropped": [],
+   "questions": [],
+   "first_problems": {
+    "quote": 1
+   },
+   "status": "all deleted by the LLM in step 2"
+  },
+  {
+   "cid": 534,
+   "raw": "FACT: Gina and Jon are both facing similar challenges and support each other through them.  \nDIRECT: What do Gina and Jon find motivating about their shared experiences? | \"It's great we both face the same challenges, it motivates us and it's like having a partner to dance with!\"  \nPARAPHRASE: How does Gina describe the relationship between her and Jon? | \"We can do it!\"  \nINDIRECT: What does Gina believe will help them succeed? | \"It's nice to have someone to root for us\"  \nINDIRECT: What does Gina think about Jon's ability to handle challenges? | \"We're both on different paths\"",
+   "raw2": "NONE",
+   "written": 4,
+   "unreadable": 0,
+   "kept_by_llm": 0,
+   "dropped": [],
+   "questions": [],
+   "first_problems": {
+    "quote": 1
+   },
+   "status": "all deleted by the LLM in step 2"
+  },
+  {
+   "cid": 537,
+   "raw": "FACT: Jon thanked Gina for supporting him and shared a photo of two glasses with a bottle in the background.  \nDIRECT: What did Jon share to show his appreciation for Gina's support? | \"a photo of two glasses with a bottle in the background\"  \nPARAPHRASE: What item in the photo Jon shared indicates a celebration? | \"two glasses with a bottle in the background\"  \nINDIRECT: What did Jon acknowledge in his message to Gina? | \"Thanks for having my back\"  \nINDIRECT: What did Jon and Gina plan to do together? | \"taking on new heights\"",
+   "raw2": "NONE",
+   "written": 4,
+   "unreadable": 0,
+   "kept_by_llm": 0,
+   "dropped": [],
+   "questions": [],
+   "first_problems": {
+    "quote": 2
+   },
+   "status": "all deleted by the LLM in step 2"
+  },
+  {
+   "cid": 541,
+   "raw": "FACT: Gina is managing a business and is working hard to stay current with fashion to provide quality items to customers.\nDIRECT: What is Gina currently working on with her business? | \"keeping up with fashion trends so I can offer the best pieces to customers\"\nPARAPHRASE: What is Gina doing to maintain her business's appeal? | \"keeping up with fashion trends so I can offer the best pieces to customers\"\nINDIRECT: What challenge has Gina been facing with her business? | \"It's been a lot of work\"",
+   "raw2": "DIRECT: What is Gina currently working on with her business? | \"keeping up with fashion trends so I can offer the best pieces to customers\"  \nPARAPHRASE: What is Gina doing to maintain her business's appeal? | \"keeping up with fashion trends so I can offer the best pieces to customers\"  \nINDIRECT: What challenge has Gina been facing with her business? | \"It's been a lot of work\"",
+   "written": 3,
+   "unreadable": 0,
+   "kept_by_llm": 3,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What is Gina currently working on with her business?",
+     "quote": "\"keeping up with fashion trends so I can offer the best pieces to customers\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "What is Gina doing to maintain her business's appeal?",
+     "quote": "\"keeping up with fashion trends so I can offer the best pieces to customers\""
+    },
+    {
+     "type": "indirect",
+     "q": "What challenge has Gina been facing with her business?",
+     "quote": "\"It's been a lot of work\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 561,
+   "raw": "FACT: Gina uses dance as a way to relieve stress and finds fashion trends inspiring for her store.  \nDIRECT: How does Gina use dance in her life? | \"Dance is my stress relief\"  \nPARAPHRASE: What helps Gina stay motivated in her business? | \"fashion fuels my creativity\"  \nINDIRECT: What keeps Gina interested in her store's growth? | \"finding new trends for my store\"  \nINDIRECT: What activity does Gina enjoy that helps her relax? | \"Dance is my stress relief\"",
+   "raw2": "NONE",
+   "written": 4,
+   "unreadable": 0,
+   "kept_by_llm": 0,
+   "dropped": [],
+   "questions": [],
+   "first_problems": {
+    "quote": 4
+   },
+   "status": "all deleted by the LLM in step 2"
+  },
+  {
+   "cid": 590,
+   "raw": "FACT: Gina shared a photo of an object that represents her hard work and the positive emotions associated with dance.\nDIRECT: What did Gina share that represents her hard work and positive emotions from dance? | \"a photo of a trophy with a glass globe on top\"\nPARAPHRASE: What item did Gina send that symbolizes her effort and positive feelings about dance? | \"a photo of a trophy with a glass globe on top\"\nINDIRECT: What does the object Gina shared show about her experience with dance? | \"the hard work, dedication and joy it brings\"",
+   "raw2": "DIRECT: What did Gina share that represents her hard work and positive emotions from dance? | \"a photo of a trophy with a glass globe on top\"\nPARAPHRASE: What item did Gina send that symbolizes her effort and positive feelings about dance? | \"a photo of a trophy with a glass globe on top\"\nINDIRECT: What does the object Gina shared show about her experience with dance? | \"the hard work, dedication and joy it brings\"",
+   "written": 3,
+   "unreadable": 0,
+   "kept_by_llm": 3,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Gina share that represents her hard work and positive emotions from dance?",
+     "quote": "\"a photo of a trophy with a glass globe on top\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "What item did Gina send that symbolizes her effort and positive feelings about dance?",
+     "quote": "\"a photo of a trophy with a glass globe on top\""
+    },
+    {
+     "type": "indirect",
+     "q": "What does the object Gina shared show about her experience with dance?",
+     "quote": "\"the hard work, dedication and joy it brings\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 624,
+   "raw": "FACT: Gina felt positive about her interview with Jon.\nDIRECT: How did Gina feel about her interview with Jon on May 11, 2023? | \"It was great!\"\nPARAPHRASE: What was Gina's reaction to her interview with Jon? | \"It was great!\"\nINDIRECT: What outcome did Gina hope for from her interview with Jon? | \"following my dreams will pay off in the end\"",
+   "raw2": "NONE",
+   "written": 3,
+   "unreadable": 0,
+   "kept_by_llm": 0,
+   "dropped": [],
+   "questions": [],
+   "first_problems": {
+    "quote": 1
+   },
+   "status": "all deleted by the LLM in step 2"
+  },
+  {
+   "cid": 646,
+   "raw": "FACT: Jon shared a photo of a location where he is determined to continue progressing despite challenges.  \nDIRECT: What did Jon share to show his determination to keep going? | \"a photo of a location\"  \nPARAPHRASE: What visual did Jon send to indicate his commitment to keep moving forward? | \"a photo of a location\"  \nINDIRECT: What did Jon's photo suggest about his mindset during this period? | \"I'm gonna keep on going and never quit\"  \nINDIRECT: What did Jon's photo symbolize in relation to his current situation? | \"I'm gonna keep on going and never quit\"",
+   "raw2": "NONE",
+   "written": 4,
+   "unreadable": 0,
+   "kept_by_llm": 0,
+   "dropped": [],
+   "questions": [],
+   "first_problems": {
+    "quote": 2
+   },
+   "status": "all deleted by the LLM in step 2"
+  },
+  {
+   "cid": 654,
+   "raw": "FACT: Jon has opened a dance studio and wants it to be a supportive and encouraging place for young dancers.  \nDIRECT: What did Jon say about his new dance studio? | \"Opening the dance studio's been a great experience\"  \nPARAPHRASE: What is Jon's goal for the dance studio he opened? | \"I want it to be a place of support and encouragement for all our dancers\"  \nINDIRECT: What has Jon been doing recently that has inspired him? | \"It's been so inspiring to work with our young dancers\"  \nINDIRECT: What does Jon hope the dance studio will provide for its students? | \"I want it to be a place of support and encouragement for all our dancers\"",
+   "raw2": "NONE",
+   "written": 4,
+   "unreadable": 0,
+   "kept_by_llm": 0,
+   "dropped": [],
+   "questions": [],
+   "first_problems": {
+    "copy": 3
+   },
+   "status": "all deleted by the LLM in step 2"
+  },
+  {
+   "cid": 658,
+   "raw": "FACT: Jon shared a photo of a clipboard with a notepad on it and talked about the value of support for dancers.  \nDIRECT: What did Jon share in his message about supporting dancers? | \"a clipboard with a notepad attached to it\"  \nPARAPHRASE: What item did Jon include in his message that shows he values support for dancers? | \"a clipboard with a notepad attached to it\"  \nINDIRECT: What did Jon's message suggest about the role of support in dance? | \"Guidance and support can help dancers really shine\"",
+   "raw2": "DIRECT: What did Jon share in his message about supporting dancers? | \"a clipboard with a notepad attached to it\"  \nPARAPHRASE: What item did Jon include in his message that shows he values support for dancers? | \"a clipboard with a notepad attached to it\"  \nINDIRECT: What did Jon's message suggest about the role of support in dance? | \"Guidance and support can help dancers really shine\"",
+   "written": 3,
+   "unreadable": 0,
+   "kept_by_llm": 3,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Jon share in his message about supporting dancers?",
+     "quote": "\"a clipboard with a notepad attached to it\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "What item did Jon include in his message that shows he values support for dancers?",
+     "quote": "\"a clipboard with a notepad attached to it\""
+    },
+    {
+     "type": "indirect",
+     "q": "What did Jon's message suggest about the role of support in dance?",
+     "quote": "\"Guidance and support can help dancers really shine\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 703,
+   "raw": "FACT: Jon expressed gratitude for Gina's support and shared his anticipation of spending time with her.  \nDIRECT: What did Jon say he was grateful for from Gina? | \"Your pride and support\"  \nPARAPHRASE: What did Jon mention he was excited about doing with Gina? | \"enjoying the moment with you\"  \nINDIRECT: Why did Jon express gratitude to Gina? | \"I'm always proud of you\"",
+   "raw2": "NONE",
+   "written": 3,
+   "unreadable": 0,
+   "kept_by_llm": 0,
+   "dropped": [],
+   "questions": [],
+   "first_problems": {
+    "quote": 1
+   },
+   "status": "all deleted by the LLM in step 2"
+  },
+  {
+   "cid": 711,
+   "raw": "FACT: Jon is excited about Gina's event and is looking forward to her being there.  \nDIRECT: What is Jon looking forward to besides the event? | \"for you to be there\"  \nPARAPHRASE: Who is Jon hoping will attend Gina's event? | \"for you to be there\"  \nINDIRECT: Why is Jon excited about Gina's event? | \"Tomorrow's opening will be so much fun\"",
+   "raw2": "DIRECT: What is Jon looking forward to besides the event? | \"for you to be there\"  \nPARAPHRASE: Who is Jon hoping will attend Gina's event? | \"for you to be there\"  \nINDIRECT: Why is Jon excited about Gina's event? | \"Tomorrow's opening will be so much fun\"",
+   "written": 3,
+   "unreadable": 0,
+   "kept_by_llm": 3,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What is Jon looking forward to besides the event?",
+     "quote": "\"for you to be there\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "Who is Jon hoping will attend Gina's event?",
+     "quote": "\"for you to be there\""
+    },
+    {
+     "type": "indirect",
+     "q": "Why is Jon excited about Gina's event?",
+     "quote": "\"Tomorrow's opening will be so much fun\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 738,
+   "raw": "FACT: Jon received praise from Gina for his dance studio and was encouraged by her support.  \nDIRECT: What did Gina say to Jon about his dance studio? | \"You're definitely the perfect mentor & guide\"  \nPARAPHRASE: Who supported Jon's efforts in starting his dance studio? | \"Gina\"  \nINDIRECT: Why does Jon continue to work hard on his dance studio? | \"Dance has the power to bring us together\"  \nINDIRECT: What does Jon believe about dance that motivates him? | \"Dance has the power to bring us together\"",
+   "raw2": "NONE",
+   "written": 4,
+   "unreadable": 0,
+   "kept_by_llm": 0,
+   "dropped": [],
+   "questions": [],
+   "first_problems": {
+    "quote": 1
+   },
+   "status": "all deleted by the LLM in step 2"
+  },
+  {
+   "cid": 770,
+   "raw": "FACT: Gina is excited about working with Jon and is enthusiastic about creating something impactful together.  \nDIRECT: What is Gina's attitude toward working with Jon? | \"Definitely, Jon! I'm pumped to collaborate with you...\"  \nPARAPHRASE: What does Gina express about her partnership with Jon? | \"I'm pumped to collaborate with you...\"  \nINDIRECT: What outcome do Gina and Jon hope to achieve through their work? | \"show the world what we can do\"  \nINDIRECT: What emotion does Gina show in her message to Jon? | \"I'm pumped\"",
+   "raw2": "Gina: Definitely, Jon! I'm pumped to collaborate with you and make some sweet moves. Together, we can make a difference and show the world what we can do. Let's go for it!\n\nDIRECT: What is Gina's attitude toward working with Jon? | \"Definitely, Jon! I'm pumped to collaborate with you...\"  \nPARAPHRASE: What does Gina express about her partnership with Jon? | \"I'm pumped to collaborate with you...\"  \nINDIRECT: What outcome do Gina and Jon hope to achieve through their work? | \"show the world what we can do\"  \nINDIRECT: What emotion does Gina show in her message to Jon? | \"I'm pumped\"",
+   "written": 4,
+   "unreadable": 1,
+   "kept_by_llm": 4,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What is Gina's attitude toward working with Jon?",
+     "quote": "\"Definitely, Jon! I'm pumped to collaborate with you...\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "What does Gina express about her partnership with Jon?",
+     "quote": "\"I'm pumped to collaborate with you...\""
+    },
+    {
+     "type": "indirect",
+     "q": "What outcome do Gina and Jon hope to achieve through their work?",
+     "quote": "\"show the world what we can do\""
+    },
+    {
+     "type": "indirect",
+     "q": "What emotion does Gina show in her message to Jon?",
+     "quote": "\"I'm pumped\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 812,
+   "raw": "FACT: Maria expressed confidence in John's ability to make a positive difference in their community and offered her support.  \nDIRECT: What did Maria say to encourage John on his community work? | \"You got this, John! I believe in your power to make a positive difference. Your passion inspires me. Keep going - I'm here for you.\"  \nPARAPHRASE: How did Maria show her support for John's efforts? | \"I believe in your power to make a positive difference\"  \nINDIRECT: What did Maria say about John's impact on their community? | \"Your passion inspires me\"  \nINDIRECT: What did Maria offer John as he worked on his community projects? | \"Keep going - I'm here for you\"",
+   "raw2": "Maria expressed confidence in John's ability to make a positive difference in their community and offered her support.  \nDIRECT: What did Maria say to encourage John on his community work? | \"You got this, John! I believe in your power to make a positive difference. Your passion inspires me. Keep going - I'm here for you.\"  \nPARAPHRASE: How did Maria show her support for John's efforts? | \"I believe in your power to make a positive difference\"  \nINDIRECT: What did Maria say about John's impact on their community? | \"Your passion inspires me\"  \nINDIRECT: What did Maria offer John as he worked on his community projects? | \"Keep going - I'm here for you\"",
+   "written": 4,
+   "unreadable": 1,
+   "kept_by_llm": 4,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Maria say to encourage John on his community work?",
+     "quote": "\"You got this, John! I believe in your power to make a positive difference. Your passion inspires me. Keep going - I'm here for you.\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "How did Maria show her support for John's efforts?",
+     "quote": "\"I believe in your power to make a positive difference\""
+    },
+    {
+     "type": "indirect",
+     "q": "What did Maria say about John's impact on their community?",
+     "quote": "\"Your passion inspires me\""
+    },
+    {
+     "type": "indirect",
+     "q": "What did Maria offer John as he worked on his community projects?",
+     "quote": "\"Keep going - I'm here for you\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 895,
+   "raw": "FACT: Maria had a meaningful interaction with a person at her charity event where he shared his struggles.  \nDIRECT: Who did Maria talk to at her charity event that made it meaningful? | \"someone named David\"  \nPARAPHRASE: What did the person at Maria's charity event share about his life? | \"his story of hardship and how he ended up in difficult circumstances\"  \nINDIRECT: What did Maria learn from the person she met at her charity event? | \"It just showed me that everyone has their own story and deserves understanding\"  \nINDIRECT: What made Maria's charity event memorable? | \"I had a conversation with someone named David\"",
+   "raw2": "DIRECT: Who did Maria talk to at her charity event that made it meaningful? | \"someone named David\"  \nPARAPHRASE: What did the person at Maria's charity event share about his life? | \"his story of hardship and how he ended up in difficult circumstances\"  \nINDIRECT: What did Maria learn from the person she met at her charity event? | \"It just showed me that everyone has their own story and deserves understanding\"  \nINDIRECT: What made Maria's charity event memorable? | \"I had a conversation with someone named David\"",
+   "written": 4,
+   "unreadable": 0,
+   "kept_by_llm": 4,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "Who did Maria talk to at her charity event that made it meaningful?",
+     "quote": "\"someone named David\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did the person at Maria's charity event share about his life?",
+     "quote": "\"his story of hardship and how he ended up in difficult circumstances\""
+    },
+    {
+     "type": "indirect",
+     "q": "What did Maria learn from the person she met at her charity event?",
+     "quote": "\"It just showed me that everyone has their own story and deserves understanding\""
+    },
+    {
+     "type": "indirect",
+     "q": "What made Maria's charity event memorable?",
+     "quote": "\"I had a conversation with someone named David\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 916,
+   "raw": "FACT: John decided to run for office after realizing he could influence positive outcomes in his community.  \nDIRECT: What made John decide to run for office in February 2023? | \"I saw the impact I could make in the community through politics\"  \nPARAPHRASE: What realization led John to seek public office? | \"I saw the impact I could make in the community through politics\"  \nINDIRECT: What outcome did John hope to achieve by running for office? | \"It's rewarding to work towards positive changes and a better future\"  \nINDIRECT: What did John observe that inspired him to pursue public service? | \"I saw the impact I could make in the community through politics\"",
+   "raw2": "NONE",
+   "written": 4,
+   "unreadable": 0,
+   "kept_by_llm": 0,
+   "dropped": [],
+   "questions": [],
+   "first_problems": {
+    "copy": 1
+   },
+   "status": "all deleted by the LLM in step 2"
+  },
+  {
+   "cid": 984,
+   "raw": "FACT: John asked Maria if she had any images from her recent charity run.  \nDIRECT: Did John ask Maria if she had photos from her charity run? | \"Any pictures from the event?\"  \nPARAPHRASE: What did John request from Maria after she described her charity run? | \"Any pictures from the event?\"  \nINDIRECT: What did John express about Maria's charity run experience? | \"It sounds awesome\"",
+   "raw2": "DIRECT: Did John ask Maria if she had photos from her charity run? | \"Any pictures from the event?\"  \nPARAPHRASE: What did John request from Maria after she described her charity run? | \"Any pictures from the event?\"  \nINDIRECT: What did John express about Maria's charity run experience? | \"It sounds awesome\"",
+   "written": 3,
+   "unreadable": 0,
+   "kept_by_llm": 3,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "Did John ask Maria if she had photos from her charity run?",
+     "quote": "\"Any pictures from the event?\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did John request from Maria after she described her charity run?",
+     "quote": "\"Any pictures from the event?\""
+    },
+    {
+     "type": "indirect",
+     "q": "What did John express about Maria's charity run experience?",
+     "quote": "\"It sounds awesome\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 988,
+   "raw": "FACT: John shared a message that includes a quote about optimism and the importance of support for children's aspirations.\nDIRECT: What message did John share about the importance of support for children's aspirations? | \"Always look on the bright side of life\"\nPARAPHRASE: What phrase did John use to highlight the value of encouragement for children's goals? | \"Always look on the bright side of life\"\nINDIRECT: What was the purpose of the message John shared on April 7, 2023? | \"It reminds us that kids can reach their dreams with the right help\"",
+   "raw2": "DIRECT: What message did John share about the importance of support for children's aspirations? | \"Always look on the bright side of life\"  \nPARAPHRASE: What phrase did John use to highlight the value of encouragement for children's goals? | \"Always look on the bright side of life\"  \nINDIRECT: What was the purpose of the message John shared on April 7, 2023? | \"It reminds us that kids can reach their dreams with the right help\"",
+   "written": 3,
+   "unreadable": 0,
+   "kept_by_llm": 3,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What message did John share about the importance of support for children's aspirations?",
+     "quote": "\"Always look on the bright side of life\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "What phrase did John use to highlight the value of encouragement for children's goals?",
+     "quote": "\"Always look on the bright side of life\""
+    },
+    {
+     "type": "indirect",
+     "q": "What was the purpose of the message John shared on April 7, 2023?",
+     "quote": "\"It reminds us that kids can reach their dreams with the right help\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 1019,
+   "raw": "FACT: John shared a photo of two individuals standing beside each other at an event and mentioned receiving positive comments on his writings.  \nDIRECT: Who did John take a photo of at the event? | \"a photo of two men standing next to each other at a convention\"  \nPARAPHRASE: What did John share that showed he was involved in an activity? | \"a photo of two men standing next to each other at a convention\"  \nPARAPHRASE: What did John say about the response to his work? | \"I've gotten some good feedback on my blog posts so far\"  \nINDIRECT: What did John say about the progress he was making? | \"It's just a small step, but every step counts\"",
+   "raw2": "John: Thanks, Maria! Really appreciate your support and encouragement, it means a lot to me. I've gotten some good feedback on my blog posts so far. It's just a small step, but every step counts. [shares a photo: a photo of two men standing next to each other at a convention]\n\nDIRECT: Who did John take a photo of at the event? | \"a photo of two men standing next to each other at a convention\"  \nPARAPHRASE: What did John share that showed he was involved in an activity? | \"a photo of two men standing next to each other at a convention\"  \nPARAPHRASE: What did John say about the response to his work? | \"I've gotten some good feedback on my blog posts so far\"  \nINDIRECT: What did John say about the progress he was making? | \"It's just a small step, but every step counts\"",
+   "written": 4,
+   "unreadable": 1,
+   "kept_by_llm": 4,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "Who did John take a photo of at the event?",
+     "quote": "\"a photo of two men standing next to each other at a convention\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did John share that showed he was involved in an activity?",
+     "quote": "\"a photo of two men standing next to each other at a convention\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did John say about the response to his work?",
+     "quote": "\"I've gotten some good feedback on my blog posts so far\""
+    },
+    {
+     "type": "indirect",
+     "q": "What did John say about the progress he was making?",
+     "quote": "\"It's just a small step, but every step counts\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 1031,
+   "raw": "FACT: John praised Maria for her ongoing commitment to helping people at the homeless shelter.  \nDIRECT: What did John say about Maria's work at the homeless shelter in April 2023? | \"You're so dedicated to helping people\"  \nPARAPHRASE: What did John commend Maria for in April 2023? | \"You're so dedicated to helping people\"  \nINDIRECT: What did John think about Maria's continued involvement at the homeless shelter? | \"You're so dedicated to helping people\"",
+   "raw2": "DIRECT: What did John say about Maria's work at the homeless shelter in April 2023? | \"You're so dedicated to helping people\"  \nPARAPHRASE: What did John commend Maria for in April 2023? | \"You're so dedicated to helping people\"  \nINDIRECT: What did John think about Maria's continued involvement at the homeless shelter? | \"You're so dedicated to helping people\"",
+   "written": 3,
+   "unreadable": 0,
+   "kept_by_llm": 3,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did John say about Maria's work at the homeless shelter in April 2023?",
+     "quote": "\"You're so dedicated to helping people\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did John commend Maria for in April 2023?",
+     "quote": "\"You're so dedicated to helping people\""
+    },
+    {
+     "type": "indirect",
+     "q": "What did John think about Maria's continued involvement at the homeless shelter?",
+     "quote": "\"You're so dedicated to helping people\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 1033,
+   "raw": "FACT: John praised Maria for her commitment and encouraged her to continue her work despite the challenges.  \nDIRECT: What did John say to Maria about her work? | \"You're so dedicated and inspiring, Maria. Keep going!\"  \nPARAPHRASE: How did John describe Maria's efforts? | \"You're so dedicated and inspiring\"  \nINDIRECT: Why did John encourage Maria to keep going? | \"It's tough sometimes, but every act of kindness matters\"  \nINDIRECT: What did John acknowledge about Maria's situation? | \"It's been rewarding and tough. It's fulfilling, but the growing need for help can be overwhelming\"",
+   "raw2": "John praised Maria for her commitment and encouraged her to continue her work despite the challenges.  \nDIRECT: What did John say to Maria about her work? | \"You're so dedicated and inspiring, Maria. Keep going!\"  \nPARAPHRASE: How did John describe Maria's efforts? | \"You're so dedicated and inspiring\"  \nINDIRECT: Why did John encourage Maria to keep going? | \"It's tough sometimes, but every act of kindness matters\"  \nINDIRECT: What did John acknowledge about Maria's situation? | \"It's been rewarding and tough. It's fulfilling, but the growing need for help can be overwhelming\"",
+   "written": 4,
+   "unreadable": 1,
+   "kept_by_llm": 4,
+   "dropped": [
+    {
+     "type": "indirect",
+     "q": "What did John acknowledge about Maria's situation?",
+     "quote": "\"It's been rewarding and tough. It's fulfilling, but the growing need for help can be overwhelming\"",
+     "why": [
+      "quote"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did John say to Maria about her work?",
+     "quote": "\"You're so dedicated and inspiring, Maria. Keep going!\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "How did John describe Maria's efforts?",
+     "quote": "\"You're so dedicated and inspiring\""
+    },
+    {
+     "type": "indirect",
+     "q": "Why did John encourage Maria to keep going?",
+     "quote": "\"It's tough sometimes, but every act of kindness matters\""
+    }
+   ],
+   "first_problems": {
+    "quote": 1
+   },
+   "status": "has questions"
+  },
+  {
+   "cid": 1093,
+   "raw": "FACT: John agrees with Maria's plan to fight for better living standards and mentions his desire to work on his local district.  \nDIRECT: What did John say about working on his local district? | \"I want to work on improving my old area, West County, too.\"  \nPARAPHRASE: Which part of the city is John interested in working on? | \"my old area, West County\"  \nINDIRECT: What is John's goal in working with Maria? | \"Let's work together to make a real difference\"  \nINDIRECT: What is the name of the district John mentioned? | \"my old area, West County\"",
+   "raw2": "John agrees with Maria's plan to fight for better living standards and mentions his desire to work on his local district.  \nDIRECT: What did John say about working on his local district? | \"I want to work on improving my old area, West County, too.\"  \nPARAPHRASE: Which part of the city is John interested in working on? | \"my old area, West County\"  \nINDIRECT: What is John's goal in working with Maria? | \"Let's work together to make a real difference\"  \nINDIRECT: What is the name of the district John mentioned? | \"my old area, West County\"",
+   "written": 4,
+   "unreadable": 1,
+   "kept_by_llm": 4,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did John say about working on his local district?",
+     "quote": "\"I want to work on improving my old area, West County, too.\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "Which part of the city is John interested in working on?",
+     "quote": "\"my old area, West County\""
+    },
+    {
+     "type": "indirect",
+     "q": "What is John's goal in working with Maria?",
+     "quote": "\"Let's work together to make a real difference\""
+    },
+    {
+     "type": "indirect",
+     "q": "What is the name of the district John mentioned?",
+     "quote": "\"my old area, West County\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 1100,
+   "raw": "FACT: John shared a message expressing gratitude for the efforts of others and mentioned the effort involved.  \nDIRECT: What did John say about the effort involved in his work? | \"It sure has taken a lot of work\"  \nPARAPHRASE: What did John mention about the time spent on his work? | \"It sure has taken a lot of work\"  \nINDIRECT: Why did John share a message with Maria? | \"Just want to let them know their hard work is appreciated\"",
+   "raw2": "DIRECT: What did John say about the effort involved in his work? | \"It sure has taken a lot of work\"  \nPARAPHRASE: What did John mention about the time spent on his work? | \"It sure has taken a lot of work\"  \nINDIRECT: Why did John share a message with Maria? | \"Just want to let them know their hard work is appreciated\"",
+   "written": 3,
+   "unreadable": 0,
+   "kept_by_llm": 3,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did John say about the effort involved in his work?",
+     "quote": "\"It sure has taken a lot of work\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did John mention about the time spent on his work?",
+     "quote": "\"It sure has taken a lot of work\""
+    },
+    {
+     "type": "indirect",
+     "q": "Why did John share a message with Maria?",
+     "quote": "\"Just want to let them know their hard work is appreciated\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 1139,
+   "raw": "FACT: Maria expressed appreciation for a photo of a dog that John shared, noting the dog's calm demeanor in a garden setting.  \nDIRECT: What did Maria say about the photo John shared of the dog? | \"Max looks so peaceful in that photo, just chilling in the backyard\"  \nPARAPHRASE: How did Maria describe the dog's state in the photo John shared? | \"looks so peaceful\"  \nPARAPHRASE: Where was the dog in the photo John shared? | \"in the backyard\"  \nINDIRECT: What emotion did Maria express about the photo John shared? | \"It's nice to remember him like that\"",
+   "raw2": "DIRECT: What did Maria say about the photo John shared of the dog? | \"Max looks so peaceful in that photo, just chilling in the backyard\"  \nPARAPHRASE: How did Maria describe the dog's state in the photo John shared? | \"looks so peaceful\"  \nPARAPHRASE: Where was the dog in the photo John shared? | \"in the backyard\"  \nINDIRECT: What emotion did Maria express about the photo John shared? | \"It's nice to remember him like that\"",
+   "written": 4,
+   "unreadable": 0,
+   "kept_by_llm": 4,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Maria say about the photo John shared of the dog?",
+     "quote": "\"Max looks so peaceful in that photo, just chilling in the backyard\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "How did Maria describe the dog's state in the photo John shared?",
+     "quote": "\"looks so peaceful\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "Where was the dog in the photo John shared?",
+     "quote": "\"in the backyard\""
+    },
+    {
+     "type": "indirect",
+     "q": "What emotion did Maria express about the photo John shared?",
+     "quote": "\"It's nice to remember him like that\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 1152,
+   "raw": "FACT: Maria went on a road trip with her family when she was younger and shared a photo of someone standing on a cliff.  \nDIRECT: What did Maria share in a photo about her past experiences? | \"a photo of a person standing on a cliff overlooking a canyon\"  \nPARAPHRASE: What did Maria's family do when she was younger? | \"my family and I went on a road trip to Oregon\"  \nINDIRECT: What did Maria's photo show about her past? | \"a photo of a person standing on a cliff overlooking a canyon\"  \nINDIRECT: What kind of trip did Maria take with her family? | \"my family and I went on a road trip to Oregon\"",
+   "raw2": "What did Maria's family do when she was younger? -> uses forbidden words: younger  \nWhat kind of trip did Maria take with her family? -> uses forbidden words: younger  \n\nMaria: Glad you're finding comfort, John. That mountaineering trip sounds amazing. Did you reach the summit? When I was younger, my family and I went on a road trip to Oregon. [shares a photo: a photo of a person standing on a cliff overlooking a canyon]  \n\nDIRECT: What did Maria share in a photo about her past experiences? | \"a photo of a person standing on a cliff overlooking a canyon\"  \nPARAPHRASE: What did Maria's family do when she was younger? | \"my family and I went on a road trip to Oregon\"  \nINDIRECT: What did Maria's photo show about her past? | \"a photo of a person standing on a cliff overlooking a canyon\"  \nINDIRECT: What kind of trip did Maria take with her family? | \"my family and I went on a road trip to Oregon\"  \n\nFinal list:  \n\nDIRECT: What did Maria share in a photo about her past experiences? | \"a photo of a person standing on a cliff overlooking a canyon\"  \nINDIRECT: What did Maria's photo show about her past? | \"a photo of a person standing on a cliff overlooking a canyon\"  \nINDIRECT: What kind of trip did Maria take with her family? | \"my family and I went on a road trip to Oregon\"",
+   "written": 4,
+   "unreadable": 4,
+   "kept_by_llm": 7,
+   "dropped": [
+    {
+     "type": "paraphrase",
+     "q": "What did Maria's family do when she was younger?",
+     "quote": "\"my family and I went on a road trip to Oregon\"",
+     "why": [
+      "copy"
+     ]
+    },
+    {
+     "type": "direct",
+     "q": "What did Maria share in a photo about her past experiences?",
+     "quote": "\"a photo of a person standing on a cliff overlooking a canyon\"",
+     "why": [
+      "duplicate"
+     ]
+    },
+    {
+     "type": "indirect",
+     "q": "What did Maria's photo show about her past?",
+     "quote": "\"a photo of a person standing on a cliff overlooking a canyon\"",
+     "why": [
+      "duplicate"
+     ]
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of trip did Maria take with her family?",
+     "quote": "\"my family and I went on a road trip to Oregon\"",
+     "why": [
+      "duplicate"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Maria share in a photo about her past experiences?",
+     "quote": "\"a photo of a person standing on a cliff overlooking a canyon\""
+    },
+    {
+     "type": "indirect",
+     "q": "What did Maria's photo show about her past?",
+     "quote": "\"a photo of a person standing on a cliff overlooking a canyon\""
+    },
+    {
+     "type": "indirect",
+     "q": "What kind of trip did Maria take with her family?",
+     "quote": "\"my family and I went on a road trip to Oregon\""
+    }
+   ],
+   "first_problems": {
+    "copy": 1
+   },
+   "status": "has questions"
+  },
+  {
+   "cid": 1226,
+   "raw": "FACT: John agrees with Maria's point about a safe home being important and offers to help with whatever she needs.  \nDIRECT: What did John say he could do to help Maria's friend? | \"Maybe I can assist as well\"  \nPARAPHRASE: What did John offer to do for Maria's friend? | \"I can assist as well\"  \nINDIRECT: Why did John ask if there was anything specific Maria's friend needed help with? | \"It's great that you're supporting her\"  \nINDIRECT: What did John say about the importance of a safe home? | \"It's essential for wellbeing\"",
+   "raw2": "John agrees with Maria's point about a safe home being important and offers to help with whatever she needs.  \nDIRECT: What did John say he could do to help Maria's friend? | \"Maybe I can assist as well\"  \nPARAPHRASE: What did John offer to do for Maria's friend? | \"I can assist as well\"  \nINDIRECT: Why did John ask if there was anything Maria's friend needed help with? | \"It's great that you're supporting her\"  \nINDIRECT: What did John say about the importance of a safe home? | \"It's essential for wellbeing\"",
+   "written": 4,
+   "unreadable": 1,
+   "kept_by_llm": 4,
+   "dropped": [
+    {
+     "type": "indirect",
+     "q": "Why did John ask if there was anything Maria's friend needed help with?",
+     "quote": "\"It's great that you're supporting her\"",
+     "why": [
+      "copy"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did John say he could do to help Maria's friend?",
+     "quote": "\"Maybe I can assist as well\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did John offer to do for Maria's friend?",
+     "quote": "\"I can assist as well\""
+    },
+    {
+     "type": "indirect",
+     "q": "What did John say about the importance of a safe home?",
+     "quote": "\"It's essential for wellbeing\""
+    }
+   ],
+   "first_problems": {
+    "copy": 1
+   },
+   "status": "has questions"
+  },
+  {
+   "cid": 1232,
+   "raw": "NONE",
+   "raw2": null,
+   "written": 0,
+   "unreadable": 0,
+   "kept_by_llm": 0,
+   "dropped": [],
+   "questions": [],
+   "first_problems": {},
+   "status": "none written"
+  },
+  {
+   "cid": 1271,
+   "raw": "FACT: John praised Maria for her commitment to improving their community and expressed enthusiasm about starting work.  \nDIRECT: What did John say about Maria's contribution to the community meeting? | \"Your determination never ceases to amaze me\"  \nPARAPHRASE: How did John respond to Maria's offer to join the meeting? | \"Nice work, Maria!\"  \nINDIRECT: What was the outcome of Maria's message to John? | \"Let's get to work!\"",
+   "raw2": "John: Nice work, Maria! Your determination never ceases to amaze me. Let's get to work!  \nDIRECT: What did John say about Maria's contribution to the community meeting? | \"Your determination never ceases to amaze me\"  \nPARAPHRASE: How did John respond to Maria's offer to join the meeting? | \"Nice work, Maria!\"  \nINDIRECT: What was the outcome of Maria's message to John? | \"Let's get to work!\"",
+   "written": 3,
+   "unreadable": 1,
+   "kept_by_llm": 3,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did John say about Maria's contribution to the community meeting?",
+     "quote": "\"Your determination never ceases to amaze me\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "How did John respond to Maria's offer to join the meeting?",
+     "quote": "\"Nice work, Maria!\""
+    },
+    {
+     "type": "indirect",
+     "q": "What was the outcome of Maria's message to John?",
+     "quote": "\"Let's get to work!\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 1310,
+   "raw": "FACT: John participates in various types of workouts including yoga, kickboxing, and circuit training.  \nDIRECT: What types of workouts does John do at his gym? | \"yoga, kickboxing, and circuit training\"  \nPARAPHRASE: How does John stay engaged with his workouts? | \"a a bunch, like yoga, kickboxing, and circuit training\"  \nINDIRECT: What is the benefit of the variety of classes John uses? | \"It keeps things interesting\"",
+   "raw2": "DIRECT: What types of workouts does John do at his gym? | \"yoga, kickboxing, and circuit training\"  \nPARAPHRASE: How does John stay engaged with his workouts? | \"a a bunch, like yoga, kickboxing, and circuit training\"  \nINDIRECT: What is the benefit of the variety of classes John uses? | \"It keeps things interesting\"",
+   "written": 3,
+   "unreadable": 0,
+   "kept_by_llm": 3,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What types of workouts does John do at his gym?",
+     "quote": "\"yoga, kickboxing, and circuit training\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "How does John stay engaged with his workouts?",
+     "quote": "\"a a bunch, like yoga, kickboxing, and circuit training\""
+    },
+    {
+     "type": "indirect",
+     "q": "What is the benefit of the variety of classes John uses?",
+     "quote": "\"It keeps things interesting\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 1315,
+   "raw": "FACT: Maria praised John for his weight training and suggested it as a good way to calm down and focus.  \nDIRECT: What did Maria say about John's weight training? | \"Wow, John! That's great. Yoga is a great way to relax and concentrate, and joining a new class might be a good option.\"  \nPARAPHRASE: How did Maria respond to John's mention of weight training? | \"Wow, John! That's great\"  \nINDIRECT: What benefit did Maria think John got from his weight training? | \"Yoga is a great way to relax and concentrate\"  \nINDIRECT: What did Maria suggest John could try besides weight training? | \"and joining a new class might be a good option\"",
+   "raw2": "DIRECT: What did Maria say about John's weight training? | \"Wow, John! That's great. Yoga is a great way to relax and concentrate, and joining a new class might be a good option.\"  \nPARAPHRASE: How did Maria respond to John's mention of weight training? | \"Wow, John! That's great\"  \nINDIRECT: What benefit did Maria think John got from his weight training? | \"Yoga is a great way to relax and concentrate\"  \nINDIRECT: What did Maria suggest John could try besides weight training? | \"and joining a new class might be a good option\"",
+   "written": 4,
+   "unreadable": 0,
+   "kept_by_llm": 4,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did Maria say about John's weight training?",
+     "quote": "\"Wow, John! That's great. Yoga is a great way to relax and concentrate, and joining a new class might be a good option.\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "How did Maria respond to John's mention of weight training?",
+     "quote": "\"Wow, John! That's great\""
+    },
+    {
+     "type": "indirect",
+     "q": "What benefit did Maria think John got from his weight training?",
+     "quote": "\"Yoga is a great way to relax and concentrate\""
+    },
+    {
+     "type": "indirect",
+     "q": "What did Maria suggest John could try besides weight training?",
+     "quote": "\"and joining a new class might be a good option\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  },
+  {
+   "cid": 1323,
+   "raw": "FACT: John participated in a rescue operation that resulted in the safe extraction of a family from a dangerous situation.  \nDIRECT: What did John say about the outcome of the rescue mission? | \"we were able to save a family from a dangerous situation\"  \nPARAPHRASE: What emotion did John feel during the rescue mission? | \"I got a surge of energy and purpose\"  \nINDIRECT: What made the rescue mission meaningful for John? | \"knowing we made a difference\"  \nINDIRECT: What challenge did John face during the rescue mission? | \"It was chaotic when we arrived\"",
+   "raw2": "NONE",
+   "written": 4,
+   "unreadable": 0,
+   "kept_by_llm": 0,
+   "dropped": [],
+   "questions": [],
+   "first_problems": {
+    "quote": 1
+   },
+   "status": "all deleted by the LLM in step 2"
+  },
+  {
+   "cid": 1372,
+   "raw": "FACT: Maria saw a photo of a young girl holding a sign at a community event that John participated in.  \nDIRECT: What did John share in his message about the community event? | \"Last weekend, I participated in a community event to raise money for a good cause\"  \nPARAPHRASE: What was the purpose of the activity John joined? | \"to raise money for a good cause\"  \nINDIRECT: What was the significance of the photo Maria commented on? | \"a community event\"  \nINDIRECT: What did Maria notice about the image John shared? | \"a young girl holding a sign in her hands\"",
+   "raw2": "NONE",
+   "written": 4,
+   "unreadable": 0,
+   "kept_by_llm": 0,
+   "dropped": [],
+   "questions": [],
+   "first_problems": {
+    "copy": 1,
+    "quote": 4
+   },
+   "status": "all deleted by the LLM in step 2"
+  },
+  {
+   "cid": 1375,
+   "raw": "FACT: John organized a run that brought people together to support veterans and shared a map of downtown in a photo.\nDIRECT: What did John share in a photo after organizing the run? | \"a photo of a map of the streets of downtown\"\nPARAPHRASE: What did John use to show the route of the run he organized? | \"a map of the streets of downtown\"\nINDIRECT: What was the purpose of the run John organized? | \"to support our veterans\"",
+   "raw2": "DIRECT: What did John share in a photo after organizing the run? | \"a photo of a map of the streets of downtown\"  \nPARAPHRASE: What did John use to show the route of the run he organized? | \"a map of the streets of downtown\"  \nINDIRECT: What was the purpose of the run John organized? | \"to support our veterans\"",
+   "written": 3,
+   "unreadable": 0,
+   "kept_by_llm": 3,
+   "dropped": [],
+   "questions": [
+    {
+     "type": "direct",
+     "q": "What did John share in a photo after organizing the run?",
+     "quote": "\"a photo of a map of the streets of downtown\""
+    },
+    {
+     "type": "paraphrase",
+     "q": "What did John use to show the route of the run he organized?",
+     "quote": "\"a map of the streets of downtown\""
+    },
+    {
+     "type": "indirect",
+     "q": "What was the purpose of the run John organized?",
+     "quote": "\"to support our veterans\""
+    }
+   ],
+   "first_problems": {},
+   "status": "has questions"
+  }
+ ]
+}

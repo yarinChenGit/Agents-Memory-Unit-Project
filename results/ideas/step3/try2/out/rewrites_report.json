@@ -1,0 +1,52 @@
+{
+ "step": "rewrites",
+ "questions": 383,
+ "manifest_sha256": "78ac0e9437fe4d182c775b737904bf2168b9fdb3cbe849eca4abc00b8eda6bb8",
+ "prompt_sha256": "d3fefaf5328db6ee77809215a363d6892ec3b4dbca0d1846848993ad7298be44",
+ "model": "Qwen/Qwen3-8B-AWQ",
+ "revision": "4da05a8edb55c6046cce958586c33b61da07bb79",
+ "first": {
+  "temperature": 0.0,
+  "max_tokens": 500
+ },
+ "second": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "seed": 1,
+  "max_tokens": 500
+ },
+ "batch": 128,
+ "answers_sha256": "238bc34bf64a47f5669bf5abe401b480c7bcaefe204c432f6000c2d905eacd45",
+ "sessions": [
+  {
+   "gpu": "NVIDIA GeForce RTX 2080 Ti",
+   "gpu_gb": 10.6,
+   "vllm": "0.35.0",
+   "torch": "2.14.0+cu130",
+   "transformers": "5.24.1",
+   "started": "2026-12-24 17:40:55",
+   "planned_versions": true,
+   "load_s": 76.4,
+   "started_at_batch": 0
+  }
+ ],
+ "write_s": 74.3,
+ "seconds_per_batch": [
+  23.8,
+  24.3,
+  26.2
+ ],
+ "prompt_tokens": 339371,
+ "output_tokens": 30591,
+ "longest_answer": 125,
+ "first_try": {
+  "cut off": 0,
+  "invalid JSON": 0
+ },
+ "second_try": {
+  "asked": 0,
+  "cut off": 0,
+  "invalid JSON": 0
+ }
+}

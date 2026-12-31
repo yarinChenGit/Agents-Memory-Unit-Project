@@ -1,0 +1,922 @@
+{
+ "step": "pilot2",
+ "fields_sha256": "31740a4a5258b745137490ec985d1080a874933014fe982a203a03771a78ec1e",
+ "messages": [
+  {
+   "id": 310,
+   "date": "Monday, 28 August 2023",
+   "speakers": [
+    "Caroline",
+    "Melanie"
+   ],
+   "prev": "Melanie: That sounds great, Caroline. Volunteering is a great way to meet people. Creating community and supporting each other, especially for kids, is really important. How did you feel about your time there? Anything that sticks out to you?",
+   "text": "Caroline: I loved it. It was awesome to see how strong the young people were, with all the challenges they face. I felt fulfilled guiding and supporting them. I even got to let them know they're not alone by sharing my story. Such a powerful, emotional experience. [shares a photo: a photo of a table with a black table cloth and a group of people]",
+   "fields": {
+    "who": [
+     "young people"
+    ],
+    "event": "Caroline felt fulfilled by guiding and supporting young people and shared her story with them.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Caroline",
+      "relation": "felt",
+      "object": "fulfilled"
+     },
+     {
+      "subject": "Caroline",
+      "relation": "shared",
+      "object": "her story"
+     }
+    ],
+    "evidence": "I loved it. It was awesome to see how strong the young people were, with all the challenges they face. I felt fulfilled guiding and supporting them. I even got to let them know they're not alone by sharing my story. Such a powerful, emotional experience."
+   }
+  },
+  {
+   "id": 1145,
+   "date": "Saturday, 3 June 2023",
+   "speakers": [
+    "John",
+    "Maria"
+   ],
+   "prev": "John: We're considering adopting a rescue dog - for love and to teach our kids responsibility and compassion.",
+   "text": "Maria: John, that's such a great idea! It gives the pup a loving home and teaches your kids important values. If you need any help, let me know! I just started volunteering at a local dog shelter once a month.",
+   "fields": {
+    "who": [],
+    "event": "Maria started volunteering at a local dog shelter once a month",
+    "cause": "",
+    "result": "",
+    "time": "2023-06",
+    "relations": [
+     {
+      "subject": "Maria",
+      "relation": "volunteers at",
+      "object": "a local dog shelter"
+     }
+    ],
+    "evidence": "I just started volunteering at a local dog shelter once a month"
+   }
+  },
+  {
+   "id": 97,
+   "date": "Thursday, 6 July 2023",
+   "speakers": [
+    "Caroline",
+    "Melanie"
+   ],
+   "prev": "Caroline: Melanie, that's a great pic! That must have been awesome. What were they so stoked about?",
+   "text": "Melanie: They were stoked for the dinosaur exhibit! They love learning about animals and the bones were so cool. It reminds me why I love being a mom.",
+   "fields": {
+    "who": [],
+    "event": "Melanie's children were excited about the dinosaur exhibit.",
+    "cause": "They love learning about animals.",
+    "result": "It reminded Melanie why she loves being a mom.",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Melanie's children",
+      "relation": "were stoked for",
+      "object": "the dinosaur exhibit"
+     },
+     {
+      "subject": "Melanie's children",
+      "relation": "love learning about",
+      "object": "animals"
+     }
+    ],
+    "evidence": "They were stoked for the dinosaur exhibit! They love learning about animals and the bones were so cool."
+   }
+  },
+  {
+   "id": 1340,
+   "date": "Thursday, 3 August 2023",
+   "speakers": [
+    "John",
+    "Maria"
+   ],
+   "prev": "John: Wow, Maria! You really made an impact – it's awesome! I seriously admire what you do.",
+   "text": "Maria: Thanks John. That really means a lot. It's been tough but knowing I can make a difference keeps me motivated. [shares a photo: a photo of a note from a person who is writing]",
+   "fields": {
+    "who": [],
+    "event": "Maria is motivated by knowing she can make a difference.",
+    "cause": "It has been tough.",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Maria",
+      "relation": "is motivated by",
+      "object": "knowing she can make a difference"
+     }
+    ],
+    "evidence": "It's been tough but knowing I can make a difference keeps me motivated"
+   }
+  },
+  {
+   "id": 1094,
+   "date": "Saturday, 6 May 2023",
+   "speakers": [
+    "John",
+    "Maria"
+   ],
+   "prev": "John: Sure, Maria! Let's work together to make a real difference. Our neighborhood deserves it! I want to work on improving my old area, West County, too.",
+   "text": "Maria: Yep, John! We should all join forces to create a safe and bustling environment for our community, and others too. Let's make some real change.",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   }
+  },
+  {
+   "id": 585,
+   "date": "Sunday, 9 April 2023",
+   "speakers": [
+    "Jon",
+    "Gina"
+   ],
+   "prev": "Gina: Woah, Jon! Tough times can be a gateway to awesome things. Glad you worked up the courage to go after your dreams! [shares a photo: a photo of a red dress with gold accents on a mannequin]",
+   "text": "Jon: Yeah, Gina! It's been tough, but I'm living my true self. Dancing makes me so happy, and now I get to share that with other people. Seeing my students get better at it brings me such joy. [shares a photo: a photo of a woman doing a pole dance in a dance studio]",
+   "fields": {
+    "who": [],
+    "event": "Jon is happy living his true self and finds joy in sharing dance with others and seeing his students improve.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Jon",
+      "relation": "is living",
+      "object": "his true self"
+     },
+     {
+      "subject": "Jon",
+      "relation": "finds joy in",
+      "object": "sharing dance with others"
+     },
+     {
+      "subject": "Jon",
+      "relation": "sees his students get better at",
+      "object": "dance"
+     }
+    ],
+    "evidence": "I'm living my true self. Dancing makes me so happy, and now I get to share that with other people. Seeing my students get better at it brings me such joy"
+   }
+  },
+  {
+   "id": 1227,
+   "date": "Monday, 3 July 2023",
+   "speakers": [
+    "John",
+    "Maria"
+   ],
+   "prev": "John: Definitely, it's essential for wellbeing. It's great that you're supporting her. Is there anything specific she needs help with? Maybe I can assist as well.",
+   "text": "Maria: Any resources or organizations you know of that could help her out? Thanks!",
+   "fields": {
+    "who": [],
+    "event": "Maria is asking for resources or organizations that could help someone.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": "Any resources or organizations you know of that could help her out?"
+   }
+  },
+  {
+   "id": 784,
+   "date": "Sunday, 23 July 2023",
+   "speakers": [
+    "Jon",
+    "Gina"
+   ],
+   "prev": "Gina: You're welcome, Jon! I'm here to support you. Every step's getting you closer to your dream. Never give up! You're doing great.",
+   "text": "Jon: Thanks, Gina! I won't quit. I'm gonna keep going, whatever comes my way.",
+   "fields": {
+    "who": [],
+    "event": "Jon is determined to continue pursuing his dream.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": "I'm gonna keep going, whatever comes my way"
+   }
+  },
+  {
+   "id": 1103,
+   "date": "Saturday, 20 May 2023",
+   "speakers": [
+    "John",
+    "Maria"
+   ],
+   "prev": "John: Yeah, I hope so. They've given so much and deserve our backing. I want to help make their lives better.",
+   "text": "Maria: That's great, John! It's awesome that you're doing that.",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   }
+  },
+  {
+   "id": 1063,
+   "date": "Thursday, 4 May 2023",
+   "speakers": [
+    "John",
+    "Maria"
+   ],
+   "prev": "John: Wow, Maria, that's a really nice picture! Did you learn anything meaningful during your trip?",
+   "text": "Maria: Yeah, I realized that it's important to value different perspectives and the power of solitude. Plus, it reminded me of the importance of letting go and trusting life sometimes. [shares a photo: a photo of a person walking on the beach with a surfboard]",
+   "fields": {
+    "who": [],
+    "event": "Maria realized the importance of valuing different perspectives, solitude, letting go, and trusting life.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": "I realized that it's important to value different perspectives and the power of solitude. Plus, it reminded me of the importance of letting go and trusting life sometimes"
+   }
+  },
+  {
+   "id": 720,
+   "date": "Wednesday, 21 June 2023",
+   "speakers": [
+    "Jon",
+    "Gina"
+   ],
+   "prev": "Gina: This design reminds me of the grit it takes to stand out and face challenges.",
+   "text": "Jon: That's awesome, Gina! Yesterday I chose to go to networking events to make things happen. It's been tough but I'm staying determined and focused.",
+   "fields": {
+    "who": [],
+    "event": "Jon attended networking events to make things happen.",
+    "cause": "",
+    "result": "Jon is staying determined and focused.",
+    "time": "2023-06-02",
+    "relations": [
+     {
+      "subject": "Jon",
+      "relation": "attended",
+      "object": "networking events"
+     }
+    ],
+    "evidence": "Yesterday I chose to go to networking events to make things happen"
+   }
+  },
+  {
+   "id": 934,
+   "date": "Monday, 6 March 2023",
+   "speakers": [
+    "John",
+    "Maria"
+   ],
+   "prev": "John: Thanks, Maria! They're doing great. Our one-year-old is so cute, his name is Kyle!",
+   "text": "Maria: Sounds like parenting has been a wonderful experience for you - what has it been like? [shares a photo: a photo of a person walking on the beach with a surfboard]",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   }
+  },
+  {
+   "id": 616,
+   "date": "Thursday, 11 May 2023",
+   "speakers": [
+    "Jon",
+    "Gina"
+   ],
+   "prev": "Jon: Yeah, Gina! Dancing helps me de-stress. It's where I'm most alive. It's a must-have in my life.",
+   "text": "Gina: I get it, Jon. Dance is just me -- I can't picture life without it. It's like air.",
+   "fields": {
+    "who": [],
+    "event": "Gina considers dance essential to her life, comparing it to air.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Gina",
+      "relation": "considers",
+      "object": "dance essential to her life"
+     }
+    ],
+    "evidence": "Dance is just me -- I can't picture life without it. It's like air."
+   }
+  },
+  {
+   "id": 493,
+   "date": "Saturday, 4 February 2023",
+   "speakers": [
+    "Jon",
+    "Gina"
+   ],
+   "prev": "Gina: No doubt, Jon you've got this. Your passion and commitment are awesome! Keep it up!",
+   "text": "Jon: Thanks! I'm going for my dreams!",
+   "fields": {
+    "who": [],
+    "event": "Jon is pursuing his dreams.",
+    "cause": "Gina's encouragement and praise",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": "I'm going for my dreams!"
+   }
+  },
+  {
+   "id": 1314,
+   "date": "Saturday, 22 July 2023",
+   "speakers": [
+    "John",
+    "Maria"
+   ],
+   "prev": "Maria: Looks fun! What other classes have you done?",
+   "text": "John: I've done weight training so far too. It was challenging but peaceful, kinda like yoga.",
+   "fields": {
+    "who": [],
+    "event": "John has done weight training.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "John",
+      "relation": "did",
+      "object": "weight training"
+     }
+    ],
+    "evidence": "I've done weight training so far too. It was challenging but peaceful, kinda like yoga"
+   }
+  },
+  {
+   "id": 988,
+   "date": "Friday, 7 April 2023",
+   "speakers": [
+    "John",
+    "Maria"
+   ],
+   "prev": "Maria: Wow, John, what an amazing experience! It's so sad how a lack of resources can make such a difference in these kids' dreams. Being able to help them was an awesome experience. What does the sign say?",
+   "text": "John: The sign says, \"Always look on the bright side of life\". It reminds us that kids can reach their dreams with the right help.",
+   "fields": {
+    "who": [],
+    "event": "The sign reminds that kids can reach their dreams with the right help.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": "The sign says, 'Always look on the bright side of life'. It reminds us that kids can reach their dreams with the right help."
+   }
+  },
+  {
+   "id": 306,
+   "date": "Monday, 28 August 2023",
+   "speakers": [
+    "Caroline",
+    "Melanie"
+   ],
+   "prev": null,
+   "text": "Caroline: Hey Melanie, great to hear from you. What's been up since we talked?",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   }
+  },
+  {
+   "id": 372,
+   "date": "Friday, 13 October 2023",
+   "speakers": [
+    "Caroline",
+    "Melanie"
+   ],
+   "prev": "Melanie: Nope, never been to something like that. What was it about? What made it so special?",
+   "text": "Caroline: It was a transgender poetry reading where transgender people shared their stories through poetry. It was extra special 'cause it was a safe place for self-expression and it was really empowering to hear others share and celebrate their identities. [shares a photo: a photography of a sign that says trans lives matter]",
+   "fields": {
+    "who": [],
+    "event": "Caroline attended a transgender poetry reading where people shared their stories through poetry.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Caroline",
+      "relation": "attended",
+      "object": "a transgender poetry reading"
+     }
+    ],
+    "evidence": "It was a transgender poetry reading where transgender people shared their stories through poetry. It was extra special 'cause it was a safe place for self-expression and it was really empowering to hear others share and celebrate their identities"
+   }
+  },
+  {
+   "id": 777,
+   "date": "Sunday, 23 July 2023",
+   "speakers": [
+    "Jon",
+    "Gina"
+   ],
+   "prev": "Jon: Ha, ha! Thanks, Gina. Sounds familiar, who do those words belong to?",
+   "text": "Gina: It's Shia Labeouf!",
+   "fields": {
+    "who": [
+     "Shia Labeouf"
+    ],
+    "event": "Gina identified the speaker as Shia Labeouf.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Gina",
+      "relation": "identified",
+      "object": "Shia Labeouf"
+     }
+    ],
+    "evidence": "It's Shia Labeouf!"
+   }
+  },
+  {
+   "id": 1294,
+   "date": "Monday, 17 July 2023",
+   "speakers": [
+    "John",
+    "Maria"
+   ],
+   "prev": "John: Thanks, Maria! I couldn't agree more. Life's too short, let's have some fun!",
+   "text": "Maria: Sure, John! I'm glad we both understand the importance of making connections and enjoying life's simpler moments.",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   }
+  },
+  {
+   "id": 109,
+   "date": "Wednesday, 12 July 2023",
+   "speakers": [
+    "Caroline",
+    "Melanie"
+   ],
+   "prev": "Caroline: Hey Mel, great to chat with you again! So much has happened since we last spoke - I went to an LGBTQ conference two days ago and it was really special. I got the chance to meet and connect with people who've gone through similar journeys. It was such a welcoming environment and I felt totally accepted. I'm really",
+   "text": "Melanie: Wow, Caroline, that sounds awesome! So glad you felt accepted and supported. Events like these are great for reminding us of how strong community can be!",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   }
+  },
+  {
+   "id": 248,
+   "date": "Thursday, 17 August 2023",
+   "speakers": [
+    "Caroline",
+    "Melanie"
+   ],
+   "prev": "Melanie: That was a blast! So much fun with the whole gang! Wanna do a family outing this summer?",
+   "text": "Caroline: Right, it was so much fun! We could do a family outting, or wanna plan something special for this summer, just us two? It'd be a great chance to catch up and explore nature! What do you think?",
+   "fields": {
+    "who": [],
+    "event": "Caroline suggests planning a special summer outing just for the two of them.",
+    "cause": "",
+    "result": "",
+    "time": "2023",
+    "relations": [],
+    "evidence": ""
+   }
+  },
+  {
+   "id": 943,
+   "date": "Monday, 6 March 2023",
+   "speakers": [
+    "John",
+    "Maria"
+   ],
+   "prev": "Maria: Wow, John, that's great! Making memories together is so valuable. I loved doing something similar with my siblings when I was young - it's amazing how something so simple can make such lasting memories. [shares a photo: a photo of a picture of a castle in a shadow box]",
+   "text": "John: That pic is so cool! It looks like something from a storybook. What gave you the idea for this?",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   }
+  },
+  {
+   "id": 586,
+   "date": "Sunday, 9 April 2023",
+   "speakers": [
+    "Jon",
+    "Gina"
+   ],
+   "prev": "Jon: Yeah, Gina! It's been tough, but I'm living my true self. Dancing makes me so happy, and now I get to share that with other people. Seeing my students get better at it brings me such joy. [shares a photo: a photo of a woman doing a pole dance in a dance studio]",
+   "text": "Gina: Wow Jon, you look so happy when you dance! Show the world your true self and keep dancing!",
+   "fields": {
+    "who": [],
+    "event": "Gina expressed admiration for Jon's happiness while dancing and encouraged him to keep dancing.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": "Wow Jon, you look so happy when you dance! Show the world your true self and keep dancing!"
+   }
+  },
+  {
+   "id": 1288,
+   "date": "Monday, 17 July 2023",
+   "speakers": [
+    "John",
+    "Maria"
+   ],
+   "prev": "John: Looks fun! What games did you all play?",
+   "text": "Maria: Some fun ones like charades and a scavenger hunt. We all had a good laugh!",
+   "fields": {
+    "who": [],
+    "event": "Maria and others played charades and a scavenger hunt.",
+    "cause": "",
+    "result": "They had a good laugh.",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Maria",
+      "relation": "played",
+      "object": "charades"
+     },
+     {
+      "subject": "Maria",
+      "relation": "played",
+      "object": "scavenger hunt"
+     }
+    ],
+    "evidence": "Some fun ones like charades and a scavenger hunt"
+   }
+  },
+  {
+   "id": 1021,
+   "date": "Tuesday, 18 April 2023",
+   "speakers": [
+    "John",
+    "Maria"
+   ],
+   "prev": "Maria: It seems like your post is having an effect. Who are they? They're having fun!",
+   "text": "John: My colleagues and I went to a convention together last month. We're all passionate about using tech for good in our community. It was great to connect with like-minded folks and swap ideas. It's inspiring to see people united in their goal.",
+   "fields": {
+    "who": [
+     "John's colleagues"
+    ],
+    "event": "John and his colleagues attended a convention focused on using technology for the good of their community.",
+    "cause": "They wanted to connect with like-minded individuals and share ideas.",
+    "result": "They felt inspired by the unity and shared goals of the attendees.",
+    "time": "2023-04",
+    "relations": [
+     {
+      "subject": "John",
+      "relation": "attended",
+      "object": "a convention"
+     },
+     {
+      "subject": "John",
+      "relation": "is passionate about",
+      "object": "using tech for good in their community"
+     }
+    ],
+    "evidence": "My colleagues and I went to a convention together last month. We're all passionate about using tech for good in our community. It was great to connect with like-minded folks and swap ideas. It's inspiring to see people united in their goal."
+   }
+  },
+  {
+   "id": 389,
+   "date": "Friday, 20 October 2023",
+   "speakers": [
+    "Caroline",
+    "Melanie"
+   ],
+   "prev": "Melanie: They're really amazing. Wish I was that resilient too. But they give me the strength to keep going.",
+   "text": "Caroline: Our loved ones give us strength to tackle any challenge - it's amazing!",
+   "fields": {
+    "who": [],
+    "event": "Caroline believes loved ones give strength to tackle challenges.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": "Our loved ones give us strength to tackle any challenge - it's amazing!"
+   }
+  },
+  {
+   "id": 1219,
+   "date": "Monday, 3 July 2023",
+   "speakers": [
+    "John",
+    "Maria"
+   ],
+   "prev": "John: Hey Maria! Good to hear from you. Those little ones are adorable, any updates on them? How have you been?",
+   "text": "Maria: Hey John! They were great, their smiles warmed my heart. But something not so great happened yesterday... [shares a photo: a photography of a car that has been damaged and is sitting on a flatbed]",
+   "fields": {
+    "who": [],
+    "event": "Maria had an accident involving a damaged car.",
+    "cause": "",
+    "result": "",
+    "time": "2023-07-02",
+    "relations": [
+     {
+      "subject": "Maria",
+      "relation": "had",
+      "object": "an accident"
+     }
+    ],
+    "evidence": "something not so great happened yesterday..."
+   }
+  },
+  {
+   "id": 1039,
+   "date": "Thursday, 4 May 2023",
+   "speakers": [
+    "John",
+    "Maria"
+   ],
+   "prev": "John: I just started going to boot camps with my fam last month. It's good for bonding and getting fit.",
+   "text": "Maria: Sounds awesome, John! Working out together is a great way of bonding as a family. Have you noticed any changes in your fitness since you started?",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   }
+  },
+  {
+   "id": 847,
+   "date": "Sunday, 1 January 2023",
+   "speakers": [
+    "John",
+    "Maria"
+   ],
+   "prev": "John: Wow, nature can be so beautiful! It reminds me of the film camera I had as a kid, I took plenty of beach pics. Thanks for sharing.",
+   "text": "Maria: Glad you enjoyed it, John! It's amazing how beautiful it can be.",
+   "fields": {
+    "who": [],
+    "event": "Maria finds beauty in nature.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": "It's amazing how beautiful it can be"
+   }
+  },
+  {
+   "id": 916,
+   "date": "Saturday, 25 February 2023",
+   "speakers": [
+    "John",
+    "Maria"
+   ],
+   "prev": "Maria: Congrats, John! What made you decide to run again? As for me, I've been volunteering at a homeless shelter and it's really rewarding.",
+   "text": "John: Thanks, Maria! After my last run, I saw the impact I could make in the community through politics. It's rewarding to work towards positive changes and a better future.",
+   "fields": {
+    "who": [],
+    "event": "John realized he could make an impact in the community through politics.",
+    "cause": "John ran and saw the impact he could make in the community through politics.",
+    "result": "John finds working towards positive changes and a better future rewarding.",
+    "time": "",
+    "relations": [],
+    "evidence": "After my last run, I saw the impact I could make in the community through politics. It's rewarding to work towards positive changes and a better future."
+   }
+  },
+  {
+   "id": 154,
+   "date": "Saturday, 15 July 2023",
+   "speakers": [
+    "Caroline",
+    "Melanie"
+   ],
+   "prev": "Caroline: Yes, I did. It was amazing! I felt so accepted and happy, just being around people who accepted and celebrated me. It's definitely a top memory. [shares a photo: a photo of a group of people holding up signs and smiling]",
+   "text": "Melanie: Wow, what an experience! How did it make you feel?",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   }
+  },
+  {
+   "id": 324,
+   "date": "Monday, 28 August 2023",
+   "speakers": [
+    "Caroline",
+    "Melanie"
+   ],
+   "prev": "Melanie: Cool! What type of music do you play?",
+   "text": "Caroline: Guitar's mostly my thing. Playing it helps me get my emotions out. [shares a photo: a photo of a guitar on display in a store]",
+   "fields": {
+    "who": [],
+    "event": "Caroline plays the guitar to express her emotions.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Caroline",
+      "relation": "plays",
+      "object": "guitar"
+     }
+    ],
+    "evidence": "Guitar's mostly my thing. Playing it helps me get my emotions out"
+   }
+  },
+  {
+   "id": 593,
+   "date": "Sunday, 9 April 2023",
+   "speakers": [
+    "Jon",
+    "Gina"
+   ],
+   "prev": "Gina: No prob, Jon! You earned all the kudos for your hard work. Keep it up!",
+   "text": "Jon: Thanks! Gonna keep pushing and working hard. Won't let anything hold me back!",
+   "fields": {
+    "who": [],
+    "event": "Jon is determined to continue working hard and not be held back.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": "Gonna keep pushing and working hard. Won't let anything hold me back!"
+   }
+  },
+  {
+   "id": 904,
+   "date": "Sunday, 5 February 2023",
+   "speakers": [
+    "John",
+    "Maria"
+   ],
+   "prev": "Maria: That's really great of you. What sparked your decision to start this initiative?",
+   "text": "John: Thanks, Maria. Unemployment in our community was the reason behind it. [shares a photo: a photo of a large group of people standing around a table]",
+   "fields": {
+    "who": [],
+    "event": "John started an initiative to address unemployment in his community.",
+    "cause": "Unemployment in the community",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "John",
+      "relation": "started",
+      "object": "an initiative"
+     }
+    ],
+    "evidence": "Unemployment in our community was the reason behind it"
+   }
+  },
+  {
+   "id": 150,
+   "date": "Saturday, 15 July 2023",
+   "speakers": [
+    "Caroline",
+    "Melanie"
+   ],
+   "prev": "Caroline: Wow, what a great day! Glad everyone could make it. What was your favorite part?",
+   "text": "Melanie: Marrying my partner and promising to be together forever was the best part. [shares a photo: a photo of a man and woman standing on a beach]",
+   "fields": {
+    "who": [
+     "Melanie's partner"
+    ],
+    "event": "Melanie married her partner and promised to be together forever.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Melanie",
+      "relation": "married",
+      "object": "her partner"
+     },
+     {
+      "subject": "Melanie",
+      "relation": "promised to be together forever",
+      "object": "her partner"
+     }
+    ],
+    "evidence": "Marrying my partner and promising to be together forever was the best part"
+   }
+  },
+  {
+   "id": 110,
+   "date": "Wednesday, 12 July 2023",
+   "speakers": [
+    "Caroline",
+    "Melanie"
+   ],
+   "prev": "Melanie: Wow, Caroline, that sounds awesome! So glad you felt accepted and supported. Events like these are great for reminding us of how strong community can be!",
+   "text": "Caroline: Yeah, it's true! Having people who back you makes such a huge difference. It's great to see how far LGBTQ rights have come, but there's still plenty of progress to be made. I wanna help make a difference.",
+   "fields": {
+    "who": [],
+    "event": "Caroline feels that having supportive people makes a huge difference and wants to help make progress in LGBTQ rights.",
+    "cause": "Having people who support her",
+    "result": "Caroline wants to help make a difference in LGBTQ rights.",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Caroline",
+      "relation": "feels",
+      "object": "having supportive people makes a huge difference"
+     },
+     {
+      "subject": "Caroline",
+      "relation": "wants",
+      "object": "to help make a difference in LGBTQ rights"
+     }
+    ],
+    "evidence": "Having people who back you makes such a huge difference. It's great to see how far LGBTQ rights have come, but there's still plenty of progress to be made. I wanna help make a difference."
+   }
+  },
+  {
+   "id": 332,
+   "date": "Monday, 28 August 2023",
+   "speakers": [
+    "Caroline",
+    "Melanie"
+   ],
+   "prev": "Melanie: Yeah, I play clarinet! Started when I was young and it's been great. Expression of myself and a way to relax. [shares a photo: a photo of a sheet music with notes and a pencil]",
+   "text": "Caroline: Cool! Got any fav tunes?",
+   "fields": {
+    "who": [],
+    "event": "",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": ""
+   }
+  },
+  {
+   "id": 276,
+   "date": "Friday, 25 August 2023",
+   "speakers": [
+    "Caroline",
+    "Melanie"
+   ],
+   "prev": "Caroline: Nah, I haven't. I've been busy painting - here's something I just finished. [shares a photo: a photo of a painting of a sunset on a small easel]",
+   "text": "Melanie: Wow Caroline, that looks amazing! Those colors are so vivid, it really looks like a real sunset. What gave you the idea to paint it?",
+   "fields": {
+    "who": [],
+    "event": "Caroline finished painting a sunset.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [
+     {
+      "subject": "Caroline",
+      "relation": "finished painting",
+      "object": "a sunset"
+     }
+    ],
+    "evidence": "I've been busy painting - here's something I just finished"
+   }
+  },
+  {
+   "id": 1193,
+   "date": "Friday, 16 June 2023",
+   "speakers": [
+    "John",
+    "Maria"
+   ],
+   "prev": "John: Thanks, Maria! It can be challenging, so I try to organize my time and make sure I'm there for the important things. It's all about finding that balance and making those moments count!",
+   "text": "Maria: Finding balance is crucial. Taking time for ourselves and the important people in our lives is vital.  [shares a photo: a photo of a person walking on the beach with a surfboard]",
+   "fields": {
+    "who": [],
+    "event": "Maria emphasizes the importance of finding balance and taking time for oneself and important people.",
+    "cause": "",
+    "result": "",
+    "time": "",
+    "relations": [],
+    "evidence": "Finding balance is crucial. Taking time for ourselves and the important people in our lives is vital."
+   }
+  }
+ ]
+}

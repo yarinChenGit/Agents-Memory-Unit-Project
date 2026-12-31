@@ -1,0 +1,65 @@
+{
+ "step": "pilot",
+ "passed": false,
+ "fields supported": 24,
+ "fields filled": 27,
+ "share": 0.8888888888888888,
+ "needed": "90% of the filled fields and 32 of 40 messages",
+ "messages right": 35,
+ "by field (supported, filled)": {
+  "event": [
+   20,
+   23
+  ],
+  "who": [
+   4,
+   4
+  ]
+ },
+ "rules_sha256": "d5e5620a4b0f45bed58e2a932872027ba274e171cbdae164ec6d2c6006935977",
+ "prompt_sha256": "178f4fe35537bfa49a295b9f886d7f04259983896a928c80a87a9de164de242f",
+ "fields_sha256": "fec1daebaae0cc35451ed1a471372132d160a759b3d758ab293cc468bfa891b8",
+ "answers_sha256": "37e6084c98a9a379c1b8a97eacbb6ded3761e7bca5b951d0926e7458f9d9e01d",
+ "wrong": [
+  {
+   "id": 1419,
+   "fields": {
+    "event": true
+   },
+   "message": false,
+   "note": "message: the main news (the mentored students are doing great, real improvement in confidence and skills, the answer to Maria's question) is missing; the event holds only the side story of the essay."
+  },
+  {
+   "id": 623,
+   "fields": {
+    "event": true
+   },
+   "message": false,
+   "note": "message: Jon says he is sure that following his dreams will pay off; the event leaves the dreams out and turns it into a general belief about taking risks."
+  },
+  {
+   "id": 838,
+   "fields": {
+    "event": false
+   },
+   "message": false,
+   "note": "event: 'we' is John and his own group; Maria is the one asking about his projects, so 'John and Maria are brainstorming' is wrong. message: wrong for the same reason."
+  },
+  {
+   "id": 639,
+   "fields": {
+    "event": false
+   },
+   "message": false,
+   "note": "event: taken from Jon's previous message, not from this one. message: Gina only praises the whiteboard and asks a question, so the fields should be empty."
+  },
+  {
+   "id": 5,
+   "fields": {
+    "event": false
+   },
+   "message": false,
+   "note": "event: Caroline found the group, not Melanie, and it is not a group 'for transgender stories'. message: only praise and a question, so the fields should be empty."
+  }
+ ]
+}

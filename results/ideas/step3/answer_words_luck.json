@@ -1,0 +1,37 @@
+{
+ "everyday": {
+  "right answer": 24,
+  "answers swapped, mean": 9.9,
+  "95% of swaps below": 13.0
+ },
+ "statement": {
+  "right answer": 3,
+  "answers swapped, mean": 1.7,
+  "95% of swaps below": 4.0
+ },
+ "first_person": {
+  "right answer": 18,
+  "answers swapped, mean": 5.2,
+  "95% of swaps below": 9.0
+ },
+ "broader": {
+  "right answer": 10,
+  "answers swapped, mean": 6.5,
+  "95% of swaps below": 10.0
+ },
+ "keywords": {
+  "right answer": 21,
+  "answers swapped, mean": 7.5,
+  "95% of swaps below": 12.0
+ },
+ "any rewrite (questions)": {
+  "right answer": 47,
+  "answers swapped, mean": 18.8,
+  "95% of swaps below": 25.0
+ },
+ "the whole answer (questions)": {
+  "right answer": 7,
+  "answers swapped, mean": 2.0,
+  "95% of swaps below": 4.0
+ }
+}

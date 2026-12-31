@@ -1,0 +1,203 @@
+{
+ "rules_sha256": "6a6393f97d5b57c80380b48480d3d59ba9cc689664004a51bc30f1cf7f75b488",
+ "state": "690c82af76aa3aa20645744562305eca9dbeff734c082b2ffd1112b9ca505188",
+ "without rewards": "all lists are exactly today's",
+ "main": {
+  "questions": 383,
+  "IDEA": {
+   "word links, gain 0.1": {
+    "SNN list": 381.0,
+    "top 20, x1": 301.0,
+    "top 20, R2": 353.0
+   },
+   "word links, gain 0.3": {
+    "SNN list": 381.0,
+    "top 20, x1": 360.0,
+    "top 20, R2": 376.6666666666667
+   },
+   "word links, gain 1": {
+    "SNN list": 381.3333333333333,
+    "top 20, x1": 378.3333333333333,
+    "top 20, R2": 381.3333333333333
+   },
+   "associations, gain 3": {
+    "SNN list": 383.0,
+    "top 20, x1": 380.6666666666667,
+    "top 20, R2": 382.6666666666667
+   },
+   "associations, gain 9": {
+    "SNN list": 383.0,
+    "top 20, x1": 383.0,
+    "top 20, R2": 383.0
+   },
+   "associations, gain 30": {
+    "SNN list": 383.0,
+    "top 20, x1": 383.0,
+    "top 20, R2": 383.0
+   }
+  },
+  "NO-REWRITE": {
+   "word links, gain 0.1": {
+    "SNN list": 381.6666666666667,
+    "top 20, x1": 300.3333333333333,
+    "top 20, R2": 352.6666666666667
+   },
+   "word links, gain 0.3": {
+    "SNN list": 381.6666666666667,
+    "top 20, x1": 362.0,
+    "top 20, R2": 377.0
+   },
+   "word links, gain 1": {
+    "SNN list": 382.0,
+    "top 20, x1": 379.6666666666667,
+    "top 20, R2": 382.0
+   },
+   "associations, gain 3": {
+    "SNN list": 383.0,
+    "top 20, x1": 380.6666666666667,
+    "top 20, R2": 382.6666666666667
+   },
+   "associations, gain 9": {
+    "SNN list": 383.0,
+    "top 20, x1": 382.6666666666667,
+    "top 20, R2": 383.0
+   },
+   "associations, gain 30": {
+    "SNN list": 383.0,
+    "top 20, x1": 383.0,
+    "top 20, R2": 383.0
+   }
+  },
+  "ORACLE": {
+   "word links, gain 0.1": {
+    "SNN list": 380.0,
+    "top 20, x1": 290.3333333333333,
+    "top 20, R2": 350.3333333333333
+   },
+   "word links, gain 0.3": {
+    "SNN list": 381.0,
+    "top 20, x1": 362.0,
+    "top 20, R2": 378.0
+   },
+   "word links, gain 1": {
+    "SNN list": 381.0,
+    "top 20, x1": 379.0,
+    "top 20, R2": 381.0
+   },
+   "associations, gain 3": {
+    "SNN list": 383.0,
+    "top 20, x1": 381.6666666666667,
+    "top 20, R2": 382.6666666666667
+   },
+   "associations, gain 9": {
+    "SNN list": 383.0,
+    "top 20, x1": 383.0,
+    "top 20, R2": 383.0
+   },
+   "associations, gain 30": {
+    "SNN list": 383.0,
+    "top 20, x1": 383.0,
+    "top 20, R2": 383.0
+   }
+  }
+ },
+ "second": {
+  "questions": 383,
+  "IDEA": {
+   "word links, gain 0.1": {
+    "SNN list": 382.6666666666667,
+    "top 20, x1": 330.6666666666667,
+    "top 20, R2": 365.0
+   },
+   "word links, gain 0.3": {
+    "SNN list": 382.6666666666667,
+    "top 20, x1": 371.3333333333333,
+    "top 20, R2": 379.6666666666667
+   },
+   "word links, gain 1": {
+    "SNN list": 382.6666666666667,
+    "top 20, x1": 381.6666666666667,
+    "top 20, R2": 382.6666666666667
+   },
+   "associations, gain 3": {
+    "SNN list": 383.0,
+    "top 20, x1": 382.3333333333333,
+    "top 20, R2": 383.0
+   },
+   "associations, gain 9": {
+    "SNN list": 383.0,
+    "top 20, x1": 382.6666666666667,
+    "top 20, R2": 383.0
+   },
+   "associations, gain 30": {
+    "SNN list": 383.0,
+    "top 20, x1": 382.6666666666667,
+    "top 20, R2": 383.0
+   }
+  },
+  "NO-REWRITE": {
+   "word links, gain 0.1": {
+    "SNN list": 383.0,
+    "top 20, x1": 330.3333333333333,
+    "top 20, R2": 365.6666666666667
+   },
+   "word links, gain 0.3": {
+    "SNN list": 383.0,
+    "top 20, x1": 371.6666666666667,
+    "top 20, R2": 380.0
+   },
+   "word links, gain 1": {
+    "SNN list": 383.0,
+    "top 20, x1": 382.3333333333333,
+    "top 20, R2": 383.0
+   },
+   "associations, gain 3": {
+    "SNN list": 383.0,
+    "top 20, x1": 383.0,
+    "top 20, R2": 383.0
+   },
+   "associations, gain 9": {
+    "SNN list": 383.0,
+    "top 20, x1": 382.6666666666667,
+    "top 20, R2": 383.0
+   },
+   "associations, gain 30": {
+    "SNN list": 383.0,
+    "top 20, x1": 382.6666666666667,
+    "top 20, R2": 383.0
+   }
+  },
+  "ORACLE": {
+   "word links, gain 0.1": {
+    "SNN list": 383.0,
+    "top 20, x1": 323.0,
+    "top 20, R2": 362.6666666666667
+   },
+   "word links, gain 0.3": {
+    "SNN list": 383.0,
+    "top 20, x1": 373.6666666666667,
+    "top 20, R2": 380.3333333333333
+   },
+   "word links, gain 1": {
+    "SNN list": 383.0,
+    "top 20, x1": 382.0,
+    "top 20, R2": 383.0
+   },
+   "associations, gain 3": {
+    "SNN list": 383.0,
+    "top 20, x1": 382.6666666666667,
+    "top 20, R2": 383.0
+   },
+   "associations, gain 9": {
+    "SNN list": 383.0,
+    "top 20, x1": 383.0,
+    "top 20, R2": 383.0
+   },
+   "associations, gain 30": {
+    "SNN list": 383.0,
+    "top 20, x1": 383.0,
+    "top 20, R2": 383.0
+   }
+  }
+ }
+}

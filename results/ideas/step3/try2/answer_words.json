@@ -1,0 +1,18 @@
+{
+ "kept rewrites": {
+  "everyday": 377,
+  "statement": 382,
+  "statement2": 383,
+  "broader": 383,
+  "keywords": 383
+ },
+ "with a word of the answer that is not in the question": {
+  "everyday": 15,
+  "statement": 1,
+  "statement2": 6,
+  "broader": 2,
+  "keywords": 9
+ },
+ "questions with such a rewrite": 21,
+ "of questions": 383
+}

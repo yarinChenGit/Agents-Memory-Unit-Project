@@ -1,0 +1,99 @@
+{
+ "gains": {
+  "entity": 0.25,
+  "concept": 0.15
+ },
+ "merge": "x1",
+ "result": {
+  "name": "S0 with names and topics",
+  "setting": "per_conversation",
+  "n_questions": 383,
+  "recall@20": {
+   "S0": 0.8155787641427327,
+   "S0 with names and topics": 0.8116623150565709
+  },
+  "vs_S0": {
+   "gain": -0.003916449086161879,
+   "ci": [
+    -0.013489991296779805,
+    0.004351610095735422
+   ],
+   "p": 0.42805719428057193,
+   "questions_better": 11,
+   "questions_worse": 12
+  },
+  "new_finds": {
+   "chunks_per_seed": [
+    2,
+    8,
+    2
+   ],
+   "chunks": 4.0,
+   "questions": 4.0,
+   "questions_any_seed": 11
+  },
+  "losses": {
+   "chunks_per_seed": [
+    4,
+    5,
+    6
+   ],
+   "chunks": 5.0,
+   "questions": 5.0,
+   "questions_any_seed": 12
+  },
+  "questions_top20_changed": {
+   "content_or_order": 383,
+   "content": 382
+  },
+  "questions_own_list_changed": {
+   "content_or_order": 383,
+   "content": 383
+  },
+  "snn_only_finds": {
+   "S0": {
+    "chunks_per_seed": [
+     18,
+     18,
+     17
+    ],
+    "chunks": 17.666666666666668,
+    "questions": 17.666666666666668,
+    "questions_any_seed": 22
+   },
+   "S0 with names and topics": {
+    "chunks_per_seed": [
+     20,
+     16,
+     21
+    ],
+    "chunks": 19.0,
+    "questions": 18.666666666666668,
+    "questions_any_seed": 26
+   }
+  },
+  "by_conversation": {
+   "0": {
+    "S0": 0.8177777777777778,
+    "S0 with names and topics": 0.811111111111111,
+    "n": 150
+   },
+   "1": {
+    "S0": 0.7213991769547324,
+    "S0 with names and topics": 0.7141975308641976,
+    "n": 81
+   },
+   "2": {
+    "S0": 0.86359649122807,
+    "S0 with names and topics": 0.8641447368421052,
+    "n": 152
+   }
+  },
+  "final_ranking": {
+   "missing_pairs": 388,
+   "file": "results/ideas/missing_S0_with_names_and_topics_per_conversation.csv"
+  },
+  "seconds_per_question": null,
+  "verdict": "NO GAIN SHOWN"
+ }
+}

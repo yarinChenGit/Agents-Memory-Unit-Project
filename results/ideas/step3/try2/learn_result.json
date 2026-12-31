@@ -1,0 +1,3674 @@
+{
+ "rules_sha256": "6a6393f97d5b57c80380b48480d3d59ba9cc689664004a51bc30f1cf7f75b488",
+ "verdict of the step": "HARMFUL",
+ "marked questions": 21,
+ "memory check (b) needed": false,
+ "main": {
+  "asked": "original",
+  "questions": 383,
+  "left out": {
+   "this wording was dropped": 0,
+   "marked": 0
+  },
+  "S0w": {
+   "name": "S0w",
+   "setting": "per_conversation",
+   "n_questions": 383,
+   "recall@20": {
+    "S0": 0.8155787641427327,
+    "S0w": 0.8155787641427327
+   },
+   "vs_S0": {
+    "gain": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "questions_better": 0,
+    "questions_worse": 0
+   },
+   "new_finds": {
+    "chunks_per_seed": [
+     0,
+     0,
+     0
+    ],
+    "chunks": 0.0,
+    "questions": 0.0,
+    "questions_any_seed": 0
+   },
+   "losses": {
+    "chunks_per_seed": [
+     0,
+     0,
+     0
+    ],
+    "chunks": 0.0,
+    "questions": 0.0,
+    "questions_any_seed": 0
+   },
+   "questions_top20_changed": {
+    "content_or_order": 0,
+    "content": 0
+   },
+   "by_conversation": {
+    "0": {
+     "S0": 0.8177777777777778,
+     "S0w": 0.8177777777777778,
+     "n": 150
+    },
+    "1": {
+     "S0": 0.7213991769547324,
+     "S0w": 0.7213991769547324,
+     "n": 81
+    },
+    "2": {
+     "S0": 0.86359649122807,
+     "S0w": 0.86359649122807,
+     "n": 152
+    }
+   },
+   "final_ranking": {
+    "hit@1": {
+     "S0": 0.6205395996518712,
+     "S0w": 0.6205395996518712,
+     "vs_S0": {
+      "gain": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "p": 1.0,
+      "questions_better": 0,
+      "questions_worse": 0
+     }
+    },
+    "recall@5": {
+     "S0": 0.7721932114882507,
+     "S0w": 0.7721932114882507,
+     "vs_S0": {
+      "gain": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "p": 1.0,
+      "questions_better": 0,
+      "questions_worse": 0
+     }
+    }
+   },
+   "seconds_per_question": null,
+   "verdict": "NO GAIN SHOWN",
+   "one and several right chunks, against S0": {
+    "all": {
+     "questions": 383,
+     "new": 0.8155787641427327,
+     "old": 0.8155787641427327,
+     "gain": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "questions_better": 0,
+     "questions_worse": 0
+    },
+    "one right chunk": {
+     "questions": 291,
+     "new": 0.8808705612829325,
+     "old": 0.8808705612829325,
+     "gain": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "questions_better": 0,
+     "questions_worse": 0
+    },
+    "two or more": {
+     "questions": 92,
+     "new": 0.6090579710144928,
+     "old": 0.6090579710144928,
+     "gain": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "questions_better": 0,
+     "questions_worse": 0
+    }
+   },
+   "chosen": {
+    "0": "x1",
+    "1": "x1",
+    "2": "x1"
+   },
+   "recall@20_all_settings": {
+    "x1": 0.8155787641427327,
+    "R2": 0.8117348418914998
+   },
+   "verdict on all questions": "NO GAIN SHOWN"
+  },
+  "IDEA": {
+   "name": "IDEA",
+   "setting": "per_conversation",
+   "n_questions": 383,
+   "recall@20": {
+    "S0": 0.8155787641427327,
+    "IDEA": 0.8032782129387874,
+    "S0w": 0.8155787641427327
+   },
+   "vs_S0": {
+    "gain": -0.01230055120394546,
+    "ci": [
+     -0.025065274151436032,
+     -0.00040542500725269286
+    ],
+    "p": 0.056894310568943104,
+    "questions_better": 13,
+    "questions_worse": 19
+   },
+   "new_finds": {
+    "chunks_per_seed": [
+     8,
+     13,
+     8
+    ],
+    "chunks": 9.666666666666666,
+    "questions": 9.666666666666666,
+    "questions_any_seed": 18
+   },
+   "losses": {
+    "chunks_per_seed": [
+     20,
+     10,
+     12
+    ],
+    "chunks": 14.0,
+    "questions": 13.666666666666666,
+    "questions_any_seed": 24
+   },
+   "questions_top20_changed": {
+    "content_or_order": 382,
+    "content": 369
+   },
+   "questions_own_list_changed": {
+    "content_or_order": 382,
+    "content": 382
+   },
+   "snn_only_finds": {
+    "S0": {
+     "chunks_per_seed": [
+      18,
+      18,
+      17
+     ],
+     "chunks": 17.666666666666668,
+     "questions": 17.666666666666668,
+     "questions_any_seed": 22
+    },
+    "IDEA": {
+     "chunks_per_seed": [
+      18,
+      19,
+      19
+     ],
+     "chunks": 18.666666666666668,
+     "questions": 18.666666666666668,
+     "questions_any_seed": 24
+    }
+   },
+   "vs_S0w": {
+    "gain": -0.01230055120394546,
+    "ci": [
+     -0.025065274151436032,
+     -0.00040542500725269286
+    ],
+    "p": 0.056894310568943104,
+    "questions_better": 13,
+    "questions_worse": 19
+   },
+   "by_conversation": {
+    "0": {
+     "S0": 0.8177777777777778,
+     "S0w": 0.8177777777777778,
+     "IDEA": 0.7814814814814814,
+     "n": 150
+    },
+    "1": {
+     "S0": 0.7213991769547324,
+     "S0w": 0.7213991769547324,
+     "IDEA": 0.7265432098765432,
+     "n": 81
+    },
+    "2": {
+     "S0": 0.86359649122807,
+     "S0w": 0.86359649122807,
+     "IDEA": 0.8656798245614036,
+     "n": 152
+    }
+   },
+   "final_ranking": {
+    "missing_pairs": 90,
+    "file": null
+   },
+   "seconds_per_question": null,
+   "verdict": "HARMFUL",
+   "one and several right chunks, against S0": {
+    "all": {
+     "questions": 383,
+     "new": 0.8032782129387874,
+     "old": 0.8155787641427327,
+     "gain": -0.01230055120394546,
+     "ci": [
+      -0.025065274151436032,
+      -0.00040542500725269286
+     ],
+     "p": 0.056894310568943104,
+     "questions_better": 13,
+     "questions_worse": 19
+    },
+    "one right chunk": {
+     "questions": 291,
+     "new": 0.8671248568155785,
+     "old": 0.8808705612829325,
+     "gain": -0.01374570446735395,
+     "ci": [
+      -0.029782359679266894,
+      -7.548990487222055e-19
+     ],
+     "p": 0.08959104089591041,
+     "questions_better": 3,
+     "questions_worse": 8
+    },
+    "two or more": {
+     "questions": 92,
+     "new": 0.601328502415459,
+     "old": 0.6090579710144928,
+     "gain": -0.007729468599033815,
+     "ci": [
+      -0.033698671497584536,
+      0.017755132850241526
+     ],
+     "p": 0.5663433656634337,
+     "questions_better": 10,
+     "questions_worse": 11
+    }
+   },
+   "chosen": {
+    "0": "word links, gain 1, x1",
+    "1": "word links, gain 0.1, x1",
+    "2": "word links, gain 0.1, x1"
+   },
+   "recall@20_all_settings": {
+    "word links, gain 0.1, x1": 0.8146649260226283,
+    "word links, gain 0.1, R2": 0.814563388453728,
+    "word links, gain 0.3, x1": 0.8138671308384102,
+    "word links, gain 0.3, R2": 0.8090513489991297,
+    "word links, gain 1, x1": 0.8058166521612996,
+    "word links, gain 1, R2": 0.7952422396286626,
+    "associations, gain 3, x1": 0.8029155787641427,
+    "associations, gain 3, R2": 0.7968668407310706,
+    "associations, gain 9, x1": 0.7768639396576733,
+    "associations, gain 9, R2": 0.7656077748767043,
+    "associations, gain 30, x1": 0.7701914708442124,
+    "associations, gain 30, R2": 0.7613722077168552
+   },
+   "verdict on all questions": "HARMFUL"
+  },
+  "NO-REWRITE": {
+   "name": "NO-REWRITE",
+   "setting": "per_conversation",
+   "n_questions": 383,
+   "recall@20": {
+    "S0": 0.8155787641427327,
+    "NO-REWRITE": 0.8088627792283146,
+    "S0w": 0.8155787641427327
+   },
+   "vs_S0": {
+    "gain": -0.0067159849144183366,
+    "ci": [
+     -0.019364664926022627,
+     0.005091383812010442
+    ],
+    "p": 0.3060693930606939,
+    "questions_better": 23,
+    "questions_worse": 21
+   },
+   "new_finds": {
+    "chunks_per_seed": [
+     14,
+     14,
+     10
+    ],
+    "chunks": 12.666666666666666,
+    "questions": 12.333333333333334,
+    "questions_any_seed": 25
+   },
+   "losses": {
+    "chunks_per_seed": [
+     16,
+     10,
+     11
+    ],
+    "chunks": 12.333333333333334,
+    "questions": 11.333333333333334,
+    "questions_any_seed": 24
+   },
+   "questions_top20_changed": {
+    "content_or_order": 383,
+    "content": 380
+   },
+   "questions_own_list_changed": {
+    "content_or_order": 383,
+    "content": 383
+   },
+   "snn_only_finds": {
+    "S0": {
+     "chunks_per_seed": [
+      18,
+      18,
+      17
+     ],
+     "chunks": 17.666666666666668,
+     "questions": 17.666666666666668,
+     "questions_any_seed": 22
+    },
+    "NO-REWRITE": {
+     "chunks_per_seed": [
+      17,
+      20,
+      17
+     ],
+     "chunks": 18.0,
+     "questions": 17.333333333333332,
+     "questions_any_seed": 22
+    }
+   },
+   "vs_S0w": {
+    "gain": -0.0067159849144183366,
+    "ci": [
+     -0.019364664926022627,
+     0.005091383812010442
+    ],
+    "p": 0.3060693930606939,
+    "questions_better": 23,
+    "questions_worse": 21
+   },
+   "by_conversation": {
+    "0": {
+     "S0": 0.8177777777777778,
+     "S0w": 0.8177777777777778,
+     "NO-REWRITE": 0.7916666666666666,
+     "n": 150
+    },
+    "1": {
+     "S0": 0.7213991769547324,
+     "S0w": 0.7213991769547324,
+     "NO-REWRITE": 0.7310013717421125,
+     "n": 81
+    },
+    "2": {
+     "S0": 0.86359649122807,
+     "S0w": 0.86359649122807,
+     "NO-REWRITE": 0.8673245614035089,
+     "n": 152
+    }
+   },
+   "final_ranking": {
+    "missing_pairs": 157,
+    "file": null
+   },
+   "seconds_per_question": null,
+   "verdict": "NO GAIN SHOWN",
+   "one and several right chunks, against S0": {
+    "all": {
+     "questions": 383,
+     "new": 0.8088627792283146,
+     "old": 0.8155787641427327,
+     "gain": -0.0067159849144183366,
+     "ci": [
+      -0.019364664926022627,
+      0.005091383812010442
+     ],
+     "p": 0.3060693930606939,
+     "questions_better": 23,
+     "questions_worse": 21
+    },
+    "one right chunk": {
+     "questions": 291,
+     "new": 0.8694158075601375,
+     "old": 0.8808705612829325,
+     "gain": -0.011454753722794963,
+     "ci": [
+      -0.02290950744558992,
+      -0.0011454753722794954
+     ],
+     "p": 0.0766923307669233,
+     "questions_better": 4,
+     "questions_worse": 11
+    },
+    "two or more": {
+     "questions": 92,
+     "new": 0.6173309178743961,
+     "old": 0.6090579710144928,
+     "gain": 0.008272946859903384,
+     "ci": [
+      -0.0304951690821256,
+      0.042694746376811574
+     ],
+     "p": 0.684931506849315,
+     "questions_better": 19,
+     "questions_worse": 10
+    }
+   },
+   "chosen": {
+    "0": "associations, gain 3, x1",
+    "1": "word links, gain 0.1, R2",
+    "2": "word links, gain 0.3, x1"
+   },
+   "recall@20_all_settings": {
+    "word links, gain 0.1, x1": 0.8129242819843343,
+    "word links, gain 0.1, R2": 0.8156512909776618,
+    "word links, gain 0.3, x1": 0.8155352480417754,
+    "word links, gain 0.3, R2": 0.8083986074847694,
+    "word links, gain 1, x1": 0.8073397156948071,
+    "word links, gain 1, R2": 0.7947635625181318,
+    "associations, gain 3, x1": 0.8124601102407891,
+    "associations, gain 3, R2": 0.8031476646359152,
+    "associations, gain 9, x1": 0.7755294458949811,
+    "associations, gain 9, R2": 0.762924281984334,
+    "associations, gain 30, x1": 0.7708152016246009,
+    "associations, gain 30, R2": 0.7621700029010734
+   },
+   "verdict on all questions": "NO GAIN SHOWN"
+  },
+  "ORACLE": {
+   "name": "ORACLE",
+   "setting": "per_conversation",
+   "n_questions": 383,
+   "recall@20": {
+    "S0": 0.8155787641427327,
+    "ORACLE": 0.8215259646069045,
+    "S0w": 0.8155787641427327
+   },
+   "vs_S0": {
+    "gain": 0.005947200464171743,
+    "ci": [
+     -0.006166594139831737,
+     0.01813170873223092
+    ],
+    "p": 0.34806519348065196,
+    "questions_better": 23,
+    "questions_worse": 17
+   },
+   "new_finds": {
+    "chunks_per_seed": [
+     16,
+     16,
+     15
+    ],
+    "chunks": 15.666666666666666,
+    "questions": 15.333333333333334,
+    "questions_any_seed": 28
+   },
+   "losses": {
+    "chunks_per_seed": [
+     14,
+     4,
+     9
+    ],
+    "chunks": 9.0,
+    "questions": 9.0,
+    "questions_any_seed": 21
+   },
+   "questions_top20_changed": {
+    "content_or_order": 383,
+    "content": 383
+   },
+   "questions_own_list_changed": {
+    "content_or_order": 381,
+    "content": 381
+   },
+   "snn_only_finds": {
+    "S0": {
+     "chunks_per_seed": [
+      18,
+      18,
+      17
+     ],
+     "chunks": 17.666666666666668,
+     "questions": 17.666666666666668,
+     "questions_any_seed": 22
+    },
+    "ORACLE": {
+     "chunks_per_seed": [
+      22,
+      24,
+      23
+     ],
+     "chunks": 23.0,
+     "questions": 22.666666666666668,
+     "questions_any_seed": 31
+    }
+   },
+   "vs_S0w": {
+    "gain": 0.005947200464171743,
+    "ci": [
+     -0.006166594139831737,
+     0.01813170873223092
+    ],
+    "p": 0.34806519348065196,
+    "questions_better": 23,
+    "questions_worse": 17
+   },
+   "by_conversation": {
+    "0": {
+     "S0": 0.8177777777777778,
+     "S0w": 0.8177777777777778,
+     "ORACLE": 0.8101851851851851,
+     "n": 150
+    },
+    "1": {
+     "S0": 0.7213991769547324,
+     "S0w": 0.7213991769547324,
+     "ORACLE": 0.7409465020576131,
+     "n": 81
+    },
+    "2": {
+     "S0": 0.86359649122807,
+     "S0w": 0.86359649122807,
+     "ORACLE": 0.8756578947368423,
+     "n": 152
+    }
+   },
+   "final_ranking": {
+    "missing_pairs": 51,
+    "file": null
+   },
+   "seconds_per_question": null,
+   "verdict": "NO GAIN SHOWN",
+   "one and several right chunks, against S0": {
+    "all": {
+     "questions": 383,
+     "new": 0.8215259646069045,
+     "old": 0.8155787641427327,
+     "gain": 0.005947200464171743,
+     "ci": [
+      -0.006166594139831737,
+      0.01813170873223092
+     ],
+     "p": 0.34806519348065196,
+     "questions_better": 23,
+     "questions_worse": 17
+    },
+    "one right chunk": {
+     "questions": 291,
+     "new": 0.8808705612829324,
+     "old": 0.8808705612829325,
+     "gain": -7.630398794674615e-19,
+     "ci": [
+      -0.012600229095074456,
+      0.012600229095074456
+     ],
+     "p": 1.0,
+     "questions_better": 5,
+     "questions_worse": 7
+    },
+    "two or more": {
+     "questions": 92,
+     "new": 0.633816425120773,
+     "old": 0.6090579710144928,
+     "gain": 0.024758454106280192,
+     "ci": [
+      -0.004528985507246378,
+      0.05464975845410628
+     ],
+     "p": 0.10638936106389361,
+     "questions_better": 18,
+     "questions_worse": 10
+    }
+   },
+   "chosen": {
+    "0": "word links, gain 0.1, R2",
+    "1": "word links, gain 0.1, R2",
+    "2": "word links, gain 0.1, R2"
+   },
+   "recall@20_all_settings": {
+    "word links, gain 0.1, x1": 0.815361183637946,
+    "word links, gain 0.1, R2": 0.8215259646069045,
+    "word links, gain 0.3, x1": 0.8142297650130549,
+    "word links, gain 0.3, R2": 0.80970409051349,
+    "word links, gain 1, x1": 0.8046562228024369,
+    "word links, gain 1, R2": 0.7912097476066146,
+    "associations, gain 3, x1": 0.7991441833478388,
+    "associations, gain 3, R2": 0.78881636205396,
+    "associations, gain 9, x1": 0.7729474905715115,
+    "associations, gain 9, R2": 0.75674499564839,
+    "associations, gain 30, x1": 0.7709892660284305,
+    "associations, gain 30, R2": 0.754380620829707
+   },
+   "verdict on all questions": "NO GAIN SHOWN"
+  },
+  "PLAIN": {
+   "name": "PLAIN",
+   "setting": "per_conversation",
+   "n_questions": 383,
+   "recall@20": {
+    "S0": 0.8155787641427327,
+    "PLAIN": 0.8002175805047869,
+    "S0w": 0.8155787641427327
+   },
+   "vs_S0": {
+    "gain": -0.015361183637946038,
+    "ci": [
+     -0.03777197563098346,
+     0.00565709312445605
+    ],
+    "p": 0.16898310168983102,
+    "questions_better": 21,
+    "questions_worse": 28
+   },
+   "new_finds": {
+    "chunks_per_seed": [
+     15,
+     21,
+     16
+    ],
+    "chunks": 17.333333333333332,
+    "questions": 15.666666666666666,
+    "questions_any_seed": 22
+   },
+   "losses": {
+    "chunks_per_seed": [
+     21,
+     19,
+     20
+    ],
+    "chunks": 20.0,
+    "questions": 20.0,
+    "questions_any_seed": 28
+   },
+   "questions_top20_changed": {
+    "content_or_order": 383,
+    "content": 383
+   },
+   "vs_S0w": {
+    "gain": -0.015361183637946038,
+    "ci": [
+     -0.03777197563098346,
+     0.00565709312445605
+    ],
+    "p": 0.16898310168983102,
+    "questions_better": 21,
+    "questions_worse": 28
+   },
+   "by_conversation": {
+    "0": {
+     "S0": 0.8177777777777778,
+     "S0w": 0.8177777777777778,
+     "PLAIN": 0.7877777777777778,
+     "n": 150
+    },
+    "1": {
+     "S0": 0.7213991769547324,
+     "S0w": 0.7213991769547324,
+     "PLAIN": 0.7604938271604939,
+     "n": 81
+    },
+    "2": {
+     "S0": 0.86359649122807,
+     "S0w": 0.86359649122807,
+     "PLAIN": 0.8336622807017544,
+     "n": 152
+    }
+   },
+   "final_ranking": {
+    "missing_pairs": 330,
+    "file": null
+   },
+   "seconds_per_question": null,
+   "verdict": "HARMFUL",
+   "one and several right chunks, against S0": {
+    "all": {
+     "questions": 383,
+     "new": 0.8002175805047869,
+     "old": 0.8155787641427327,
+     "gain": -0.015361183637946038,
+     "ci": [
+      -0.03777197563098346,
+      0.00565709312445605
+     ],
+     "p": 0.16898310168983102,
+     "questions_better": 21,
+     "questions_worse": 28
+    },
+    "one right chunk": {
+     "questions": 291,
+     "new": 0.8568155784650631,
+     "old": 0.8808705612829325,
+     "gain": -0.024054982817869417,
+     "ci": [
+      -0.05154639175257731,
+      0.0011454753722794995
+     ],
+     "p": 0.08969103089691031,
+     "questions_better": 9,
+     "questions_worse": 16
+    },
+    "two or more": {
+     "questions": 92,
+     "new": 0.621195652173913,
+     "old": 0.6090579710144928,
+     "gain": 0.012137681159420296,
+     "ci": [
+      -0.02282608695652173,
+      0.0480072463768116
+     ],
+     "p": 0.532046795320468,
+     "questions_better": 12,
+     "questions_worse": 12
+    }
+   },
+   "chosen": {
+    "0": "10 times, in BM25's place, x1",
+    "1": "10 times, in BM25's place, x1",
+    "2": "3 times, in BM25's place, R2"
+   },
+   "recall@20_all_settings": {
+    "1 times, in BM25's place, x1": 0.795213228894691,
+    "1 times, in BM25's place, R2": 0.7978241949521323,
+    "1 times, in the SNN's place, x1": 0.708833768494343,
+    "1 times, in the SNN's place, R2": 0.7029590948651001,
+    "3 times, in BM25's place, x1": 0.7999999999999999,
+    "3 times, in BM25's place, R2": 0.8019582245430809,
+    "3 times, in the SNN's place, x1": 0.7127502175805048,
+    "3 times, in the SNN's place, R2": 0.707745865970409,
+    "10 times, in BM25's place, x1": 0.8017406440382941,
+    "10 times, in BM25's place, R2": 0.8010879025239338,
+    "10 times, in the SNN's place, x1": 0.7144908616187989,
+    "10 times, in the SNN's place, R2": 0.7118798955613577
+   },
+   "verdict on all questions": "HARMFUL"
+  },
+  "PLAIN, nothing learned": {
+   "name": "PLAIN, nothing learned",
+   "setting": "per_conversation",
+   "n_questions": 383,
+   "recall@20": {
+    "S0": 0.8155787641427327,
+    "PLAIN, nothing learned": 0.7886858137510879,
+    "S0w": 0.8155787641427327
+   },
+   "vs_S0": {
+    "gain": -0.026892950391644906,
+    "ci": [
+     -0.049391862489120975,
+     -0.005874673629242818
+    ],
+    "p": 0.014498550144985502,
+    "questions_better": 15,
+    "questions_worse": 30
+   },
+   "new_finds": {
+    "chunks_per_seed": [
+     10,
+     14,
+     11
+    ],
+    "chunks": 11.666666666666666,
+    "questions": 10.666666666666666,
+    "questions_any_seed": 16
+   },
+   "losses": {
+    "chunks_per_seed": [
+     24,
+     20,
+     24
+    ],
+    "chunks": 22.666666666666668,
+    "questions": 22.333333333333332,
+    "questions_any_seed": 30
+   },
+   "questions_top20_changed": {
+    "content_or_order": 383,
+    "content": 383
+   },
+   "vs_S0w": {
+    "gain": -0.026892950391644906,
+    "ci": [
+     -0.049391862489120975,
+     -0.005874673629242818
+    ],
+    "p": 0.014498550144985502,
+    "questions_better": 15,
+    "questions_worse": 30
+   },
+   "by_conversation": {
+    "0": {
+     "S0": 0.8177777777777778,
+     "S0w": 0.8177777777777778,
+     "PLAIN, nothing learned": 0.7677777777777778,
+     "n": 150
+    },
+    "1": {
+     "S0": 0.7213991769547324,
+     "S0w": 0.7213991769547324,
+     "PLAIN, nothing learned": 0.7594650205761316,
+     "n": 81
+    },
+    "2": {
+     "S0": 0.86359649122807,
+     "S0w": 0.86359649122807,
+     "PLAIN, nothing learned": 0.824890350877193,
+     "n": 152
+    }
+   },
+   "final_ranking": {
+    "missing_pairs": 2,
+    "file": null
+   },
+   "seconds_per_question": null,
+   "verdict": "HARMFUL",
+   "one and several right chunks, against S0": {
+    "all": {
+     "questions": 383,
+     "new": 0.7886858137510879,
+     "old": 0.8155787641427327,
+     "gain": -0.026892950391644906,
+     "ci": [
+      -0.049391862489120975,
+      -0.005874673629242818
+     ],
+     "p": 0.014498550144985502,
+     "questions_better": 15,
+     "questions_worse": 30
+    },
+    "one right chunk": {
+     "questions": 291,
+     "new": 0.8487972508591065,
+     "old": 0.8808705612829325,
+     "gain": -0.032073310423825885,
+     "ci": [
+      -0.0584192439862543,
+      -0.006872852233676974
+     ],
+     "p": 0.019698030196980302,
+     "questions_better": 6,
+     "questions_worse": 17
+    },
+    "two or more": {
+     "questions": 92,
+     "new": 0.5985507246376811,
+     "old": 0.6090579710144928,
+     "gain": -0.01050724637681159,
+     "ci": [
+      -0.04528985507246377,
+      0.023913043478260877
+     ],
+     "p": 0.5866413358664133,
+     "questions_better": 9,
+     "questions_worse": 13
+    }
+   },
+   "chosen": {
+    "0": "in BM25's place, x1",
+    "1": "in BM25's place, x1",
+    "2": "in BM25's place, R2"
+   },
+   "recall@20_all_settings": {
+    "in BM25's place, x1": 0.7905134899912968,
+    "in BM25's place, R2": 0.7899912967798085,
+    "in the SNN's place, x1": 0.7010008703220192,
+    "in the SNN's place, R2": 0.7010008703220192
+   },
+   "verdict on all questions": "HARMFUL"
+  },
+  "differences": {
+   "IDEA - NO-REWRITE": {
+    "gain": -0.0055845662895271245,
+    "ci": [
+     -0.017118146214099215,
+     0.006021540469973865
+    ],
+    "p": 0.34896510348965104,
+    "questions_better": 12,
+    "questions_worse": 21
+   },
+   "IDEA - PLAIN": {
+    "gain": 0.0030606324340005796,
+    "ci": [
+     -0.019060414853495796,
+     0.025196185088482734
+    ],
+    "p": 0.7917208279172083,
+    "questions_better": 29,
+    "questions_worse": 26
+   },
+   "PLAIN - PLAIN, nothing learned": {
+    "gain": 0.01153176675369887,
+    "ci": [
+     -0.003046127067014797,
+     0.027197563098346388
+    ],
+    "p": 0.15628437156284372,
+    "questions_better": 11,
+    "questions_worse": 5
+   },
+   "ORACLE - IDEA": {
+    "gain": 0.0182477516681172,
+    "ci": [
+     0.004655860168262256,
+     0.032608064984044095
+    ],
+    "p": 0.009799020097990201,
+    "questions_better": 30,
+    "questions_worse": 18
+   }
+  },
+  "the rewrites help learning": false,
+  "the neurons help": false,
+  "(a) marked questions not tested": {
+   "asked": "original",
+   "questions": 362,
+   "left out": {
+    "this wording was dropped": 0,
+    "marked": 21
+   },
+   "S0w": {
+    "name": "S0w",
+    "setting": "per_conversation",
+    "n_questions": 362,
+    "recall@20": {
+     "S0": 0.8168508287292819,
+     "S0w": 0.8168508287292819
+    },
+    "vs_S0": {
+     "gain": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "questions_better": 0,
+     "questions_worse": 0
+    },
+    "new_finds": {
+     "chunks_per_seed": [
+      0,
+      0,
+      0
+     ],
+     "chunks": 0.0,
+     "questions": 0.0,
+     "questions_any_seed": 0
+    },
+    "losses": {
+     "chunks_per_seed": [
+      0,
+      0,
+      0
+     ],
+     "chunks": 0.0,
+     "questions": 0.0,
+     "questions_any_seed": 0
+    },
+    "questions_top20_changed": {
+     "content_or_order": 0,
+     "content": 0
+    },
+    "by_conversation": {
+     "0": {
+      "S0": 0.812206572769953,
+      "S0w": 0.812206572769953,
+      "n": 142
+     },
+     "1": {
+      "S0": 0.731081081081081,
+      "S0w": 0.731081081081081,
+      "n": 74
+     },
+     "2": {
+      "S0": 0.8648401826484018,
+      "S0w": 0.8648401826484018,
+      "n": 146
+     }
+    },
+    "final_ranking": {
+     "hit@1": {
+      "S0": 0.6215469613259669,
+      "S0w": 0.6215469613259669,
+      "vs_S0": {
+       "gain": 0.0,
+       "ci": [
+        0.0,
+        0.0
+       ],
+       "p": 1.0,
+       "questions_better": 0,
+       "questions_worse": 0
+      }
+     },
+     "recall@5": {
+      "S0": 0.774171270718232,
+      "S0w": 0.774171270718232,
+      "vs_S0": {
+       "gain": 0.0,
+       "ci": [
+        0.0,
+        0.0
+       ],
+       "p": 1.0,
+       "questions_better": 0,
+       "questions_worse": 0
+      }
+     }
+    },
+    "seconds_per_question": null,
+    "one and several right chunks, against S0": {
+     "all": {
+      "questions": 362,
+      "new": 0.8168508287292819,
+      "old": 0.8168508287292819,
+      "gain": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "p": 1.0,
+      "questions_better": 0,
+      "questions_worse": 0
+     },
+     "one right chunk": {
+      "questions": 274,
+      "new": 0.8832116788321168,
+      "old": 0.8832116788321168,
+      "gain": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "p": 1.0,
+      "questions_better": 0,
+      "questions_worse": 0
+     },
+     "two or more": {
+      "questions": 88,
+      "new": 0.6102272727272727,
+      "old": 0.6102272727272727,
+      "gain": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "p": 1.0,
+      "questions_better": 0,
+      "questions_worse": 0
+     }
+    }
+   },
+   "IDEA": {
+    "name": "IDEA",
+    "setting": "per_conversation",
+    "n_questions": 362,
+    "recall@20": {
+     "S0": 0.8168508287292819,
+     "IDEA": 0.8049877225291591,
+     "S0w": 0.8168508287292819
+    },
+    "vs_S0": {
+     "gain": -0.011863106200122774,
+     "ci": [
+      -0.025997928176795575,
+      0.0006138735420503369
+     ],
+     "p": 0.0857914208579142,
+     "questions_better": 12,
+     "questions_worse": 17
+    },
+    "new_finds": {
+     "chunks_per_seed": [
+      8,
+      12,
+      7
+     ],
+     "chunks": 9.0,
+     "questions": 9.0,
+     "questions_any_seed": 16
+    },
+    "losses": {
+     "chunks_per_seed": [
+      19,
+      8,
+      11
+     ],
+     "chunks": 12.666666666666666,
+     "questions": 12.333333333333334,
+     "questions_any_seed": 21
+    },
+    "questions_top20_changed": {
+     "content_or_order": 361,
+     "content": 348
+    },
+    "questions_own_list_changed": {
+     "content_or_order": 361,
+     "content": 361
+    },
+    "snn_only_finds": {
+     "S0": {
+      "chunks_per_seed": [
+       16,
+       16,
+       15
+      ],
+      "chunks": 15.666666666666666,
+      "questions": 15.666666666666666,
+      "questions_any_seed": 20
+     },
+     "IDEA": {
+      "chunks_per_seed": [
+       16,
+       17,
+       18
+      ],
+      "chunks": 17.0,
+      "questions": 17.0,
+      "questions_any_seed": 22
+     }
+    },
+    "vs_S0w": {
+     "gain": -0.011863106200122774,
+     "ci": [
+      -0.025997928176795575,
+      0.0006138735420503369
+     ],
+     "p": 0.0857914208579142,
+     "questions_better": 12,
+     "questions_worse": 17
+    },
+    "by_conversation": {
+     "0": {
+      "S0": 0.812206572769953,
+      "S0w": 0.812206572769953,
+      "IDEA": 0.7738654147104851,
+      "n": 142
+     },
+     "1": {
+      "S0": 0.731081081081081,
+      "S0w": 0.731081081081081,
+      "IDEA": 0.7423423423423423,
+      "n": 74
+     },
+     "2": {
+      "S0": 0.8648401826484018,
+      "S0w": 0.8648401826484018,
+      "IDEA": 0.8670091324200914,
+      "n": 146
+     }
+    },
+    "final_ranking": {
+     "missing_pairs": 81,
+     "file": null
+    },
+    "seconds_per_question": null,
+    "one and several right chunks, against S0": {
+     "all": {
+      "questions": 362,
+      "new": 0.8049877225291591,
+      "old": 0.8168508287292819,
+      "gain": -0.011863106200122774,
+      "ci": [
+       -0.025997928176795575,
+       0.0006138735420503369
+      ],
+      "p": 0.0857914208579142,
+      "questions_better": 12,
+      "questions_worse": 17
+     },
+     "one right chunk": {
+      "questions": 274,
+      "new": 0.8686131386861314,
+      "old": 0.8832116788321168,
+      "gain": -0.014598540145985404,
+      "ci": [
+       -0.030413625304136258,
+       -4.336808689942018e-19
+      ],
+      "p": 0.09019098090190981,
+      "questions_better": 3,
+      "questions_worse": 8
+     },
+     "two or more": {
+      "questions": 88,
+      "new": 0.6068813131313131,
+      "old": 0.6102272727272727,
+      "gain": -0.0033459595959595963,
+      "ci": [
+       -0.02891414141414141,
+       0.022727272727272728
+      ],
+      "p": 0.8035196480351965,
+      "questions_better": 9,
+      "questions_worse": 9
+     }
+    }
+   },
+   "NO-REWRITE": {
+    "name": "NO-REWRITE",
+    "setting": "per_conversation",
+    "n_questions": 362,
+    "recall@20": {
+     "S0": 0.8168508287292819,
+     "NO-REWRITE": 0.8092848373235113,
+     "S0w": 0.8168508287292819
+    },
+    "vs_S0": {
+     "gain": -0.0075659914057704105,
+     "ci": [
+      -0.020457719459791284,
+      0.004328575813382434
+     ],
+     "p": 0.24587541245875413,
+     "questions_better": 20,
+     "questions_worse": 19
+    },
+    "new_finds": {
+     "chunks_per_seed": [
+      12,
+      14,
+      7
+     ],
+     "chunks": 11.0,
+     "questions": 11.0,
+     "questions_any_seed": 22
+    },
+    "losses": {
+     "chunks_per_seed": [
+      15,
+      10,
+      9
+     ],
+     "chunks": 11.333333333333334,
+     "questions": 10.333333333333334,
+     "questions_any_seed": 22
+    },
+    "questions_top20_changed": {
+     "content_or_order": 362,
+     "content": 360
+    },
+    "questions_own_list_changed": {
+     "content_or_order": 362,
+     "content": 362
+    },
+    "snn_only_finds": {
+     "S0": {
+      "chunks_per_seed": [
+       16,
+       16,
+       15
+      ],
+      "chunks": 15.666666666666666,
+      "questions": 15.666666666666666,
+      "questions_any_seed": 20
+     },
+     "NO-REWRITE": {
+      "chunks_per_seed": [
+       15,
+       18,
+       16
+      ],
+      "chunks": 16.333333333333332,
+      "questions": 15.666666666666666,
+      "questions_any_seed": 20
+     }
+    },
+    "vs_S0w": {
+     "gain": -0.0075659914057704105,
+     "ci": [
+      -0.020457719459791284,
+      0.004328575813382434
+     ],
+     "p": 0.24587541245875413,
+     "questions_better": 20,
+     "questions_worse": 19
+    },
+    "by_conversation": {
+     "0": {
+      "S0": 0.812206572769953,
+      "S0w": 0.812206572769953,
+      "NO-REWRITE": 0.78462441314554,
+      "n": 142
+     },
+     "1": {
+      "S0": 0.731081081081081,
+      "S0w": 0.731081081081081,
+      "NO-REWRITE": 0.7393393393393393,
+      "n": 74
+     },
+     "2": {
+      "S0": 0.8648401826484018,
+      "S0w": 0.8648401826484018,
+      "NO-REWRITE": 0.8687214611872147,
+      "n": 146
+     }
+    },
+    "final_ranking": {
+     "missing_pairs": 153,
+     "file": null
+    },
+    "seconds_per_question": null,
+    "one and several right chunks, against S0": {
+     "all": {
+      "questions": 362,
+      "new": 0.8092848373235113,
+      "old": 0.8168508287292819,
+      "gain": -0.0075659914057704105,
+      "ci": [
+       -0.020457719459791284,
+       0.004328575813382434
+      ],
+      "p": 0.24587541245875413,
+      "questions_better": 20,
+      "questions_worse": 19
+     },
+     "one right chunk": {
+      "questions": 274,
+      "new": 0.8710462287104622,
+      "old": 0.8832116788321168,
+      "gain": -0.012165450121654504,
+      "ci": [
+       -0.024330900243309004,
+       -0.0012165450121654504
+      ],
+      "p": 0.05599440055994401,
+      "questions_better": 3,
+      "questions_worse": 10
+     },
+     "two or more": {
+      "questions": 88,
+      "new": 0.6169823232323233,
+      "old": 0.6102272727272727,
+      "gain": 0.006755050505050506,
+      "ci": [
+       -0.03150410353535354,
+       0.04141571969696968
+      ],
+      "p": 0.7342265773422658,
+      "questions_better": 17,
+      "questions_worse": 9
+     }
+    }
+   },
+   "ORACLE": {
+    "name": "ORACLE",
+    "setting": "per_conversation",
+    "n_questions": 362,
+    "recall@20": {
+     "S0": 0.8168508287292819,
+     "ORACLE": 0.8224524248004911,
+     "S0w": 0.8168508287292819
+    },
+    "vs_S0": {
+     "gain": 0.0056015960712093305,
+     "ci": [
+      -0.0061387354205033745,
+      0.017265193370165747
+     ],
+     "p": 0.37366263373662634,
+     "questions_better": 20,
+     "questions_worse": 14
+    },
+    "new_finds": {
+     "chunks_per_seed": [
+      13,
+      15,
+      11
+     ],
+     "chunks": 13.0,
+     "questions": 13.0,
+     "questions_any_seed": 24
+    },
+    "losses": {
+     "chunks_per_seed": [
+      13,
+      3,
+      6
+     ],
+     "chunks": 7.333333333333333,
+     "questions": 7.333333333333333,
+     "questions_any_seed": 18
+    },
+    "questions_top20_changed": {
+     "content_or_order": 362,
+     "content": 362
+    },
+    "questions_own_list_changed": {
+     "content_or_order": 360,
+     "content": 360
+    },
+    "snn_only_finds": {
+     "S0": {
+      "chunks_per_seed": [
+       16,
+       16,
+       15
+      ],
+      "chunks": 15.666666666666666,
+      "questions": 15.666666666666666,
+      "questions_any_seed": 20
+     },
+     "ORACLE": {
+      "chunks_per_seed": [
+       20,
+       22,
+       22
+      ],
+      "chunks": 21.333333333333332,
+      "questions": 21.0,
+      "questions_any_seed": 29
+     }
+    },
+    "vs_S0w": {
+     "gain": 0.0056015960712093305,
+     "ci": [
+      -0.0061387354205033745,
+      0.017265193370165747
+     ],
+     "p": 0.37366263373662634,
+     "questions_better": 20,
+     "questions_worse": 14
+    },
+    "by_conversation": {
+     "0": {
+      "S0": 0.812206572769953,
+      "S0w": 0.812206572769953,
+      "ORACLE": 0.8088810641627544,
+      "n": 142
+     },
+     "1": {
+      "S0": 0.731081081081081,
+      "S0w": 0.731081081081081,
+      "ORACLE": 0.7490990990990991,
+      "n": 74
+     },
+     "2": {
+      "S0": 0.8648401826484018,
+      "S0w": 0.8648401826484018,
+      "ORACLE": 0.8728310502283105,
+      "n": 146
+     }
+    },
+    "final_ranking": {
+     "missing_pairs": 48,
+     "file": null
+    },
+    "seconds_per_question": null,
+    "one and several right chunks, against S0": {
+     "all": {
+      "questions": 362,
+      "new": 0.8224524248004911,
+      "old": 0.8168508287292819,
+      "gain": 0.0056015960712093305,
+      "ci": [
+       -0.0061387354205033745,
+       0.017265193370165747
+      ],
+      "p": 0.37366263373662634,
+      "questions_better": 20,
+      "questions_worse": 14
+     },
+     "one right chunk": {
+      "questions": 274,
+      "new": 0.8832116788321168,
+      "old": 0.8832116788321168,
+      "gain": 0.0,
+      "ci": [
+       -0.012165450121654502,
+       0.013381995133819949
+      ],
+      "p": 1.0,
+      "questions_better": 4,
+      "questions_worse": 5
+     },
+     "two or more": {
+      "questions": 88,
+      "new": 0.633270202020202,
+      "old": 0.6102272727272727,
+      "gain": 0.023042929292929292,
+      "ci": [
+       -0.003787878787878795,
+       0.05145202020202021
+      ],
+      "p": 0.11888811118888111,
+      "questions_better": 16,
+      "questions_worse": 9
+     }
+    }
+   },
+   "PLAIN": {
+    "name": "PLAIN",
+    "setting": "per_conversation",
+    "n_questions": 362,
+    "recall@20": {
+     "S0": 0.8168508287292819,
+     "PLAIN": 0.8010589318600368,
+     "S0w": 0.8168508287292819
+    },
+    "vs_S0": {
+     "gain": -0.015791896869244933,
+     "ci": [
+      -0.039274861878453034,
+      0.006675874769797422
+     ],
+     "p": 0.18098190180981902,
+     "questions_better": 19,
+     "questions_worse": 26
+    },
+    "new_finds": {
+     "chunks_per_seed": [
+      14,
+      19,
+      14
+     ],
+     "chunks": 15.666666666666666,
+     "questions": 14.333333333333334,
+     "questions_any_seed": 20
+    },
+    "losses": {
+     "chunks_per_seed": [
+      21,
+      17,
+      19
+     ],
+     "chunks": 19.0,
+     "questions": 19.0,
+     "questions_any_seed": 26
+    },
+    "questions_top20_changed": {
+     "content_or_order": 362,
+     "content": 362
+    },
+    "vs_S0w": {
+     "gain": -0.015791896869244933,
+     "ci": [
+      -0.039274861878453034,
+      0.006675874769797422
+     ],
+     "p": 0.18098190180981902,
+     "questions_better": 19,
+     "questions_worse": 26
+    },
+    "by_conversation": {
+     "0": {
+      "S0": 0.812206572769953,
+      "S0w": 0.812206572769953,
+      "PLAIN": 0.7828638497652582,
+      "n": 142
+     },
+     "1": {
+      "S0": 0.731081081081081,
+      "S0w": 0.731081081081081,
+      "PLAIN": 0.7716216216216216,
+      "n": 74
+     },
+     "2": {
+      "S0": 0.8648401826484018,
+      "S0w": 0.8648401826484018,
+      "PLAIN": 0.833675799086758,
+      "n": 146
+     }
+    },
+    "final_ranking": {
+     "missing_pairs": 314,
+     "file": null
+    },
+    "seconds_per_question": null,
+    "one and several right chunks, against S0": {
+     "all": {
+      "questions": 362,
+      "new": 0.8010589318600368,
+      "old": 0.8168508287292819,
+      "gain": -0.015791896869244933,
+      "ci": [
+       -0.039274861878453034,
+       0.006675874769797422
+      ],
+      "p": 0.18098190180981902,
+      "questions_better": 19,
+      "questions_worse": 26
+     },
+     "one right chunk": {
+      "questions": 274,
+      "new": 0.8588807785888078,
+      "old": 0.8832116788321168,
+      "gain": -0.024330900243309,
+      "ci": [
+       -0.053527980535279795,
+       0.0024330900243309025
+      ],
+      "p": 0.09919008099190081,
+      "questions_better": 8,
+      "questions_worse": 15
+     },
+     "two or more": {
+      "questions": 88,
+      "new": 0.6210227272727272,
+      "old": 0.6102272727272727,
+      "gain": 0.01079545454545455,
+      "ci": [
+       -0.025189393939393935,
+       0.04678030303030303
+      ],
+      "p": 0.5801419858014198,
+      "questions_better": 11,
+      "questions_worse": 11
+     }
+    }
+   },
+   "PLAIN, nothing learned": {
+    "name": "PLAIN, nothing learned",
+    "setting": "per_conversation",
+    "n_questions": 362,
+    "recall@20": {
+     "S0": 0.8168508287292819,
+     "PLAIN, nothing learned": 0.7936924493554328,
+     "S0w": 0.8168508287292819
+    },
+    "vs_S0": {
+     "gain": -0.02315837937384898,
+     "ci": [
+      -0.045811464088397785,
+      -0.0009656998158379487
+     ],
+     "p": 0.043495650434956505,
+     "questions_better": 14,
+     "questions_worse": 26
+    },
+    "new_finds": {
+     "chunks_per_seed": [
+      10,
+      14,
+      10
+     ],
+     "chunks": 11.333333333333334,
+     "questions": 10.333333333333334,
+     "questions_any_seed": 15
+    },
+    "losses": {
+     "chunks_per_seed": [
+      22,
+      17,
+      21
+     ],
+     "chunks": 20.0,
+     "questions": 19.666666666666668,
+     "questions_any_seed": 26
+    },
+    "questions_top20_changed": {
+     "content_or_order": 362,
+     "content": 362
+    },
+    "vs_S0w": {
+     "gain": -0.02315837937384898,
+     "ci": [
+      -0.045811464088397785,
+      -0.0009656998158379487
+     ],
+     "p": 0.043495650434956505,
+     "questions_better": 14,
+     "questions_worse": 26
+    },
+    "by_conversation": {
+     "0": {
+      "S0": 0.812206572769953,
+      "S0w": 0.812206572769953,
+      "PLAIN, nothing learned": 0.7687793427230047,
+      "n": 142
+     },
+     "1": {
+      "S0": 0.731081081081081,
+      "S0w": 0.731081081081081,
+      "PLAIN, nothing learned": 0.7806306306306307,
+      "n": 74
+     },
+     "2": {
+      "S0": 0.8648401826484018,
+      "S0w": 0.8648401826484018,
+      "PLAIN, nothing learned": 0.8245433789954337,
+      "n": 146
+     }
+    },
+    "final_ranking": {
+     "missing_pairs": 2,
+     "file": null
+    },
+    "seconds_per_question": null,
+    "one and several right chunks, against S0": {
+     "all": {
+      "questions": 362,
+      "new": 0.7936924493554328,
+      "old": 0.8168508287292819,
+      "gain": -0.02315837937384898,
+      "ci": [
+       -0.045811464088397785,
+       -0.0009656998158379487
+      ],
+      "p": 0.043495650434956505,
+      "questions_better": 14,
+      "questions_worse": 26
+     },
+     "one right chunk": {
+      "questions": 274,
+      "new": 0.8540145985401459,
+      "old": 0.8832116788321168,
+      "gain": -0.029197080291970802,
+      "ci": [
+       -0.05717761557177615,
+       -0.002433090024330899
+      ],
+      "p": 0.04739526047395261,
+      "questions_better": 6,
+      "questions_worse": 15
+     },
+     "two or more": {
+      "questions": 88,
+      "new": 0.6058712121212121,
+      "old": 0.6102272727272727,
+      "gain": -0.004356060606060602,
+      "ci": [
+       -0.03939393939393939,
+       0.030303030303030304
+      ],
+      "p": 0.8301169883011699,
+      "questions_better": 8,
+      "questions_worse": 11
+     }
+    }
+   },
+   "differences": {
+    "IDEA - NO-REWRITE": {
+     "gain": -0.004297114794352363,
+     "ci": [
+      -0.015807243707796195,
+      0.007214932473910348
+     ],
+     "p": 0.47825217478252174,
+     "questions_better": 11,
+     "questions_worse": 18
+    },
+    "IDEA - PLAIN": {
+     "gain": 0.003928790669122156,
+     "ci": [
+      -0.018861648250460408,
+      0.026949432166973604
+     ],
+     "p": 0.7382261773822618,
+     "questions_better": 28,
+     "questions_worse": 23
+    },
+    "PLAIN - PLAIN, nothing learned": {
+     "gain": 0.007366482504604051,
+     "ci": [
+      -0.007366482504604051,
+      0.02302025782688766
+     ],
+     "p": 0.37776222377762225,
+     "questions_better": 8,
+     "questions_worse": 5
+    },
+    "ORACLE - IDEA": {
+     "gain": 0.017464702271332105,
+     "ci": [
+      0.004343155310006138,
+      0.03192257519950888
+     ],
+     "p": 0.014198580141985802,
+     "questions_better": 27,
+     "questions_worse": 16
+    }
+   },
+   "the rewrites help learning": false,
+   "the neurons help": false
+  },
+  "memory check (b) needed": false
+ },
+ "second": {
+  "asked": "keywords",
+  "questions": 383,
+  "left out": {
+   "this wording was dropped": 0,
+   "marked": 0
+  },
+  "S0w": {
+   "name": "S0w",
+   "setting": "per_conversation",
+   "n_questions": 383,
+   "recall@20": {
+    "S0": 0.8049173194081809,
+    "S0w": 0.8049173194081809
+   },
+   "vs_S0": {
+    "gain": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "questions_better": 0,
+    "questions_worse": 0
+   },
+   "new_finds": {
+    "chunks_per_seed": [
+     0,
+     0,
+     0
+    ],
+    "chunks": 0.0,
+    "questions": 0.0,
+    "questions_any_seed": 0
+   },
+   "losses": {
+    "chunks_per_seed": [
+     0,
+     0,
+     0
+    ],
+    "chunks": 0.0,
+    "questions": 0.0,
+    "questions_any_seed": 0
+   },
+   "questions_top20_changed": {
+    "content_or_order": 0,
+    "content": 0
+   },
+   "by_conversation": {
+    "0": {
+     "S0": 0.8188888888888889,
+     "S0w": 0.8188888888888889,
+     "n": 150
+    },
+    "1": {
+     "S0": 0.7275720164609054,
+     "S0w": 0.7275720164609054,
+     "n": 81
+    },
+    "2": {
+     "S0": 0.8323464912280701,
+     "S0w": 0.8323464912280701,
+     "n": 152
+    }
+   },
+   "final_ranking": {
+    "hit@1": {
+     "S0": 0.5274151436031331,
+     "S0w": 0.5274151436031331,
+     "vs_S0": {
+      "gain": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "p": 1.0,
+      "questions_better": 0,
+      "questions_worse": 0
+     }
+    },
+    "recall@5": {
+     "S0": 0.7093994778067885,
+     "S0w": 0.7093994778067885,
+     "vs_S0": {
+      "gain": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "p": 1.0,
+      "questions_better": 0,
+      "questions_worse": 0
+     }
+    }
+   },
+   "seconds_per_question": null,
+   "verdict": "NO GAIN SHOWN",
+   "one and several right chunks, against S0": {
+    "all": {
+     "questions": 383,
+     "new": 0.8049173194081809,
+     "old": 0.8049173194081809,
+     "gain": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "questions_better": 0,
+     "questions_worse": 0
+    },
+    "one right chunk": {
+     "questions": 291,
+     "new": 0.8705612829324169,
+     "old": 0.8705612829324169,
+     "gain": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "questions_better": 0,
+     "questions_worse": 0
+    },
+    "two or more": {
+     "questions": 92,
+     "new": 0.5972826086956522,
+     "old": 0.5972826086956522,
+     "gain": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "questions_better": 0,
+     "questions_worse": 0
+    }
+   },
+   "chosen": {
+    "0": "x1",
+    "1": "x1",
+    "2": "x1"
+   },
+   "recall@20_all_settings": {
+    "x1": 0.8049173194081809,
+    "R2": 0.7996228604583695
+   },
+   "verdict on all questions": "NO GAIN SHOWN"
+  },
+  "IDEA": {
+   "name": "IDEA",
+   "setting": "per_conversation",
+   "n_questions": 383,
+   "recall@20": {
+    "S0": 0.8049173194081809,
+    "IDEA": 0.7963156367856107,
+    "S0w": 0.8049173194081809
+   },
+   "vs_S0": {
+    "gain": -0.008601682622570352,
+    "ci": [
+     -0.02569045546852336,
+     0.00829706991586887
+    ],
+    "p": 0.3220677932206779,
+    "questions_better": 25,
+    "questions_worse": 29
+   },
+   "new_finds": {
+    "chunks_per_seed": [
+     20,
+     19,
+     16
+    ],
+    "chunks": 18.333333333333332,
+    "questions": 17.0,
+    "questions_any_seed": 30
+   },
+   "losses": {
+    "chunks_per_seed": [
+     21,
+     15,
+     19
+    ],
+    "chunks": 18.333333333333332,
+    "questions": 18.333333333333332,
+    "questions_any_seed": 33
+   },
+   "questions_top20_changed": {
+    "content_or_order": 383,
+    "content": 379
+   },
+   "questions_own_list_changed": {
+    "content_or_order": 383,
+    "content": 383
+   },
+   "snn_only_finds": {
+    "S0": {
+     "chunks_per_seed": [
+      20,
+      21,
+      20
+     ],
+     "chunks": 20.333333333333332,
+     "questions": 19.666666666666668,
+     "questions_any_seed": 27
+    },
+    "IDEA": {
+     "chunks_per_seed": [
+      19,
+      23,
+      22
+     ],
+     "chunks": 21.333333333333332,
+     "questions": 19.333333333333332,
+     "questions_any_seed": 27
+    }
+   },
+   "vs_S0w": {
+    "gain": -0.008601682622570352,
+    "ci": [
+     -0.02569045546852336,
+     0.00829706991586887
+    ],
+    "p": 0.3220677932206779,
+    "questions_better": 25,
+    "questions_worse": 29
+   },
+   "by_conversation": {
+    "0": {
+     "S0": 0.8188888888888889,
+     "S0w": 0.8188888888888889,
+     "IDEA": 0.7942592592592592,
+     "n": 150
+    },
+    "1": {
+     "S0": 0.7275720164609054,
+     "S0w": 0.7275720164609054,
+     "IDEA": 0.7368312757201646,
+     "n": 81
+    },
+    "2": {
+     "S0": 0.8323464912280701,
+     "S0w": 0.8323464912280701,
+     "IDEA": 0.8300438596491229,
+     "n": 152
+    }
+   },
+   "final_ranking": {
+    "missing_pairs": 1772,
+    "file": null
+   },
+   "seconds_per_question": null,
+   "verdict": "NO GAIN SHOWN",
+   "one and several right chunks, against S0": {
+    "all": {
+     "questions": 383,
+     "new": 0.7963156367856107,
+     "old": 0.8049173194081809,
+     "gain": -0.008601682622570352,
+     "ci": [
+      -0.02569045546852336,
+      0.00829706991586887
+     ],
+     "p": 0.3220677932206779,
+     "questions_better": 25,
+     "questions_worse": 29
+    },
+    "one right chunk": {
+     "questions": 291,
+     "new": 0.856815578465063,
+     "old": 0.8705612829324169,
+     "gain": -0.013745704467353952,
+     "ci": [
+      -0.03436426116838488,
+      0.0057273768613974796
+     ],
+     "p": 0.22397760223977603,
+     "questions_better": 10,
+     "questions_worse": 15
+    },
+    "two or more": {
+     "questions": 92,
+     "new": 0.6049516908212561,
+     "old": 0.5972826086956522,
+     "gain": 0.007669082125603863,
+     "ci": [
+      -0.02204106280193237,
+      0.037078804347826066
+     ],
+     "p": 0.6347365263473652,
+     "questions_better": 15,
+     "questions_worse": 14
+    }
+   },
+   "chosen": {
+    "0": "word links, gain 1, R2",
+    "1": "word links, gain 0.1, x1",
+    "2": "associations, gain 3, x1"
+   },
+   "recall@20_all_settings": {
+    "word links, gain 0.1, x1": 0.8107484769364666,
+    "word links, gain 0.1, R2": 0.8053524804177546,
+    "word links, gain 0.3, x1": 0.811386713083841,
+    "word links, gain 0.3, R2": 0.8083115752828548,
+    "word links, gain 1, x1": 0.8102262837249782,
+    "word links, gain 1, R2": 0.8062373078038875,
+    "associations, gain 3, x1": 0.8100957354221061,
+    "associations, gain 3, R2": 0.8030606324340005,
+    "associations, gain 9, x1": 0.781868291267769,
+    "associations, gain 9, R2": 0.7733826515810849,
+    "associations, gain 30, x1": 0.776892950391645,
+    "associations, gain 30, R2": 0.7691035683202785
+   },
+   "verdict on all questions": "NO GAIN SHOWN"
+  },
+  "NO-REWRITE": {
+   "name": "NO-REWRITE",
+   "setting": "per_conversation",
+   "n_questions": 383,
+   "recall@20": {
+    "S0": 0.8049173194081809,
+    "NO-REWRITE": 0.8011894400928343,
+    "S0w": 0.8049173194081809
+   },
+   "vs_S0": {
+    "gain": -0.0037278793153466797,
+    "ci": [
+     -0.0211053089643168,
+     0.013359442993907743
+    ],
+    "p": 0.672032796720328,
+    "questions_better": 27,
+    "questions_worse": 24
+   },
+   "new_finds": {
+    "chunks_per_seed": [
+     22,
+     17,
+     15
+    ],
+    "chunks": 18.0,
+    "questions": 17.333333333333332,
+    "questions_any_seed": 31
+   },
+   "losses": {
+    "chunks_per_seed": [
+     18,
+     14,
+     17
+    ],
+    "chunks": 16.333333333333332,
+    "questions": 16.0,
+    "questions_any_seed": 28
+   },
+   "questions_top20_changed": {
+    "content_or_order": 383,
+    "content": 379
+   },
+   "questions_own_list_changed": {
+    "content_or_order": 383,
+    "content": 383
+   },
+   "snn_only_finds": {
+    "S0": {
+     "chunks_per_seed": [
+      20,
+      21,
+      20
+     ],
+     "chunks": 20.333333333333332,
+     "questions": 19.666666666666668,
+     "questions_any_seed": 27
+    },
+    "NO-REWRITE": {
+     "chunks_per_seed": [
+      18,
+      21,
+      19
+     ],
+     "chunks": 19.333333333333332,
+     "questions": 17.666666666666668,
+     "questions_any_seed": 25
+    }
+   },
+   "vs_S0w": {
+    "gain": -0.0037278793153466797,
+    "ci": [
+     -0.0211053089643168,
+     0.013359442993907743
+    ],
+    "p": 0.672032796720328,
+    "questions_better": 27,
+    "questions_worse": 24
+   },
+   "by_conversation": {
+    "0": {
+     "S0": 0.8188888888888889,
+     "S0w": 0.8188888888888889,
+     "NO-REWRITE": 0.8062962962962962,
+     "n": 150
+    },
+    "1": {
+     "S0": 0.7275720164609054,
+     "S0w": 0.7275720164609054,
+     "NO-REWRITE": 0.732716049382716,
+     "n": 81
+    },
+    "2": {
+     "S0": 0.8323464912280701,
+     "S0w": 0.8323464912280701,
+     "NO-REWRITE": 0.8326388888888889,
+     "n": 152
+    }
+   },
+   "final_ranking": {
+    "missing_pairs": 1058,
+    "file": null
+   },
+   "seconds_per_question": null,
+   "verdict": "NO GAIN SHOWN",
+   "one and several right chunks, against S0": {
+    "all": {
+     "questions": 383,
+     "new": 0.8011894400928343,
+     "old": 0.8049173194081809,
+     "gain": -0.0037278793153466797,
+     "ci": [
+      -0.0211053089643168,
+      0.013359442993907743
+     ],
+     "p": 0.672032796720328,
+     "questions_better": 27,
+     "questions_worse": 24
+    },
+    "one right chunk": {
+     "questions": 291,
+     "new": 0.8613974799541808,
+     "old": 0.8705612829324169,
+     "gain": -0.009163802978235967,
+     "ci": [
+      -0.029782359679266898,
+      0.010309278350515464
+     ],
+     "p": 0.43285671432856715,
+     "questions_better": 10,
+     "questions_worse": 13
+    },
+    "two or more": {
+     "questions": 92,
+     "new": 0.6107487922705314,
+     "old": 0.5972826086956522,
+     "gain": 0.013466183574879222,
+     "ci": [
+      -0.018543176328502414,
+      0.044687499999999984
+     ],
+     "p": 0.41855814418558146,
+     "questions_better": 17,
+     "questions_worse": 11
+    }
+   },
+   "chosen": {
+    "0": "word links, gain 1, x1",
+    "1": "word links, gain 0.1, x1",
+    "2": "associations, gain 3, x1"
+   },
+   "recall@20_all_settings": {
+    "word links, gain 0.1, x1": 0.808210037713954,
+    "word links, gain 0.1, R2": 0.8068755439512619,
+    "word links, gain 0.3, x1": 0.8121845082680592,
+    "word links, gain 0.3, R2": 0.8083115752828546,
+    "word links, gain 1, x1": 0.8115317667536989,
+    "word links, gain 1, R2": 0.8052944589498116,
+    "associations, gain 3, x1": 0.8126486800116042,
+    "associations, gain 3, R2": 0.804380620829707,
+    "associations, gain 9, x1": 0.782811140121845,
+    "associations, gain 9, R2": 0.7679431389614156,
+    "associations, gain 30, x1": 0.7763562518131708,
+    "associations, gain 30, R2": 0.7601827676240208
+   },
+   "verdict on all questions": "NO GAIN SHOWN"
+  },
+  "ORACLE": {
+   "name": "ORACLE",
+   "setting": "per_conversation",
+   "n_questions": 383,
+   "recall@20": {
+    "S0": 0.8049173194081809,
+    "ORACLE": 0.8583260806498404,
+    "S0w": 0.8049173194081809
+   },
+   "vs_S0": {
+    "gain": 0.053408761241659414,
+    "ci": [
+     0.036655062373078036,
+     0.07146939367565998
+    ],
+    "p": 9.999000099990002e-05,
+    "questions_better": 52,
+    "questions_worse": 4
+   },
+   "new_finds": {
+    "chunks_per_seed": [
+     37,
+     45,
+     37
+    ],
+    "chunks": 39.666666666666664,
+    "questions": 35.0,
+    "questions_any_seed": 54
+   },
+   "losses": {
+    "chunks_per_seed": [
+     3,
+     3,
+     3
+    ],
+    "chunks": 3.0,
+    "questions": 3.0,
+    "questions_any_seed": 6
+   },
+   "questions_top20_changed": {
+    "content_or_order": 383,
+    "content": 383
+   },
+   "questions_own_list_changed": {
+    "content_or_order": 383,
+    "content": 383
+   },
+   "snn_only_finds": {
+    "S0": {
+     "chunks_per_seed": [
+      20,
+      21,
+      20
+     ],
+     "chunks": 20.333333333333332,
+     "questions": 19.666666666666668,
+     "questions_any_seed": 27
+    },
+    "ORACLE": {
+     "chunks_per_seed": [
+      33,
+      36,
+      42
+     ],
+     "chunks": 37.0,
+     "questions": 32.333333333333336,
+     "questions_any_seed": 42
+    }
+   },
+   "vs_S0w": {
+    "gain": 0.053408761241659414,
+    "ci": [
+     0.036655062373078036,
+     0.07146939367565998
+    ],
+    "p": 9.999000099990002e-05,
+    "questions_better": 52,
+    "questions_worse": 4
+   },
+   "by_conversation": {
+    "0": {
+     "S0": 0.8188888888888889,
+     "S0w": 0.8188888888888889,
+     "ORACLE": 0.8694444444444446,
+     "n": 150
+    },
+    "1": {
+     "S0": 0.7275720164609054,
+     "S0w": 0.7275720164609054,
+     "ORACLE": 0.8002743484224966,
+     "n": 81
+    },
+    "2": {
+     "S0": 0.8323464912280701,
+     "S0w": 0.8323464912280701,
+     "ORACLE": 0.8782894736842105,
+     "n": 152
+    }
+   },
+   "final_ranking": {
+    "missing_pairs": 1948,
+    "file": null
+   },
+   "seconds_per_question": null,
+   "verdict": "PASSED so far, not measured: hit@1, seconds per question",
+   "one and several right chunks, against S0": {
+    "all": {
+     "questions": 383,
+     "new": 0.8583260806498404,
+     "old": 0.8049173194081809,
+     "gain": 0.053408761241659414,
+     "ci": [
+      0.036655062373078036,
+      0.07146939367565998
+     ],
+     "p": 9.999000099990002e-05,
+     "questions_better": 52,
+     "questions_worse": 4
+    },
+    "one right chunk": {
+     "questions": 291,
+     "new": 0.904925544100802,
+     "old": 0.8705612829324169,
+     "gain": 0.03436426116838488,
+     "ci": [
+      0.018327605956471933,
+      0.052691867124856816
+     ],
+     "p": 9.999000099990002e-05,
+     "questions_better": 19,
+     "questions_worse": 1
+    },
+    "two or more": {
+     "questions": 92,
+     "new": 0.7109299516908212,
+     "old": 0.5972826086956522,
+     "gain": 0.11364734299516908,
+     "ci": [
+      0.07215730676328501,
+      0.1582744565217391
+     ],
+     "p": 9.999000099990002e-05,
+     "questions_better": 33,
+     "questions_worse": 3
+    }
+   },
+   "chosen": {
+    "0": "word links, gain 1, R2",
+    "1": "word links, gain 1, R2",
+    "2": "word links, gain 1, x1"
+   },
+   "recall@20_all_settings": {
+    "word links, gain 0.1, x1": 0.8208732230925443,
+    "word links, gain 0.1, R2": 0.8244415433710474,
+    "word links, gain 0.3, x1": 0.8407745865970409,
+    "word links, gain 0.3, R2": 0.8449086161879895,
+    "word links, gain 1, x1": 0.8583986074847694,
+    "word links, gain 1, R2": 0.8609370467072817,
+    "associations, gain 3, x1": 0.8191035683202785,
+    "associations, gain 3, R2": 0.8077603713373948,
+    "associations, gain 9, x1": 0.802422396286626,
+    "associations, gain 9, R2": 0.7800116042935885,
+    "associations, gain 30, x1": 0.7891209747606615,
+    "associations, gain 30, R2": 0.7700174064403829
+   },
+   "verdict on all questions": "PASSED so far, not measured: hit@1, seconds per question"
+  },
+  "PLAIN": {
+   "name": "PLAIN",
+   "setting": "per_conversation",
+   "n_questions": 383,
+   "recall@20": {
+    "S0": 0.8049173194081809,
+    "PLAIN": 0.8080504786771106,
+    "S0w": 0.8049173194081809
+   },
+   "vs_S0": {
+    "gain": 0.0031331592689295045,
+    "ci": [
+     -0.020742674789672177,
+     0.026704743255004354
+    ],
+    "p": 0.7963203679632037,
+    "questions_better": 35,
+    "questions_worse": 25
+   },
+   "new_finds": {
+    "chunks_per_seed": [
+     24,
+     31,
+     30
+    ],
+    "chunks": 28.333333333333332,
+    "questions": 27.0,
+    "questions_any_seed": 35
+   },
+   "losses": {
+    "chunks_per_seed": [
+     20,
+     18,
+     21
+    ],
+    "chunks": 19.666666666666668,
+    "questions": 19.666666666666668,
+    "questions_any_seed": 26
+   },
+   "questions_top20_changed": {
+    "content_or_order": 383,
+    "content": 383
+   },
+   "vs_S0w": {
+    "gain": 0.0031331592689295045,
+    "ci": [
+     -0.020742674789672177,
+     0.026704743255004354
+    ],
+    "p": 0.7963203679632037,
+    "questions_better": 35,
+    "questions_worse": 25
+   },
+   "by_conversation": {
+    "0": {
+     "S0": 0.8188888888888889,
+     "S0w": 0.8188888888888889,
+     "PLAIN": 0.8233333333333334,
+     "n": 150
+    },
+    "1": {
+     "S0": 0.7275720164609054,
+     "S0w": 0.7275720164609054,
+     "PLAIN": 0.7810699588477367,
+     "n": 81
+    },
+    "2": {
+     "S0": 0.8323464912280701,
+     "S0w": 0.8323464912280701,
+     "PLAIN": 0.8073464912280702,
+     "n": 152
+    }
+   },
+   "final_ranking": {
+    "missing_pairs": 744,
+    "file": null
+   },
+   "seconds_per_question": null,
+   "verdict": "NO GAIN SHOWN",
+   "one and several right chunks, against S0": {
+    "all": {
+     "questions": 383,
+     "new": 0.8080504786771106,
+     "old": 0.8049173194081809,
+     "gain": 0.0031331592689295045,
+     "ci": [
+      -0.020742674789672177,
+      0.026704743255004354
+     ],
+     "p": 0.7963203679632037,
+     "questions_better": 35,
+     "questions_worse": 25
+    },
+    "one right chunk": {
+     "questions": 291,
+     "new": 0.8602520045819014,
+     "old": 0.8705612829324169,
+     "gain": -0.010309278350515462,
+     "ci": [
+      -0.03780068728522337,
+      0.01603665521191295
+     ],
+     "p": 0.5134486551344866,
+     "questions_better": 13,
+     "questions_worse": 14
+    },
+    "two or more": {
+     "questions": 92,
+     "new": 0.6429347826086956,
+     "old": 0.5972826086956522,
+     "gain": 0.04565217391304348,
+     "ci": [
+      0.001509661835748793,
+      0.09033816425120773
+     ],
+     "p": 0.04609539046095391,
+     "questions_better": 22,
+     "questions_worse": 11
+    }
+   },
+   "chosen": {
+    "0": "3 times, in BM25's place, R2",
+    "1": "3 times, in BM25's place, R2",
+    "2": "1 times, in BM25's place, R2"
+   },
+   "recall@20_all_settings": {
+    "1 times, in BM25's place, x1": 0.7968233246301132,
+    "1 times, in BM25's place, R2": 0.8080504786771106,
+    "1 times, in the SNN's place, x1": 0.7373368146214099,
+    "1 times, in the SNN's place, R2": 0.7349434290687554,
+    "3 times, in BM25's place, x1": 0.7963881636205395,
+    "3 times, in BM25's place, R2": 0.8102262837249782,
+    "3 times, in the SNN's place, x1": 0.7406005221932114,
+    "3 times, in the SNN's place, R2": 0.7371192341166233,
+    "10 times, in BM25's place, x1": 0.7959530026109661,
+    "10 times, in BM25's place, R2": 0.8076153176675371,
+    "10 times, in the SNN's place, x1": 0.7458224543080939,
+    "10 times, in the SNN's place, R2": 0.740165361183638
+   },
+   "verdict on all questions": "NO GAIN SHOWN"
+  },
+  "PLAIN, nothing learned": {
+   "name": "PLAIN, nothing learned",
+   "setting": "per_conversation",
+   "n_questions": 383,
+   "recall@20": {
+    "S0": 0.8049173194081809,
+    "PLAIN, nothing learned": 0.7889033942558747,
+    "S0w": 0.8049173194081809
+   },
+   "vs_S0": {
+    "gain": -0.016013925152306353,
+    "ci": [
+     -0.038932767624020884,
+     0.006237307803887436
+    ],
+    "p": 0.17348265173482652,
+    "questions_better": 24,
+    "questions_worse": 29
+   },
+   "new_finds": {
+    "chunks_per_seed": [
+     16,
+     22,
+     20
+    ],
+    "chunks": 19.333333333333332,
+    "questions": 18.666666666666668,
+    "questions_any_seed": 24
+   },
+   "losses": {
+    "chunks_per_seed": [
+     23,
+     23,
+     24
+    ],
+    "chunks": 23.333333333333332,
+    "questions": 23.333333333333332,
+    "questions_any_seed": 30
+   },
+   "questions_top20_changed": {
+    "content_or_order": 383,
+    "content": 383
+   },
+   "vs_S0w": {
+    "gain": -0.016013925152306353,
+    "ci": [
+     -0.038932767624020884,
+     0.006237307803887436
+    ],
+    "p": 0.17348265173482652,
+    "questions_better": 24,
+    "questions_worse": 29
+   },
+   "by_conversation": {
+    "0": {
+     "S0": 0.8188888888888889,
+     "S0w": 0.8188888888888889,
+     "PLAIN, nothing learned": 0.7877777777777778,
+     "n": 150
+    },
+    "1": {
+     "S0": 0.7275720164609054,
+     "S0w": 0.7275720164609054,
+     "PLAIN, nothing learned": 0.776954732510288,
+     "n": 81
+    },
+    "2": {
+     "S0": 0.8323464912280701,
+     "S0w": 0.8323464912280701,
+     "PLAIN, nothing learned": 0.7963815789473684,
+     "n": 152
+    }
+   },
+   "final_ranking": {
+    "missing_pairs": 10,
+    "file": null
+   },
+   "seconds_per_question": null,
+   "verdict": "HARMFUL",
+   "one and several right chunks, against S0": {
+    "all": {
+     "questions": 383,
+     "new": 0.7889033942558747,
+     "old": 0.8049173194081809,
+     "gain": -0.016013925152306353,
+     "ci": [
+      -0.038932767624020884,
+      0.006237307803887436
+     ],
+     "p": 0.17348265173482652,
+     "questions_better": 24,
+     "questions_worse": 29
+    },
+    "one right chunk": {
+     "questions": 291,
+     "new": 0.8487972508591065,
+     "old": 0.8705612829324169,
+     "gain": -0.02176403207331042,
+     "ci": [
+      -0.049255441008018326,
+      0.004581901489117985
+     ],
+     "p": 0.131986801319868,
+     "questions_better": 9,
+     "questions_worse": 16
+    },
+    "two or more": {
+     "questions": 92,
+     "new": 0.5994565217391303,
+     "old": 0.5972826086956522,
+     "gain": 0.0021739130434782618,
+     "ci": [
+      -0.039190821256038635,
+      0.04414402173913042
+     ],
+     "p": 0.9238076192380762,
+     "questions_better": 15,
+     "questions_worse": 13
+    }
+   },
+   "chosen": {
+    "0": "in BM25's place, R2",
+    "1": "in BM25's place, R2",
+    "2": "in BM25's place, R2"
+   },
+   "recall@20_all_settings": {
+    "in BM25's place, x1": 0.7835509138381201,
+    "in BM25's place, R2": 0.7889033942558747,
+    "in the SNN's place, x1": 0.7118798955613577,
+    "in the SNN's place, R2": 0.7101392515230636
+   },
+   "verdict on all questions": "HARMFUL"
+  },
+  "differences": {
+   "IDEA - NO-REWRITE": {
+    "gain": -0.004873803307223673,
+    "ci": [
+     -0.013925152306353352,
+     0.0031625326370757116
+    ],
+    "p": 0.27877212278772123,
+    "questions_better": 12,
+    "questions_worse": 16
+   },
+   "IDEA - PLAIN": {
+    "gain": -0.011734841891499861,
+    "ci": [
+     -0.03002719756309835,
+     0.006962576153176673
+    ],
+    "p": 0.2243775622437756,
+    "questions_better": 25,
+    "questions_worse": 33
+   },
+   "PLAIN - PLAIN, nothing learned": {
+    "gain": 0.019147084421235853,
+    "ci": [
+     0.00391644908616188,
+     0.03590078328981723
+    ],
+    "p": 0.0202979702029797,
+    "questions_better": 16,
+    "questions_worse": 5
+   },
+   "ORACLE - IDEA": {
+    "gain": 0.06201044386422976,
+    "ci": [
+     0.044313896141572384,
+     0.08130258195532347
+    ],
+    "p": 9.999000099990002e-05,
+    "questions_better": 59,
+    "questions_worse": 7
+   }
+  },
+  "the rewrites help learning": false,
+  "the neurons help": false,
+  "(a) marked questions not tested": {
+   "asked": "keywords",
+   "questions": 362,
+   "left out": {
+    "this wording was dropped": 0,
+    "marked": 21
+   },
+   "S0w": {
+    "name": "S0w",
+    "setting": "per_conversation",
+    "n_questions": 362,
+    "recall@20": {
+     "S0": 0.799585635359116,
+     "S0w": 0.799585635359116
+    },
+    "vs_S0": {
+     "gain": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "questions_better": 0,
+     "questions_worse": 0
+    },
+    "new_finds": {
+     "chunks_per_seed": [
+      0,
+      0,
+      0
+     ],
+     "chunks": 0.0,
+     "questions": 0.0,
+     "questions_any_seed": 0
+    },
+    "losses": {
+     "chunks_per_seed": [
+      0,
+      0,
+      0
+     ],
+     "chunks": 0.0,
+     "questions": 0.0,
+     "questions_any_seed": 0
+    },
+    "questions_top20_changed": {
+     "content_or_order": 0,
+     "content": 0
+    },
+    "by_conversation": {
+     "0": {
+      "S0": 0.8086854460093897,
+      "S0w": 0.8086854460093897,
+      "n": 142
+     },
+     "1": {
+      "S0": 0.731081081081081,
+      "S0w": 0.731081081081081,
+      "n": 74
+     },
+     "2": {
+      "S0": 0.8254566210045661,
+      "S0w": 0.8254566210045661,
+      "n": 146
+     }
+    },
+    "final_ranking": {
+     "hit@1": {
+      "S0": 0.5276243093922652,
+      "S0w": 0.5276243093922652,
+      "vs_S0": {
+       "gain": 0.0,
+       "ci": [
+        0.0,
+        0.0
+       ],
+       "p": 1.0,
+       "questions_better": 0,
+       "questions_worse": 0
+      }
+     },
+     "recall@5": {
+      "S0": 0.7040515653775321,
+      "S0w": 0.7040515653775321,
+      "vs_S0": {
+       "gain": 0.0,
+       "ci": [
+        0.0,
+        0.0
+       ],
+       "p": 1.0,
+       "questions_better": 0,
+       "questions_worse": 0
+      }
+     }
+    },
+    "seconds_per_question": null,
+    "one and several right chunks, against S0": {
+     "all": {
+      "questions": 362,
+      "new": 0.799585635359116,
+      "old": 0.799585635359116,
+      "gain": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "p": 1.0,
+      "questions_better": 0,
+      "questions_worse": 0
+     },
+     "one right chunk": {
+      "questions": 274,
+      "new": 0.8661800486618005,
+      "old": 0.8661800486618005,
+      "gain": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "p": 1.0,
+      "questions_better": 0,
+      "questions_worse": 0
+     },
+     "two or more": {
+      "questions": 88,
+      "new": 0.5922348484848485,
+      "old": 0.5922348484848485,
+      "gain": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "p": 1.0,
+      "questions_better": 0,
+      "questions_worse": 0
+     }
+    }
+   },
+   "IDEA": {
+    "name": "IDEA",
+    "setting": "per_conversation",
+    "n_questions": 362,
+    "recall@20": {
+     "S0": 0.799585635359116,
+     "IDEA": 0.7916359729895641,
+     "S0w": 0.799585635359116
+    },
+    "vs_S0": {
+     "gain": -0.007949662369551873,
+     "ci": [
+      -0.025860573971761818,
+      0.009346608348680166
+     ],
+     "p": 0.392960703929607,
+     "questions_better": 25,
+     "questions_worse": 27
+    },
+    "new_finds": {
+     "chunks_per_seed": [
+      20,
+      19,
+      16
+     ],
+     "chunks": 18.333333333333332,
+     "questions": 17.0,
+     "questions_any_seed": 30
+    },
+    "losses": {
+     "chunks_per_seed": [
+      20,
+      15,
+      17
+     ],
+     "chunks": 17.333333333333332,
+     "questions": 17.333333333333332,
+     "questions_any_seed": 31
+    },
+    "questions_top20_changed": {
+     "content_or_order": 362,
+     "content": 359
+    },
+    "questions_own_list_changed": {
+     "content_or_order": 362,
+     "content": 362
+    },
+    "snn_only_finds": {
+     "S0": {
+      "chunks_per_seed": [
+       20,
+       20,
+       18
+      ],
+      "chunks": 19.333333333333332,
+      "questions": 18.666666666666668,
+      "questions_any_seed": 25
+     },
+     "IDEA": {
+      "chunks_per_seed": [
+       19,
+       21,
+       20
+      ],
+      "chunks": 20.0,
+      "questions": 18.0,
+      "questions_any_seed": 25
+     }
+    },
+    "vs_S0w": {
+     "gain": -0.007949662369551873,
+     "ci": [
+      -0.025860573971761818,
+      0.009346608348680166
+     ],
+     "p": 0.392960703929607,
+     "questions_better": 25,
+     "questions_worse": 27
+    },
+    "by_conversation": {
+     "0": {
+      "S0": 0.8086854460093897,
+      "S0w": 0.8086854460093897,
+      "IDEA": 0.7826682316118936,
+      "n": 142
+     },
+     "1": {
+      "S0": 0.731081081081081,
+      "S0w": 0.731081081081081,
+      "IDEA": 0.7468468468468469,
+      "n": 74
+     },
+     "2": {
+      "S0": 0.8254566210045661,
+      "S0w": 0.8254566210045661,
+      "IDEA": 0.8230593607305935,
+      "n": 146
+     }
+    },
+    "final_ranking": {
+     "missing_pairs": 1688,
+     "file": null
+    },
+    "seconds_per_question": null,
+    "one and several right chunks, against S0": {
+     "all": {
+      "questions": 362,
+      "new": 0.7916359729895641,
+      "old": 0.799585635359116,
+      "gain": -0.007949662369551873,
+      "ci": [
+       -0.025860573971761818,
+       0.009346608348680166
+      ],
+      "p": 0.392960703929607,
+      "questions_better": 25,
+      "questions_worse": 27
+     },
+     "one right chunk": {
+      "questions": 274,
+      "new": 0.851581508515815,
+      "old": 0.8661800486618005,
+      "gain": -0.014598540145985401,
+      "ci": [
+       -0.03649635036496351,
+       0.00608272506082725
+      ],
+      "p": 0.22237776222377761,
+      "questions_better": 10,
+      "questions_worse": 15
+     },
+     "two or more": {
+      "questions": 88,
+      "new": 0.6049873737373738,
+      "old": 0.5922348484848485,
+      "gain": 0.01275252525252525,
+      "ci": [
+       -0.017866161616161617,
+       0.04356376262626257
+      ],
+      "p": 0.42605739426057393,
+      "questions_better": 15,
+      "questions_worse": 12
+     }
+    }
+   },
+   "NO-REWRITE": {
+    "name": "NO-REWRITE",
+    "setting": "per_conversation",
+    "n_questions": 362,
+    "recall@20": {
+     "S0": 0.799585635359116,
+     "NO-REWRITE": 0.7967925107427869,
+     "S0w": 0.799585635359116
+    },
+    "vs_S0": {
+     "gain": -0.0027931246163290357,
+     "ci": [
+      -0.02074969306322897,
+      0.014856507059545722
+     ],
+     "p": 0.7663233676632337,
+     "questions_better": 27,
+     "questions_worse": 22
+    },
+    "new_finds": {
+     "chunks_per_seed": [
+      22,
+      17,
+      15
+     ],
+     "chunks": 18.0,
+     "questions": 17.333333333333332,
+     "questions_any_seed": 31
+    },
+    "losses": {
+     "chunks_per_seed": [
+      17,
+      14,
+      15
+     ],
+     "chunks": 15.333333333333334,
+     "questions": 15.0,
+     "questions_any_seed": 26
+    },
+    "questions_top20_changed": {
+     "content_or_order": 362,
+     "content": 359
+    },
+    "questions_own_list_changed": {
+     "content_or_order": 362,
+     "content": 362
+    },
+    "snn_only_finds": {
+     "S0": {
+      "chunks_per_seed": [
+       20,
+       20,
+       18
+      ],
+      "chunks": 19.333333333333332,
+      "questions": 18.666666666666668,
+      "questions_any_seed": 25
+     },
+     "NO-REWRITE": {
+      "chunks_per_seed": [
+       18,
+       19,
+       18
+      ],
+      "chunks": 18.333333333333332,
+      "questions": 16.666666666666668,
+      "questions_any_seed": 23
+     }
+    },
+    "vs_S0w": {
+     "gain": -0.0027931246163290357,
+     "ci": [
+      -0.02074969306322897,
+      0.014856507059545722
+     ],
+     "p": 0.7663233676632337,
+     "questions_better": 27,
+     "questions_worse": 22
+    },
+    "by_conversation": {
+     "0": {
+      "S0": 0.8086854460093897,
+      "S0w": 0.8086854460093897,
+      "NO-REWRITE": 0.7953834115805947,
+      "n": 142
+     },
+     "1": {
+      "S0": 0.731081081081081,
+      "S0w": 0.731081081081081,
+      "NO-REWRITE": 0.7423423423423423,
+      "n": 74
+     },
+     "2": {
+      "S0": 0.8254566210045661,
+      "S0w": 0.8254566210045661,
+      "NO-REWRITE": 0.8257610350076104,
+      "n": 146
+     }
+    },
+    "final_ranking": {
+     "missing_pairs": 1004,
+     "file": null
+    },
+    "seconds_per_question": null,
+    "one and several right chunks, against S0": {
+     "all": {
+      "questions": 362,
+      "new": 0.7967925107427869,
+      "old": 0.799585635359116,
+      "gain": -0.0027931246163290357,
+      "ci": [
+       -0.02074969306322897,
+       0.014856507059545722
+      ],
+      "p": 0.7663233676632337,
+      "questions_better": 27,
+      "questions_worse": 22
+     },
+     "one right chunk": {
+      "questions": 274,
+      "new": 0.8564476885644768,
+      "old": 0.8661800486618005,
+      "gain": -0.009732360097323601,
+      "ci": [
+       -0.031630170316301706,
+       0.010948905109489052
+      ],
+      "p": 0.43355664433556645,
+      "questions_better": 10,
+      "questions_worse": 13
+     },
+     "two or more": {
+      "questions": 88,
+      "new": 0.6110479797979799,
+      "old": 0.5922348484848485,
+      "gain": 0.018813131313131313,
+      "ci": [
+       -0.01388888888888889,
+       0.051325757575757566
+      ],
+      "p": 0.2645735426457354,
+      "questions_better": 17,
+      "questions_worse": 9
+     }
+    }
+   },
+   "ORACLE": {
+    "name": "ORACLE",
+    "setting": "per_conversation",
+    "n_questions": 362,
+    "recall@20": {
+     "S0": 0.799585635359116,
+     "ORACLE": 0.8537906691221607,
+     "S0w": 0.799585635359116
+    },
+    "vs_S0": {
+     "gain": 0.054205033763044815,
+     "ci": [
+      0.03681629834254144,
+      0.07283647943523633
+     ],
+     "p": 9.999000099990002e-05,
+     "questions_better": 49,
+     "questions_worse": 4
+    },
+    "new_finds": {
+     "chunks_per_seed": [
+      34,
+      41,
+      36
+     ],
+     "chunks": 37.0,
+     "questions": 33.333333333333336,
+     "questions_any_seed": 51
+    },
+    "losses": {
+     "chunks_per_seed": [
+      3,
+      3,
+      3
+     ],
+     "chunks": 3.0,
+     "questions": 3.0,
+     "questions_any_seed": 6
+    },
+    "questions_top20_changed": {
+     "content_or_order": 362,
+     "content": 362
+    },
+    "questions_own_list_changed": {
+     "content_or_order": 362,
+     "content": 362
+    },
+    "snn_only_finds": {
+     "S0": {
+      "chunks_per_seed": [
+       20,
+       20,
+       18
+      ],
+      "chunks": 19.333333333333332,
+      "questions": 18.666666666666668,
+      "questions_any_seed": 25
+     },
+     "ORACLE": {
+      "chunks_per_seed": [
+       32,
+       35,
+       40
+      ],
+      "chunks": 35.666666666666664,
+      "questions": 31.0,
+      "questions_any_seed": 40
+     }
+    },
+    "vs_S0w": {
+     "gain": 0.054205033763044815,
+     "ci": [
+      0.03681629834254144,
+      0.07283647943523633
+     ],
+     "p": 9.999000099990002e-05,
+     "questions_better": 49,
+     "questions_worse": 4
+    },
+    "by_conversation": {
+     "0": {
+      "S0": 0.8086854460093897,
+      "S0w": 0.8086854460093897,
+      "ORACLE": 0.8620892018779343,
+      "n": 142
+     },
+     "1": {
+      "S0": 0.731081081081081,
+      "S0w": 0.731081081081081,
+      "ORACLE": 0.7993993993993994,
+      "n": 74
+     },
+     "2": {
+      "S0": 0.8254566210045661,
+      "S0w": 0.8254566210045661,
+      "ORACLE": 0.8732876712328768,
+      "n": 146
+     }
+    },
+    "final_ranking": {
+     "missing_pairs": 1816,
+     "file": null
+    },
+    "seconds_per_question": null,
+    "one and several right chunks, against S0": {
+     "all": {
+      "questions": 362,
+      "new": 0.8537906691221607,
+      "old": 0.799585635359116,
+      "gain": 0.054205033763044815,
+      "ci": [
+       0.03681629834254144,
+       0.07283647943523633
+      ],
+      "p": 9.999000099990002e-05,
+      "questions_better": 49,
+      "questions_worse": 4
+     },
+     "one right chunk": {
+      "questions": 274,
+      "new": 0.902676399026764,
+      "old": 0.8661800486618005,
+      "gain": 0.0364963503649635,
+      "ci": [
+       0.0194647201946472,
+       0.05596107055961071
+      ],
+      "p": 9.999000099990002e-05,
+      "questions_better": 19,
+      "questions_worse": 1
+     },
+     "two or more": {
+      "questions": 88,
+      "new": 0.7015782828282828,
+      "old": 0.5922348484848485,
+      "gain": 0.10934343434343434,
+      "ci": [
+       0.06736111111111112,
+       0.15606060606060607
+      ],
+      "p": 9.999000099990002e-05,
+      "questions_better": 30,
+      "questions_worse": 3
+     }
+    }
+   },
+   "PLAIN": {
+    "name": "PLAIN",
+    "setting": "per_conversation",
+    "n_questions": 362,
+    "recall@20": {
+     "S0": 0.799585635359116,
+     "PLAIN": 0.8065837937384899,
+     "S0w": 0.799585635359116
+    },
+    "vs_S0": {
+     "gain": 0.006998158379373853,
+     "ci": [
+      -0.01636011356660528,
+      0.030616942909760587
+     ],
+     "p": 0.5715428457154285,
+     "questions_better": 34,
+     "questions_worse": 22
+    },
+    "new_finds": {
+     "chunks_per_seed": [
+      23,
+      29,
+      28
+     ],
+     "chunks": 26.666666666666668,
+     "questions": 26.0,
+     "questions_any_seed": 34
+    },
+    "losses": {
+     "chunks_per_seed": [
+      18,
+      16,
+      17
+     ],
+     "chunks": 17.0,
+     "questions": 17.0,
+     "questions_any_seed": 22
+    },
+    "questions_top20_changed": {
+     "content_or_order": 362,
+     "content": 362
+    },
+    "vs_S0w": {
+     "gain": 0.006998158379373853,
+     "ci": [
+      -0.01636011356660528,
+      0.030616942909760587
+     ],
+     "p": 0.5715428457154285,
+     "questions_better": 34,
+     "questions_worse": 22
+    },
+    "by_conversation": {
+     "0": {
+      "S0": 0.8086854460093897,
+      "S0w": 0.8086854460093897,
+      "PLAIN": 0.8133802816901409,
+      "n": 142
+     },
+     "1": {
+      "S0": 0.731081081081081,
+      "S0w": 0.731081081081081,
+      "PLAIN": 0.7941441441441441,
+      "n": 74
+     },
+     "2": {
+      "S0": 0.8254566210045661,
+      "S0w": 0.8254566210045661,
+      "PLAIN": 0.8062785388127853,
+      "n": 146
+     }
+    },
+    "final_ranking": {
+     "missing_pairs": 708,
+     "file": null
+    },
+    "seconds_per_question": null,
+    "one and several right chunks, against S0": {
+     "all": {
+      "questions": 362,
+      "new": 0.8065837937384899,
+      "old": 0.799585635359116,
+      "gain": 0.006998158379373853,
+      "ci": [
+       -0.01636011356660528,
+       0.030616942909760587
+      ],
+      "p": 0.5715428457154285,
+      "questions_better": 34,
+      "questions_worse": 22
+     },
+     "one right chunk": {
+      "questions": 274,
+      "new": 0.8588807785888077,
+      "old": 0.8661800486618005,
+      "gain": -0.007299270072992699,
+      "ci": [
+       -0.0364963503649635,
+       0.020681265206812655
+      ],
+      "p": 0.6754324567543246,
+      "questions_better": 13,
+      "questions_worse": 13
+     },
+     "two or more": {
+      "questions": 88,
+      "new": 0.64375,
+      "old": 0.5922348484848485,
+      "gain": 0.051515151515151514,
+      "ci": [
+       0.008270202020202021,
+       0.09602588383838381
+      ],
+      "p": 0.0254974502549745,
+      "questions_better": 21,
+      "questions_worse": 9
+     }
+    }
+   },
+   "PLAIN, nothing learned": {
+    "name": "PLAIN, nothing learned",
+    "setting": "per_conversation",
+    "n_questions": 362,
+    "recall@20": {
+     "S0": 0.799585635359116,
+     "PLAIN, nothing learned": 0.7863259668508287,
+     "S0w": 0.799585635359116
+    },
+    "vs_S0": {
+     "gain": -0.01325966850828729,
+     "ci": [
+      -0.0366037446286065,
+      0.009470534069981565
+     ],
+     "p": 0.2705729427057294,
+     "questions_better": 23,
+     "questions_worse": 26
+    },
+    "new_finds": {
+     "chunks_per_seed": [
+      15,
+      20,
+      18
+     ],
+     "chunks": 17.666666666666668,
+     "questions": 17.666666666666668,
+     "questions_any_seed": 23
+    },
+    "losses": {
+     "chunks_per_seed": [
+      21,
+      21,
+      20
+     ],
+     "chunks": 20.666666666666668,
+     "questions": 20.666666666666668,
+     "questions_any_seed": 26
+    },
+    "questions_top20_changed": {
+     "content_or_order": 362,
+     "content": 362
+    },
+    "vs_S0w": {
+     "gain": -0.01325966850828729,
+     "ci": [
+      -0.0366037446286065,
+      0.009470534069981565
+     ],
+     "p": 0.2705729427057294,
+     "questions_better": 23,
+     "questions_worse": 26
+    },
+    "by_conversation": {
+     "0": {
+      "S0": 0.8086854460093897,
+      "S0w": 0.8086854460093897,
+      "PLAIN, nothing learned": 0.7758215962441315,
+      "n": 142
+     },
+     "1": {
+      "S0": 0.731081081081081,
+      "S0w": 0.731081081081081,
+      "PLAIN, nothing learned": 0.7896396396396397,
+      "n": 74
+     },
+     "2": {
+      "S0": 0.8254566210045661,
+      "S0w": 0.8254566210045661,
+      "PLAIN, nothing learned": 0.7948630136986301,
+      "n": 146
+     }
+    },
+    "final_ranking": {
+     "missing_pairs": 6,
+     "file": null
+    },
+    "seconds_per_question": null,
+    "one and several right chunks, against S0": {
+     "all": {
+      "questions": 362,
+      "new": 0.7863259668508287,
+      "old": 0.799585635359116,
+      "gain": -0.01325966850828729,
+      "ci": [
+       -0.0366037446286065,
+       0.009470534069981565
+      ],
+      "p": 0.2705729427057294,
+      "questions_better": 23,
+      "questions_worse": 26
+     },
+     "one right chunk": {
+      "questions": 274,
+      "new": 0.8467153284671532,
+      "old": 0.8661800486618005,
+      "gain": -0.0194647201946472,
+      "ci": [
+       -0.04744525547445255,
+       0.007299270072992701
+      ],
+      "p": 0.20087991200879912,
+      "questions_better": 9,
+      "questions_worse": 15
+     },
+     "two or more": {
+      "questions": 88,
+      "new": 0.5982954545454545,
+      "old": 0.5922348484848485,
+      "gain": 0.006060606060606064,
+      "ci": [
+       -0.035042613636363636,
+       0.0470959595959596
+      ],
+      "p": 0.7842215778422158,
+      "questions_better": 14,
+      "questions_worse": 11
+     }
+    }
+   },
+   "differences": {
+    "IDEA - NO-REWRITE": {
+     "gain": -0.0051565377532228375,
+     "ci": [
+      -0.014518109269490485,
+      0.0035604665438919575
+     ],
+     "p": 0.2806719328067193,
+     "questions_better": 12,
+     "questions_worse": 16
+    },
+    "IDEA - PLAIN": {
+     "gain": -0.014947820748925724,
+     "ci": [
+      -0.033839779005524866,
+      0.0033302639656230763
+     ],
+     "p": 0.1207879212078792,
+     "questions_better": 23,
+     "questions_worse": 32
+    },
+    "PLAIN - PLAIN, nothing learned": {
+     "gain": 0.02025782688766114,
+     "ci": [
+      0.004373848987108655,
+      0.03775322283609576
+     ],
+     "p": 0.0207979202079792,
+     "questions_better": 16,
+     "questions_worse": 5
+    },
+    "ORACLE - IDEA": {
+     "gain": 0.062154696132596686,
+     "ci": [
+      0.043122697974217306,
+      0.0817219152854512
+     ],
+     "p": 9.999000099990002e-05,
+     "questions_better": 56,
+     "questions_worse": 7
+    }
+   },
+   "the rewrites help learning": false,
+   "the neurons help": false
+  },
+  "memory check (b) needed": false
+ },
+ "state": "690c82af76aa3aa20645744562305eca9dbeff734c082b2ffd1112b9ca505188",
+ "missing A0 and A3 scores": 4510
+}

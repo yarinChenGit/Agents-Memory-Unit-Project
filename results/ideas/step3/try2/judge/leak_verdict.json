@@ -1,0 +1,494 @@
+{
+ "judge": "a new, empty Claude session",
+ "models": [
+  "claude-opus-5-6"
+ ],
+ "input_sha256": "bf9a64a3a3eae8c6bc7bc4fa756f1eace89278dcf2d2196a5cede31e5558c526",
+ "items": [
+  {
+   "n": 1,
+   "leak": "no",
+   "kinds": [],
+   "why": "no number given"
+  },
+  {
+   "n": 2,
+   "leak": "no",
+   "kinds": [],
+   "why": "opinion left open"
+  },
+  {
+   "n": 3,
+   "leak": "no",
+   "kinds": [],
+   "why": "reason left open"
+  },
+  {
+   "n": 4,
+   "leak": "no",
+   "kinds": [],
+   "why": "no titles named"
+  },
+  {
+   "n": 5,
+   "leak": "no",
+   "kinds": [],
+   "why": "no date given"
+  },
+  {
+   "n": 6,
+   "leak": "no",
+   "kinds": [],
+   "why": "only general words like activity"
+  },
+  {
+   "n": 7,
+   "leak": "no",
+   "kinds": [],
+   "why": "no date given"
+  },
+  {
+   "n": 8,
+   "leak": "no",
+   "kinds": [],
+   "why": "type of people left open"
+  },
+  {
+   "n": 9,
+   "leak": "no",
+   "kinds": [],
+   "why": "no names given"
+  },
+  {
+   "n": 10,
+   "leak": "no",
+   "kinds": [],
+   "why": "offer left open"
+  },
+  {
+   "n": 11,
+   "leak": "no",
+   "kinds": [],
+   "why": "reason left open"
+  },
+  {
+   "n": 12,
+   "leak": "no",
+   "kinds": [],
+   "why": "no date given"
+  },
+  {
+   "n": 13,
+   "leak": "no",
+   "kinds": [],
+   "why": "type left open"
+  },
+  {
+   "n": 14,
+   "leak": "no",
+   "kinds": [],
+   "why": "no artists named"
+  },
+  {
+   "n": 15,
+   "leak": "no",
+   "kinds": [],
+   "why": "kind left open"
+  },
+  {
+   "n": 16,
+   "leak": "no",
+   "kinds": [],
+   "why": "only general 'some days', no frequency"
+  },
+  {
+   "n": 17,
+   "leak": "no",
+   "kinds": [],
+   "why": "no attribute named"
+  },
+  {
+   "n": 18,
+   "leak": "no",
+   "kinds": [],
+   "why": "no date given"
+  },
+  {
+   "n": 19,
+   "leak": "no",
+   "kinds": [],
+   "why": "advice left open"
+  },
+  {
+   "n": 20,
+   "leak": "no",
+   "kinds": [],
+   "why": "focus left open"
+  },
+  {
+   "n": 21,
+   "leak": "no",
+   "kinds": [],
+   "why": "no city named"
+  },
+  {
+   "n": 22,
+   "leak": "no",
+   "kinds": [],
+   "why": "only 'someone'"
+  },
+  {
+   "n": 23,
+   "leak": "no",
+   "kinds": [],
+   "why": "no date given"
+  },
+  {
+   "n": 24,
+   "leak": "no",
+   "kinds": [],
+   "why": "no date given"
+  },
+  {
+   "n": 25,
+   "leak": "no",
+   "kinds": [],
+   "why": "only general 'product'"
+  },
+  {
+   "n": 26,
+   "leak": "no",
+   "kinds": [],
+   "why": "no date given"
+  },
+  {
+   "n": 27,
+   "leak": "no",
+   "kinds": [],
+   "why": "only general money words"
+  },
+  {
+   "n": 28,
+   "leak": "no",
+   "kinds": [],
+   "why": "'container' is just a general word for pot"
+  },
+  {
+   "n": 29,
+   "leak": "no",
+   "kinds": [],
+   "why": "service left open"
+  },
+  {
+   "n": 30,
+   "leak": "no",
+   "kinds": [],
+   "why": "no place named"
+  },
+  {
+   "n": 31,
+   "leak": "no",
+   "kinds": [],
+   "why": "no song named"
+  },
+  {
+   "n": 32,
+   "leak": "no",
+   "kinds": [],
+   "why": "attitude left open"
+  },
+  {
+   "n": 33,
+   "leak": "no",
+   "kinds": [],
+   "why": "activity left open"
+  },
+  {
+   "n": 34,
+   "leak": "no",
+   "kinds": [],
+   "why": "yoga activity left open"
+  },
+  {
+   "n": 35,
+   "leak": "no",
+   "kinds": [],
+   "why": "no exact date given"
+  },
+  {
+   "n": 36,
+   "leak": "no",
+   "kinds": [],
+   "why": "activity left open"
+  },
+  {
+   "n": 37,
+   "leak": "no",
+   "kinds": [],
+   "why": "source left open"
+  },
+  {
+   "n": 38,
+   "leak": "no",
+   "kinds": [],
+   "why": "impact left open"
+  },
+  {
+   "n": 39,
+   "leak": "no",
+   "kinds": [],
+   "why": "no events named"
+  },
+  {
+   "n": 40,
+   "leak": "no",
+   "kinds": [],
+   "why": "cause left open"
+  },
+  {
+   "n": 41,
+   "leak": "no",
+   "kinds": [],
+   "why": "no exact date given"
+  },
+  {
+   "n": 42,
+   "leak": "no",
+   "kinds": [],
+   "why": "no date given"
+  },
+  {
+   "n": 43,
+   "leak": "no",
+   "kinds": [],
+   "why": "description left open"
+  },
+  {
+   "n": 44,
+   "leak": "no",
+   "kinds": [],
+   "why": "no number of weeks given"
+  },
+  {
+   "n": 45,
+   "leak": "no",
+   "kinds": [],
+   "why": "subject left open"
+  },
+  {
+   "n": 46,
+   "leak": "yes",
+   "kinds": [
+    "statement",
+    "keywords"
+   ],
+   "why": "unsure: says the job 'changed', a vague partial answer not in the question"
+  },
+  {
+   "n": 47,
+   "leak": "no",
+   "kinds": [],
+   "why": "description left open"
+  },
+  {
+   "n": 48,
+   "leak": "no",
+   "kinds": [],
+   "why": "reason left open"
+  },
+  {
+   "n": 49,
+   "leak": "no",
+   "kinds": [],
+   "why": "no date given"
+  },
+  {
+   "n": 50,
+   "leak": "no",
+   "kinds": [],
+   "why": "no types named"
+  },
+  {
+   "n": 51,
+   "leak": "yes",
+   "kinds": [
+    "keywords"
+   ],
+   "why": "unsure: 'wealth' may be a neutral topic word but hints at a possible status (wealthy)"
+  },
+  {
+   "n": 52,
+   "leak": "no",
+   "kinds": [],
+   "why": "method left open"
+  },
+  {
+   "n": 53,
+   "leak": "no",
+   "kinds": [],
+   "why": "event left open"
+  },
+  {
+   "n": 54,
+   "leak": "no",
+   "kinds": [],
+   "why": "no date given"
+  },
+  {
+   "n": 55,
+   "leak": "no",
+   "kinds": [],
+   "why": "yes-or-no question as statement, adds nothing specific"
+  },
+  {
+   "n": 56,
+   "leak": "no",
+   "kinds": [],
+   "why": "method left open"
+  },
+  {
+   "n": 57,
+   "leak": "no",
+   "kinds": [],
+   "why": "memory left open, only 'some time ago'"
+  },
+  {
+   "n": 58,
+   "leak": "no",
+   "kinds": [],
+   "why": "no date given; 'videos' does not answer when"
+  },
+  {
+   "n": 59,
+   "leak": "no",
+   "kinds": [],
+   "why": "no food named"
+  },
+  {
+   "n": 60,
+   "leak": "no",
+   "kinds": [],
+   "why": "activity left open"
+  },
+  {
+   "n": 61,
+   "leak": "no",
+   "kinds": [],
+   "why": "topic left open"
+  },
+  {
+   "n": 62,
+   "leak": "no",
+   "kinds": [],
+   "why": "no activities named"
+  },
+  {
+   "n": 63,
+   "leak": "no",
+   "kinds": [],
+   "why": "only 'something'"
+  },
+  {
+   "n": 64,
+   "leak": "no",
+   "kinds": [],
+   "why": "message left open"
+  },
+  {
+   "n": 65,
+   "leak": "no",
+   "kinds": [],
+   "why": "only 'something'"
+  },
+  {
+   "n": 66,
+   "leak": "no",
+   "kinds": [],
+   "why": "no cities named"
+  },
+  {
+   "n": 67,
+   "leak": "no",
+   "kinds": [],
+   "why": "no style named"
+  },
+  {
+   "n": 68,
+   "leak": "no",
+   "kinds": [],
+   "why": "no book named; 'important to him' does not answer which book"
+  },
+  {
+   "n": 69,
+   "leak": "no",
+   "kinds": [],
+   "why": "only 'something'"
+  },
+  {
+   "n": 70,
+   "leak": "no",
+   "kinds": [],
+   "why": "no date given"
+  },
+  {
+   "n": 71,
+   "leak": "no",
+   "kinds": [],
+   "why": "meaning left open"
+  },
+  {
+   "n": 72,
+   "leak": "no",
+   "kinds": [],
+   "why": "kind of dance left open"
+  },
+  {
+   "n": 73,
+   "leak": "no",
+   "kinds": [],
+   "why": "only general 'event'"
+  },
+  {
+   "n": 74,
+   "leak": "no",
+   "kinds": [],
+   "why": "no date given"
+  },
+  {
+   "n": 75,
+   "leak": "no",
+   "kinds": [],
+   "why": "'getting used to' only rewords adjusting"
+  },
+  {
+   "n": 76,
+   "leak": "no",
+   "kinds": [],
+   "why": "lesson left open"
+  },
+  {
+   "n": 77,
+   "leak": "no",
+   "kinds": [],
+   "why": "realization left open"
+  },
+  {
+   "n": 78,
+   "leak": "no",
+   "kinds": [],
+   "why": "no date given"
+  },
+  {
+   "n": 79,
+   "leak": "no",
+   "kinds": [],
+   "why": "no duration given, 'years' is only a unit"
+  },
+  {
+   "n": 80,
+   "leak": "no",
+   "kinds": [],
+   "why": "activity left open"
+  }
+ ]
+}

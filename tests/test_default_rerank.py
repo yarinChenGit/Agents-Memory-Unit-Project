@@ -417,7 +417,7 @@ def flat(r):
 def test_minilm_equals_the_committed_version(old, tmp_path):
     texts, asked = many(300), {"old": [], "new": []}
     a = old.MemoryUnit(tmp_path / "a", reranker=old.TextReranker(score_fn=lambda p: asked["old"].extend(p) or overlap(p)), **SMALL)
-    b = small(tmp_path / "b", "minilm")
+    b = small(tmp_path / "b", "minilm", n_each=100)
     assert type(b.reranker) is TextReranker and b.reranker._model is None
     b.reranker._fn = lambda p: asked["new"].extend(p) or overlap(p)
     for mu in (a, b):

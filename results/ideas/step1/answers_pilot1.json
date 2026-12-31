@@ -1,0 +1,561 @@
+[
+ {
+  "id": 1357,
+  "fields": {
+   "event": true,
+   "cause": true,
+   "result": false,
+   "time": true
+  },
+  "message": false,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "result: 'motivated' is not said, only that the support means a lot. message: only thanks, fields should be empty."
+ },
+ {
+  "id": 184,
+  "fields": {
+   "event": true,
+   "cause": true,
+   "time": true
+  },
+  "message": false,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "message: only praise and a question, fields should be empty."
+ },
+ {
+  "id": 1258,
+  "fields": {
+   "event": true,
+   "cause": true,
+   "result": false,
+   "time": true
+  },
+  "message": false,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "result: repeats what John says, it is not something that came of the event. message: only agreement and a general remark, fields should be empty."
+ },
+ {
+  "id": 694,
+  "fields": {
+   "event": false,
+   "cause": true,
+   "result": true,
+   "time": false
+  },
+  "message": false,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "event: Jon had already taken the trip, Gina only approved of it afterwards. time: the day before the message, nothing in the text gives it. message: only encouragement, fields should be empty."
+ },
+ {
+  "id": 366,
+  "fields": {
+   "event": true,
+   "cause": true,
+   "result": false,
+   "time": false
+  },
+  "message": false,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "result: repeats another part of the message, not a consequence. time: the day before the message, not in the text. message: the new fact (she has been trying abstract painting) is not in event, which only says she shared her artistic exploration."
+ },
+ {
+  "id": 1013,
+  "fields": {
+   "event": true,
+   "result": true,
+   "time": false
+  },
+  "message": true,
+  "relations": [
+   true
+  ],
+  "note": "time: he has been blogging since the last chat, not on the day of the message."
+ },
+ {
+  "id": 944,
+  "fields": {
+   "event": true,
+   "cause": true,
+   "result": false,
+   "time": false
+  },
+  "message": true,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "result: wanting to bring the magic home is the reason for making it, not what came of it. time: the day before the message, the text does not say when she painted it."
+ },
+ {
+  "id": 1347,
+  "fields": {
+   "event": true,
+   "cause": true,
+   "result": false,
+   "time": true
+  },
+  "message": false,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "result: repeats what John says, not a consequence. message: event holds only the agreement; the only news (it was a moving experience for all of them) is not in it."
+ },
+ {
+  "id": 225,
+  "fields": {
+   "event": true,
+   "time": true
+  },
+  "message": false,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "message: only praise, fields should be empty."
+ },
+ {
+  "id": 709,
+  "fields": {
+   "event": true,
+   "time": true
+  },
+  "message": false,
+  "relations": [
+   true
+  ],
+  "note": "message: only agreement, fields should be empty."
+ },
+ {
+  "id": 233,
+  "fields": {
+   "event": true,
+   "time": false
+  },
+  "message": true,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "time: the text does not say when she finished the project; this is only the date of the message."
+ },
+ {
+  "id": 1108,
+  "fields": {
+   "who": true,
+   "event": true,
+   "result": true,
+   "time": false
+  },
+  "message": true,
+  "relations": [
+   true,
+   true,
+   true
+  ],
+  "note": "time: the day before the message, the text does not say when the party was."
+ },
+ {
+  "id": 1264,
+  "fields": {
+   "event": false,
+   "cause": false,
+   "result": false,
+   "time": true
+  },
+  "message": false,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "event: 'for her advice' is added, Maria gave approval and told about her own walks. cause: the message does not mention the walks or give them as the reason. result: saying goodbye is not a consequence of the thanks. message: only thanks and goodbye, fields should be empty."
+ },
+ {
+  "id": 606,
+  "fields": {
+   "event": true,
+   "result": false,
+   "time": true
+  },
+  "message": false,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "result: nothing in the text says Jon is motivated by this message. message: only encouragement, fields should be empty."
+ },
+ {
+  "id": 1208,
+  "fields": {
+   "event": true,
+   "cause": true,
+   "result": false,
+   "time": true
+  },
+  "message": false,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "result: repeats the event (praise and thanks), not a consequence. message: only praise and thanks, fields should be empty."
+ },
+ {
+  "id": 1389,
+  "fields": {
+   "who": false,
+   "event": true,
+   "time": false
+  },
+  "message": false,
+  "relations": [
+   true
+  ],
+  "note": "who: Coco is a dog, the field is for people. time: the date of the message; Maria got the puppy two weeks earlier. message: only praise and a question, fields should be empty."
+ },
+ {
+  "id": 115,
+  "fields": {
+   "event": true,
+   "cause": true,
+   "result": false,
+   "time": true
+  },
+  "message": false,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "result: repeats what Melanie says, not a consequence. message: the new fact (a book she read last year reminds her to pursue her dreams) is not in event."
+ },
+ {
+  "id": 48,
+  "fields": {
+   "who": true,
+   "event": true
+  },
+  "message": true,
+  "relations": [
+   true
+  ],
+  "note": ""
+ },
+ {
+  "id": 556,
+  "fields": {
+   "event": true,
+   "cause": true,
+   "result": false,
+   "time": false
+  },
+  "message": false,
+  "relations": [
+   true
+  ],
+  "note": "result: Gina only asks how he is handling it. time: the day before the message, the text does not say when. message: only sympathy and questions, fields should be empty."
+ },
+ {
+  "id": 228,
+  "fields": {
+   "event": true,
+   "result": true
+  },
+  "message": true,
+  "relations": [
+   true
+  ],
+  "note": ""
+ },
+ {
+  "id": 976,
+  "fields": {
+   "who": true,
+   "event": true,
+   "time": false
+  },
+  "message": true,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "time: a general fact about the instructor, this is only the date of the message."
+ },
+ {
+  "id": 592,
+  "fields": {
+   "event": true,
+   "result": false,
+   "time": false
+  },
+  "message": false,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "result: the text does not say how Jon felt after this message. time: the praise is in this message (9 April), not the day before. message: only praise and encouragement, fields should be empty."
+ },
+ {
+  "id": 1251,
+  "fields": {
+   "who": true,
+   "event": true,
+   "cause": true,
+   "result": false,
+   "time": true
+  },
+  "message": false,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "result: repeats the event, not a consequence. message: only praise, fields should be empty."
+ },
+ {
+  "id": 171,
+  "fields": {
+   "event": true,
+   "time": true
+  },
+  "message": false,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "message: only thanks and praise, fields should be empty."
+ },
+ {
+  "id": 660,
+  "fields": {
+   "event": true,
+   "time": false
+  },
+  "message": true,
+  "relations": [
+   true
+  ],
+  "note": "time: the day before the message, and the use is ongoing."
+ },
+ {
+  "id": 75,
+  "fields": {
+   "event": true,
+   "time": false
+  },
+  "message": false,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "time: the congratulation is in this message (27 June), not the day before. message: only congratulation and praise, fields should be empty."
+ },
+ {
+  "id": 971,
+  "fields": {
+   "event": true,
+   "cause": true,
+   "result": false,
+   "time": true
+  },
+  "message": false,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "result: he only agrees to tell her if he needs help, not to seek help; the rest repeats the event. message: only thanks and agreement, fields should be empty."
+ },
+ {
+  "id": 1278,
+  "fields": {
+   "event": true,
+   "cause": true,
+   "result": false,
+   "time": true
+  },
+  "message": false,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "result: 'encouraged' is not said, and it is not a consequence. message: only agreement and encouragement, fields should be empty."
+ },
+ {
+  "id": 929,
+  "fields": {
+   "event": true,
+   "cause": true,
+   "result": false,
+   "time": false
+  },
+  "message": false,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "result: repeats what Maria says, not a consequence. time: the day before the message, not in the text. message: only encouragement and agreement, fields should be empty."
+ },
+ {
+  "id": 271,
+  "fields": {
+   "event": true,
+   "cause": false,
+   "result": true,
+   "time": false
+  },
+  "message": true,
+  "relations": [
+   true,
+   true,
+   true
+  ],
+  "note": "cause: repeats the event instead of saying why it happened. time: the text says last week, not the day before the message."
+ },
+ {
+  "id": 581,
+  "fields": {
+   "event": true,
+   "cause": false,
+   "result": true,
+   "time": false
+  },
+  "message": true,
+  "relations": [
+   true
+  ],
+  "note": "cause: the time spent in the studio is not given as the reason; the reason is his love of dance. time: the day before the message, and it is ongoing."
+ },
+ {
+  "id": 399,
+  "fields": {
+   "event": true,
+   "cause": false
+  },
+  "message": false,
+  "relations": [
+   true
+  ],
+  "note": "cause: the reason given is that nature brings peace and serenity; what helps her reset is only called 'it'. message: only praise and a question, fields should be empty."
+ },
+ {
+  "id": 624,
+  "fields": {
+   "event": true,
+   "time": false
+  },
+  "message": true,
+  "relations": [
+   true
+  ],
+  "note": "time: the day before the message, the text does not say when the interview was."
+ },
+ {
+  "id": 989,
+  "fields": {
+   "event": true,
+   "cause": false,
+   "result": false,
+   "time": true
+  },
+  "message": false,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "cause: she finds the kids' progress inspiring, not the sign. result: 'Keep it up' is another part of the message, not a consequence. message: only praise and encouragement, fields should be empty."
+ },
+ {
+  "id": 297,
+  "fields": {
+   "event": true
+  },
+  "message": true,
+  "relations": [
+   true,
+   true
+  ],
+  "note": ""
+ },
+ {
+  "id": 1252,
+  "fields": {
+   "who": true,
+   "event": true,
+   "cause": false,
+   "result": false,
+   "time": false
+  },
+  "message": true,
+  "relations": [
+   true,
+   true,
+   true
+  ],
+  "note": "cause: the family's motivation is not given as the reason for the trip or for sharing the picture. result: not a consequence of the event. time: the trip was last year and the message is from 5 July; 4 July is in neither."
+ },
+ {
+  "id": 605,
+  "fields": {
+   "event": true,
+   "cause": true,
+   "result": true,
+   "time": true
+  },
+  "message": false,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "message: event holds only the thanks; the main thing (he will keep going and reach his dreams) is not in it."
+ },
+ {
+  "id": 779,
+  "fields": {
+   "event": true,
+   "result": false,
+   "time": false
+  },
+  "message": false,
+  "relations": [
+   true,
+   true
+  ],
+  "note": "result: Gina predicts it will be a go-to spot, it is not recognized as one yet. time: the day before the message; the class was last Friday and the praise is in this message. message: event misses what she tells about herself (dance class with friends last Friday)."
+ },
+ {
+  "id": 84,
+  "fields": {
+   "event": true
+  },
+  "message": false,
+  "relations": [
+   true
+  ],
+  "note": "message: only praise, fields should be empty; the event is Melanie's earlier message."
+ },
+ {
+  "id": 670,
+  "fields": {
+   "event": true,
+   "cause": true,
+   "time": true
+  },
+  "message": false,
+  "relations": [
+   true
+  ],
+  "note": "message: only thanks, fields should be empty."
+ }
+]

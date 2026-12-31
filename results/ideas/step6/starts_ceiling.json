@@ -1,0 +1,370 @@
+{
+ "rules_sha256": "366d6ed4b750749bb0ba5d110befdbd39ed6ee422f6bf53205b85e359fa0f86b",
+ "seed": 1,
+ "all": {
+  "all order questions": {
+   "all": {
+    "questions": 35,
+    "one of the first 3 is about the event": 33
+   },
+   "with a missing right chunk": {
+    "questions": 5,
+    "one of the first 3 is about the event": 5
+   },
+   "ceiling through them": {
+    "reached, per seed": [
+     3
+    ],
+    "reached, mean of the seeds": 3.0,
+    "chunks reached in at least 1 seed": 3,
+    "in at least 2 seeds": 0,
+    "ceiling over all questions": 0.005221932114882507,
+    "ceiling within these questions": 0.05714285714285714
+   },
+   "ceiling through all first 3, same seed": {
+    "reached, per seed": [
+     3
+    ],
+    "reached, mean of the seeds": 3.0,
+    "chunks reached in at least 1 seed": 3,
+    "in at least 2 seeds": 0,
+    "ceiling over all questions": 0.005221932114882507,
+    "ceiling within these questions": 0.05714285714285714
+   }
+  },
+  "Why": {
+   "all": {
+    "questions": 23,
+    "one of the first 3 is about the event": 23
+   },
+   "with a missing right chunk": {
+    "questions": 4,
+    "one of the first 3 is about the event": 4
+   },
+   "ceiling through them": {
+    "reached, per seed": [
+     3
+    ],
+    "reached, mean of the seeds": 3.0,
+    "chunks reached in at least 1 seed": 3,
+    "in at least 2 seeds": 0,
+    "ceiling over all questions": 0.005221932114882507,
+    "ceiling within these questions": 0.08695652173913043
+   },
+   "ceiling through all first 3, same seed": {
+    "reached, per seed": [
+     3
+    ],
+    "reached, mean of the seeds": 3.0,
+    "chunks reached in at least 1 seed": 3,
+    "in at least 2 seeds": 0,
+    "ceiling over all questions": 0.005221932114882507,
+    "ceiling within these questions": 0.08695652173913043
+   }
+  },
+  "Before": {
+   "all": {
+    "questions": 5,
+    "one of the first 3 is about the event": 4
+   },
+   "with a missing right chunk": {
+    "questions": 1,
+    "one of the first 3 is about the event": 1
+   },
+   "ceiling through them": {
+    "reached, per seed": [
+     0
+    ],
+    "reached, mean of the seeds": 0.0,
+    "chunks reached in at least 1 seed": 0,
+    "in at least 2 seeds": 0,
+    "ceiling over all questions": 0.0,
+    "ceiling within these questions": 0.0
+   },
+   "ceiling through all first 3, same seed": {
+    "reached, per seed": [
+     0
+    ],
+    "reached, mean of the seeds": 0.0,
+    "chunks reached in at least 1 seed": 0,
+    "in at least 2 seeds": 0,
+    "ceiling over all questions": 0.0,
+    "ceiling within these questions": 0.0
+   }
+  },
+  "After": {
+   "all": {
+    "questions": 7,
+    "one of the first 3 is about the event": 6
+   },
+   "with a missing right chunk": {
+    "questions": 0,
+    "one of the first 3 is about the event": 0
+   },
+   "ceiling through them": {
+    "reached, per seed": [
+     0
+    ],
+    "reached, mean of the seeds": 0.0,
+    "chunks reached in at least 1 seed": 0,
+    "in at least 2 seeds": 0,
+    "ceiling over all questions": 0.0,
+    "ceiling within these questions": 0.0
+   },
+   "ceiling through all first 3, same seed": {
+    "reached, per seed": [
+     0
+    ],
+    "reached, mean of the seeds": 0.0,
+    "chunks reached in at least 1 seed": 0,
+    "in at least 2 seeds": 0,
+    "ceiling over all questions": 0.0,
+    "ceiling within these questions": 0.0
+   }
+  }
+ },
+ "one right chunk": {
+  "all order questions": {
+   "all": {
+    "questions": 33,
+    "one of the first 3 is about the event": 31
+   },
+   "with a missing right chunk": {
+    "questions": 3,
+    "one of the first 3 is about the event": 3
+   },
+   "ceiling through them": {
+    "reached, per seed": [
+     1
+    ],
+    "reached, mean of the seeds": 1.0,
+    "chunks reached in at least 1 seed": 1,
+    "in at least 2 seeds": 0,
+    "ceiling over all questions": 0.0026109660574412533,
+    "ceiling within these questions": 0.030303030303030304
+   },
+   "ceiling through all first 3, same seed": {
+    "reached, per seed": [
+     1
+    ],
+    "reached, mean of the seeds": 1.0,
+    "chunks reached in at least 1 seed": 1,
+    "in at least 2 seeds": 0,
+    "ceiling over all questions": 0.0026109660574412533,
+    "ceiling within these questions": 0.030303030303030304
+   }
+  },
+  "Why": {
+   "all": {
+    "questions": 21,
+    "one of the first 3 is about the event": 21
+   },
+   "with a missing right chunk": {
+    "questions": 2,
+    "one of the first 3 is about the event": 2
+   },
+   "ceiling through them": {
+    "reached, per seed": [
+     1
+    ],
+    "reached, mean of the seeds": 1.0,
+    "chunks reached in at least 1 seed": 1,
+    "in at least 2 seeds": 0,
+    "ceiling over all questions": 0.0026109660574412533,
+    "ceiling within these questions": 0.047619047619047616
+   },
+   "ceiling through all first 3, same seed": {
+    "reached, per seed": [
+     1
+    ],
+    "reached, mean of the seeds": 1.0,
+    "chunks reached in at least 1 seed": 1,
+    "in at least 2 seeds": 0,
+    "ceiling over all questions": 0.0026109660574412533,
+    "ceiling within these questions": 0.047619047619047616
+   }
+  },
+  "Before": {
+   "all": {
+    "questions": 5,
+    "one of the first 3 is about the event": 4
+   },
+   "with a missing right chunk": {
+    "questions": 1,
+    "one of the first 3 is about the event": 1
+   },
+   "ceiling through them": {
+    "reached, per seed": [
+     0
+    ],
+    "reached, mean of the seeds": 0.0,
+    "chunks reached in at least 1 seed": 0,
+    "in at least 2 seeds": 0,
+    "ceiling over all questions": 0.0,
+    "ceiling within these questions": 0.0
+   },
+   "ceiling through all first 3, same seed": {
+    "reached, per seed": [
+     0
+    ],
+    "reached, mean of the seeds": 0.0,
+    "chunks reached in at least 1 seed": 0,
+    "in at least 2 seeds": 0,
+    "ceiling over all questions": 0.0,
+    "ceiling within these questions": 0.0
+   }
+  },
+  "After": {
+   "all": {
+    "questions": 7,
+    "one of the first 3 is about the event": 6
+   },
+   "with a missing right chunk": {
+    "questions": 0,
+    "one of the first 3 is about the event": 0
+   },
+   "ceiling through them": {
+    "reached, per seed": [
+     0
+    ],
+    "reached, mean of the seeds": 0.0,
+    "chunks reached in at least 1 seed": 0,
+    "in at least 2 seeds": 0,
+    "ceiling over all questions": 0.0,
+    "ceiling within these questions": 0.0
+   },
+   "ceiling through all first 3, same seed": {
+    "reached, per seed": [
+     0
+    ],
+    "reached, mean of the seeds": 0.0,
+    "chunks reached in at least 1 seed": 0,
+    "in at least 2 seeds": 0,
+    "ceiling over all questions": 0.0,
+    "ceiling within these questions": 0.0
+   }
+  }
+ },
+ "two or more": {
+  "all order questions": {
+   "all": {
+    "questions": 2,
+    "one of the first 3 is about the event": 2
+   },
+   "with a missing right chunk": {
+    "questions": 2,
+    "one of the first 3 is about the event": 2
+   },
+   "ceiling through them": {
+    "reached, per seed": [
+     2
+    ],
+    "reached, mean of the seeds": 2.0,
+    "chunks reached in at least 1 seed": 2,
+    "in at least 2 seeds": 0,
+    "ceiling over all questions": 0.0026109660574412533,
+    "ceiling within these questions": 0.5
+   },
+   "ceiling through all first 3, same seed": {
+    "reached, per seed": [
+     2
+    ],
+    "reached, mean of the seeds": 2.0,
+    "chunks reached in at least 1 seed": 2,
+    "in at least 2 seeds": 0,
+    "ceiling over all questions": 0.0026109660574412533,
+    "ceiling within these questions": 0.5
+   }
+  },
+  "Why": {
+   "all": {
+    "questions": 2,
+    "one of the first 3 is about the event": 2
+   },
+   "with a missing right chunk": {
+    "questions": 2,
+    "one of the first 3 is about the event": 2
+   },
+   "ceiling through them": {
+    "reached, per seed": [
+     2
+    ],
+    "reached, mean of the seeds": 2.0,
+    "chunks reached in at least 1 seed": 2,
+    "in at least 2 seeds": 0,
+    "ceiling over all questions": 0.0026109660574412533,
+    "ceiling within these questions": 0.5
+   },
+   "ceiling through all first 3, same seed": {
+    "reached, per seed": [
+     2
+    ],
+    "reached, mean of the seeds": 2.0,
+    "chunks reached in at least 1 seed": 2,
+    "in at least 2 seeds": 0,
+    "ceiling over all questions": 0.0026109660574412533,
+    "ceiling within these questions": 0.5
+   }
+  },
+  "Before": {
+   "all": {
+    "questions": 0,
+    "one of the first 3 is about the event": 0
+   },
+   "with a missing right chunk": {
+    "questions": 0,
+    "one of the first 3 is about the event": 0
+   },
+   "ceiling through them": {
+    "reached, per seed": [
+     0
+    ],
+    "reached, mean of the seeds": 0.0,
+    "chunks reached in at least 1 seed": 0,
+    "in at least 2 seeds": 0,
+    "ceiling over all questions": 0.0,
+    "ceiling within these questions": 0.0
+   },
+   "ceiling through all first 3, same seed": {
+    "reached, per seed": [
+     0
+    ],
+    "reached, mean of the seeds": 0.0,
+    "chunks reached in at least 1 seed": 0,
+    "in at least 2 seeds": 0,
+    "ceiling over all questions": 0.0,
+    "ceiling within these questions": 0.0
+   }
+  },
+  "After": {
+   "all": {
+    "questions": 0,
+    "one of the first 3 is about the event": 0
+   },
+   "with a missing right chunk": {
+    "questions": 0,
+    "one of the first 3 is about the event": 0
+   },
+   "ceiling through them": {
+    "reached, per seed": [
+     0
+    ],
+    "reached, mean of the seeds": 0.0,
+    "chunks reached in at least 1 seed": 0,
+    "in at least 2 seeds": 0,
+    "ceiling over all questions": 0.0,
+    "ceiling within these questions": 0.0
+   },
+   "ceiling through all first 3, same seed": {
+    "reached, per seed": [
+     0
+    ],
+    "reached, mean of the seeds": 0.0,
+    "chunks reached in at least 1 seed": 0,
+    "in at least 2 seeds": 0,
+    "ceiling over all questions": 0.0,
+    "ceiling within these questions": 0.0
+   }
+  }
+ }
+}

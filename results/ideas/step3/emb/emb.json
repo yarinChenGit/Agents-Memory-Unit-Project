@@ -1,0 +1,11 @@
+{
+ "model": "BAAI/bge-large-en-v1.5",
+ "revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
+ "texts_sha256": "5443524248421bb500add6d4f445cd11f12e1dd95bca094f9fff701084948758",
+ "texts": 1910,
+ "done": 1408,
+ "seconds": 123.7,
+ "device": "CPU",
+ "torch": "2.8.0+cpu",
+ "sentence_transformers": "5.1.2"
+}

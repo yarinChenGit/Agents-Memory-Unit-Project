@@ -1,0 +1,86 @@
+{
+ "per_conversation": {
+  "unit_with_50_equals_saved_top20": 1149,
+  "lists": 1149,
+  "questions_content_changed": {
+   "per_seed": [
+    348,
+    357,
+    357
+   ],
+   "any_seed": 373
+  },
+  "questions_only_order_changed": {
+   "per_seed": [
+    16,
+    8,
+    9
+   ],
+   "any_seed": 25
+  },
+  "questions_nothing_changed": {
+   "per_seed": [
+    19,
+    18,
+    17
+   ],
+   "any_seed": 30
+  },
+  "recall@20": {
+   "50": 0.8155787641427327,
+   "100": 0.7987090223382652
+  },
+  "100_vs_50": {
+   "gain": -0.016869741804467653,
+   "ci": [
+    -0.03546562228024369,
+    0.0011894400928343487
+   ],
+   "p": 0.0715928407159284,
+   "questions_better": 17,
+   "questions_worse": 28
+  }
+ },
+ "pooled": {
+  "unit_with_50_equals_saved_top20": 1149,
+  "lists": 1149,
+  "questions_content_changed": {
+   "per_seed": [
+    360,
+    366,
+    359
+   ],
+   "any_seed": 374
+  },
+  "questions_only_order_changed": {
+   "per_seed": [
+    7,
+    7,
+    7
+   ],
+   "any_seed": 15
+  },
+  "questions_nothing_changed": {
+   "per_seed": [
+    16,
+    10,
+    17
+   ],
+   "any_seed": 23
+  },
+  "recall@20": {
+   "50": 0.7927328111401218,
+   "100": 0.7712068465332174
+  },
+  "100_vs_50": {
+   "gain": -0.021525964606904556,
+   "ci": [
+    -0.04042682042355672,
+    -0.003524078909196416
+   ],
+   "p": 0.0225977402259774,
+   "questions_better": 13,
+   "questions_worse": 30
+  }
+ }
+}

@@ -577,6 +577,6 @@ Sources: `docs/SNN_UNIQUE.md`, `docs/NIGHT_EXPERIMENTS_RESULTS.md`, `results/snn
 - Time: 25 s of writing for 60 chunks, 7 min 14 s with setup.
 - **This says nothing about retrieval.** No real question was used, nothing was scored, the SNN learned nothing.
 
-By the rule the prompt may be improved once. Version 2 of the prompt and rule was frozen before a second pilot (`colab_genq/FROZEN_2.json`); a second fail ends the experiment. **The second pilot has not run yet:** Colab gave no free GPU on 24 December.
+By the rule the prompt may be improved once. Version 2 of the prompt and rule was frozen before a second pilot (`colab_genq/FROZEN_2.json`); a second fail ends the experiment. **The second pilot ran on 24 December (Colab) and failed too:** 28 of 30 were answered by their chunk, but 11 were vague and at most 8 were allowed. The experiment ends (`docs/GENERATED_QUESTIONS_PILOT2.md`).
 
 Sources: `docs/GENERATED_QUESTIONS_PILOT.md`, `docs/REVIEW_GENERATED_QUESTIONS_PILOT.md`, `colab_genq/out/`.

@@ -1,0 +1,292 @@
+[
+ {
+  "id": 598,
+  "fields": {
+   "event": true
+  },
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 1368,
+  "fields": {},
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 962,
+  "fields": {},
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 954,
+  "fields": {
+   "event": true
+  },
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 155,
+  "fields": {
+   "event": true
+  },
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 1019,
+  "fields": {
+   "event": true
+  },
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 508,
+  "fields": {
+   "event": true
+  },
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 1072,
+  "fields": {},
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 1419,
+  "fields": {
+   "event": true
+  },
+  "message": false,
+  "note": "message: the main news (the mentored students are doing great, real improvement in confidence and skills, the answer to Maria's question) is missing; the event holds only the side story of the essay."
+ },
+ {
+  "id": 623,
+  "fields": {
+   "event": true
+  },
+  "message": false,
+  "note": "message: Jon says he is sure that following his dreams will pay off; the event leaves the dreams out and turns it into a general belief about taking risks."
+ },
+ {
+  "id": 579,
+  "fields": {},
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 1351,
+  "fields": {
+   "event": true
+  },
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 66,
+  "fields": {},
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 882,
+  "fields": {
+   "event": true,
+   "who": true
+  },
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 1086,
+  "fields": {},
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 476,
+  "fields": {},
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 1421,
+  "fields": {},
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 931,
+  "fields": {
+   "event": true,
+   "who": true
+  },
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 9,
+  "fields": {},
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 564,
+  "fields": {
+   "event": true
+  },
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 376,
+  "fields": {
+   "event": true
+  },
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 968,
+  "fields": {},
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 702,
+  "fields": {},
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 1201,
+  "fields": {
+   "event": true,
+   "who": true
+  },
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 369,
+  "fields": {
+   "event": true
+  },
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 1426,
+  "fields": {},
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 436,
+  "fields": {},
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 315,
+  "fields": {},
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 838,
+  "fields": {
+   "event": false
+  },
+  "message": false,
+  "note": "event: 'we' is John and his own group; Maria is the one asking about his projects, so 'John and Maria are brainstorming' is wrong. message: wrong for the same reason."
+ },
+ {
+  "id": 1199,
+  "fields": {
+   "event": true
+  },
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 166,
+  "fields": {
+   "event": true,
+   "who": true
+  },
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 1182,
+  "fields": {
+   "event": true
+  },
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 750,
+  "fields": {},
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 639,
+  "fields": {
+   "event": false
+  },
+  "message": false,
+  "note": "event: taken from Jon's previous message, not from this one. message: Gina only praises the whiteboard and asks a question, so the fields should be empty."
+ },
+ {
+  "id": 5,
+  "fields": {
+   "event": false
+  },
+  "message": false,
+  "note": "event: Caroline found the group, not Melanie, and it is not a group 'for transgender stories'. message: only praise and a question, so the fields should be empty."
+ },
+ {
+  "id": 278,
+  "fields": {},
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 1442,
+  "fields": {
+   "event": true
+  },
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 340,
+  "fields": {
+   "event": true
+  },
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 146,
+  "fields": {
+   "event": true
+  },
+  "message": true,
+  "note": ""
+ },
+ {
+  "id": 911,
+  "fields": {},
+  "message": true,
+  "note": ""
+ }
+]

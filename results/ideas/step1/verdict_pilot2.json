@@ -1,0 +1,180 @@
+{
+ "step": "pilot2",
+ "passed": false,
+ "fields supported": 44,
+ "fields filled": 52,
+ "share": 0.8461538461538461,
+ "needed": "90% of the fields and 32 of 40 messages",
+ "messages right": 33,
+ "by field (supported, filled)": {
+  "who": [
+   4,
+   4
+  ],
+  "event": [
+   30,
+   30
+  ],
+  "cause": [
+   3,
+   7
+  ],
+  "result": [
+   4,
+   6
+  ],
+  "time": [
+   3,
+   5
+  ]
+ },
+ "relations (supported, all), reported only": [
+  26,
+  26
+ ],
+ "prompt_sha256": "488cc8174d921ee45cc521b28f72867f5a6508a443743d3848b10a3231914202",
+ "answers_sha256": "dda8f44a76359263067fb80cc024e49b69322a8dd314efc12d4af05464e08a62",
+ "wrong": [
+  {
+   "id": 1340,
+   "fields": {
+    "event": true,
+    "cause": false
+   },
+   "message": true,
+   "relations": [
+    true
+   ],
+   "note": "cause: 'it's been tough' is set against her motivation ('but'), it is not the reason for it."
+  },
+  {
+   "id": 1227,
+   "fields": {
+    "event": true
+   },
+   "message": false,
+   "relations": [],
+   "note": "message: only a question/request that tells nothing new about anybody; fields should be empty."
+  },
+  {
+   "id": 720,
+   "fields": {
+    "event": true,
+    "result": false,
+    "time": false
+   },
+   "message": true,
+   "relations": [
+    true
+   ],
+   "note": "result: staying determined is said against 'it's been tough', not as a result of the networking events. time: 'yesterday' from 21 June 2023 is 2023-06-20, not 2023-06-02."
+  },
+  {
+   "id": 493,
+   "fields": {
+    "event": true,
+    "cause": false
+   },
+   "message": true,
+   "relations": [],
+   "note": "cause: he thanks Gina, but does not say her praise is why he goes for his dreams."
+  },
+  {
+   "id": 988,
+   "fields": {
+    "event": true
+   },
+   "message": false,
+   "relations": [],
+   "note": "message: the main thing told is what the sign says ('Always look on the bright side of life'); event leaves it out."
+  },
+  {
+   "id": 586,
+   "fields": {
+    "event": true
+   },
+   "message": false,
+   "relations": [],
+   "note": "message: only praise and encouragement; fields should be empty."
+  },
+  {
+   "id": 1021,
+   "fields": {
+    "who": true,
+    "event": true,
+    "cause": false,
+    "result": true,
+    "time": false
+   },
+   "message": true,
+   "relations": [
+    true,
+    true
+   ],
+   "note": "cause: he says it was great to connect and swap ideas, not that this was why they went. time: 'last month' from 18 April 2023 is 2023-03, not 2023-04."
+  },
+  {
+   "id": 389,
+   "fields": {
+    "event": true
+   },
+   "message": false,
+   "relations": [],
+   "note": "message: only agrees with Melanie in general words; tells nothing new about anybody; fields should be empty."
+  },
+  {
+   "id": 847,
+   "fields": {
+    "event": true
+   },
+   "message": false,
+   "relations": [],
+   "note": "message: only a polite reply and agreement that nature is beautiful; fields should be empty."
+  },
+  {
+   "id": 916,
+   "fields": {
+    "event": true,
+    "cause": true,
+    "result": false
+   },
+   "message": true,
+   "relations": [],
+   "note": "result: that the work is rewarding is a general remark, not said to have come from the realization."
+  },
+  {
+   "id": 110,
+   "fields": {
+    "event": true,
+    "cause": false,
+    "result": true
+   },
+   "message": true,
+   "relations": [
+    true,
+    true
+   ],
+   "note": "cause: she does not say that having supporters is why she wants to help; the reason near it is that there is still progress to be made."
+  },
+  {
+   "id": 276,
+   "fields": {
+    "event": true
+   },
+   "message": false,
+   "relations": [
+    true
+   ],
+   "note": "message: only praise and a question; the finished painting is news from Caroline's previous message; fields should be empty."
+  },
+  {
+   "id": 1193,
+   "fields": {
+    "event": true
+   },
+   "message": false,
+   "relations": [],
+   "note": "message: only agrees with John in general words about balance; tells nothing new about anybody; fields should be empty."
+  }
+ ]
+}

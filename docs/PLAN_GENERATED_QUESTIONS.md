@@ -1,6 +1,6 @@
 # Plan: train the SNN on questions an LLM writes for each chunk
 
-*24 December 2026. **Approved by the user**, with system 5, Qwen3-8B-AWQ and three Colab sessions. Version 1 was frozen before the first pilot (copy: `colab_genq/PLAN_frozen_1.md`). **That pilot failed its check** (`docs/GENERATED_QUESTIONS_PILOT.md`). This is version 2, frozen before the second and last pilot (hash in `colab_genq/FROZEN_2.json`). It has the user's additions to sections 4 and 5 and the five changes of the rule's reviewer (`docs/REVIEW_GENERATED_QUESTIONS_RULE.md`), all made before any real question was used. Results go to other files; this file is not edited any more.*
+*24 December 2026. **Approved by the user**, with system 5, Qwen3-8B-AWQ and three Colab sessions. Version 1 was frozen before the first pilot (copy: `colab_genq/PLAN_frozen_1.md`). **That pilot failed its check** (`docs/GENERATED_QUESTIONS_PILOT.md`). This is version 2, frozen before the second and last pilot (hash in `colab_genq/FROZEN_2.json`). It has the user's additions to sections 4 and 5 and the five changes of the rule's reviewer (`docs/REVIEW_GENERATED_QUESTIONS_RULE.md`), all made before any real question was used. Results go to other files. After the freeze only section 12 (the machine) was added. The exact frozen text is `colab_genq/PLAN_frozen_2.md`; the hash in `FROZEN_2.json` belongs to that copy.*
 
 ## 1. Idea
 
@@ -164,6 +164,19 @@ The first pilot showed that it runs on a free T4 (188 tokens per second). The LL
 
 1. This plan and the rule, with system 5.
 2. The LLM (downloaded on Colab only) and three Colab sessions: pilot, full run with embeddings, gte_mb scores. **After the pilot everything stops until the user has seen it.**
+
+## 12. Machine of the second pilot (24 December, after the freeze)
+
+**It ran once, on Colab (Tesla T4), 24 December, 13:00, as the frozen plan says.** So nothing changed against sections 1-11.
+
+Colab had refused a free GPU four times that morning. With the user's approval, the Technion Lambda cluster was prepared as a second path (`lambda_genq/`): the same frozen files, model revision, checks and rule, on an RTX 2080 Ti (11 GB). A lock (`lambda_genq/claim_pilot2.py`) made sure that only one machine could start. Colab gave a GPU first. The Lambda setup job (377924, no GPU) was cancelled before it had finished; no pilot ran there.
+
+| | first pilot | second pilot |
+|---|---|---|
+| machine | Colab, Tesla T4 | Colab, Tesla T4 |
+| vLLM, torch, transformers | 0.35.0, 2.14.0, 5.24.1 | the same |
+| Python | not recorded | 3.13.18 |
+| all packages | not recorded | `colab_genq/out/installed_colab.txt` |
 
 ## Sources
 - LLM cards: [Qwen3-8B-AWQ](https://huggingface.co/Qwen/Qwen3-8B-AWQ), [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B), [Qwen3.5-9B](https://huggingface.co/Qwen/Qwen3.5-9B), [Qwen3-4B](https://huggingface.co/Qwen/Qwen3-4B).

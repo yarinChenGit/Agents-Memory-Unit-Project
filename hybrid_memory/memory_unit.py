@@ -73,13 +73,16 @@ class MemoryResult:
 
 class MemoryUnit:
     def __init__(self, folder, dim=1024, source_root=".", embed_fn=None, reranker="gte_mb",
-                 snn_params=None, bm25_params=None, n_each=100, rerank_depth=None,
+                 snn_params=None, bm25_params=None, n_each=50, rerank_depth=None,
                  rrf_weights=None, reward_params=None, seed=1, learning=False, teacher_depth=30):
         """folder: where memory.sqlite (and saved state) live.
         embed_fn(texts, is_query) -> float32 array, needed only by ingest_file and
         by query() without an embedding.
         reranker: "gte_mb" (default), "minilm" (the old system: MiniLM and its
         reward rule), None = no reranking, or an object with TextReranker's score().
+        n_each: how many chunks each of the three searches gives to the merge.
+        50 is better than 100 on LoCoMo (docs/ideas/RESULT_0.md); 100 stays an
+        option for large document collections. A saved folder keeps its own value.
         rerank_depth: how much of the merged list is reranked, and so the most
         hits a query can return; None = 20 for gte_mb, 100 otherwise.
         learning: True = every query also teaches the SNN (more pairs to score).

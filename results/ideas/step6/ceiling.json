@@ -1,0 +1,3836 @@
+{
+ "rules_sha256": "366d6ed4b750749bb0ba5d110befdbd39ed6ee422f6bf53205b85e359fa0f86b",
+ "decision": "NOT TESTABLE (ceiling below 0.02 over all questions, at least 0.05 within the order questions)",
+ "order questions": 35,
+ "missing right chunks among them": 5,
+ "ceiling over all 383 questions": 0.005221932114882507,
+ "ceiling within the order questions": 0.05714285714285714,
+ "limits": {
+  "order questions": 30,
+  "over all": 0.02,
+  "within": 0.05
+ },
+ "links (between sessions: for each seed)": {
+  "conv1": {
+   "chunks": 419,
+   "sessions": 19,
+   "between sessions": [
+    397,
+    399,
+    400
+   ],
+   "within a session": 1810
+  },
+  "conv2": {
+   "chunks": 369,
+   "sessions": 19,
+   "between sessions": [
+    355,
+    354,
+    349
+   ],
+   "within a session": 1560
+  },
+  "conv3": {
+   "chunks": 663,
+   "sessions": 32,
+   "between sessions": [
+    644,
+    639,
+    641
+   ],
+   "within a session": 2835
+  }
+ },
+ "ceilings": {
+  "all": {
+   "all order questions": {
+    "questions": 35,
+    "right chunks": 37,
+    "missing right chunks": 5,
+    "missing, per seed": [
+     5,
+     5,
+     5
+    ],
+    "questions with a missing right chunk": 5,
+    "any link": {
+     "reached, per seed": [
+      3,
+      3,
+      3
+     ],
+     "reached, mean of the seeds": 3.0,
+     "chunks reached in at least 1 seed": 3,
+     "in at least 2 seeds": 3,
+     "ceiling over all questions": 0.005221932114882507,
+     "ceiling within these questions": 0.05714285714285714
+    },
+    "within a session": {
+     "reached, per seed": [
+      2,
+      2,
+      2
+     ],
+     "reached, mean of the seeds": 2.0,
+     "chunks reached in at least 1 seed": 2,
+     "in at least 2 seeds": 2,
+     "ceiling over all questions": 0.0039164490861618795,
+     "ceiling within these questions": 0.04285714285714286
+    },
+    "between sessions": {
+     "reached, per seed": [
+      1,
+      1,
+      1
+     ],
+     "reached, mean of the seeds": 1.0,
+     "chunks reached in at least 1 seed": 1,
+     "in at least 2 seeds": 1,
+     "ceiling over all questions": 0.0013054830287206266,
+     "ceiling within these questions": 0.014285714285714285
+    },
+    "only through starting chunks that are right chunks": {
+     "reached, per seed": [
+      1,
+      1,
+      0
+     ],
+     "reached, mean of the seeds": 0.6666666666666666,
+     "chunks reached in at least 1 seed": 1,
+     "in at least 2 seeds": 1,
+     "ceiling over all questions": 0.0008703220191470844,
+     "ceiling within these questions": 0.009523809523809523
+    },
+    "perfect starting chunks (the other right chunks)": {
+     "questions with two or more right chunks": 2,
+     "missing right chunks": 2,
+     "any link": {
+      "reached, per seed": [
+       1,
+       1,
+       1
+      ],
+      "reached, mean of the seeds": 1.0,
+      "chunks reached in at least 1 seed": 1,
+      "in at least 2 seeds": 1,
+      "ceiling over all questions": 0.0013054830287206266,
+      "ceiling within these questions": 0.25
+     },
+     "within a session": {
+      "reached, per seed": [
+       1,
+       1,
+       1
+      ],
+      "reached, mean of the seeds": 1.0,
+      "chunks reached in at least 1 seed": 1,
+      "in at least 2 seeds": 1,
+      "ceiling over all questions": 0.0013054830287206266,
+      "ceiling within these questions": 0.25
+     },
+     "between sessions": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     }
+    }
+   },
+   "Why": {
+    "questions": 23,
+    "right chunks": 25,
+    "missing right chunks": 4,
+    "missing, per seed": [
+     4,
+     4,
+     4
+    ],
+    "questions with a missing right chunk": 4,
+    "any link": {
+     "reached, per seed": [
+      3,
+      3,
+      3
+     ],
+     "reached, mean of the seeds": 3.0,
+     "chunks reached in at least 1 seed": 3,
+     "in at least 2 seeds": 3,
+     "ceiling over all questions": 0.005221932114882507,
+     "ceiling within these questions": 0.08695652173913043
+    },
+    "within a session": {
+     "reached, per seed": [
+      2,
+      2,
+      2
+     ],
+     "reached, mean of the seeds": 2.0,
+     "chunks reached in at least 1 seed": 2,
+     "in at least 2 seeds": 2,
+     "ceiling over all questions": 0.0039164490861618795,
+     "ceiling within these questions": 0.06521739130434782
+    },
+    "between sessions": {
+     "reached, per seed": [
+      1,
+      1,
+      1
+     ],
+     "reached, mean of the seeds": 1.0,
+     "chunks reached in at least 1 seed": 1,
+     "in at least 2 seeds": 1,
+     "ceiling over all questions": 0.0013054830287206266,
+     "ceiling within these questions": 0.021739130434782608
+    },
+    "only through starting chunks that are right chunks": {
+     "reached, per seed": [
+      1,
+      1,
+      0
+     ],
+     "reached, mean of the seeds": 0.6666666666666666,
+     "chunks reached in at least 1 seed": 1,
+     "in at least 2 seeds": 1,
+     "ceiling over all questions": 0.0008703220191470844,
+     "ceiling within these questions": 0.014492753623188404
+    },
+    "perfect starting chunks (the other right chunks)": {
+     "questions with two or more right chunks": 2,
+     "missing right chunks": 2,
+     "any link": {
+      "reached, per seed": [
+       1,
+       1,
+       1
+      ],
+      "reached, mean of the seeds": 1.0,
+      "chunks reached in at least 1 seed": 1,
+      "in at least 2 seeds": 1,
+      "ceiling over all questions": 0.0013054830287206266,
+      "ceiling within these questions": 0.25
+     },
+     "within a session": {
+      "reached, per seed": [
+       1,
+       1,
+       1
+      ],
+      "reached, mean of the seeds": 1.0,
+      "chunks reached in at least 1 seed": 1,
+      "in at least 2 seeds": 1,
+      "ceiling over all questions": 0.0013054830287206266,
+      "ceiling within these questions": 0.25
+     },
+     "between sessions": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     }
+    }
+   },
+   "Before": {
+    "questions": 5,
+    "right chunks": 5,
+    "missing right chunks": 1,
+    "missing, per seed": [
+     1,
+     1,
+     1
+    ],
+    "questions with a missing right chunk": 1,
+    "any link": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "within a session": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "between sessions": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "only through starting chunks that are right chunks": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "perfect starting chunks (the other right chunks)": {
+     "questions with two or more right chunks": 0,
+     "missing right chunks": 0,
+     "any link": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     },
+     "within a session": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     },
+     "between sessions": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     }
+    }
+   },
+   "After": {
+    "questions": 7,
+    "right chunks": 7,
+    "missing right chunks": 0,
+    "missing, per seed": [
+     0,
+     0,
+     0
+    ],
+    "questions with a missing right chunk": 0,
+    "any link": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "within a session": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "between sessions": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "only through starting chunks that are right chunks": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "perfect starting chunks (the other right chunks)": {
+     "questions with two or more right chunks": 0,
+     "missing right chunks": 0,
+     "any link": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     },
+     "within a session": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     },
+     "between sessions": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     }
+    }
+   }
+  },
+  "one right chunk": {
+   "all order questions": {
+    "questions": 33,
+    "right chunks": 33,
+    "missing right chunks": 3,
+    "missing, per seed": [
+     3,
+     3,
+     3
+    ],
+    "questions with a missing right chunk": 3,
+    "any link": {
+     "reached, per seed": [
+      1,
+      1,
+      1
+     ],
+     "reached, mean of the seeds": 1.0,
+     "chunks reached in at least 1 seed": 1,
+     "in at least 2 seeds": 1,
+     "ceiling over all questions": 0.0026109660574412533,
+     "ceiling within these questions": 0.030303030303030304
+    },
+    "within a session": {
+     "reached, per seed": [
+      1,
+      1,
+      1
+     ],
+     "reached, mean of the seeds": 1.0,
+     "chunks reached in at least 1 seed": 1,
+     "in at least 2 seeds": 1,
+     "ceiling over all questions": 0.0026109660574412533,
+     "ceiling within these questions": 0.030303030303030304
+    },
+    "between sessions": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "only through starting chunks that are right chunks": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "perfect starting chunks (the other right chunks)": {
+     "questions with two or more right chunks": 0,
+     "missing right chunks": 0,
+     "any link": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     },
+     "within a session": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     },
+     "between sessions": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     }
+    }
+   },
+   "Why": {
+    "questions": 21,
+    "right chunks": 21,
+    "missing right chunks": 2,
+    "missing, per seed": [
+     2,
+     2,
+     2
+    ],
+    "questions with a missing right chunk": 2,
+    "any link": {
+     "reached, per seed": [
+      1,
+      1,
+      1
+     ],
+     "reached, mean of the seeds": 1.0,
+     "chunks reached in at least 1 seed": 1,
+     "in at least 2 seeds": 1,
+     "ceiling over all questions": 0.0026109660574412533,
+     "ceiling within these questions": 0.047619047619047616
+    },
+    "within a session": {
+     "reached, per seed": [
+      1,
+      1,
+      1
+     ],
+     "reached, mean of the seeds": 1.0,
+     "chunks reached in at least 1 seed": 1,
+     "in at least 2 seeds": 1,
+     "ceiling over all questions": 0.0026109660574412533,
+     "ceiling within these questions": 0.047619047619047616
+    },
+    "between sessions": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "only through starting chunks that are right chunks": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "perfect starting chunks (the other right chunks)": {
+     "questions with two or more right chunks": 0,
+     "missing right chunks": 0,
+     "any link": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     },
+     "within a session": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     },
+     "between sessions": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     }
+    }
+   },
+   "Before": {
+    "questions": 5,
+    "right chunks": 5,
+    "missing right chunks": 1,
+    "missing, per seed": [
+     1,
+     1,
+     1
+    ],
+    "questions with a missing right chunk": 1,
+    "any link": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "within a session": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "between sessions": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "only through starting chunks that are right chunks": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "perfect starting chunks (the other right chunks)": {
+     "questions with two or more right chunks": 0,
+     "missing right chunks": 0,
+     "any link": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     },
+     "within a session": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     },
+     "between sessions": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     }
+    }
+   },
+   "After": {
+    "questions": 7,
+    "right chunks": 7,
+    "missing right chunks": 0,
+    "missing, per seed": [
+     0,
+     0,
+     0
+    ],
+    "questions with a missing right chunk": 0,
+    "any link": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "within a session": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "between sessions": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "only through starting chunks that are right chunks": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "perfect starting chunks (the other right chunks)": {
+     "questions with two or more right chunks": 0,
+     "missing right chunks": 0,
+     "any link": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     },
+     "within a session": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     },
+     "between sessions": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     }
+    }
+   }
+  },
+  "two or more": {
+   "all order questions": {
+    "questions": 2,
+    "right chunks": 4,
+    "missing right chunks": 2,
+    "missing, per seed": [
+     2,
+     2,
+     2
+    ],
+    "questions with a missing right chunk": 2,
+    "any link": {
+     "reached, per seed": [
+      2,
+      2,
+      2
+     ],
+     "reached, mean of the seeds": 2.0,
+     "chunks reached in at least 1 seed": 2,
+     "in at least 2 seeds": 2,
+     "ceiling over all questions": 0.0026109660574412533,
+     "ceiling within these questions": 0.5
+    },
+    "within a session": {
+     "reached, per seed": [
+      1,
+      1,
+      1
+     ],
+     "reached, mean of the seeds": 1.0,
+     "chunks reached in at least 1 seed": 1,
+     "in at least 2 seeds": 1,
+     "ceiling over all questions": 0.0013054830287206266,
+     "ceiling within these questions": 0.25
+    },
+    "between sessions": {
+     "reached, per seed": [
+      1,
+      1,
+      1
+     ],
+     "reached, mean of the seeds": 1.0,
+     "chunks reached in at least 1 seed": 1,
+     "in at least 2 seeds": 1,
+     "ceiling over all questions": 0.0013054830287206266,
+     "ceiling within these questions": 0.25
+    },
+    "only through starting chunks that are right chunks": {
+     "reached, per seed": [
+      1,
+      1,
+      0
+     ],
+     "reached, mean of the seeds": 0.6666666666666666,
+     "chunks reached in at least 1 seed": 1,
+     "in at least 2 seeds": 1,
+     "ceiling over all questions": 0.0008703220191470844,
+     "ceiling within these questions": 0.16666666666666666
+    },
+    "perfect starting chunks (the other right chunks)": {
+     "questions with two or more right chunks": 2,
+     "missing right chunks": 2,
+     "any link": {
+      "reached, per seed": [
+       1,
+       1,
+       1
+      ],
+      "reached, mean of the seeds": 1.0,
+      "chunks reached in at least 1 seed": 1,
+      "in at least 2 seeds": 1,
+      "ceiling over all questions": 0.0013054830287206266,
+      "ceiling within these questions": 0.25
+     },
+     "within a session": {
+      "reached, per seed": [
+       1,
+       1,
+       1
+      ],
+      "reached, mean of the seeds": 1.0,
+      "chunks reached in at least 1 seed": 1,
+      "in at least 2 seeds": 1,
+      "ceiling over all questions": 0.0013054830287206266,
+      "ceiling within these questions": 0.25
+     },
+     "between sessions": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     }
+    }
+   },
+   "Why": {
+    "questions": 2,
+    "right chunks": 4,
+    "missing right chunks": 2,
+    "missing, per seed": [
+     2,
+     2,
+     2
+    ],
+    "questions with a missing right chunk": 2,
+    "any link": {
+     "reached, per seed": [
+      2,
+      2,
+      2
+     ],
+     "reached, mean of the seeds": 2.0,
+     "chunks reached in at least 1 seed": 2,
+     "in at least 2 seeds": 2,
+     "ceiling over all questions": 0.0026109660574412533,
+     "ceiling within these questions": 0.5
+    },
+    "within a session": {
+     "reached, per seed": [
+      1,
+      1,
+      1
+     ],
+     "reached, mean of the seeds": 1.0,
+     "chunks reached in at least 1 seed": 1,
+     "in at least 2 seeds": 1,
+     "ceiling over all questions": 0.0013054830287206266,
+     "ceiling within these questions": 0.25
+    },
+    "between sessions": {
+     "reached, per seed": [
+      1,
+      1,
+      1
+     ],
+     "reached, mean of the seeds": 1.0,
+     "chunks reached in at least 1 seed": 1,
+     "in at least 2 seeds": 1,
+     "ceiling over all questions": 0.0013054830287206266,
+     "ceiling within these questions": 0.25
+    },
+    "only through starting chunks that are right chunks": {
+     "reached, per seed": [
+      1,
+      1,
+      0
+     ],
+     "reached, mean of the seeds": 0.6666666666666666,
+     "chunks reached in at least 1 seed": 1,
+     "in at least 2 seeds": 1,
+     "ceiling over all questions": 0.0008703220191470844,
+     "ceiling within these questions": 0.16666666666666666
+    },
+    "perfect starting chunks (the other right chunks)": {
+     "questions with two or more right chunks": 2,
+     "missing right chunks": 2,
+     "any link": {
+      "reached, per seed": [
+       1,
+       1,
+       1
+      ],
+      "reached, mean of the seeds": 1.0,
+      "chunks reached in at least 1 seed": 1,
+      "in at least 2 seeds": 1,
+      "ceiling over all questions": 0.0013054830287206266,
+      "ceiling within these questions": 0.25
+     },
+     "within a session": {
+      "reached, per seed": [
+       1,
+       1,
+       1
+      ],
+      "reached, mean of the seeds": 1.0,
+      "chunks reached in at least 1 seed": 1,
+      "in at least 2 seeds": 1,
+      "ceiling over all questions": 0.0013054830287206266,
+      "ceiling within these questions": 0.25
+     },
+     "between sessions": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     }
+    }
+   },
+   "Before": {
+    "questions": 0,
+    "right chunks": 0,
+    "missing right chunks": 0,
+    "missing, per seed": [
+     0,
+     0,
+     0
+    ],
+    "questions with a missing right chunk": 0,
+    "any link": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "within a session": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "between sessions": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "only through starting chunks that are right chunks": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "perfect starting chunks (the other right chunks)": {
+     "questions with two or more right chunks": 0,
+     "missing right chunks": 0,
+     "any link": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     },
+     "within a session": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     },
+     "between sessions": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     }
+    }
+   },
+   "After": {
+    "questions": 0,
+    "right chunks": 0,
+    "missing right chunks": 0,
+    "missing, per seed": [
+     0,
+     0,
+     0
+    ],
+    "questions with a missing right chunk": 0,
+    "any link": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "within a session": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "between sessions": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "only through starting chunks that are right chunks": {
+     "reached, per seed": [
+      0,
+      0,
+      0
+     ],
+     "reached, mean of the seeds": 0.0,
+     "chunks reached in at least 1 seed": 0,
+     "in at least 2 seeds": 0,
+     "ceiling over all questions": 0.0,
+     "ceiling within these questions": 0.0
+    },
+    "perfect starting chunks (the other right chunks)": {
+     "questions with two or more right chunks": 0,
+     "missing right chunks": 0,
+     "any link": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     },
+     "within a session": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     },
+     "between sessions": {
+      "reached, per seed": [
+       0,
+       0,
+       0
+      ],
+      "reached, mean of the seeds": 0.0,
+      "chunks reached in at least 1 seed": 0,
+      "in at least 2 seeds": 0,
+      "ceiling over all questions": 0.0,
+      "ceiling within these questions": 0.0
+     }
+    }
+   }
+  }
+ },
+ "one of the first 3 chunks is a right chunk": {
+  "all": {
+   "all order questions": {
+    "all": {
+     "questions": 35,
+     "per seed": [
+      20,
+      24,
+      22
+     ],
+     "share, mean of the seeds": 0.6285714285714286
+    },
+    "with a missing right chunk": {
+     "questions": 5,
+     "per seed": [
+      1,
+      1,
+      0
+     ],
+     "share, mean of the seeds": 0.13333333333333333
+    }
+   },
+   "Why": {
+    "all": {
+     "questions": 23,
+     "per seed": [
+      14,
+      16,
+      14
+     ],
+     "share, mean of the seeds": 0.6376811594202898
+    },
+    "with a missing right chunk": {
+     "questions": 4,
+     "per seed": [
+      1,
+      1,
+      0
+     ],
+     "share, mean of the seeds": 0.16666666666666666
+    }
+   },
+   "Before": {
+    "all": {
+     "questions": 5,
+     "per seed": [
+      3,
+      4,
+      4
+     ],
+     "share, mean of the seeds": 0.7333333333333333
+    },
+    "with a missing right chunk": {
+     "questions": 1,
+     "per seed": [
+      0,
+      0,
+      0
+     ],
+     "share, mean of the seeds": 0.0
+    }
+   },
+   "After": {
+    "all": {
+     "questions": 7,
+     "per seed": [
+      3,
+      4,
+      4
+     ],
+     "share, mean of the seeds": 0.5238095238095238
+    },
+    "with a missing right chunk": {
+     "questions": 0,
+     "per seed": [
+      0,
+      0,
+      0
+     ],
+     "share, mean of the seeds": null
+    }
+   }
+  },
+  "one right chunk": {
+   "all order questions": {
+    "all": {
+     "questions": 33,
+     "per seed": [
+      19,
+      23,
+      22
+     ],
+     "share, mean of the seeds": 0.6464646464646464
+    },
+    "with a missing right chunk": {
+     "questions": 3,
+     "per seed": [
+      0,
+      0,
+      0
+     ],
+     "share, mean of the seeds": 0.0
+    }
+   },
+   "Why": {
+    "all": {
+     "questions": 21,
+     "per seed": [
+      13,
+      15,
+      14
+     ],
+     "share, mean of the seeds": 0.6666666666666666
+    },
+    "with a missing right chunk": {
+     "questions": 2,
+     "per seed": [
+      0,
+      0,
+      0
+     ],
+     "share, mean of the seeds": 0.0
+    }
+   },
+   "Before": {
+    "all": {
+     "questions": 5,
+     "per seed": [
+      3,
+      4,
+      4
+     ],
+     "share, mean of the seeds": 0.7333333333333333
+    },
+    "with a missing right chunk": {
+     "questions": 1,
+     "per seed": [
+      0,
+      0,
+      0
+     ],
+     "share, mean of the seeds": 0.0
+    }
+   },
+   "After": {
+    "all": {
+     "questions": 7,
+     "per seed": [
+      3,
+      4,
+      4
+     ],
+     "share, mean of the seeds": 0.5238095238095238
+    },
+    "with a missing right chunk": {
+     "questions": 0,
+     "per seed": [
+      0,
+      0,
+      0
+     ],
+     "share, mean of the seeds": null
+    }
+   }
+  },
+  "two or more": {
+   "all order questions": {
+    "all": {
+     "questions": 2,
+     "per seed": [
+      1,
+      1,
+      0
+     ],
+     "share, mean of the seeds": 0.3333333333333333
+    },
+    "with a missing right chunk": {
+     "questions": 2,
+     "per seed": [
+      1,
+      1,
+      0
+     ],
+     "share, mean of the seeds": 0.3333333333333333
+    }
+   },
+   "Why": {
+    "all": {
+     "questions": 2,
+     "per seed": [
+      1,
+      1,
+      0
+     ],
+     "share, mean of the seeds": 0.3333333333333333
+    },
+    "with a missing right chunk": {
+     "questions": 2,
+     "per seed": [
+      1,
+      1,
+      0
+     ],
+     "share, mean of the seeds": 0.3333333333333333
+    }
+   },
+   "Before": {
+    "all": {
+     "questions": 0,
+     "per seed": [
+      0,
+      0,
+      0
+     ],
+     "share, mean of the seeds": null
+    },
+    "with a missing right chunk": {
+     "questions": 0,
+     "per seed": [
+      0,
+      0,
+      0
+     ],
+     "share, mean of the seeds": null
+    }
+   },
+   "After": {
+    "all": {
+     "questions": 0,
+     "per seed": [
+      0,
+      0,
+      0
+     ],
+     "share, mean of the seeds": null
+    },
+    "with a missing right chunk": {
+     "questions": 0,
+     "per seed": [
+      0,
+      0,
+      0
+     ],
+     "share, mean of the seeds": null
+    }
+   }
+  }
+ },
+ "luck (20 random wrong chunks for each missing right chunk)": {
+  "all": {
+   "all order questions": {
+    "any link": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 15,
+      "reached": 9,
+      "part": 0.6
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 300,
+      "reached": 5,
+      "part": 0.016666666666666666
+     }
+    },
+    "within a session": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 15,
+      "reached": 6,
+      "part": 0.4
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 300,
+      "reached": 5,
+      "part": 0.016666666666666666
+     }
+    },
+    "between sessions": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 15,
+      "reached": 3,
+      "part": 0.2
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 300,
+      "reached": 0,
+      "part": 0.0
+     }
+    }
+   },
+   "Why": {
+    "any link": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 12,
+      "reached": 9,
+      "part": 0.75
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 240,
+      "reached": 5,
+      "part": 0.020833333333333332
+     }
+    },
+    "within a session": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 12,
+      "reached": 6,
+      "part": 0.5
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 240,
+      "reached": 5,
+      "part": 0.020833333333333332
+     }
+    },
+    "between sessions": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 12,
+      "reached": 3,
+      "part": 0.25
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 240,
+      "reached": 0,
+      "part": 0.0
+     }
+    }
+   },
+   "Before": {
+    "any link": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 3,
+      "reached": 0,
+      "part": 0.0
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 60,
+      "reached": 0,
+      "part": 0.0
+     }
+    },
+    "within a session": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 3,
+      "reached": 0,
+      "part": 0.0
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 60,
+      "reached": 0,
+      "part": 0.0
+     }
+    },
+    "between sessions": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 3,
+      "reached": 0,
+      "part": 0.0
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 60,
+      "reached": 0,
+      "part": 0.0
+     }
+    }
+   },
+   "After": {
+    "any link": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 0,
+      "reached": 0,
+      "part": null
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 0,
+      "reached": 0,
+      "part": null
+     }
+    },
+    "within a session": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 0,
+      "reached": 0,
+      "part": null
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 0,
+      "reached": 0,
+      "part": null
+     }
+    },
+    "between sessions": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 0,
+      "reached": 0,
+      "part": null
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 0,
+      "reached": 0,
+      "part": null
+     }
+    }
+   }
+  },
+  "one right chunk": {
+   "all order questions": {
+    "any link": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 9,
+      "reached": 3,
+      "part": 0.3333333333333333
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 180,
+      "reached": 5,
+      "part": 0.027777777777777776
+     }
+    },
+    "within a session": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 9,
+      "reached": 3,
+      "part": 0.3333333333333333
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 180,
+      "reached": 5,
+      "part": 0.027777777777777776
+     }
+    },
+    "between sessions": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 9,
+      "reached": 0,
+      "part": 0.0
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 180,
+      "reached": 0,
+      "part": 0.0
+     }
+    }
+   },
+   "Why": {
+    "any link": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 6,
+      "reached": 3,
+      "part": 0.5
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 120,
+      "reached": 5,
+      "part": 0.041666666666666664
+     }
+    },
+    "within a session": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 6,
+      "reached": 3,
+      "part": 0.5
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 120,
+      "reached": 5,
+      "part": 0.041666666666666664
+     }
+    },
+    "between sessions": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 6,
+      "reached": 0,
+      "part": 0.0
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 120,
+      "reached": 0,
+      "part": 0.0
+     }
+    }
+   },
+   "Before": {
+    "any link": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 3,
+      "reached": 0,
+      "part": 0.0
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 60,
+      "reached": 0,
+      "part": 0.0
+     }
+    },
+    "within a session": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 3,
+      "reached": 0,
+      "part": 0.0
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 60,
+      "reached": 0,
+      "part": 0.0
+     }
+    },
+    "between sessions": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 3,
+      "reached": 0,
+      "part": 0.0
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 60,
+      "reached": 0,
+      "part": 0.0
+     }
+    }
+   },
+   "After": {
+    "any link": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 0,
+      "reached": 0,
+      "part": null
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 0,
+      "reached": 0,
+      "part": null
+     }
+    },
+    "within a session": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 0,
+      "reached": 0,
+      "part": null
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 0,
+      "reached": 0,
+      "part": null
+     }
+    },
+    "between sessions": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 0,
+      "reached": 0,
+      "part": null
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 0,
+      "reached": 0,
+      "part": null
+     }
+    }
+   }
+  },
+  "two or more": {
+   "all order questions": {
+    "any link": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 6,
+      "reached": 6,
+      "part": 1.0
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 120,
+      "reached": 0,
+      "part": 0.0
+     }
+    },
+    "within a session": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 6,
+      "reached": 3,
+      "part": 0.5
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 120,
+      "reached": 0,
+      "part": 0.0
+     }
+    },
+    "between sessions": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 6,
+      "reached": 3,
+      "part": 0.5
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 120,
+      "reached": 0,
+      "part": 0.0
+     }
+    }
+   },
+   "Why": {
+    "any link": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 6,
+      "reached": 6,
+      "part": 1.0
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 120,
+      "reached": 0,
+      "part": 0.0
+     }
+    },
+    "within a session": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 6,
+      "reached": 3,
+      "part": 0.5
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 120,
+      "reached": 0,
+      "part": 0.0
+     }
+    },
+    "between sessions": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 6,
+      "reached": 3,
+      "part": 0.5
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 120,
+      "reached": 0,
+      "part": 0.0
+     }
+    }
+   },
+   "Before": {
+    "any link": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 0,
+      "reached": 0,
+      "part": null
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 0,
+      "reached": 0,
+      "part": null
+     }
+    },
+    "within a session": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 0,
+      "reached": 0,
+      "part": null
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 0,
+      "reached": 0,
+      "part": null
+     }
+    },
+    "between sessions": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 0,
+      "reached": 0,
+      "part": null
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 0,
+      "reached": 0,
+      "part": null
+     }
+    }
+   },
+   "After": {
+    "any link": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 0,
+      "reached": 0,
+      "part": null
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 0,
+      "reached": 0,
+      "part": null
+     }
+    },
+    "within a session": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 0,
+      "reached": 0,
+      "part": null
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 0,
+      "reached": 0,
+      "part": null
+     }
+    },
+    "between sessions": {
+     "missing right chunks": {
+      "pairs (chunk, seed)": 0,
+      "reached": 0,
+      "part": null
+     },
+     "random wrong chunks": {
+      "pairs (chunk, seed)": 0,
+      "reached": 0,
+      "part": null
+     }
+    }
+   }
+  }
+ },
+ "direction": {
+  "all": {
+   "all order questions": {
+    "within 5 turns": {
+     "seed 1": {
+      "right chunks": 17,
+      "expected": 5,
+      "opposite": 7,
+      "both alike": 1,
+      "no link": 4,
+      "p": 0.7744140625,
+      "pairs": {
+       "expected": 11,
+       "opposite": 10,
+       "p, too small": 1.0
+      }
+     },
+     "seed 2": {
+      "right chunks": 13,
+      "expected": 4,
+      "opposite": 6,
+      "both alike": 0,
+      "no link": 3,
+      "p": 0.75390625,
+      "pairs": {
+       "expected": 8,
+       "opposite": 9,
+       "p, too small": 1.0
+      }
+     },
+     "seed 3": {
+      "right chunks": 15,
+      "expected": 5,
+      "opposite": 7,
+      "both alike": 0,
+      "no link": 3,
+      "p": 0.7744140625,
+      "pairs": {
+       "expected": 7,
+       "opposite": 10,
+       "p, too small": 0.629058837890625
+      }
+     }
+    },
+    "through links between sessions": {
+     "seed 1": {
+      "right chunks": 17,
+      "expected": 1,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 16,
+      "p": 1.0,
+      "pairs": {
+       "expected": 1,
+       "opposite": 0,
+       "p, too small": 1.0
+      }
+     },
+     "seed 2": {
+      "right chunks": 13,
+      "expected": 2,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 11,
+      "p": 0.5,
+      "pairs": {
+       "expected": 2,
+       "opposite": 0,
+       "p, too small": 0.5
+      }
+     },
+     "seed 3": {
+      "right chunks": 15,
+      "expected": 2,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 13,
+      "p": 0.5,
+      "pairs": {
+       "expected": 2,
+       "opposite": 0,
+       "p, too small": 0.5
+      }
+     }
+    },
+    "whole conversation": {
+     "seed 1": {
+      "right chunks": 17,
+      "expected": 10,
+      "opposite": 7,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.629058837890625,
+      "pairs": {
+       "expected": 28,
+       "opposite": 23,
+       "p, too small": 0.5758493477318467
+      }
+     },
+     "seed 2": {
+      "right chunks": 13,
+      "expected": 7,
+      "opposite": 6,
+      "both alike": 0,
+      "no link": 0,
+      "p": 1.0,
+      "pairs": {
+       "expected": 21,
+       "opposite": 18,
+       "p, too small": 0.7492586247608418
+      }
+     },
+     "seed 3": {
+      "right chunks": 15,
+      "expected": 7,
+      "opposite": 8,
+      "both alike": 0,
+      "no link": 0,
+      "p": 1.0,
+      "pairs": {
+       "expected": 24,
+       "opposite": 21,
+       "p, too small": 0.765991824244793
+      }
+     }
+    }
+   },
+   "Why": {
+    "within 5 turns": {
+     "seed 1": {
+      "right chunks": 11,
+      "expected": 2,
+      "opposite": 6,
+      "both alike": 1,
+      "no link": 2,
+      "p": 0.2890625,
+      "pairs": {
+       "expected": 5,
+       "opposite": 9,
+       "p, too small": 0.4239501953125
+      }
+     },
+     "seed 2": {
+      "right chunks": 9,
+      "expected": 2,
+      "opposite": 5,
+      "both alike": 0,
+      "no link": 2,
+      "p": 0.453125,
+      "pairs": {
+       "expected": 4,
+       "opposite": 7,
+       "p, too small": 0.548828125
+      }
+     },
+     "seed 3": {
+      "right chunks": 11,
+      "expected": 3,
+      "opposite": 6,
+      "both alike": 0,
+      "no link": 2,
+      "p": 0.5078125,
+      "pairs": {
+       "expected": 3,
+       "opposite": 8,
+       "p, too small": 0.2265625
+      }
+     }
+    },
+    "through links between sessions": {
+     "seed 1": {
+      "right chunks": 11,
+      "expected": 1,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 10,
+      "p": 1.0,
+      "pairs": {
+       "expected": 1,
+       "opposite": 0,
+       "p, too small": 1.0
+      }
+     },
+     "seed 2": {
+      "right chunks": 9,
+      "expected": 2,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 7,
+      "p": 0.5,
+      "pairs": {
+       "expected": 2,
+       "opposite": 0,
+       "p, too small": 0.5
+      }
+     },
+     "seed 3": {
+      "right chunks": 11,
+      "expected": 2,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 9,
+      "p": 0.5,
+      "pairs": {
+       "expected": 2,
+       "opposite": 0,
+       "p, too small": 0.5
+      }
+     }
+    },
+    "whole conversation": {
+     "seed 1": {
+      "right chunks": 11,
+      "expected": 5,
+      "opposite": 6,
+      "both alike": 0,
+      "no link": 0,
+      "p": 1.0,
+      "pairs": {
+       "expected": 16,
+       "opposite": 17,
+       "p, too small": 1.0
+      }
+     },
+     "seed 2": {
+      "right chunks": 9,
+      "expected": 4,
+      "opposite": 5,
+      "both alike": 0,
+      "no link": 0,
+      "p": 1.0,
+      "pairs": {
+       "expected": 13,
+       "opposite": 14,
+       "p, too small": 1.0
+      }
+     },
+     "seed 3": {
+      "right chunks": 11,
+      "expected": 4,
+      "opposite": 7,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.548828125,
+      "pairs": {
+       "expected": 16,
+       "opposite": 17,
+       "p, too small": 1.0
+      }
+     }
+    }
+   },
+   "Before": {
+    "within 5 turns": {
+     "seed 1": {
+      "right chunks": 2,
+      "expected": 0,
+      "opposite": 1,
+      "both alike": 0,
+      "no link": 1,
+      "p": 1.0,
+      "pairs": {
+       "expected": 0,
+       "opposite": 1,
+       "p, too small": 1.0
+      }
+     },
+     "seed 2": {
+      "right chunks": 1,
+      "expected": 0,
+      "opposite": 1,
+      "both alike": 0,
+      "no link": 0,
+      "p": 1.0,
+      "pairs": {
+       "expected": 0,
+       "opposite": 2,
+       "p, too small": 0.5
+      }
+     },
+     "seed 3": {
+      "right chunks": 1,
+      "expected": 0,
+      "opposite": 1,
+      "both alike": 0,
+      "no link": 0,
+      "p": 1.0,
+      "pairs": {
+       "expected": 0,
+       "opposite": 2,
+       "p, too small": 0.5
+      }
+     }
+    },
+    "through links between sessions": {
+     "seed 1": {
+      "right chunks": 2,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 2,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     },
+     "seed 2": {
+      "right chunks": 1,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 1,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     },
+     "seed 3": {
+      "right chunks": 1,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 1,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     }
+    },
+    "whole conversation": {
+     "seed 1": {
+      "right chunks": 2,
+      "expected": 1,
+      "opposite": 1,
+      "both alike": 0,
+      "no link": 0,
+      "p": 1.0,
+      "pairs": {
+       "expected": 2,
+       "opposite": 4,
+       "p, too small": 0.6875
+      }
+     },
+     "seed 2": {
+      "right chunks": 1,
+      "expected": 0,
+      "opposite": 1,
+      "both alike": 0,
+      "no link": 0,
+      "p": 1.0,
+      "pairs": {
+       "expected": 1,
+       "opposite": 2,
+       "p, too small": 1.0
+      }
+     },
+     "seed 3": {
+      "right chunks": 1,
+      "expected": 0,
+      "opposite": 1,
+      "both alike": 0,
+      "no link": 0,
+      "p": 1.0,
+      "pairs": {
+       "expected": 1,
+       "opposite": 2,
+       "p, too small": 1.0
+      }
+     }
+    }
+   },
+   "After": {
+    "within 5 turns": {
+     "seed 1": {
+      "right chunks": 4,
+      "expected": 3,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 1,
+      "p": 0.25,
+      "pairs": {
+       "expected": 6,
+       "opposite": 0,
+       "p, too small": 0.03125
+      }
+     },
+     "seed 2": {
+      "right chunks": 3,
+      "expected": 2,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 1,
+      "p": 0.5,
+      "pairs": {
+       "expected": 4,
+       "opposite": 0,
+       "p, too small": 0.125
+      }
+     },
+     "seed 3": {
+      "right chunks": 3,
+      "expected": 2,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 1,
+      "p": 0.5,
+      "pairs": {
+       "expected": 4,
+       "opposite": 0,
+       "p, too small": 0.125
+      }
+     }
+    },
+    "through links between sessions": {
+     "seed 1": {
+      "right chunks": 4,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 4,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     },
+     "seed 2": {
+      "right chunks": 3,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 3,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     },
+     "seed 3": {
+      "right chunks": 3,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 3,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     }
+    },
+    "whole conversation": {
+     "seed 1": {
+      "right chunks": 4,
+      "expected": 4,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.125,
+      "pairs": {
+       "expected": 10,
+       "opposite": 2,
+       "p, too small": 0.03857421875
+      }
+     },
+     "seed 2": {
+      "right chunks": 3,
+      "expected": 3,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.25,
+      "pairs": {
+       "expected": 7,
+       "opposite": 2,
+       "p, too small": 0.1796875
+      }
+     },
+     "seed 3": {
+      "right chunks": 3,
+      "expected": 3,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.25,
+      "pairs": {
+       "expected": 7,
+       "opposite": 2,
+       "p, too small": 0.1796875
+      }
+     }
+    }
+   },
+   "None": {
+    "within 5 turns": {
+     "seed 1": {
+      "right chunks": 278,
+      "expected": 58,
+      "opposite": 36,
+      "both alike": 3,
+      "no link": 181,
+      "p": 0.029766410087911824,
+      "pairs": {
+       "expected": 89,
+       "opposite": 43,
+       "p, too small": 7.692358488697466e-05
+      }
+     },
+     "seed 2": {
+      "right chunks": 282,
+      "expected": 60,
+      "opposite": 33,
+      "both alike": 4,
+      "no link": 185,
+      "p": 0.006695018134217244,
+      "pairs": {
+       "expected": 91,
+       "opposite": 40,
+       "p, too small": 9.795729150815366e-06
+      }
+     },
+     "seed 3": {
+      "right chunks": 281,
+      "expected": 62,
+      "opposite": 34,
+      "both alike": 2,
+      "no link": 183,
+      "p": 0.005572997762164588,
+      "pairs": {
+       "expected": 91,
+       "opposite": 43,
+       "p, too small": 4.111304765431354e-05
+      }
+     }
+    },
+    "through links between sessions": {
+     "seed 1": {
+      "right chunks": 278,
+      "expected": 5,
+      "opposite": 5,
+      "both alike": 0,
+      "no link": 268,
+      "p": 1.0,
+      "pairs": {
+       "expected": 7,
+       "opposite": 5,
+       "p, too small": 0.7744140625
+      }
+     },
+     "seed 2": {
+      "right chunks": 282,
+      "expected": 6,
+      "opposite": 6,
+      "both alike": 0,
+      "no link": 270,
+      "p": 1.0,
+      "pairs": {
+       "expected": 7,
+       "opposite": 6,
+       "p, too small": 1.0
+      }
+     },
+     "seed 3": {
+      "right chunks": 281,
+      "expected": 5,
+      "opposite": 3,
+      "both alike": 0,
+      "no link": 273,
+      "p": 0.7265625,
+      "pairs": {
+       "expected": 6,
+       "opposite": 3,
+       "p, too small": 0.5078125
+      }
+     }
+    },
+    "whole conversation": {
+     "seed 1": {
+      "right chunks": 278,
+      "expected": 138,
+      "opposite": 140,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.952189078777629,
+      "pairs": {
+       "expected": 416,
+       "opposite": 418,
+       "p, too small": 0.97237979790215
+      }
+     },
+     "seed 2": {
+      "right chunks": 282,
+      "expected": 130,
+      "opposite": 152,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.21102973229099006,
+      "pairs": {
+       "expected": 393,
+       "opposite": 453,
+       "p, too small": 0.042449634253819986
+      }
+     },
+     "seed 3": {
+      "right chunks": 281,
+      "expected": 134,
+      "opposite": 147,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.47414240606861213,
+      "pairs": {
+       "expected": 414,
+       "opposite": 429,
+       "p, too small": 0.6297001405713769
+      }
+     }
+    }
+   }
+  },
+  "one right chunk": {
+   "all order questions": {
+    "within 5 turns": {
+     "seed 1": {
+      "right chunks": 14,
+      "expected": 4,
+      "opposite": 7,
+      "both alike": 1,
+      "no link": 2,
+      "p": 0.548828125,
+      "pairs": {
+       "expected": 9,
+       "opposite": 10,
+       "p, too small": 1.0
+      }
+     },
+     "seed 2": {
+      "right chunks": 10,
+      "expected": 3,
+      "opposite": 6,
+      "both alike": 0,
+      "no link": 1,
+      "p": 0.5078125,
+      "pairs": {
+       "expected": 6,
+       "opposite": 9,
+       "p, too small": 0.6072387695312499
+      }
+     },
+     "seed 3": {
+      "right chunks": 11,
+      "expected": 3,
+      "opposite": 7,
+      "both alike": 0,
+      "no link": 1,
+      "p": 0.34375,
+      "pairs": {
+       "expected": 5,
+       "opposite": 10,
+       "p, too small": 0.30175781249999994
+      }
+     }
+    },
+    "through links between sessions": {
+     "seed 1": {
+      "right chunks": 14,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 14,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     },
+     "seed 2": {
+      "right chunks": 10,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 10,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     },
+     "seed 3": {
+      "right chunks": 11,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 11,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     }
+    },
+    "whole conversation": {
+     "seed 1": {
+      "right chunks": 14,
+      "expected": 7,
+      "opposite": 7,
+      "both alike": 0,
+      "no link": 0,
+      "p": 1.0,
+      "pairs": {
+       "expected": 20,
+       "opposite": 22,
+       "p, too small": 0.8776143287523154
+      }
+     },
+     "seed 2": {
+      "right chunks": 10,
+      "expected": 4,
+      "opposite": 6,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.75390625,
+      "pairs": {
+       "expected": 13,
+       "opposite": 17,
+       "p, too small": 0.5846647117286922
+      }
+     },
+     "seed 3": {
+      "right chunks": 11,
+      "expected": 3,
+      "opposite": 8,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.2265625,
+      "pairs": {
+       "expected": 13,
+       "opposite": 20,
+       "p, too small": 0.296206368599087
+      }
+     }
+    }
+   },
+   "Why": {
+    "within 5 turns": {
+     "seed 1": {
+      "right chunks": 8,
+      "expected": 1,
+      "opposite": 6,
+      "both alike": 1,
+      "no link": 0,
+      "p": 0.125,
+      "pairs": {
+       "expected": 3,
+       "opposite": 9,
+       "p, too small": 0.14599609375
+      }
+     },
+     "seed 2": {
+      "right chunks": 6,
+      "expected": 1,
+      "opposite": 5,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.21875,
+      "pairs": {
+       "expected": 2,
+       "opposite": 7,
+       "p, too small": 0.1796875
+      }
+     },
+     "seed 3": {
+      "right chunks": 7,
+      "expected": 1,
+      "opposite": 6,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.125,
+      "pairs": {
+       "expected": 1,
+       "opposite": 8,
+       "p, too small": 0.0390625
+      }
+     }
+    },
+    "through links between sessions": {
+     "seed 1": {
+      "right chunks": 8,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 8,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     },
+     "seed 2": {
+      "right chunks": 6,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 6,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     },
+     "seed 3": {
+      "right chunks": 7,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 7,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     }
+    },
+    "whole conversation": {
+     "seed 1": {
+      "right chunks": 8,
+      "expected": 2,
+      "opposite": 6,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.2890625,
+      "pairs": {
+       "expected": 8,
+       "opposite": 16,
+       "p, too small": 0.15158963203430176
+      }
+     },
+     "seed 2": {
+      "right chunks": 6,
+      "expected": 1,
+      "opposite": 5,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.21875,
+      "pairs": {
+       "expected": 5,
+       "opposite": 13,
+       "p, too small": 0.09625244140625
+      }
+     },
+     "seed 3": {
+      "right chunks": 7,
+      "expected": 0,
+      "opposite": 7,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.015625,
+      "pairs": {
+       "expected": 5,
+       "opposite": 16,
+       "p, too small": 0.02660369873046875
+      }
+     }
+    }
+   },
+   "Before": {
+    "within 5 turns": {
+     "seed 1": {
+      "right chunks": 2,
+      "expected": 0,
+      "opposite": 1,
+      "both alike": 0,
+      "no link": 1,
+      "p": 1.0,
+      "pairs": {
+       "expected": 0,
+       "opposite": 1,
+       "p, too small": 1.0
+      }
+     },
+     "seed 2": {
+      "right chunks": 1,
+      "expected": 0,
+      "opposite": 1,
+      "both alike": 0,
+      "no link": 0,
+      "p": 1.0,
+      "pairs": {
+       "expected": 0,
+       "opposite": 2,
+       "p, too small": 0.5
+      }
+     },
+     "seed 3": {
+      "right chunks": 1,
+      "expected": 0,
+      "opposite": 1,
+      "both alike": 0,
+      "no link": 0,
+      "p": 1.0,
+      "pairs": {
+       "expected": 0,
+       "opposite": 2,
+       "p, too small": 0.5
+      }
+     }
+    },
+    "through links between sessions": {
+     "seed 1": {
+      "right chunks": 2,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 2,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     },
+     "seed 2": {
+      "right chunks": 1,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 1,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     },
+     "seed 3": {
+      "right chunks": 1,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 1,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     }
+    },
+    "whole conversation": {
+     "seed 1": {
+      "right chunks": 2,
+      "expected": 1,
+      "opposite": 1,
+      "both alike": 0,
+      "no link": 0,
+      "p": 1.0,
+      "pairs": {
+       "expected": 2,
+       "opposite": 4,
+       "p, too small": 0.6875
+      }
+     },
+     "seed 2": {
+      "right chunks": 1,
+      "expected": 0,
+      "opposite": 1,
+      "both alike": 0,
+      "no link": 0,
+      "p": 1.0,
+      "pairs": {
+       "expected": 1,
+       "opposite": 2,
+       "p, too small": 1.0
+      }
+     },
+     "seed 3": {
+      "right chunks": 1,
+      "expected": 0,
+      "opposite": 1,
+      "both alike": 0,
+      "no link": 0,
+      "p": 1.0,
+      "pairs": {
+       "expected": 1,
+       "opposite": 2,
+       "p, too small": 1.0
+      }
+     }
+    }
+   },
+   "After": {
+    "within 5 turns": {
+     "seed 1": {
+      "right chunks": 4,
+      "expected": 3,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 1,
+      "p": 0.25,
+      "pairs": {
+       "expected": 6,
+       "opposite": 0,
+       "p, too small": 0.03125
+      }
+     },
+     "seed 2": {
+      "right chunks": 3,
+      "expected": 2,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 1,
+      "p": 0.5,
+      "pairs": {
+       "expected": 4,
+       "opposite": 0,
+       "p, too small": 0.125
+      }
+     },
+     "seed 3": {
+      "right chunks": 3,
+      "expected": 2,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 1,
+      "p": 0.5,
+      "pairs": {
+       "expected": 4,
+       "opposite": 0,
+       "p, too small": 0.125
+      }
+     }
+    },
+    "through links between sessions": {
+     "seed 1": {
+      "right chunks": 4,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 4,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     },
+     "seed 2": {
+      "right chunks": 3,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 3,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     },
+     "seed 3": {
+      "right chunks": 3,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 3,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     }
+    },
+    "whole conversation": {
+     "seed 1": {
+      "right chunks": 4,
+      "expected": 4,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.125,
+      "pairs": {
+       "expected": 10,
+       "opposite": 2,
+       "p, too small": 0.03857421875
+      }
+     },
+     "seed 2": {
+      "right chunks": 3,
+      "expected": 3,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.25,
+      "pairs": {
+       "expected": 7,
+       "opposite": 2,
+       "p, too small": 0.1796875
+      }
+     },
+     "seed 3": {
+      "right chunks": 3,
+      "expected": 3,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.25,
+      "pairs": {
+       "expected": 7,
+       "opposite": 2,
+       "p, too small": 0.1796875
+      }
+     }
+    }
+   },
+   "None": {
+    "within 5 turns": {
+     "seed 1": {
+      "right chunks": 109,
+      "expected": 42,
+      "opposite": 16,
+      "both alike": 3,
+      "no link": 48,
+      "p": 0.0008617822405421265,
+      "pairs": {
+       "expected": 68,
+       "opposite": 20,
+       "p, too small": 2.770265657008098e-07
+      }
+     },
+     "seed 2": {
+      "right chunks": 111,
+      "expected": 42,
+      "opposite": 17,
+      "both alike": 4,
+      "no link": 48,
+      "p": 0.0015471669302425245,
+      "pairs": {
+       "expected": 68,
+       "opposite": 22,
+       "p, too small": 1.249258128763103e-06
+      }
+     },
+     "seed 3": {
+      "right chunks": 110,
+      "expected": 43,
+      "opposite": 15,
+      "both alike": 2,
+      "no link": 50,
+      "p": 0.000306947015546566,
+      "pairs": {
+       "expected": 67,
+       "opposite": 21,
+       "p, too small": 9.203075999074402e-07
+      }
+     }
+    },
+    "through links between sessions": {
+     "seed 1": {
+      "right chunks": 109,
+      "expected": 2,
+      "opposite": 2,
+      "both alike": 0,
+      "no link": 105,
+      "p": 1.0,
+      "pairs": {
+       "expected": 3,
+       "opposite": 2,
+       "p, too small": 1.0
+      }
+     },
+     "seed 2": {
+      "right chunks": 111,
+      "expected": 0,
+      "opposite": 1,
+      "both alike": 0,
+      "no link": 110,
+      "p": 1.0,
+      "pairs": {
+       "expected": 0,
+       "opposite": 1,
+       "p, too small": 1.0
+      }
+     },
+     "seed 3": {
+      "right chunks": 110,
+      "expected": 1,
+      "opposite": 1,
+      "both alike": 0,
+      "no link": 108,
+      "p": 1.0,
+      "pairs": {
+       "expected": 2,
+       "opposite": 1,
+       "p, too small": 1.0
+      }
+     }
+    },
+    "whole conversation": {
+     "seed 1": {
+      "right chunks": 109,
+      "expected": 68,
+      "opposite": 41,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.012403637243329971,
+      "pairs": {
+       "expected": 203,
+       "opposite": 124,
+       "p, too small": 1.4697617404915762e-05
+      }
+     },
+     "seed 2": {
+      "right chunks": 111,
+      "expected": 68,
+      "opposite": 43,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.022297954801947985,
+      "pairs": {
+       "expected": 201,
+       "opposite": 132,
+       "p, too small": 0.00018506422807778038
+      }
+     },
+     "seed 3": {
+      "right chunks": 110,
+      "expected": 67,
+      "opposite": 43,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.027850888125662096,
+      "pairs": {
+       "expected": 205,
+       "opposite": 125,
+       "p, too small": 1.2487560329362498e-05
+      }
+     }
+    }
+   }
+  },
+  "two or more": {
+   "all order questions": {
+    "within 5 turns": {
+     "seed 1": {
+      "right chunks": 3,
+      "expected": 1,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 2,
+      "p": 1.0,
+      "pairs": {
+       "expected": 2,
+       "opposite": 0,
+       "p, too small": 0.5
+      }
+     },
+     "seed 2": {
+      "right chunks": 3,
+      "expected": 1,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 2,
+      "p": 1.0,
+      "pairs": {
+       "expected": 2,
+       "opposite": 0,
+       "p, too small": 0.5
+      }
+     },
+     "seed 3": {
+      "right chunks": 4,
+      "expected": 2,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 2,
+      "p": 0.5,
+      "pairs": {
+       "expected": 2,
+       "opposite": 0,
+       "p, too small": 0.5
+      }
+     }
+    },
+    "through links between sessions": {
+     "seed 1": {
+      "right chunks": 3,
+      "expected": 1,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 2,
+      "p": 1.0,
+      "pairs": {
+       "expected": 1,
+       "opposite": 0,
+       "p, too small": 1.0
+      }
+     },
+     "seed 2": {
+      "right chunks": 3,
+      "expected": 2,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 1,
+      "p": 0.5,
+      "pairs": {
+       "expected": 2,
+       "opposite": 0,
+       "p, too small": 0.5
+      }
+     },
+     "seed 3": {
+      "right chunks": 4,
+      "expected": 2,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 2,
+      "p": 0.5,
+      "pairs": {
+       "expected": 2,
+       "opposite": 0,
+       "p, too small": 0.5
+      }
+     }
+    },
+    "whole conversation": {
+     "seed 1": {
+      "right chunks": 3,
+      "expected": 3,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.25,
+      "pairs": {
+       "expected": 8,
+       "opposite": 1,
+       "p, too small": 0.0390625
+      }
+     },
+     "seed 2": {
+      "right chunks": 3,
+      "expected": 3,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.25,
+      "pairs": {
+       "expected": 8,
+       "opposite": 1,
+       "p, too small": 0.0390625
+      }
+     },
+     "seed 3": {
+      "right chunks": 4,
+      "expected": 4,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.125,
+      "pairs": {
+       "expected": 11,
+       "opposite": 1,
+       "p, too small": 0.00634765625
+      }
+     }
+    }
+   },
+   "Why": {
+    "within 5 turns": {
+     "seed 1": {
+      "right chunks": 3,
+      "expected": 1,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 2,
+      "p": 1.0,
+      "pairs": {
+       "expected": 2,
+       "opposite": 0,
+       "p, too small": 0.5
+      }
+     },
+     "seed 2": {
+      "right chunks": 3,
+      "expected": 1,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 2,
+      "p": 1.0,
+      "pairs": {
+       "expected": 2,
+       "opposite": 0,
+       "p, too small": 0.5
+      }
+     },
+     "seed 3": {
+      "right chunks": 4,
+      "expected": 2,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 2,
+      "p": 0.5,
+      "pairs": {
+       "expected": 2,
+       "opposite": 0,
+       "p, too small": 0.5
+      }
+     }
+    },
+    "through links between sessions": {
+     "seed 1": {
+      "right chunks": 3,
+      "expected": 1,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 2,
+      "p": 1.0,
+      "pairs": {
+       "expected": 1,
+       "opposite": 0,
+       "p, too small": 1.0
+      }
+     },
+     "seed 2": {
+      "right chunks": 3,
+      "expected": 2,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 1,
+      "p": 0.5,
+      "pairs": {
+       "expected": 2,
+       "opposite": 0,
+       "p, too small": 0.5
+      }
+     },
+     "seed 3": {
+      "right chunks": 4,
+      "expected": 2,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 2,
+      "p": 0.5,
+      "pairs": {
+       "expected": 2,
+       "opposite": 0,
+       "p, too small": 0.5
+      }
+     }
+    },
+    "whole conversation": {
+     "seed 1": {
+      "right chunks": 3,
+      "expected": 3,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.25,
+      "pairs": {
+       "expected": 8,
+       "opposite": 1,
+       "p, too small": 0.0390625
+      }
+     },
+     "seed 2": {
+      "right chunks": 3,
+      "expected": 3,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.25,
+      "pairs": {
+       "expected": 8,
+       "opposite": 1,
+       "p, too small": 0.0390625
+      }
+     },
+     "seed 3": {
+      "right chunks": 4,
+      "expected": 4,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.125,
+      "pairs": {
+       "expected": 11,
+       "opposite": 1,
+       "p, too small": 0.00634765625
+      }
+     }
+    }
+   },
+   "Before": {
+    "within 5 turns": {
+     "seed 1": {
+      "right chunks": 0,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     },
+     "seed 2": {
+      "right chunks": 0,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     },
+     "seed 3": {
+      "right chunks": 0,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     }
+    },
+    "through links between sessions": {
+     "seed 1": {
+      "right chunks": 0,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     },
+     "seed 2": {
+      "right chunks": 0,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     },
+     "seed 3": {
+      "right chunks": 0,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     }
+    },
+    "whole conversation": {
+     "seed 1": {
+      "right chunks": 0,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     },
+     "seed 2": {
+      "right chunks": 0,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     },
+     "seed 3": {
+      "right chunks": 0,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     }
+    }
+   },
+   "After": {
+    "within 5 turns": {
+     "seed 1": {
+      "right chunks": 0,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     },
+     "seed 2": {
+      "right chunks": 0,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     },
+     "seed 3": {
+      "right chunks": 0,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     }
+    },
+    "through links between sessions": {
+     "seed 1": {
+      "right chunks": 0,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     },
+     "seed 2": {
+      "right chunks": 0,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     },
+     "seed 3": {
+      "right chunks": 0,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     }
+    },
+    "whole conversation": {
+     "seed 1": {
+      "right chunks": 0,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     },
+     "seed 2": {
+      "right chunks": 0,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     },
+     "seed 3": {
+      "right chunks": 0,
+      "expected": 0,
+      "opposite": 0,
+      "both alike": 0,
+      "no link": 0,
+      "p": null,
+      "pairs": {
+       "expected": 0,
+       "opposite": 0,
+       "p, too small": null
+      }
+     }
+    }
+   },
+   "None": {
+    "within 5 turns": {
+     "seed 1": {
+      "right chunks": 169,
+      "expected": 16,
+      "opposite": 20,
+      "both alike": 0,
+      "no link": 133,
+      "p": 0.617719317029696,
+      "pairs": {
+       "expected": 21,
+       "opposite": 23,
+       "p, too small": 0.880395821280672
+      }
+     },
+     "seed 2": {
+      "right chunks": 171,
+      "expected": 18,
+      "opposite": 16,
+      "both alike": 0,
+      "no link": 137,
+      "p": 0.8641662404406816,
+      "pairs": {
+       "expected": 23,
+       "opposite": 18,
+       "p, too small": 0.5327092552361137
+      }
+     },
+     "seed 3": {
+      "right chunks": 171,
+      "expected": 19,
+      "opposite": 19,
+      "both alike": 0,
+      "no link": 133,
+      "p": 1.0,
+      "pairs": {
+       "expected": 24,
+       "opposite": 22,
+       "p, too small": 0.8829959121223965
+      }
+     }
+    },
+    "through links between sessions": {
+     "seed 1": {
+      "right chunks": 169,
+      "expected": 3,
+      "opposite": 3,
+      "both alike": 0,
+      "no link": 163,
+      "p": 1.0,
+      "pairs": {
+       "expected": 4,
+       "opposite": 3,
+       "p, too small": 1.0
+      }
+     },
+     "seed 2": {
+      "right chunks": 171,
+      "expected": 6,
+      "opposite": 5,
+      "both alike": 0,
+      "no link": 160,
+      "p": 1.0,
+      "pairs": {
+       "expected": 7,
+       "opposite": 5,
+       "p, too small": 0.7744140625
+      }
+     },
+     "seed 3": {
+      "right chunks": 171,
+      "expected": 4,
+      "opposite": 2,
+      "both alike": 0,
+      "no link": 165,
+      "p": 0.6875,
+      "pairs": {
+       "expected": 4,
+       "opposite": 2,
+       "p, too small": 0.6875
+      }
+     }
+    },
+    "whole conversation": {
+     "seed 1": {
+      "right chunks": 169,
+      "expected": 70,
+      "opposite": 99,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.030947734779096136,
+      "pairs": {
+       "expected": 213,
+       "opposite": 294,
+       "p, too small": 0.00037117411269015175
+      }
+     },
+     "seed 2": {
+      "right chunks": 171,
+      "expected": 62,
+      "opposite": 109,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.00040357843930282944,
+      "pairs": {
+       "expected": 192,
+       "opposite": 321,
+       "p, too small": 1.3438101304665999e-08
+      }
+     },
+     "seed 3": {
+      "right chunks": 171,
+      "expected": 67,
+      "opposite": 104,
+      "both alike": 0,
+      "no link": 0,
+      "p": 0.005745647150665606,
+      "pairs": {
+       "expected": 209,
+       "opposite": 304,
+       "p, too small": 3.164769212238273e-05
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -35,7 +35,7 @@
 2. **`MemoryUnit` is up to date since 24 December** (gte_mb, A0+A3, new teacher rule, learning off). Still open:
    - It uses the plain SNN, not `PlasticSNN`, so only word learning is available.
    - `ingest_file` sets no date or session, so chunks from files are reranked with A0 alone.
-   - The speed through `MemoryUnit`, learning with the real model and other SNN seeds were not tested.
+   - The speed through `MemoryUnit` is 2.46 s per question on LoCoMo (`docs/UNIT_SPEED.md`); LIMIT, learning with the real model and other SNN seeds were not tested.
    - `reward_params` written for the old rule raise an error with gte_mb and learning on.
 3. **Three old files were removed on purpose** (`PROMPT_2_build_the_hybrid_SNN_memory.md`, `TPAM_SNN_project_summary.pdf`, `promet1.pdf`). No code reads them, and `README.md` no longer lists them.
 4. **Work up to the held-out check is committed** (`b9d3131`, 24 December). The new default code and the generated-questions work are not (`git status`).

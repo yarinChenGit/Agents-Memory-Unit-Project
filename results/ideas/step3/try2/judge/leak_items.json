@@ -1,0 +1,880 @@
+[
+ {
+  "n": 1,
+  "question": "How many children does Melanie have?",
+  "rewrites": {
+   "everyday": "What is the number of children Melanie has?",
+   "statement": "Melanie has some number of children.",
+   "statement2": "There is a number of children that Melanie has, and it is unknown.",
+   "broader": "What has Melanie said about her family?",
+   "keywords": "Melanie child children number count"
+  }
+ },
+ {
+  "n": 2,
+  "question": "What does Melanie think about Caroline's decision to adopt?",
+  "rewrites": {
+   "everyday": "What is Melanie's opinion on Caroline's choice to adopt?",
+   "statement": "Melanie thinks something about Caroline's decision to adopt.",
+   "statement2": "There is something Melanie feels about Caroline's adoption decision.",
+   "broader": "What has Melanie said about Caroline's choices?",
+   "keywords": "Melanie think opinion Caroline adopt decision"
+  }
+ },
+ {
+  "n": 3,
+  "question": "What inspired John to join the marching event for veterans' rights?",
+  "rewrites": {
+   "everyday": "What made John decide to take part in the veterans' rights march?",
+   "statement": "John joined the marching event for veterans' rights for some reason.",
+   "statement2": "Something inspired John to take part in the veterans' rights march.",
+   "broader": "What has John said about veterans' rights?",
+   "keywords": "John inspired inspire join marching event veterans rights reason"
+  }
+ },
+ {
+  "n": 4,
+  "question": "What books has Melanie read?",
+  "rewrites": {
+   "everyday": "Which books has Melanie gone through?",
+   "statement": "Melanie has read some books.",
+   "statement2": "There are some books that Melanie has read.",
+   "broader": "What has Melanie said about reading?",
+   "keywords": "Melanie read books reading literature"
+  }
+ },
+ {
+  "n": 5,
+  "question": "When did Maria meet Jean?",
+  "rewrites": {
+   "everyday": "On what day did Maria first meet Jean?",
+   "statement": "Maria met Jean some day.",
+   "statement2": "There was a day when Maria and Jean first met.",
+   "broader": "What has Maria said about meeting people?",
+   "keywords": "Maria meet meeting Jean day date time"
+  }
+ },
+ {
+  "n": 6,
+  "question": "What do Melanie's kids like?",
+  "rewrites": {
+   "everyday": "What activities do Melanie's children enjoy?",
+   "statement": "Melanie's kids like something.",
+   "statement2": "There is something that Melanie's kids enjoy doing.",
+   "broader": "What has Melanie said about her children's interests?",
+   "keywords": "Melanie kids children like enjoy activity interest"
+  }
+ },
+ {
+  "n": 7,
+  "question": "When did Melanie's family go on a roadtrip?",
+  "rewrites": {
+   "everyday": "On what day did Melanie's family take a road trip?",
+   "statement": "Melanie's family went on a road trip some day.",
+   "statement2": "There was a day when Melanie's family went on a road trip.",
+   "broader": "What has Melanie's family said about traveling?",
+   "keywords": "Melanie family roadtrip road trip went go day date"
+  }
+ },
+ {
+  "n": 8,
+  "question": "What type of individuals does the adoption agency Caroline is considering support?",
+  "rewrites": {
+   "everyday": "Which kinds of people does the adoption agency Caroline is thinking about help?",
+   "statement": "Caroline is considering an adoption agency that supports some types of individuals.",
+   "statement2": "There are certain individuals that the adoption agency Caroline is looking at helps, and they are unknown.",
+   "broader": "What does the adoption agency Caroline is considering do?",
+   "keywords": "Caroline adoption agency support individuals types people"
+  }
+ },
+ {
+  "n": 9,
+  "question": "What are Maria's dogs' names?",
+  "rewrites": {
+   "everyday": "What do Maria's dogs go by?",
+   "statement": "Maria's dogs have some names.",
+   "statement2": "There are names for Maria's dogs, and they are known by them.",
+   "broader": "What has Maria said about her pets?",
+   "keywords": "Maria dogs names pet animal"
+  }
+ },
+ {
+  "n": 10,
+  "question": "What offer does Gina make to Jon regarding social media?",
+  "rewrites": {
+   "everyday": "What does Gina suggest Jon do with social media?",
+   "statement": "Gina makes an offer to Jon about something related to social media.",
+   "statement2": "There is an offer Gina makes to Jon, and it involves social media in some way.",
+   "broader": "What has Gina said about social media interactions?",
+   "keywords": "Gina offer make offer social media Jon suggestion"
+  }
+ },
+ {
+  "n": 11,
+  "question": "Why did Maria sit with the little girl at the shelter event in February 2023?",
+  "rewrites": {
+   "everyday": "What made Maria sit with the little girl at the shelter event?",
+   "statement": "Maria sat with the little girl at the shelter event for some reason.",
+   "statement2": "There was a reason Maria chose to sit with the little girl at the shelter event in February 2023.",
+   "broader": "What has Maria said about the shelter event?",
+   "keywords": "Maria sit sitting with little girl shelter event February 2023 reason"
+  }
+ },
+ {
+  "n": 12,
+  "question": "When did Melanie's friend adopt a child?",
+  "rewrites": {
+   "everyday": "On what day did Melanie's friend take in a child?",
+   "statement": "Melanie's friend adopted a child some day.",
+   "statement2": "There was a day when Melanie's friend became a parent through adoption.",
+   "broader": "What has Melanie's friend said about adoption?",
+   "keywords": "Melanie friend adopt adoption child day date"
+  }
+ },
+ {
+  "n": 13,
+  "question": "What type of volunteering have John and Maria both done?",
+  "rewrites": {
+   "everyday": "What kind of work have John and Maria both done together?",
+   "statement": "John and Maria have both done some type of volunteering.",
+   "statement2": "There is a type of volunteering that both John and Maria have done.",
+   "broader": "What kind of activities have John and Maria participated in?",
+   "keywords": "John Maria volunteering type activity work participation"
+  }
+ },
+ {
+  "n": 14,
+  "question": "What musical artists/bands has Melanie seen?",
+  "rewrites": {
+   "everyday": "Which musicians has Melanie watched perform?",
+   "statement": "Melanie has seen some musical artists or bands perform.",
+   "statement2": "There are certain artists or bands that Melanie has watched live.",
+   "broader": "What has Melanie said about music?",
+   "keywords": "Melanie seen see watched musical artists bands performers"
+  }
+ },
+ {
+  "n": 15,
+  "question": "What kind of books does Caroline have in her library?",
+  "rewrites": {
+   "everyday": "What type of books are in Caroline's collection?",
+   "statement": "Caroline has some kind of books in her library.",
+   "statement2": "There is a kind of books that Caroline keeps in her library.",
+   "broader": "What has Caroline said about her reading habits?",
+   "keywords": "Caroline books library collection type kind"
+  }
+ },
+ {
+  "n": 16,
+  "question": "How often does John work out with his family?",
+  "rewrites": {
+   "everyday": "How many times a week does John exercise with his family?",
+   "statement": "John works out with his family some days.",
+   "statement2": "There is a number of days when John exercises with his family.",
+   "broader": "What has John said about his exercise routine?",
+   "keywords": "John work out workout exercise family frequency days"
+  }
+ },
+ {
+  "n": 17,
+  "question": "What attributes describe John?",
+  "rewrites": {
+   "everyday": "What qualities does John have?",
+   "statement": "John has some attributes that describe him.",
+   "statement2": "There are certain traits that define John in some way.",
+   "broader": "What has John said about himself?",
+   "keywords": "John attributes qualities traits describe characteristics"
+  }
+ },
+ {
+  "n": 18,
+  "question": "When did Jon receive mentorship to promote his venture?",
+  "rewrites": {
+   "everyday": "On what day did Jon get help to grow his business?",
+   "statement": "Jon received mentorship for his venture some day.",
+   "statement2": "There was a day when Jon started getting guidance for his venture.",
+   "broader": "What has Jon said about his business growth?",
+   "keywords": "Jon receive received receiving mentorship mentor guidance venture business day date"
+  }
+ },
+ {
+  "n": 19,
+  "question": "What advice does Gina give to Jon about running a successful business?",
+  "rewrites": {
+   "everyday": "What tips does Gina offer Jon for running a good business?",
+   "statement": "Gina gives Jon some advice about running a successful business.",
+   "statement2": "There is some advice that Gina gives Jon regarding running a successful business.",
+   "broader": "What has Gina said about business strategies?",
+   "keywords": "Gina advice advice give Jon running business successful"
+  }
+ },
+ {
+  "n": 20,
+  "question": "What is John's main focus in local politics?",
+  "rewrites": {
+   "everyday": "What does John concentrate on in local politics?",
+   "statement": "John's main focus in local politics is something.",
+   "statement2": "There is something that John focuses on in local politics.",
+   "broader": "What has John said about local politics?",
+   "keywords": "John focus main concentrate local politics"
+  }
+ },
+ {
+  "n": 21,
+  "question": "Which city have both Jean and John visited?",
+  "rewrites": {
+   "everyday": "Which city have Jean and John both been to?",
+   "statement": "Jean and John have visited the same city somewhere.",
+   "statement2": "There is a city that both Jean and John have been to.",
+   "broader": "What places have Jean and John been to together?",
+   "keywords": "Jean John city visited visited both places"
+  }
+ },
+ {
+  "n": 22,
+  "question": "Who supports Caroline when she has a negative experience?",
+  "rewrites": {
+   "everyday": "Who helps Caroline when she faces a bad situation?",
+   "statement": "Caroline has someone who supports her when she has a negative experience.",
+   "statement2": "There is someone who stands by Caroline during her tough times.",
+   "broader": "What kind of support does Caroline receive?",
+   "keywords": "Caroline support supports supporting negative experience bad situation"
+  }
+ },
+ {
+  "n": 23,
+  "question": "When did John have a party with veterans?",
+  "rewrites": {
+   "everyday": "On what day did John throw a party for veterans?",
+   "statement": "John had a party with veterans some day.",
+   "statement2": "There was a day when John hosted a gathering with veterans.",
+   "broader": "What has John said about hosting events?",
+   "keywords": "John party host event veterans day date"
+  }
+ },
+ {
+  "n": 24,
+  "question": "When did John go on a camping trip with Max?",
+  "rewrites": {
+   "everyday": "On what day did John and Max go camping?",
+   "statement": "John went camping with Max some day.",
+   "statement2": "There was a day when John and Max went on a camping trip together.",
+   "broader": "What has John said about camping trips?",
+   "keywords": "John go went going camping trip Max day date"
+  }
+ },
+ {
+  "n": 25,
+  "question": "What did Gina design for her store?",
+  "rewrites": {
+   "everyday": "What product did Gina create for her store?",
+   "statement": "Gina designed something for her store.",
+   "statement2": "There was something that Gina made for her store.",
+   "broader": "What has Gina said about her store?",
+   "keywords": "Gina design designed design store product creation"
+  }
+ },
+ {
+  "n": 26,
+  "question": "When did Caroline meet up with her friends, family, and mentors?",
+  "rewrites": {
+   "everyday": "On what day did Caroline get together with her friends, family, and mentors?",
+   "statement": "Caroline met up with her friends, family, and mentors some day.",
+   "statement2": "There was a day when Caroline connected with her friends, family, and mentors.",
+   "broader": "What has Caroline said about her relationships?",
+   "keywords": "Caroline meet meet up meet with friends family mentors day date"
+  }
+ },
+ {
+  "n": 27,
+  "question": "What did John do that put a strain on his wallet?",
+  "rewrites": {
+   "everyday": "What action by John caused his wallet to feel the pressure?",
+   "statement": "John did something that put a strain on his wallet.",
+   "statement2": "There was something John did that affected his wallet negatively.",
+   "broader": "What has John said about his spending habits?",
+   "keywords": "John did action put strain wallet money spending"
+  }
+ },
+ {
+  "n": 28,
+  "question": "What kind of pot did Mel and her kids make with clay?",
+  "rewrites": {
+   "everyday": "What type of container did Mel and her kids create using clay?",
+   "statement": "Mel and her kids made a pot with clay for some reason.",
+   "statement2": "There was a kind of pot that Mel and her kids made from clay.",
+   "broader": "What has Mel said about making things with clay?",
+   "keywords": "Mel kids pot clay make create type container"
+  }
+ },
+ {
+  "n": 29,
+  "question": "What community service did Maria mention that she was involved in on 31 July, 2023?",
+  "rewrites": {
+   "everyday": "What activity did Maria talk about doing on July 31, 2023, that was community service?",
+   "statement": "Maria mentioned something about community service on July 31, 2023.",
+   "statement2": "On July 31, 2023, Maria talked about being involved in some kind of community service.",
+   "broader": "What has Maria said about her involvement in community work?",
+   "keywords": "Maria community service involved mentioned July 31 2023 activity"
+  }
+ },
+ {
+  "n": 30,
+  "question": "Where is Gina's fashion internship?",
+  "rewrites": {
+   "everyday": "At what location is Gina's fashion internship held?",
+   "statement": "Gina's fashion internship is somewhere.",
+   "statement2": "There is a place where Gina's fashion internship takes place.",
+   "broader": "What has Gina said about her internship?",
+   "keywords": "Gina fashion internship location place where"
+  }
+ },
+ {
+  "n": 31,
+  "question": "Which song motivates Caroline to be courageous?",
+  "rewrites": {
+   "everyday": "What song helps Caroline feel brave?",
+   "statement": "Caroline is motivated by a song to be courageous for some reason.",
+   "statement2": "There is a song that Caroline uses in some way to be courageous.",
+   "broader": "What has Caroline said about music?",
+   "keywords": "Caroline song motivates motivates motivates motivates courage courageous"
+  }
+ },
+ {
+  "n": 32,
+  "question": "What is Jon's attitude towards being part of the dance festival?",
+  "rewrites": {
+   "everyday": "How does Jon feel about joining the dance festival?",
+   "statement": "Jon has some attitude towards being part of the dance festival.",
+   "statement2": "There is something about Jon's feelings regarding the dance festival.",
+   "broader": "What has Jon said about participating in events?",
+   "keywords": "Jon attitude feeling towards dance festival participation"
+  }
+ },
+ {
+  "n": 33,
+  "question": "What activity did John and Max enjoy together last summer?",
+  "rewrites": {
+   "everyday": "What did John and Max do together last summer?",
+   "statement": "John and Max enjoyed some activity together last summer.",
+   "statement2": "There was an activity that John and Max liked doing together last summer.",
+   "broader": "What has John and Max said about their time together?",
+   "keywords": "John Max activity enjoy enjoy together last summer"
+  }
+ },
+ {
+  "n": 34,
+  "question": "What yoga activity has Maria been trying to improve her strength and endurance?",
+  "rewrites": {
+   "everyday": "What kind of yoga exercise has Maria been working on to get stronger and last longer?",
+   "statement": "Maria has been trying some yoga activity to improve her strength and endurance for some reason.",
+   "statement2": "There is a yoga activity that Maria is working on to build her strength and last longer.",
+   "broader": "What has Maria said about her fitness goals?",
+   "keywords": "Maria yoga activity improve strength endurance exercise fitness goal"
+  }
+ },
+ {
+  "n": 35,
+  "question": "When did Caroline attend a pride parade in August?",
+  "rewrites": {
+   "everyday": "On what day did Caroline go to the pride parade in August?",
+   "statement": "Caroline attended a pride parade in August some day.",
+   "statement2": "There was a day in August when Caroline went to the pride parade.",
+   "broader": "What has Caroline said about attending events in August?",
+   "keywords": "Caroline attend attended attending pride parade August day date"
+  }
+ },
+ {
+  "n": 36,
+  "question": "What activity did John's colleague, Rob, invite him to?",
+  "rewrites": {
+   "everyday": "What event did John's coworker, Rob, suggest to him?",
+   "statement": "John's colleague, Rob, invited him to something.",
+   "statement2": "There was an activity that Rob, John's colleague, invited him to do.",
+   "broader": "What has John's colleague, Rob, said about activities?",
+   "keywords": "John colleague Rob invite invited activity event"
+  }
+ },
+ {
+  "n": 37,
+  "question": "Where did Maria get the idea for the castle shadow box in her home?",
+  "rewrites": {
+   "statement": "Maria got the idea for the castle shadow box in her home somewhere.",
+   "statement2": "There is a place where Maria got the idea for the castle shadow box in her home.",
+   "broader": "What has Maria said about her home decor?",
+   "keywords": "Maria idea castle shadow box home where source"
+  }
+ },
+ {
+  "n": 38,
+  "question": "How did the flood impact the homes in John's old area?",
+  "rewrites": {
+   "everyday": "What effect did the flood have on the houses in John's old neighborhood?",
+   "statement": "The flood impacted the homes in John's old area in some way.",
+   "statement2": "There was an impact on the homes in John's old area, and it was in some way related to the flood.",
+   "broader": "What has happened to the area where John used to live?",
+   "keywords": "flood impact homes area John old neighborhood effect"
+  }
+ },
+ {
+  "n": 39,
+  "question": "Which events has Jon participated in to promote his business venture?",
+  "rewrites": {
+   "everyday": "What activities has Jon done to help his business venture?",
+   "statement": "Jon has participated in some events to promote his business venture.",
+   "statement2": "There are events that Jon has taken part in to support his business venture.",
+   "broader": "What has Jon said about his business efforts?",
+   "keywords": "Jon events participated promote business venture activity"
+  }
+ },
+ {
+  "n": 40,
+  "question": "What cause did the 5K charity run organized by John support?",
+  "rewrites": {
+   "everyday": "What issue was the 5K charity run that John organized focused on?",
+   "statement": "The 5K charity run organized by John supported some cause.",
+   "statement2": "There was a cause that the 5K charity run, organized by John, was meant to help.",
+   "broader": "What has John said about charity events?",
+   "keywords": "5K charity run organized John support cause issue"
+  }
+ },
+ {
+  "n": 41,
+  "question": "When did Melanie go camping in June?",
+  "rewrites": {
+   "everyday": "On what day did Melanie go camping in June?",
+   "statement": "Melanie went camping in June some day.",
+   "statement2": "There was a day in June when Melanie went camping.",
+   "broader": "What has Melanie said about camping?",
+   "keywords": "Melanie camping go went June day date"
+  }
+ },
+ {
+  "n": 42,
+  "question": "When did Maria take up community work with her church friends?",
+  "rewrites": {
+   "everyday": "On what day did Maria start doing community work with her church friends?",
+   "statement": "Maria began community work with her church friends some day.",
+   "statement2": "There was a day when Maria started working with her church friends in the community.",
+   "broader": "What has Maria said about her involvement in the church?",
+   "keywords": "Maria take up start community work church friends day date"
+  }
+ },
+ {
+  "n": 43,
+  "question": "How do Melanie and Caroline describe their journey through life together?",
+  "rewrites": {
+   "everyday": "What do Melanie and Caroline say about their life journey together?",
+   "statement": "Melanie and Caroline describe their journey through life in some way.",
+   "statement2": "There is a way that Melanie and Caroline talk about their life journey together.",
+   "broader": "What do Melanie and Caroline say about their relationship?",
+   "keywords": "Melanie Caroline describe journey life together talk say"
+  }
+ },
+ {
+  "n": 44,
+  "question": "How many weeks passed between Maria adopting Coco and Shadow?",
+  "rewrites": {
+   "everyday": "How long was the time between Maria adopting Coco and Shadow?",
+   "statement": "Maria adopted Coco and Shadow with some weeks in between.",
+   "statement2": "There was a period of time between Maria adopting Coco and Shadow, measured in weeks.",
+   "broader": "What has Maria said about adopting pets?",
+   "keywords": "Maria adopt adopting adopted Coco Shadow weeks time period"
+  }
+ },
+ {
+  "n": 45,
+  "question": "What subject have Caroline and Melanie both painted?",
+  "rewrites": {
+   "everyday": "What topic have Caroline and Melanie both created art on?",
+   "statement": "Caroline and Melanie have both painted something.",
+   "statement2": "There is a subject that Caroline and Melanie have both painted.",
+   "broader": "What have Caroline and Melanie talked about in their art?",
+   "keywords": "Caroline Melanie painted painting subject topic art"
+  }
+ },
+ {
+  "n": 46,
+  "question": "What happened to John's job in August 2023?",
+  "rewrites": {
+   "everyday": "What did John do with his job in August 2023?",
+   "statement": "John's job changed in August 2023 for some reason.",
+   "statement2": "Something happened to John's job during August 2023.",
+   "broader": "What has John said about his work history?",
+   "keywords": "John job work August 2023 change event"
+  }
+ },
+ {
+  "n": 47,
+  "question": "How does John describe the support he received during his journey to becoming assistant manager?",
+  "rewrites": {
+   "everyday": "What does John say about the help he got while becoming assistant manager?",
+   "statement": "John describes the support he received during his journey to becoming assistant manager in some way.",
+   "statement2": "There is a way in which John talks about the support he got during his journey to becoming assistant manager.",
+   "broader": "What has John said about his career path?",
+   "keywords": "John describe support received journey becoming assistant manager"
+  }
+ },
+ {
+  "n": 48,
+  "question": "Why does John say he feels stuck and questioning his decisions and goals?",
+  "rewrites": {
+   "everyday": "What makes John feel stuck and unsure about his choices and goals?",
+   "statement": "John says he feels stuck and is questioning his decisions and goals for some reason.",
+   "statement2": "There is something that makes John feel stuck and doubt his decisions and goals.",
+   "broader": "What has John said about his life direction?",
+   "keywords": "John feel stuck questioning decisions goals reason something"
+  }
+ },
+ {
+  "n": 49,
+  "question": "When did John take a road trip to the Pacific Northwest?",
+  "rewrites": {
+   "everyday": "On what day did John go on a trip to the Pacific Northwest?",
+   "statement": "John took a road trip to the Pacific Northwest some day.",
+   "statement2": "There was a day when John drove to the Pacific Northwest.",
+   "broader": "What has John said about traveling?",
+   "keywords": "John road trip travel took trip Pacific Northwest day date"
+  }
+ },
+ {
+  "n": 50,
+  "question": "What types of pottery have Melanie and her kids made?",
+  "rewrites": {
+   "everyday": "What kinds of pottery did Melanie and her kids create?",
+   "statement": "Melanie and her kids made some types of pottery.",
+   "statement2": "There are certain types of pottery that Melanie and her kids have crafted.",
+   "broader": "What has Melanie and her kids done with clay?",
+   "keywords": "Melanie kids pottery types made create craft"
+  }
+ },
+ {
+  "n": 51,
+  "question": "What might John's financial status be?",
+  "rewrites": {
+   "everyday": "What is John's current financial situation?",
+   "statement": "John's financial status is something that is unknown.",
+   "statement2": "There is a possibility about what John's financial situation might be.",
+   "broader": "What has John said about his money?",
+   "keywords": "John financial status money situation condition wealth"
+  }
+ },
+ {
+  "n": 52,
+  "question": "How do Jon and Gina both like to destress?",
+  "rewrites": {
+   "everyday": "What methods do Jon and Gina use to relax?",
+   "statement": "Jon and Gina both like to destress in some way.",
+   "statement2": "There is a way that Jon and Gina both find helpful for destressing.",
+   "broader": "What do Jon and Gina have in common about their habits?",
+   "keywords": "Jon Gina destress relax methods way common"
+  }
+ },
+ {
+  "n": 53,
+  "question": "What event did John volunteer at last weekend?",
+  "rewrites": {
+   "everyday": "What did John do with his time last weekend?",
+   "statement": "John volunteered at an event last weekend.",
+   "statement2": "There was an event last weekend where John chose to volunteer.",
+   "broader": "What has John said about volunteering?",
+   "keywords": "John volunteer volunteered volunteering event weekend activity"
+  }
+ },
+ {
+  "n": 54,
+  "question": "When was John's old area hit with a flood?",
+  "rewrites": {
+   "everyday": "On what day did John's old area experience flooding?",
+   "statement": "John's old area was hit with a flood some day.",
+   "statement2": "There was a day when the flood affected John's old area.",
+   "broader": "What has happened to John's old area?",
+   "keywords": "John old area flood hit day date event"
+  }
+ },
+ {
+  "n": 55,
+  "question": "Did Jon and Gina both participate in dance competitions?",
+  "rewrites": {
+   "everyday": "Were Jon and Gina both involved in dance contests?",
+   "statement": "Jon and Gina both took part in dance competitions for some reason.",
+   "statement2": "There was a time when Jon and Gina were both in dance competitions.",
+   "broader": "What has Jon and Gina said about dancing?",
+   "keywords": "Jon Gina participate participated dance competitions contest"
+  }
+ },
+ {
+  "n": 56,
+  "question": "How does Gina stay confident in her business?",
+  "rewrites": {
+   "everyday": "What methods does Gina use to keep her confidence in her business?",
+   "statement": "Gina stays confident in her business in some way.",
+   "statement2": "There is a way that Gina maintains her confidence in her business.",
+   "broader": "What has Gina said about her confidence?",
+   "keywords": "Gina stay confident business methods way confidence"
+  }
+ },
+ {
+  "n": 57,
+  "question": "What was Gina's favorite dancing memory?",
+  "rewrites": {
+   "everyday": "What dance moment did Gina enjoy the most?",
+   "statement": "Gina has a favorite dancing memory somewhere.",
+   "statement2": "There is a memory of dancing that Gina likes the most, and it happened some time ago.",
+   "broader": "What has Gina said about dancing?",
+   "keywords": "Gina favorite dancing memory moment experience"
+  }
+ },
+ {
+  "n": 58,
+  "question": "When did Jon and Gina decide to collaborate to create dance content?",
+  "rewrites": {
+   "everyday": "On what day did Jon and Gina plan to work together on dance videos?",
+   "statement": "Jon and Gina decided to collaborate on dance content some day.",
+   "statement2": "There was a day when Jon and Gina chose to work together on dance content.",
+   "broader": "What has Jon and Gina said about working together?",
+   "keywords": "Jon Gina decide collaborate create dance content when day"
+  }
+ },
+ {
+  "n": 59,
+  "question": "What kind of food did Maria have on her dinner spread iwth her mother?",
+  "rewrites": {
+   "everyday": "What type of food did Maria serve at her dinner with her mother?",
+   "statement": "Maria had some kind of food on her dinner spread with her mother.",
+   "statement2": "There was a type of food that Maria included in her dinner with her mother.",
+   "broader": "What has Maria said about her meals with her mother?",
+   "keywords": "Maria food dinner spread mother meal type kind"
+  }
+ },
+ {
+  "n": 60,
+  "question": "What activity did Caroline used to do with her dad?",
+  "rewrites": {
+   "everyday": "What did Caroline do with her dad before?",
+   "statement": "Caroline used to do something with her dad.",
+   "statement2": "There was an activity that Caroline did with her dad in the past.",
+   "broader": "What has Caroline said about her family?",
+   "keywords": "Caroline activity used to do dad past time"
+  }
+ },
+ {
+  "n": 61,
+  "question": "What was the focus of John's recent research and writing on his blog?",
+  "rewrites": {
+   "everyday": "What did John write about in his latest blog posts?",
+   "statement": "John wrote about something in his recent blog posts.",
+   "statement2": "There was a topic that John focused on in his recent blog writing.",
+   "broader": "What has John written about in general?",
+   "keywords": "John research writing blog focus topic content"
+  }
+ },
+ {
+  "n": 62,
+  "question": "What outdoor activities has John done with his colleagues?",
+  "rewrites": {
+   "everyday": "What activities has John done outside with his coworkers?",
+   "statement": "John has done some outdoor activities with his colleagues.",
+   "statement2": "There are some outdoor activities that John has done with his colleagues.",
+   "broader": "What has John done with his coworkers?",
+   "keywords": "John outdoor activities activity colleague coworkers done"
+  }
+ },
+ {
+  "n": 63,
+  "question": "What does John appreciate about the veteran's hospital visit?",
+  "rewrites": {
+   "everyday": "What does John value from the veteran's hospital visit?",
+   "statement": "John appreciates something about the veteran's hospital visit.",
+   "statement2": "There is something John values from the veteran's hospital visit.",
+   "broader": "What has John said about the hospital visit?",
+   "keywords": "John appreciate appreciate value veteran hospital visit"
+  }
+ },
+ {
+  "n": 64,
+  "question": "What did the posters at the poetry reading say?",
+  "rewrites": {
+   "everyday": "What messages were on the posters at the poetry reading?",
+   "statement": "The posters at the poetry reading said something.",
+   "statement2": "There was something written on the posters at the poetry reading.",
+   "broader": "What has been said about the poetry reading?",
+   "keywords": "posters poetry reading say message content"
+  }
+ },
+ {
+  "n": 65,
+  "question": "What does Jon's dance make him?",
+  "rewrites": {
+   "everyday": "What does Jon's dance turn him into?",
+   "statement": "Jon's dance makes him something.",
+   "statement2": "There is something that Jon's dance causes him to become.",
+   "broader": "What has Jon said about his dancing?",
+   "keywords": "Jon dance makes become something action"
+  }
+ },
+ {
+  "n": 66,
+  "question": "Which cities has Jon visited?",
+  "rewrites": {
+   "everyday": "What cities has Jon been to?",
+   "statement": "Jon has visited some cities.",
+   "statement2": "There are cities that Jon has been to, but not all of them are known.",
+   "broader": "What has Jon said about traveling?",
+   "keywords": "Jon visited cities travel places location"
+  }
+ },
+ {
+  "n": 67,
+  "question": "What is Jon's favorite style of dance?",
+  "rewrites": {
+   "everyday": "What kind of dance does Jon like the most?",
+   "statement": "Jon has a favorite style of dance, but it is something unknown.",
+   "statement2": "There is a style of dance that Jon prefers, and it is not clear which one.",
+   "broader": "What has Jon said about dancing?",
+   "keywords": "Jon favorite style dance preference type"
+  }
+ },
+ {
+  "n": 68,
+  "question": "What book is Jon currently reading?",
+  "rewrites": {
+   "everyday": "Which book is Jon working through right now?",
+   "statement": "Jon is reading a book somewhere.",
+   "statement2": "There is a book that Jon is currently reading, and it's in some way important to him.",
+   "broader": "What has Jon said about books?",
+   "keywords": "Jon book reading currently reading working through"
+  }
+ },
+ {
+  "n": 69,
+  "question": "What did Melanie and her family see during their camping trip last year?",
+  "rewrites": {
+   "statement": "Melanie and her family saw something during their camping trip last year.",
+   "statement2": "There was something that Melanie and her family saw during their camping trip last year.",
+   "broader": "What has Melanie and her family said about their camping trips?",
+   "keywords": "Melanie family camping trip see saw during last year something"
+  }
+ },
+ {
+  "n": 70,
+  "question": "When did Caroline go to the adoption meeting?",
+  "rewrites": {
+   "everyday": "On what day did Caroline attend the adoption meeting?",
+   "statement": "Caroline went to the adoption meeting some day.",
+   "statement2": "There was a day when Caroline went to the adoption meeting.",
+   "broader": "What has Caroline said about the adoption process?",
+   "keywords": "Caroline go went attending adoption meeting day date"
+  }
+ },
+ {
+  "n": 71,
+  "question": "What does Caroline's drawing symbolize for her?",
+  "rewrites": {
+   "everyday": "What does Caroline's artwork mean to her?",
+   "statement": "Caroline's drawing symbolizes something for her.",
+   "statement2": "There is something that Caroline's drawing represents for her.",
+   "broader": "What has Caroline said about her art?",
+   "keywords": "Caroline drawing symbolize symbol symbolism meaning art"
+  }
+ },
+ {
+  "n": 72,
+  "question": "What kind of dance piece did Gina's team perform to win first place?",
+  "rewrites": {
+   "everyday": "What type of dance did Gina's team do to get first place?",
+   "statement": "Gina's team performed a dance piece for some reason.",
+   "statement2": "There was a dance piece that Gina's team did, and it led to first place.",
+   "broader": "What has Gina's team said about their performances?",
+   "keywords": "Gina team dance piece perform perform dance first place win"
+  }
+ },
+ {
+  "n": 73,
+  "question": "What did John attend with his colleagues in March 2023?",
+  "rewrites": {
+   "everyday": "What event did John go to with his coworkers in March 2023?",
+   "statement": "John attended something with his colleagues in March 2023.",
+   "statement2": "There was an event in March 2023 that John went to with his colleagues.",
+   "broader": "What has John said about his work activities?",
+   "keywords": "John attend attended attending colleagues coworkers March 2023 event"
+  }
+ },
+ {
+  "n": 74,
+  "question": "When did Jon visit networking events for his store?",
+  "rewrites": {
+   "everyday": "On what day did Jon attend networking events for his store?",
+   "statement": "Jon went to networking events for his store some day.",
+   "statement2": "There was a day when Jon participated in networking events for his store.",
+   "broader": "What has Jon said about networking for his store?",
+   "keywords": "Jon visit visited attending networking events store day date"
+  }
+ },
+ {
+  "n": 75,
+  "question": "How is Maria's new puppy adjusting to its new home?",
+  "rewrites": {
+   "everyday": "How is Maria's puppy doing in its new place?",
+   "statement": "Maria's new puppy is adjusting to its new home in some way.",
+   "statement2": "There is a way that Maria's puppy is getting used to its new home.",
+   "broader": "What has Maria said about her puppy?",
+   "keywords": "Maria puppy new home adjusting adjustment puppy's home"
+  }
+ },
+ {
+  "n": 76,
+  "question": "What did Caroline take away from the book \"Becoming Nicole\"?",
+  "rewrites": {
+   "everyday": "What lesson did Caroline get from the book 'Becoming Nicole'?",
+   "statement": "Caroline took something away from the book 'Becoming Nicole'.",
+   "statement2": "There was something that Caroline learned from the book 'Becoming Nicole'.",
+   "broader": "What has Caroline said about the book 'Becoming Nicole'?",
+   "keywords": "Caroline take away from book Becoming Nicole lesson learned"
+  }
+ },
+ {
+  "n": 77,
+  "question": "What did Melanie realize after the charity race?",
+  "rewrites": {
+   "everyday": "What did Melanie figure out after the charity race?",
+   "statement": "Melanie realized something after the charity race.",
+   "statement2": "There was something that Melanie came to understand after the charity race.",
+   "broader": "What has Melanie said about the charity event?",
+   "keywords": "Melanie realize realized after charity race event"
+  }
+ },
+ {
+  "n": 78,
+  "question": "When did Gina design a limited collection of hoodies?",
+  "rewrites": {
+   "everyday": "On what day did Gina create a limited edition of hoodies?",
+   "statement": "Gina designed a limited collection of hoodies some day.",
+   "statement2": "There was a day when Gina made a limited collection of hoodies.",
+   "broader": "What has Gina said about her designs?",
+   "keywords": "Gina design designing created limited collection hoodies day date"
+  }
+ },
+ {
+  "n": 79,
+  "question": "How long has Melanie been creating art?",
+  "rewrites": {
+   "everyday": "For how many years has Melanie been making art?",
+   "statement": "Melanie has been creating art for some time.",
+   "statement2": "There is a duration during which Melanie has been involved in art.",
+   "broader": "What has Melanie said about her artistic journey?",
+   "keywords": "Melanie create creating art time duration years"
+  }
+ },
+ {
+  "n": 80,
+  "question": "What did John and the veterans do during the small party?",
+  "rewrites": {
+   "everyday": "What activity did John and the veterans take part in at the small party?",
+   "statement": "John and the veterans did something during the small party.",
+   "statement2": "There was something that John and the veterans did at the small party.",
+   "broader": "What has John said about the veterans?",
+   "keywords": "John veterans small party do activity event action"
+  }
+ }
+]

@@ -1,0 +1,1855 @@
+{
+ "rules_sha256": "6d2e154ce7424817619d62ea6591fa30af39f64b34ef36794c0e22ebda02860e",
+ "version": "B",
+ "chosen": {
+  "IDEA": {
+   "0": [
+    "lambda 0.6, K 3",
+    "R2"
+   ],
+   "1": [
+    "lambda 0.6, K 1",
+    "x1"
+   ],
+   "2": [
+    "lambda 0.6, K 1",
+    "x1"
+   ]
+  },
+  "PLAIN": {
+   "0": [
+    "lambda 0.3, K 1",
+    "R2"
+   ],
+   "1": [
+    "lambda 0.6, K 3",
+    "x1"
+   ],
+   "2": [
+    "lambda 0.6, K 3",
+    "R2"
+   ]
+  }
+ },
+ "what each kind of feature contributed": {
+  "IDEA": {
+   "with all kinds": {
+    "recall@20": 0.8234986945169712,
+    "vs_S0": {
+     "gain": 0.007919930374238469,
+     "ci": [
+      -0.0036560777487670425,
+      0.02004786771105307
+     ],
+     "p": 0.19908009199080093,
+     "questions_better": 20,
+     "questions_worse": 13
+    }
+   },
+   "(a) only this kind": {
+    "names": {
+     "recall@20": {
+      "S0": 0.8155787641427327,
+      "IDEA, (a) only this kind names": 0.8132579054250072,
+      "S0w": 0.8155787641427327
+     },
+     "vs_S0": {
+      "gain": -0.002320858717725558,
+      "ci": [
+       -0.010153756890049317,
+       0.004496663765593269
+      ],
+      "p": 0.6005399460053995,
+      "questions_better": 8,
+      "questions_worse": 8
+     },
+     "new_finds": {
+      "chunks_per_seed": [
+       2,
+       5,
+       4
+      ],
+      "chunks": 3.6666666666666665,
+      "questions": 3.6666666666666665,
+      "questions_any_seed": 9
+     },
+     "losses": {
+      "chunks_per_seed": [
+       5,
+       3,
+       4
+      ],
+      "chunks": 4.0,
+      "questions": 4.0,
+      "questions_any_seed": 9
+     },
+     "questions_top20_changed": {
+      "content_or_order": 206,
+      "content": 197
+     },
+     "verdict": "NO GAIN SHOWN",
+     "against all kinds": {
+      "gain": -0.010240789091964027,
+      "ci": [
+       -0.022483318827966343,
+       0.0016536118363794598
+      ],
+      "p": 0.0908909109089091,
+      "questions_better": 8,
+      "questions_worse": 17
+     }
+    },
+    "topics": {
+     "recall@20": {
+      "S0": 0.8155787641427327,
+      "IDEA, (a) only this kind topics": 0.8128227444154336,
+      "S0w": 0.8155787641427327
+     },
+     "vs_S0": {
+      "gain": -0.002756019727299101,
+      "ci": [
+       -0.009138381201044387,
+       0.0033362344067304883
+      ],
+      "p": 0.42345765423457654,
+      "questions_better": 8,
+      "questions_worse": 11
+     },
+     "new_finds": {
+      "chunks_per_seed": [
+       0,
+       6,
+       4
+      ],
+      "chunks": 3.3333333333333335,
+      "questions": 3.3333333333333335,
+      "questions_any_seed": 10
+     },
+     "losses": {
+      "chunks_per_seed": [
+       8,
+       4,
+       3
+      ],
+      "chunks": 5.0,
+      "questions": 4.666666666666667,
+      "questions_any_seed": 13
+     },
+     "questions_top20_changed": {
+      "content_or_order": 375,
+      "content": 365
+     },
+     "verdict": "NO GAIN SHOWN",
+     "against all kinds": {
+      "gain": -0.01067595010153757,
+      "ci": [
+       -0.020597621119814332,
+       -0.0013047577603713476
+      ],
+      "p": 0.0292970702929707,
+      "questions_better": 7,
+      "questions_worse": 18
+     }
+    },
+    "words": {
+     "recall@20": {
+      "S0": 0.8155787641427327,
+      "IDEA, (a) only this kind words": 0.8243690165361184,
+      "S0w": 0.8155787641427327
+     },
+     "vs_S0": {
+      "gain": 0.008790252393385553,
+      "ci": [
+       -0.0030461270670147965,
+       0.021353350739773694
+      ],
+      "p": 0.1640835916408359,
+      "questions_better": 19,
+      "questions_worse": 12
+     },
+     "new_finds": {
+      "chunks_per_seed": [
+       10,
+       11,
+       9
+      ],
+      "chunks": 10.0,
+      "questions": 10.0,
+      "questions_any_seed": 20
+     },
+     "losses": {
+      "chunks_per_seed": [
+       9,
+       4,
+       3
+      ],
+      "chunks": 5.333333333333333,
+      "questions": 5.333333333333333,
+      "questions_any_seed": 13
+     },
+     "questions_top20_changed": {
+      "content_or_order": 378,
+      "content": 365
+     },
+     "verdict": "NO GAIN SHOWN",
+     "against all kinds": {
+      "gain": 0.0008703220191470846,
+      "ci": [
+       -0.004351610095735422,
+       0.006527415143603133
+      ],
+      "p": 0.8778122187781222,
+      "questions_better": 3,
+      "questions_worse": 3
+     }
+    }
+   },
+   "(b) all kinds but this one": {
+    "names": {
+     "recall@20": {
+      "S0": 0.8155787641427327,
+      "IDEA, (b) all kinds but this one names": 0.8239338555265449,
+      "S0w": 0.8155787641427327
+     },
+     "vs_S0": {
+      "gain": 0.008355091383812012,
+      "ci": [
+       -0.0036270670147954738,
+       0.021119814331302583
+      ],
+      "p": 0.18638136186381363,
+      "questions_better": 20,
+      "questions_worse": 13
+     },
+     "new_finds": {
+      "chunks_per_seed": [
+       10,
+       12,
+       9
+      ],
+      "chunks": 10.333333333333334,
+      "questions": 10.333333333333334,
+      "questions_any_seed": 21
+     },
+     "losses": {
+      "chunks_per_seed": [
+       9,
+       4,
+       5
+      ],
+      "chunks": 6.0,
+      "questions": 5.666666666666667,
+      "questions_any_seed": 14
+     },
+     "questions_top20_changed": {
+      "content_or_order": 381,
+      "content": 372
+     },
+     "verdict": "NO GAIN SHOWN",
+     "against all kinds": {
+      "gain": 0.0004351610095735427,
+      "ci": [
+       -0.004351610095735422,
+       0.005657093124456049
+      ],
+      "p": 1.0,
+      "questions_better": 2,
+      "questions_worse": 2
+     }
+    },
+    "topics": {
+     "recall@20": {
+      "S0": 0.8155787641427327,
+      "IDEA, (b) all kinds but this one topics": 0.823933855526545,
+      "S0w": 0.8155787641427327
+     },
+     "vs_S0": {
+      "gain": 0.00835509138381201,
+      "ci": [
+       -0.003017116333043227,
+       0.020307513780098634
+      ],
+      "p": 0.1700829917008299,
+      "questions_better": 19,
+      "questions_worse": 12
+     },
+     "new_finds": {
+      "chunks_per_seed": [
+       9,
+       12,
+       10
+      ],
+      "chunks": 10.333333333333334,
+      "questions": 10.333333333333334,
+      "questions_any_seed": 20
+     },
+     "losses": {
+      "chunks_per_seed": [
+       8,
+       4,
+       4
+      ],
+      "chunks": 5.333333333333333,
+      "questions": 5.333333333333333,
+      "questions_any_seed": 13
+     },
+     "questions_top20_changed": {
+      "content_or_order": 378,
+      "content": 365
+     },
+     "verdict": "NO GAIN SHOWN",
+     "against all kinds": {
+      "gain": 0.0004351610095735421,
+      "ci": [
+       -0.0013054830287206266,
+       0.002610966057441253
+      ],
+      "p": 1.0,
+      "questions_better": 1,
+      "questions_worse": 1
+     }
+    },
+    "words": {
+     "recall@20": {
+      "S0": 0.8155787641427327,
+      "IDEA, (b) all kinds but this one words": 0.8132579054250073,
+      "S0w": 0.8155787641427327
+     },
+     "vs_S0": {
+      "gain": -0.0023208587177255585,
+      "ci": [
+       -0.009863649550333621,
+       0.004786771105308965
+      ],
+      "p": 0.5874412558744125,
+      "questions_better": 10,
+      "questions_worse": 12
+     },
+     "new_finds": {
+      "chunks_per_seed": [
+       2,
+       7,
+       5
+      ],
+      "chunks": 4.666666666666667,
+      "questions": 4.666666666666667,
+      "questions_any_seed": 12
+     },
+     "losses": {
+      "chunks_per_seed": [
+       7,
+       6,
+       4
+      ],
+      "chunks": 5.666666666666667,
+      "questions": 5.333333333333333,
+      "questions_any_seed": 14
+     },
+     "questions_top20_changed": {
+      "content_or_order": 376,
+      "content": 367
+     },
+     "verdict": "NO GAIN SHOWN",
+     "against all kinds": {
+      "gain": -0.010240789091964027,
+      "ci": [
+       -0.019901363504496665,
+       -0.001392515230635336
+      ],
+      "p": 0.028597140285971403,
+      "questions_better": 6,
+      "questions_worse": 17
+     }
+    }
+   },
+   "(c) share of the extra current": {
+    "new finds": {
+     "cases in the three seeds": 32,
+     "without any extra current": 7,
+     "mean share": {
+      "names": 0.12,
+      "topics": 0.04,
+      "words": 0.84
+     },
+     "sum of the shares": {
+      "names": 3.0,
+      "topics": 1.0,
+      "words": 21.0
+     }
+    },
+    "losses": {
+     "cases in the three seeds": 18,
+     "without any extra current": 3,
+     "mean share": {
+      "names": 0.03333333333333333,
+      "topics": 0.14691008442697112,
+      "words": 0.8197565822396956
+     },
+     "sum of the shares": {
+      "names": 0.5,
+      "topics": 2.2036512664045667,
+      "words": 12.296348733595433
+     }
+    }
+   },
+   "(d) features among the 10 strongest, mean per question": {
+    "names": 0.4516971279373368,
+    "topics": 0.4412532637075718,
+    "words": 7.990426457789382,
+    "questions x seeds with fewer than 10": 294
+   }
+  },
+  "PLAIN": {
+   "with all kinds": {
+    "recall@20": 0.8201044386422978,
+    "vs_S0": {
+     "gain": 0.004525674499564841,
+     "ci": [
+      -0.010444226863939655,
+      0.020118944009283435
+     ],
+     "p": 0.5780421957804219,
+     "questions_better": 21,
+     "questions_worse": 22
+    }
+   },
+   "(a) only this kind": {
+    "names": {
+     "recall@20": {
+      "S0": 0.8155787641427327,
+      "PLAIN, (a) only this kind names": 0.812271540469974,
+      "S0w": 0.8155787641427327
+     },
+     "vs_S0": {
+      "gain": -0.0033072236727589195,
+      "ci": [
+       -0.01849434290687554,
+       0.012097476066144473
+      ],
+      "p": 0.676932306769323,
+      "questions_better": 17,
+      "questions_worse": 20
+     },
+     "new_finds": {
+      "chunks_per_seed": [
+       10,
+       14,
+       8
+      ],
+      "chunks": 10.666666666666666,
+      "questions": 10.666666666666666,
+      "questions_any_seed": 17
+     },
+     "losses": {
+      "chunks_per_seed": [
+       14,
+       10,
+       11
+      ],
+      "chunks": 11.666666666666666,
+      "questions": 11.666666666666666,
+      "questions_any_seed": 21
+     },
+     "questions_top20_changed": {
+      "content_or_order": 383,
+      "content": 382
+     },
+     "verdict": "NO GAIN SHOWN",
+     "against all kinds": {
+      "gain": -0.007832898172323759,
+      "ci": [
+       -0.023861328691615898,
+       0.008123005512039455
+      ],
+      "p": 0.34726527347265274,
+      "questions_better": 9,
+      "questions_worse": 15
+     }
+    },
+    "topics": {
+     "recall@20": {
+      "S0": 0.8155787641427327,
+      "PLAIN, (a) only this kind topics": 0.8096025529445895,
+      "S0w": 0.8155787641427327
+     },
+     "vs_S0": {
+      "gain": -0.005976211198143313,
+      "ci": [
+       -0.019277995358282566,
+       0.007616405570060909
+      ],
+      "p": 0.40455954404559547,
+      "questions_better": 15,
+      "questions_worse": 26
+     },
+     "new_finds": {
+      "chunks_per_seed": [
+       11,
+       13,
+       7
+      ],
+      "chunks": 10.333333333333334,
+      "questions": 10.333333333333334,
+      "questions_any_seed": 19
+     },
+     "losses": {
+      "chunks_per_seed": [
+       16,
+       10,
+       12
+      ],
+      "chunks": 12.666666666666666,
+      "questions": 12.666666666666666,
+      "questions_any_seed": 27
+     },
+     "questions_top20_changed": {
+      "content_or_order": 383,
+      "content": 383
+     },
+     "verdict": "NO GAIN SHOWN",
+     "against all kinds": {
+      "gain": -0.010501885697708152,
+      "ci": [
+       -0.023542573252103276,
+       0.001987235277052508
+      ],
+      "p": 0.10488951104889511,
+      "questions_better": 10,
+      "questions_worse": 18
+     }
+    },
+    "words": {
+     "recall@20": {
+      "S0": 0.8155787641427327,
+      "PLAIN, (a) only this kind words": 0.8168407310704962,
+      "S0w": 0.8155787641427327
+     },
+     "vs_S0": {
+      "gain": 0.0012619669277632748,
+      "ci": [
+       -0.014868363794604001,
+       0.0176243835219031
+      ],
+      "p": 0.8847115288471152,
+      "questions_better": 21,
+      "questions_worse": 24
+     },
+     "new_finds": {
+      "chunks_per_seed": [
+       17,
+       16,
+       12
+      ],
+      "chunks": 15.0,
+      "questions": 15.0,
+      "questions_any_seed": 21
+     },
+     "losses": {
+      "chunks_per_seed": [
+       16,
+       9,
+       14
+      ],
+      "chunks": 13.0,
+      "questions": 13.0,
+      "questions_any_seed": 24
+     },
+     "questions_top20_changed": {
+      "content_or_order": 383,
+      "content": 383
+     },
+     "verdict": "NO GAIN SHOWN",
+     "against all kinds": {
+      "gain": -0.0032637075718015664,
+      "ci": [
+       -0.01022628372497824,
+       0.003263707571801567
+      ],
+      "p": 0.38846115388461155,
+      "questions_better": 2,
+      "questions_worse": 6
+     }
+    }
+   },
+   "(b) all kinds but this one": {
+    "names": {
+     "recall@20": {
+      "S0": 0.8155787641427327,
+      "PLAIN, (b) all kinds but this one names": 0.8161879895561357,
+      "S0w": 0.8155787641427327
+     },
+     "vs_S0": {
+      "gain": 0.0006092254134029615,
+      "ci": [
+       -0.014869814331302581,
+       0.016536480997969248
+      ],
+      "p": 0.9475052494750525,
+      "questions_better": 21,
+      "questions_worse": 25
+     },
+     "new_finds": {
+      "chunks_per_seed": [
+       17,
+       16,
+       13
+      ],
+      "chunks": 15.333333333333334,
+      "questions": 15.333333333333334,
+      "questions_any_seed": 22
+     },
+     "losses": {
+      "chunks_per_seed": [
+       15,
+       10,
+       15
+      ],
+      "chunks": 13.333333333333334,
+      "questions": 13.333333333333334,
+      "questions_any_seed": 25
+     },
+     "questions_top20_changed": {
+      "content_or_order": 383,
+      "content": 383
+     },
+     "verdict": "NO GAIN SHOWN",
+     "against all kinds": {
+      "gain": -0.0039164490861618795,
+      "ci": [
+       -0.008703220191470844,
+       -0.00043516100957354214
+      ],
+      "p": 0.12788721127887212,
+      "questions_better": 0,
+      "questions_worse": 4
+     }
+    },
+    "topics": {
+     "recall@20": {
+      "S0": 0.8155787641427327,
+      "PLAIN, (b) all kinds but this one topics": 0.8216275021758049,
+      "S0w": 0.8155787641427327
+     },
+     "vs_S0": {
+      "gain": 0.006048738033072238,
+      "ci": [
+       -0.009341818973020015,
+       0.02197563098346388
+      ],
+      "p": 0.46605339466053397,
+      "questions_better": 22,
+      "questions_worse": 20
+     },
+     "new_finds": {
+      "chunks_per_seed": [
+       17,
+       17,
+       13
+      ],
+      "chunks": 15.666666666666666,
+      "questions": 15.666666666666666,
+      "questions_any_seed": 22
+     },
+     "losses": {
+      "chunks_per_seed": [
+       15,
+       7,
+       11
+      ],
+      "chunks": 11.0,
+      "questions": 11.0,
+      "questions_any_seed": 20
+     },
+     "questions_top20_changed": {
+      "content_or_order": 383,
+      "content": 383
+     },
+     "verdict": "NO GAIN SHOWN",
+     "against all kinds": {
+      "gain": 0.001523063533507398,
+      "ci": [
+       -0.003916449086161879,
+       0.006962576153176676
+      ],
+      "p": 0.7486251374862514,
+      "questions_better": 3,
+      "questions_worse": 2
+     }
+    },
+    "words": {
+     "recall@20": {
+      "S0": 0.8155787641427327,
+      "PLAIN, (b) all kinds but this one words": 0.814824485059472,
+      "S0w": 0.8155787641427327
+     },
+     "vs_S0": {
+      "gain": -0.0007542790832608062,
+      "ci": [
+       -0.01380910937046707,
+       0.01288076588337685
+      ],
+      "p": 0.9236076392360764,
+      "questions_better": 16,
+      "questions_worse": 25
+     },
+     "new_finds": {
+      "chunks_per_seed": [
+       12,
+       15,
+       9
+      ],
+      "chunks": 12.0,
+      "questions": 12.0,
+      "questions_any_seed": 21
+     },
+     "losses": {
+      "chunks_per_seed": [
+       13,
+       12,
+       11
+      ],
+      "chunks": 12.0,
+      "questions": 12.0,
+      "questions_any_seed": 26
+     },
+     "questions_top20_changed": {
+      "content_or_order": 383,
+      "content": 383
+     },
+     "verdict": "NO GAIN SHOWN",
+     "against all kinds": {
+      "gain": -0.005279953582825647,
+      "ci": [
+       -0.017812953292718304,
+       0.007035102988105597
+      ],
+      "p": 0.41845815418458154,
+      "questions_better": 11,
+      "questions_worse": 15
+     }
+    }
+   },
+   "(c) share of the extra current": {
+    "new finds": {
+     "cases in the three seeds": 47,
+     "without any extra current": 9,
+     "mean share": {
+      "names": 0.10526315789473684,
+      "topics": 0.013553510604443158,
+      "words": 0.8811833315008201
+     },
+     "sum of the shares": {
+      "names": 4.0,
+      "topics": 0.51503340296884,
+      "words": 33.48496659703116
+     }
+    },
+    "losses": {
+     "cases in the three seeds": 35,
+     "without any extra current": 3,
+     "mean share": {
+      "names": 0.0,
+      "topics": 0.08081236542647889,
+      "words": 0.9191876345735212
+     },
+     "sum of the shares": {
+      "names": 0.0,
+      "topics": 2.5859956936473245,
+      "words": 29.414004306352677
+     }
+    }
+   },
+   "(d) features among the 10 strongest, mean per question": {
+    "names": 0.4595300261096606,
+    "topics": 0.3577023498694517,
+    "words": 8.44821583986075,
+    "questions x seeds with fewer than 10": 190
+   }
+  }
+ },
+ "wrong seeds": {
+  "IDEA": {
+   "share of questions x seeds whose seeds hold a right chunk": 0.4464751958224543,
+   "a right chunk among the seeds": {
+    "all": {
+     "questions": 170,
+     "S0": 0.9622549019607842,
+     "IDEA": 0.9681372549019607,
+     "gain": 0.0058823529411764705,
+     "ci": [
+      -0.0009803921568627449,
+      0.01568627450980392
+     ],
+     "p": 0.36646335366463356,
+     "questions_better": 3,
+     "questions_worse": 1,
+     "new finds": 2.3333333333333335,
+     "losses": 0.3333333333333333
+    },
+    "one right chunk": {
+     "questions": 138,
+     "S0": 1.0,
+     "IDEA": 1.0,
+     "gain": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "questions_better": 0,
+     "questions_worse": 0,
+     "new finds": 0.0,
+     "losses": 0.0
+    },
+    "two or more": {
+     "questions": 32,
+     "S0": 0.7994791666666666,
+     "IDEA": 0.8307291666666666,
+     "gain": 0.03125,
+     "ci": [
+      -0.005208333333333332,
+      0.078125
+     ],
+     "p": 0.37476252374762525,
+     "questions_better": 3,
+     "questions_worse": 1,
+     "new finds": 2.3333333333333335,
+     "losses": 0.3333333333333333
+    }
+   },
+   "no right chunk among the seeds": {
+    "all": {
+     "questions": 213,
+     "S0": 0.6985133020344287,
+     "IDEA": 0.7080594679186228,
+     "gain": 0.009546165884194055,
+     "ci": [
+      -0.010015649452269168,
+      0.0298904538341158
+     ],
+     "p": 0.3615638436156384,
+     "questions_better": 17,
+     "questions_worse": 12,
+     "new finds": 8.333333333333334,
+     "losses": 5.666666666666667
+    },
+    "one right chunk": {
+     "questions": 153,
+     "S0": 0.7734204793028322,
+     "IDEA": 0.7821350762527233,
+     "gain": 0.008714596949891065,
+     "ci": [
+      -0.017429193899782133,
+      0.037037037037037035
+     ],
+     "p": 0.6334366563343665,
+     "questions_better": 8,
+     "questions_worse": 7,
+     "new finds": 4.666666666666667,
+     "losses": 3.3333333333333335
+    },
+    "two or more": {
+     "questions": 60,
+     "S0": 0.5075,
+     "IDEA": 0.5191666666666666,
+     "gain": 0.011666666666666674,
+     "ci": [
+      -0.012041666666666668,
+      0.03611111111111111
+     ],
+     "p": 0.37866213378662134,
+     "questions_better": 9,
+     "questions_worse": 5,
+     "new finds": 3.6666666666666665,
+     "losses": 2.3333333333333335
+    }
+   }
+  },
+  "PLAIN": {
+   "share of questions x seeds whose seeds hold a right chunk": 0.4926022628372498,
+   "a right chunk among the seeds": {
+    "all": {
+     "questions": 195,
+     "S0": 0.9638461538461538,
+     "PLAIN": 0.9727350427350427,
+     "gain": 0.008888888888888889,
+     "ci": [
+      -0.0006880341880341833,
+      0.019914529914529917
+     ],
+     "p": 0.11708829117088292,
+     "questions_better": 7,
+     "questions_worse": 3,
+     "new finds": 5.666666666666667,
+     "losses": 1.3333333333333333
+    },
+    "one right chunk": {
+     "questions": 158,
+     "S0": 1.0,
+     "PLAIN": 1.0,
+     "gain": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "questions_better": 0,
+     "questions_worse": 0,
+     "new finds": 0.0,
+     "losses": 0.0
+    },
+    "two or more": {
+     "questions": 37,
+     "S0": 0.8094594594594594,
+     "PLAIN": 0.8563063063063062,
+     "gain": 0.04684684684684685,
+     "ci": [
+      -0.002702702702702703,
+      0.10315315315315315
+     ],
+     "p": 0.11588841115888411,
+     "questions_better": 7,
+     "questions_worse": 3,
+     "new finds": 5.666666666666667,
+     "losses": 1.3333333333333333
+    }
+   },
+   "no right chunk among the seeds": {
+    "all": {
+     "questions": 188,
+     "S0": 0.6617907801418439,
+     "PLAIN": 0.6617907801418439,
+     "gain": 0.0,
+     "ci": [
+      -0.028664302600472806,
+      0.029850029550827373
+     ],
+     "p": 1.0,
+     "questions_better": 14,
+     "questions_worse": 19,
+     "new finds": 10.0,
+     "losses": 10.333333333333334
+    },
+    "one right chunk": {
+     "questions": 133,
+     "S0": 0.7393483709273183,
+     "PLAIN": 0.7418546365914787,
+     "gain": 0.0025062656641604043,
+     "ci": [
+      -0.03508771929824561,
+      0.040100250626566414
+     ],
+     "p": 1.0,
+     "questions_better": 7,
+     "questions_worse": 8,
+     "new finds": 5.0,
+     "losses": 4.666666666666667
+    },
+    "two or more": {
+     "questions": 55,
+     "S0": 0.47424242424242413,
+     "PLAIN": 0.4681818181818182,
+     "gain": -0.006060606060606059,
+     "ci": [
+      -0.049494949494949494,
+      0.03737373737373737
+     ],
+     "p": 0.8205179482051795,
+     "questions_better": 7,
+     "questions_worse": 11,
+     "new finds": 5.0,
+     "losses": 5.666666666666667
+    }
+   }
+  }
+ },
+ "perfect seeds": {
+  "IDEA": {
+   "missing right chunks tested, per seed": [
+    94,
+    93,
+    95
+   ],
+   "in the top 20 with perfect seeds, per seed": [
+    5,
+    6,
+    5
+   ],
+   "in the top 20 with the real seeds, per seed": [
+    6,
+    6,
+    5
+   ],
+   "in the top 20 with the 3 first chunks as seeds, per seed": [
+    5,
+    6,
+    6
+   ],
+   "get extra current from perfect seeds, per seed": [
+    32,
+    32,
+    31
+   ],
+   "gain in recall@20 if nothing were lost": {
+    "perfect seeds": 0.006817522483318828,
+    "real seeds": 0.006962576153176675
+   }
+  },
+  "PLAIN": {
+   "missing right chunks tested, per seed": [
+    94,
+    93,
+    95
+   ],
+   "in the top 20 with perfect seeds, per seed": [
+    16,
+    16,
+    15
+   ],
+   "in the top 20 with the real seeds, per seed": [
+    10,
+    9,
+    11
+   ],
+   "in the top 20 with the 3 first chunks as seeds, per seed": [
+    10,
+    9,
+    11
+   ],
+   "get extra current from perfect seeds, per seed": [
+    32,
+    32,
+    31
+   ],
+   "gain in recall@20 if nothing were lost": {
+    "perfect seeds": 0.016971279373368148,
+    "real seeds": 0.010879025239338558
+   }
+  }
+ },
+ "drift": {
+  "IDEA": {
+   "share of the top 20 that changed": 0.10700609225413403,
+   "questions x seeds with any change": 0.8929503916449086,
+   "came in": {
+    "chunks (three seeds)": 2459,
+    "its speaker is named in the question": 0.7295648637657585,
+    "a name in common": 0.7340382269215128,
+    "a topic in common": 0.4168361122407483,
+    "a word in common": 0.2379015860105734,
+    "is a right chunk": 0.013013420089467263
+   },
+   "left": {
+    "chunks (three seeds)": 2459,
+    "its speaker is named in the question": 0.7010980073200488,
+    "a name in common": 0.7763318422122815,
+    "a topic in common": 0.4172427816185441,
+    "a word in common": 0.22976819845465637,
+    "is a right chunk": 0.0073200488003253355
+   },
+   "today's top 20": {
+    "chunks (three seeds)": 22980,
+    "its speaker is named in the question": 0.7452567449956484,
+    "a name in common": 0.793864229765013,
+    "a topic in common": 0.6142732811140121,
+    "a word in common": 0.4492167101827676,
+    "is a right chunk": 0.05065274151436031
+   }
+  },
+  "PLAIN": {
+   "share of the top 20 that changed": 0.17515230635335075,
+   "questions x seeds with any change": 0.9956483899042646,
+   "came in": {
+    "chunks (three seeds)": 4025,
+    "its speaker is named in the question": 0.7351552795031056,
+    "a name in common": 0.7495652173913043,
+    "a topic in common": 0.43900621118012423,
+    "a word in common": 0.19354037267080745,
+    "is a right chunk": 0.011677018633540372
+   },
+   "left": {
+    "chunks (three seeds)": 4025,
+    "its speaker is named in the question": 0.7093167701863354,
+    "a name in common": 0.7816149068322982,
+    "a topic in common": 0.40422360248447203,
+    "a word in common": 0.23329192546583852,
+    "is a right chunk": 0.008695652173913044
+   },
+   "today's top 20": {
+    "chunks (three seeds)": 22980,
+    "its speaker is named in the question": 0.7452567449956484,
+    "a name in common": 0.793864229765013,
+    "a topic in common": 0.6142732811140121,
+    "a word in common": 0.4492167101827676,
+    "is a right chunk": 0.05065274151436031
+   }
+  }
+ },
+ "where the missing right chunks are lost": {
+  "IDEA": {
+   "all": {
+    "missing today, per seed": [
+     125,
+     125,
+     128
+    ],
+    "first stage that failed, mean of the seeds": {
+     "found": 9.333333333333334,
+     "1 representation: no usable shared feature": 77.33333333333333,
+     "2 activation: no extra current, or the neuron does not fire": 15.666666666666666,
+     "3 ranking: below 20 in the own list": 13.333333333333334,
+     "4 merge: in the own top 20, not in the merged one": 10.333333333333334
+    },
+    "why (all; of them with a right chunk among the seeds), mean of the seeds": {
+     "found": [
+      9.333333333333334,
+      2.3333333333333335
+     ],
+     "no shared feature": [
+      40.666666666666664,
+      1.6666666666666667
+     ],
+     "the shared feature is too common": [
+      36.666666666666664,
+      4.666666666666667
+     ],
+     "shared, but not among the 10 strongest": [
+      15.666666666666666,
+      2.6666666666666665
+     ],
+     "got extra current, but not enough": [
+      23.666666666666668,
+      5.666666666666667
+     ]
+    }
+   },
+   "one right chunk": {
+    "missing today, per seed": [
+     31,
+     32,
+     33
+    ],
+    "first stage that failed, mean of the seeds": {
+     "found": 3.6666666666666665,
+     "1 representation: no usable shared feature": 18.666666666666668,
+     "2 activation: no extra current, or the neuron does not fire": 3.6666666666666665,
+     "3 ranking: below 20 in the own list": 3.3333333333333335,
+     "4 merge: in the own top 20, not in the merged one": 2.6666666666666665
+    },
+    "why (all; of them with a right chunk among the seeds), mean of the seeds": {
+     "found": [
+      3.6666666666666665,
+      0.0
+     ],
+     "no shared feature": [
+      7.333333333333333,
+      0.0
+     ],
+     "the shared feature is too common": [
+      11.333333333333334,
+      0.0
+     ],
+     "shared, but not among the 10 strongest": [
+      3.6666666666666665,
+      0.0
+     ],
+     "got extra current, but not enough": [
+      6.0,
+      0.0
+     ]
+    }
+   },
+   "two or more": {
+    "missing today, per seed": [
+     94,
+     93,
+     95
+    ],
+    "first stage that failed, mean of the seeds": {
+     "found": 5.666666666666667,
+     "1 representation: no usable shared feature": 58.666666666666664,
+     "2 activation: no extra current, or the neuron does not fire": 12.0,
+     "3 ranking: below 20 in the own list": 10.0,
+     "4 merge: in the own top 20, not in the merged one": 7.666666666666667
+    },
+    "why (all; of them with a right chunk among the seeds), mean of the seeds": {
+     "found": [
+      5.666666666666667,
+      2.3333333333333335
+     ],
+     "no shared feature": [
+      33.333333333333336,
+      1.6666666666666667
+     ],
+     "the shared feature is too common": [
+      25.333333333333332,
+      4.666666666666667
+     ],
+     "shared, but not among the 10 strongest": [
+      12.0,
+      2.6666666666666665
+     ],
+     "got extra current, but not enough": [
+      17.666666666666668,
+      5.666666666666667
+     ]
+    }
+   },
+   "right chunks that only the new system misses, in at least 2 seeds": 3
+  },
+  "PLAIN": {
+   "all": {
+    "missing today, per seed": [
+     125,
+     125,
+     128
+    ],
+    "first stage that failed, mean of the seeds": {
+     "found": 13.666666666666666,
+     "1 representation: no usable shared feature": 70.0,
+     "2 activation: no extra current, or the neuron does not fire": 31.0,
+     "3 ranking: below 20 in the own list": 6.333333333333333,
+     "4 merge: in the own top 20, not in the merged one": 5.0
+    },
+    "why (all; of them with a right chunk among the seeds), mean of the seeds": {
+     "found": [
+      13.666666666666666,
+      5.0
+     ],
+     "no shared feature": [
+      30.333333333333332,
+      2.6666666666666665
+     ],
+     "the shared feature is too common": [
+      39.666666666666664,
+      4.333333333333333
+     ],
+     "shared, but not among the 10 strongest": [
+      27.0,
+      3.6666666666666665
+     ],
+     "got extra current, but not enough": [
+      15.333333333333334,
+      1.3333333333333333
+     ]
+    }
+   },
+   "one right chunk": {
+    "missing today, per seed": [
+     31,
+     32,
+     33
+    ],
+    "first stage that failed, mean of the seeds": {
+     "found": 3.6666666666666665,
+     "1 representation: no usable shared feature": 14.333333333333334,
+     "2 activation: no extra current, or the neuron does not fire": 11.333333333333334,
+     "3 ranking: below 20 in the own list": 0.6666666666666666,
+     "4 merge: in the own top 20, not in the merged one": 2.0
+    },
+    "why (all; of them with a right chunk among the seeds), mean of the seeds": {
+     "found": [
+      3.6666666666666665,
+      0.0
+     ],
+     "no shared feature": [
+      4.0,
+      0.0
+     ],
+     "the shared feature is too common": [
+      10.333333333333334,
+      0.0
+     ],
+     "shared, but not among the 10 strongest": [
+      10.0,
+      0.0
+     ],
+     "got extra current, but not enough": [
+      4.0,
+      0.0
+     ]
+    }
+   },
+   "two or more": {
+    "missing today, per seed": [
+     94,
+     93,
+     95
+    ],
+    "first stage that failed, mean of the seeds": {
+     "found": 10.0,
+     "1 representation: no usable shared feature": 55.666666666666664,
+     "2 activation: no extra current, or the neuron does not fire": 19.666666666666668,
+     "3 ranking: below 20 in the own list": 5.666666666666667,
+     "4 merge: in the own top 20, not in the merged one": 3.0
+    },
+    "why (all; of them with a right chunk among the seeds), mean of the seeds": {
+     "found": [
+      10.0,
+      5.0
+     ],
+     "no shared feature": [
+      26.333333333333332,
+      2.6666666666666665
+     ],
+     "the shared feature is too common": [
+      29.333333333333332,
+      4.333333333333333
+     ],
+     "shared, but not among the 10 strongest": [
+      17.0,
+      3.6666666666666665
+     ],
+     "got extra current, but not enough": [
+      11.333333333333334,
+      1.3333333333333333
+     ]
+    }
+   },
+   "right chunks that only the new system misses, in at least 2 seeds": 11
+  }
+ },
+ "features that helped and harmed, IDEA": {
+  "how": "each feature taken out alone; counts by kind are means of the seeds, counts by feature are sums over the seeds",
+  "by kind": {
+   "names": {
+    "features used": 116,
+    "right chunks brought in": 1.3333333333333333,
+    "right chunks pushed out": 0.6666666666666666,
+    "wrong chunks brought in": 30.666666666666668,
+    "sum of the effects": 0.00043516100957354214
+   },
+   "topics": {
+    "features used": 298,
+    "right chunks brought in": 0.3333333333333333,
+    "right chunks pushed out": 0.6666666666666666,
+    "wrong chunks brought in": 77.33333333333333,
+    "sum of the effects": -0.0004351610095735422
+   },
+   "words": {
+    "features used": 1831,
+    "right chunks brought in": 12.666666666666666,
+    "right chunks pushed out": 8.666666666666666,
+    "wrong chunks brought in": 934.3333333333334,
+    "sum of the effects": 0.009268929503916445
+   }
+  },
+  "features that helped": 25,
+  "features that did harm": 23,
+  "helped most": [
+   {
+    "conversation": 2,
+    "kind": "words",
+    "feature": "nature",
+    "used (questions x seeds)": 9,
+    "chunks with it": 15,
+    "right chunks brought in": 3,
+    "right chunks pushed out": 0,
+    "wrong chunks brought in": 7,
+    "effect on recall@20": 0.0026109660574412533,
+    "questions": [
+     236,
+     272
+    ]
+   },
+   {
+    "conversation": 2,
+    "kind": "words",
+    "feature": "took",
+    "used (questions x seeds)": 18,
+    "chunks with it": 11,
+    "right chunks brought in": 3,
+    "right chunks pushed out": 0,
+    "wrong chunks brought in": 1,
+    "effect on recall@20": 0.0026109660574412533,
+    "questions": [
+     236,
+     272
+    ]
+   },
+   {
+    "conversation": 0,
+    "kind": "words",
+    "feature": "lake",
+    "used (questions x seeds)": 6,
+    "chunks with it": 2,
+    "right chunks brought in": 2,
+    "right chunks pushed out": 0,
+    "wrong chunks brought in": 2,
+    "effect on recall@20": 0.0017406440382941688,
+    "questions": [
+     1
+    ]
+   },
+   {
+    "conversation": 0,
+    "kind": "words",
+    "feature": "sunset",
+    "used (questions x seeds)": 8,
+    "chunks with it": 11,
+    "right chunks brought in": 2,
+    "right chunks pushed out": 0,
+    "wrong chunks brought in": 5,
+    "effect on recall@20": 0.0017406440382941688,
+    "questions": [
+     1
+    ]
+   },
+   {
+    "conversation": 1,
+    "kind": "words",
+    "feature": "check",
+    "used (questions x seeds)": 2,
+    "chunks with it": 7,
+    "right chunks brought in": 2,
+    "right chunks pushed out": 0,
+    "wrong chunks brought in": 0,
+    "effect on recall@20": 0.0017406440382941688,
+    "questions": [
+     197
+    ]
+   },
+   {
+    "conversation": 2,
+    "kind": "words",
+    "feature": "reminds",
+    "used (questions x seeds)": 6,
+    "chunks with it": 11,
+    "right chunks brought in": 2,
+    "right chunks pushed out": 0,
+    "wrong chunks brought in": 4,
+    "effect on recall@20": 0.0017406440382941688,
+    "questions": [
+     272
+    ]
+   },
+   {
+    "conversation": 1,
+    "kind": "names",
+    "feature": "rome",
+    "used (questions x seeds)": 6,
+    "chunks with it": 3,
+    "right chunks brought in": 3,
+    "right chunks pushed out": 0,
+    "wrong chunks brought in": 6,
+    "effect on recall@20": 0.0013054830287206266,
+    "questions": [
+     159
+    ]
+   },
+   {
+    "conversation": 2,
+    "kind": "words",
+    "feature": "raise",
+    "used (questions x seeds)": 6,
+    "chunks with it": 6,
+    "right chunks brought in": 3,
+    "right chunks pushed out": 0,
+    "wrong chunks brought in": 3,
+    "effect on recall@20": 0.0013054830287206266,
+    "questions": [
+     287
+    ]
+   },
+   {
+    "conversation": 0,
+    "kind": "words",
+    "feature": "health",
+    "used (questions x seeds)": 27,
+    "chunks with it": 15,
+    "right chunks brought in": 3,
+    "right chunks pushed out": 1,
+    "wrong chunks brought in": 19,
+    "effect on recall@20": 0.0008703220191470844,
+    "questions": [
+     13,
+     14
+    ]
+   },
+   {
+    "conversation": 0,
+    "kind": "words",
+    "feature": "counseling",
+    "used (questions x seeds)": 12,
+    "chunks with it": 10,
+    "right chunks brought in": 2,
+    "right chunks pushed out": 0,
+    "wrong chunks brought in": 5,
+    "effect on recall@20": 0.0008703220191470844,
+    "questions": [
+     13
+    ]
+   }
+  ],
+  "did most harm": [
+   {
+    "conversation": 0,
+    "kind": "names",
+    "feature": "hey mel",
+    "used (questions x seeds)": 4,
+    "chunks with it": 8,
+    "right chunks brought in": 0,
+    "right chunks pushed out": 2,
+    "wrong chunks brought in": 11,
+    "effect on recall@20": -0.0017406440382941688,
+    "questions": [
+     88
+    ]
+   },
+   {
+    "conversation": 2,
+    "kind": "words",
+    "feature": "posing",
+    "used (questions x seeds)": 9,
+    "chunks with it": 5,
+    "right chunks brought in": 0,
+    "right chunks pushed out": 1,
+    "wrong chunks brought in": 4,
+    "effect on recall@20": -0.0008703220191470844,
+    "questions": [
+     323
+    ]
+   },
+   {
+    "conversation": 2,
+    "kind": "words",
+    "feature": "picture",
+    "used (questions x seeds)": 4,
+    "chunks with it": 21,
+    "right chunks brought in": 0,
+    "right chunks pushed out": 1,
+    "wrong chunks brought in": 2,
+    "effect on recall@20": -0.0008703220191470844,
+    "questions": [
+     323
+    ]
+   },
+   {
+    "conversation": 2,
+    "kind": "words",
+    "feature": "park",
+    "used (questions x seeds)": 5,
+    "chunks with it": 10,
+    "right chunks brought in": 0,
+    "right chunks pushed out": 1,
+    "wrong chunks brought in": 7,
+    "effect on recall@20": -0.0008703220191470844,
+    "questions": [
+     323
+    ]
+   },
+   {
+    "conversation": 2,
+    "kind": "words",
+    "feature": "ever",
+    "used (questions x seeds)": 3,
+    "chunks with it": 6,
+    "right chunks brought in": 0,
+    "right chunks pushed out": 1,
+    "wrong chunks brought in": 2,
+    "effect on recall@20": -0.0008703220191470844,
+    "questions": [
+     323
+    ]
+   },
+   {
+    "conversation": 2,
+    "kind": "words",
+    "feature": "even",
+    "used (questions x seeds)": 7,
+    "chunks with it": 20,
+    "right chunks brought in": 0,
+    "right chunks pushed out": 1,
+    "wrong chunks brought in": 4,
+    "effect on recall@20": -0.0008703220191470844,
+    "questions": [
+     323
+    ]
+   },
+   {
+    "conversation": 2,
+    "kind": "words",
+    "feature": "best",
+    "used (questions x seeds)": 6,
+    "chunks with it": 12,
+    "right chunks brought in": 0,
+    "right chunks pushed out": 1,
+    "wrong chunks brought in": 2,
+    "effect on recall@20": -0.0008703220191470844,
+    "questions": [
+     323
+    ]
+   },
+   {
+    "conversation": 2,
+    "kind": "words",
+    "feature": "back",
+    "used (questions x seeds)": 10,
+    "chunks with it": 17,
+    "right chunks brought in": 0,
+    "right chunks pushed out": 1,
+    "wrong chunks brought in": 17,
+    "effect on recall@20": -0.0008703220191470844,
+    "questions": [
+     323
+    ]
+   },
+   {
+    "conversation": 1,
+    "kind": "words",
+    "feature": "time",
+    "used (questions x seeds)": 11,
+    "chunks with it": 13,
+    "right chunks brought in": 0,
+    "right chunks pushed out": 1,
+    "wrong chunks brought in": 8,
+    "effect on recall@20": -0.0008703220191470844,
+    "questions": [
+     188
+    ]
+   },
+   {
+    "conversation": 1,
+    "kind": "words",
+    "feature": "fun",
+    "used (questions x seeds)": 5,
+    "chunks with it": 6,
+    "right chunks brought in": 0,
+    "right chunks pushed out": 1,
+    "wrong chunks brought in": 3,
+    "effect on recall@20": -0.0008703220191470844,
+    "questions": [
+     188
+    ]
+   }
+  ]
+ },
+ "questions x seeds with a seed outside today's SNN list": {
+  "K 1": {
+   "of": 1149,
+   "any": 0,
+   "a silent one": 0,
+   "one that fires after the readout: the second wave changes nothing": 0
+  },
+  "K 3": {
+   "of": 1149,
+   "any": 6,
+   "a silent one": 3,
+   "one that fires after the readout: the second wave changes nothing": 3
+  }
+ },
+ "compared with last night's chunk links (questions)": {
+  "rebuilt recall@20 equal to links_reserved.json": true,
+  "IDEA and SNN-T x1": {
+   "better": {
+    "IDEA": 20,
+    "links": 3,
+    "both": 0,
+    "same questions": []
+   },
+   "worse": {
+    "IDEA": 13,
+    "links": 4,
+    "both": 1,
+    "same questions": [
+     54
+    ]
+   }
+  },
+  "IDEA and SNN-F x1": {
+   "better": {
+    "IDEA": 20,
+    "links": 2,
+    "both": 0,
+    "same questions": []
+   },
+   "worse": {
+    "IDEA": 13,
+    "links": 3,
+    "both": 0,
+    "same questions": []
+   }
+  },
+  "IDEA and MERGED-T x1": {
+   "better": {
+    "IDEA": 20,
+    "links": 15,
+    "both": 0,
+    "same questions": []
+   },
+   "worse": {
+    "IDEA": 13,
+    "links": 8,
+    "both": 2,
+    "same questions": [
+     54,
+     268
+    ]
+   }
+  },
+  "IDEA and SNN-T R": {
+   "better": {
+    "IDEA": 20,
+    "links": 13,
+    "both": 3,
+    "same questions": [
+     1,
+     104,
+     175
+    ]
+   },
+   "worse": {
+    "IDEA": 13,
+    "links": 10,
+    "both": 1,
+    "same questions": [
+     54
+    ]
+   }
+  },
+  "IDEA and SNN-F R": {
+   "better": {
+    "IDEA": 20,
+    "links": 12,
+    "both": 1,
+    "same questions": [
+     175
+    ]
+   },
+   "worse": {
+    "IDEA": 13,
+    "links": 13,
+    "both": 1,
+    "same questions": [
+     268
+    ]
+   }
+  },
+  "IDEA and MERGED-T R": {
+   "better": {
+    "IDEA": 20,
+    "links": 11,
+    "both": 2,
+    "same questions": [
+     41,
+     175
+    ]
+   },
+   "worse": {
+    "IDEA": 13,
+    "links": 5,
+    "both": 1,
+    "same questions": [
+     54
+    ]
+   }
+  },
+  "PLAIN and SNN-T x1": {
+   "better": {
+    "PLAIN": 21,
+    "links": 3,
+    "both": 0,
+    "same questions": []
+   },
+   "worse": {
+    "PLAIN": 22,
+    "links": 4,
+    "both": 2,
+    "same questions": [
+     54,
+     240
+    ]
+   }
+  },
+  "PLAIN and SNN-F x1": {
+   "better": {
+    "PLAIN": 21,
+    "links": 2,
+    "both": 0,
+    "same questions": []
+   },
+   "worse": {
+    "PLAIN": 22,
+    "links": 3,
+    "both": 0,
+    "same questions": []
+   }
+  },
+  "PLAIN and MERGED-T x1": {
+   "better": {
+    "PLAIN": 21,
+    "links": 15,
+    "both": 1,
+    "same questions": [
+     69
+    ]
+   },
+   "worse": {
+    "PLAIN": 22,
+    "links": 8,
+    "both": 2,
+    "same questions": [
+     54,
+     240
+    ]
+   }
+  },
+  "PLAIN and SNN-T R": {
+   "better": {
+    "PLAIN": 21,
+    "links": 13,
+    "both": 1,
+    "same questions": [
+     1
+    ]
+   },
+   "worse": {
+    "PLAIN": 22,
+    "links": 10,
+    "both": 3,
+    "same questions": [
+     54,
+     240,
+     380
+    ]
+   }
+  },
+  "PLAIN and SNN-F R": {
+   "better": {
+    "PLAIN": 21,
+    "links": 12,
+    "both": 1,
+    "same questions": [
+     259
+    ]
+   },
+   "worse": {
+    "PLAIN": 22,
+    "links": 13,
+    "both": 2,
+    "same questions": [
+     14,
+     240
+    ]
+   }
+  },
+  "PLAIN and MERGED-T R": {
+   "better": {
+    "PLAIN": 21,
+    "links": 11,
+    "both": 1,
+    "same questions": [
+     41
+    ]
+   },
+   "worse": {
+    "PLAIN": 22,
+    "links": 5,
+    "both": 1,
+    "same questions": [
+     54
+    ]
+   }
+  }
+ }
+}

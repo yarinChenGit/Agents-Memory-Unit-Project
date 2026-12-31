@@ -1,0 +1,1211 @@
+{
+ "rules_sha256": "6d2e154ce7424817619d62ea6591fa30af39f64b34ef36794c0e22ebda02860e",
+ "decision": "GO ON",
+ "ceiling": {
+  "A": 0.0037713954163040323,
+  "B": 0.032056861038584274
+ },
+ "needed": 0.02,
+ "decides": "B",
+ "missing right chunks": 130,
+ "first 3 chunks hold a right chunk (share of questions, mean of the seeds)": {
+  "all": {
+   "all questions": 0.5543951261966927,
+   "questions with a missing right chunk": 0.21245421245421245,
+   "questions": 383,
+   "of them with a missing right chunk": 91
+  },
+  "one right chunk": {
+   "all questions": 0.581901489117984,
+   "questions with a missing right chunk": 0.0,
+   "questions": 291,
+   "of them with a missing right chunk": 33
+  },
+  "two or more": {
+   "all questions": 0.4673913043478261,
+   "questions with a missing right chunk": 0.3333333333333333,
+   "questions": 92,
+   "of them with a missing right chunk": 58
+  }
+ },
+ "versions": {
+  "A": {
+   "features (seed 1), by conversation": {
+    "names": [
+     273,
+     212,
+     241
+    ],
+    "topics": [
+     16,
+     16,
+     26
+    ],
+    "words": [
+     0,
+     0,
+     0
+    ]
+   },
+   "of them in at most 5% of the chunks": {
+    "names": [
+     262,
+     203,
+     232
+    ],
+    "topics": [
+     0,
+     0,
+     0
+    ],
+    "words": [
+     0,
+     0,
+     0
+    ]
+   },
+   "groups": {
+    "all": {
+     "questions": 383,
+     "missing right chunks": 130,
+     "missing, per seed": [
+      125,
+      125,
+      128
+     ],
+     "with the 5% rule": {
+      "any feature": {
+       "share a feature, per seed": [
+        5,
+        7,
+        7
+       ],
+       "reach the top 20, per seed": [
+        2,
+        3,
+        2
+       ],
+       "reach the top 20, mean of the seeds": 2.3333333333333335,
+       "chunks that reach it in at least 1 seed": 4,
+       "in at least 2 seeds": 2,
+       "gain in recall@20": 0.0037713954163040323,
+       "gain inside the group": 0.0037713954163040323
+      },
+      "only names": {
+       "share a feature, per seed": [
+        5,
+        7,
+        7
+       ],
+       "reach the top 20, per seed": [
+        2,
+        3,
+        2
+       ],
+       "reach the top 20, mean of the seeds": 2.3333333333333335,
+       "chunks that reach it in at least 1 seed": 4,
+       "in at least 2 seeds": 2,
+       "gain in recall@20": 0.0037713954163040323,
+       "gain inside the group": 0.0037713954163040323
+      },
+      "only topics": {
+       "share a feature, per seed": [
+        0,
+        0,
+        0
+       ],
+       "reach the top 20, per seed": [
+        0,
+        0,
+        0
+       ],
+       "reach the top 20, mean of the seeds": 0.0,
+       "chunks that reach it in at least 1 seed": 0,
+       "in at least 2 seeds": 0,
+       "gain in recall@20": 0.0,
+       "gain inside the group": 0.0
+      },
+      "only words": {
+       "share a feature, per seed": [
+        0,
+        0,
+        0
+       ],
+       "reach the top 20, per seed": [
+        0,
+        0,
+        0
+       ],
+       "reach the top 20, mean of the seeds": 0.0,
+       "chunks that reach it in at least 1 seed": 0,
+       "in at least 2 seeds": 0,
+       "gain in recall@20": 0.0,
+       "gain inside the group": 0.0
+      }
+     },
+     "without the 5% rule": {
+      "any feature": {
+       "share a feature, per seed": [
+        86,
+        91,
+        89
+       ],
+       "reach the top 20, per seed": [
+        13,
+        15,
+        21
+       ],
+       "reach the top 20, mean of the seeds": 16.333333333333332,
+       "chunks that reach it in at least 1 seed": 33,
+       "in at least 2 seeds": 12,
+       "gain in recall@20": 0.02589208006962576,
+       "gain inside the group": 0.02589208006962576
+      },
+      "only names": {
+       "share a feature, per seed": [
+        64,
+        67,
+        66
+       ],
+       "reach the top 20, per seed": [
+        11,
+        10,
+        14
+       ],
+       "reach the top 20, mean of the seeds": 11.666666666666666,
+       "chunks that reach it in at least 1 seed": 20,
+       "in at least 2 seeds": 11,
+       "gain in recall@20": 0.01878445024659124,
+       "gain inside the group": 0.01878445024659124
+      },
+      "only topics": {
+       "share a feature, per seed": [
+        53,
+        58,
+        59
+       ],
+       "reach the top 20, per seed": [
+        5,
+        8,
+        14
+       ],
+       "reach the top 20, mean of the seeds": 9.0,
+       "chunks that reach it in at least 1 seed": 22,
+       "in at least 2 seeds": 4,
+       "gain in recall@20": 0.013852625471424426,
+       "gain inside the group": 0.013852625471424426
+      },
+      "only words": {
+       "share a feature, per seed": [
+        0,
+        0,
+        0
+       ],
+       "reach the top 20, per seed": [
+        0,
+        0,
+        0
+       ],
+       "reach the top 20, mean of the seeds": 0.0,
+       "chunks that reach it in at least 1 seed": 0,
+       "in at least 2 seeds": 0,
+       "gain in recall@20": 0.0,
+       "gain inside the group": 0.0
+      }
+     }
+    },
+    "one right chunk": {
+     "questions": 291,
+     "missing right chunks": 33,
+     "missing, per seed": [
+      31,
+      32,
+      33
+     ],
+     "with the 5% rule": {
+      "any feature": {
+       "share a feature, per seed": [
+        1,
+        1,
+        2
+       ],
+       "reach the top 20, per seed": [
+        0,
+        1,
+        1
+       ],
+       "reach the top 20, mean of the seeds": 0.6666666666666666,
+       "chunks that reach it in at least 1 seed": 1,
+       "in at least 2 seeds": 1,
+       "gain in recall@20": 0.0017406440382941688,
+       "gain inside the group": 0.0022909507445589916
+      },
+      "only names": {
+       "share a feature, per seed": [
+        1,
+        1,
+        2
+       ],
+       "reach the top 20, per seed": [
+        0,
+        1,
+        1
+       ],
+       "reach the top 20, mean of the seeds": 0.6666666666666666,
+       "chunks that reach it in at least 1 seed": 1,
+       "in at least 2 seeds": 1,
+       "gain in recall@20": 0.0017406440382941688,
+       "gain inside the group": 0.0022909507445589916
+      },
+      "only topics": {
+       "share a feature, per seed": [
+        0,
+        0,
+        0
+       ],
+       "reach the top 20, per seed": [
+        0,
+        0,
+        0
+       ],
+       "reach the top 20, mean of the seeds": 0.0,
+       "chunks that reach it in at least 1 seed": 0,
+       "in at least 2 seeds": 0,
+       "gain in recall@20": 0.0,
+       "gain inside the group": 0.0
+      },
+      "only words": {
+       "share a feature, per seed": [
+        0,
+        0,
+        0
+       ],
+       "reach the top 20, per seed": [
+        0,
+        0,
+        0
+       ],
+       "reach the top 20, mean of the seeds": 0.0,
+       "chunks that reach it in at least 1 seed": 0,
+       "in at least 2 seeds": 0,
+       "gain in recall@20": 0.0,
+       "gain inside the group": 0.0
+      }
+     },
+     "without the 5% rule": {
+      "any feature": {
+       "share a feature, per seed": [
+        22,
+        29,
+        27
+       ],
+       "reach the top 20, per seed": [
+        3,
+        5,
+        8
+       ],
+       "reach the top 20, mean of the seeds": 5.333333333333333,
+       "chunks that reach it in at least 1 seed": 12,
+       "in at least 2 seeds": 3,
+       "gain in recall@20": 0.01392515230635335,
+       "gain inside the group": 0.018327605956471933
+      },
+      "only names": {
+       "share a feature, per seed": [
+        17,
+        19,
+        21
+       ],
+       "reach the top 20, per seed": [
+        3,
+        2,
+        6
+       ],
+       "reach the top 20, mean of the seeds": 3.6666666666666665,
+       "chunks that reach it in at least 1 seed": 7,
+       "in at least 2 seeds": 3,
+       "gain in recall@20": 0.009573542210617928,
+       "gain inside the group": 0.012600229095074456
+      },
+      "only topics": {
+       "share a feature, per seed": [
+        14,
+        21,
+        17
+       ],
+       "reach the top 20, per seed": [
+        0,
+        3,
+        6
+       ],
+       "reach the top 20, mean of the seeds": 3.0,
+       "chunks that reach it in at least 1 seed": 9,
+       "in at least 2 seeds": 0,
+       "gain in recall@20": 0.007832898172323759,
+       "gain inside the group": 0.010309278350515464
+      },
+      "only words": {
+       "share a feature, per seed": [
+        0,
+        0,
+        0
+       ],
+       "reach the top 20, per seed": [
+        0,
+        0,
+        0
+       ],
+       "reach the top 20, mean of the seeds": 0.0,
+       "chunks that reach it in at least 1 seed": 0,
+       "in at least 2 seeds": 0,
+       "gain in recall@20": 0.0,
+       "gain inside the group": 0.0
+      }
+     }
+    },
+    "two or more": {
+     "questions": 92,
+     "missing right chunks": 97,
+     "missing, per seed": [
+      94,
+      93,
+      95
+     ],
+     "with the 5% rule": {
+      "any feature": {
+       "share a feature, per seed": [
+        4,
+        6,
+        5
+       ],
+       "reach the top 20, per seed": [
+        2,
+        2,
+        1
+       ],
+       "reach the top 20, mean of the seeds": 1.6666666666666667,
+       "chunks that reach it in at least 1 seed": 3,
+       "in at least 2 seeds": 1,
+       "gain in recall@20": 0.0020307513780098633,
+       "gain inside the group": 0.008454106280193236
+      },
+      "only names": {
+       "share a feature, per seed": [
+        4,
+        6,
+        5
+       ],
+       "reach the top 20, per seed": [
+        2,
+        2,
+        1
+       ],
+       "reach the top 20, mean of the seeds": 1.6666666666666667,
+       "chunks that reach it in at least 1 seed": 3,
+       "in at least 2 seeds": 1,
+       "gain in recall@20": 0.0020307513780098633,
+       "gain inside the group": 0.008454106280193236
+      },
+      "only topics": {
+       "share a feature, per seed": [
+        0,
+        0,
+        0
+       ],
+       "reach the top 20, per seed": [
+        0,
+        0,
+        0
+       ],
+       "reach the top 20, mean of the seeds": 0.0,
+       "chunks that reach it in at least 1 seed": 0,
+       "in at least 2 seeds": 0,
+       "gain in recall@20": 0.0,
+       "gain inside the group": 0.0
+      },
+      "only words": {
+       "share a feature, per seed": [
+        0,
+        0,
+        0
+       ],
+       "reach the top 20, per seed": [
+        0,
+        0,
+        0
+       ],
+       "reach the top 20, mean of the seeds": 0.0,
+       "chunks that reach it in at least 1 seed": 0,
+       "in at least 2 seeds": 0,
+       "gain in recall@20": 0.0,
+       "gain inside the group": 0.0
+      }
+     },
+     "without the 5% rule": {
+      "any feature": {
+       "share a feature, per seed": [
+        64,
+        62,
+        62
+       ],
+       "reach the top 20, per seed": [
+        10,
+        10,
+        13
+       ],
+       "reach the top 20, mean of the seeds": 11.0,
+       "chunks that reach it in at least 1 seed": 21,
+       "in at least 2 seeds": 9,
+       "gain in recall@20": 0.011966927763272414,
+       "gain inside the group": 0.04981884057971016
+      },
+      "only names": {
+       "share a feature, per seed": [
+        47,
+        48,
+        45
+       ],
+       "reach the top 20, per seed": [
+        8,
+        8,
+        8
+       ],
+       "reach the top 20, mean of the seeds": 8.0,
+       "chunks that reach it in at least 1 seed": 13,
+       "in at least 2 seeds": 8,
+       "gain in recall@20": 0.009210908035973311,
+       "gain inside the group": 0.03834541062801933
+      },
+      "only topics": {
+       "share a feature, per seed": [
+        39,
+        37,
+        42
+       ],
+       "reach the top 20, per seed": [
+        5,
+        5,
+        8
+       ],
+       "reach the top 20, mean of the seeds": 6.0,
+       "chunks that reach it in at least 1 seed": 13,
+       "in at least 2 seeds": 4,
+       "gain in recall@20": 0.006019727299100666,
+       "gain inside the group": 0.025060386473429945
+      },
+      "only words": {
+       "share a feature, per seed": [
+        0,
+        0,
+        0
+       ],
+       "reach the top 20, per seed": [
+        0,
+        0,
+        0
+       ],
+       "reach the top 20, mean of the seeds": 0.0,
+       "chunks that reach it in at least 1 seed": 0,
+       "in at least 2 seeds": 0,
+       "gain in recall@20": 0.0,
+       "gain inside the group": 0.0
+      }
+     }
+    }
+   },
+   "luck": {
+    "all": {
+     "with the 5% rule": {
+      "right chunks": {
+       "pairs": 378,
+       "share a feature": 19,
+       "reach the top 20": 7,
+       "part that shares": 0.05026455026455026,
+       "part that reaches": 0.018518518518518517
+      },
+      "random wrong chunks": {
+       "pairs": 7560,
+       "share a feature": 252,
+       "reach the top 20": 8,
+       "part that shares": 0.03333333333333333,
+       "part that reaches": 0.0010582010582010583
+      }
+     },
+     "without the 5% rule": {
+      "right chunks": {
+       "pairs": 378,
+       "share a feature": 266,
+       "reach the top 20": 49,
+       "part that shares": 0.7037037037037037,
+       "part that reaches": 0.12962962962962962
+      },
+      "random wrong chunks": {
+       "pairs": 7560,
+       "share a feature": 5750,
+       "reach the top 20": 109,
+       "part that shares": 0.7605820105820106,
+       "part that reaches": 0.014417989417989418
+      }
+     }
+    },
+    "one right chunk": {
+     "with the 5% rule": {
+      "right chunks": {
+       "pairs": 96,
+       "share a feature": 4,
+       "reach the top 20": 2,
+       "part that shares": 0.041666666666666664,
+       "part that reaches": 0.020833333333333332
+      },
+      "random wrong chunks": {
+       "pairs": 1920,
+       "share a feature": 52,
+       "reach the top 20": 0,
+       "part that shares": 0.027083333333333334,
+       "part that reaches": 0.0
+      }
+     },
+     "without the 5% rule": {
+      "right chunks": {
+       "pairs": 96,
+       "share a feature": 78,
+       "reach the top 20": 16,
+       "part that shares": 0.8125,
+       "part that reaches": 0.16666666666666666
+      },
+      "random wrong chunks": {
+       "pairs": 1920,
+       "share a feature": 1552,
+       "reach the top 20": 30,
+       "part that shares": 0.8083333333333333,
+       "part that reaches": 0.015625
+      }
+     }
+    },
+    "two or more": {
+     "with the 5% rule": {
+      "right chunks": {
+       "pairs": 282,
+       "share a feature": 15,
+       "reach the top 20": 5,
+       "part that shares": 0.05319148936170213,
+       "part that reaches": 0.01773049645390071
+      },
+      "random wrong chunks": {
+       "pairs": 5640,
+       "share a feature": 200,
+       "reach the top 20": 8,
+       "part that shares": 0.03546099290780142,
+       "part that reaches": 0.0014184397163120568
+      }
+     },
+     "without the 5% rule": {
+      "right chunks": {
+       "pairs": 282,
+       "share a feature": 188,
+       "reach the top 20": 33,
+       "part that shares": 0.6666666666666666,
+       "part that reaches": 0.11702127659574468
+      },
+      "random wrong chunks": {
+       "pairs": 5640,
+       "share a feature": 4198,
+       "reach the top 20": 79,
+       "part that shares": 0.7443262411347518,
+       "part that reaches": 0.01400709219858156
+      }
+     }
+    }
+   }
+  },
+  "B": {
+   "features (seed 1), by conversation": {
+    "names": [
+     134,
+     82,
+     89
+    ],
+    "topics": [
+     83,
+     73,
+     132
+    ],
+    "words": [
+     1355,
+     1086,
+     1681
+    ]
+   },
+   "of them in at most 5% of the chunks": {
+    "names": [
+     126,
+     77,
+     84
+    ],
+    "topics": [
+     68,
+     47,
+     127
+    ],
+    "words": [
+     1319,
+     1050,
+     1642
+    ]
+   },
+   "groups": {
+    "all": {
+     "questions": 383,
+     "missing right chunks": 130,
+     "missing, per seed": [
+      125,
+      125,
+      128
+     ],
+     "with the 5% rule": {
+      "any feature": {
+       "share a feature, per seed": [
+        65,
+        66,
+        68
+       ],
+       "reach the top 20, per seed": [
+        19,
+        21,
+        22
+       ],
+       "reach the top 20, mean of the seeds": 20.666666666666668,
+       "chunks that reach it in at least 1 seed": 30,
+       "in at least 2 seeds": 20,
+       "gain in recall@20": 0.032056861038584274,
+       "gain inside the group": 0.032056861038584274
+      },
+      "only names": {
+       "share a feature, per seed": [
+        2,
+        4,
+        5
+       ],
+       "reach the top 20, per seed": [
+        1,
+        2,
+        2
+       ],
+       "reach the top 20, mean of the seeds": 1.6666666666666667,
+       "chunks that reach it in at least 1 seed": 2,
+       "in at least 2 seeds": 2,
+       "gain in recall@20": 0.0030461270670147957,
+       "gain inside the group": 0.0030461270670147957
+      },
+      "only topics": {
+       "share a feature, per seed": [
+        28,
+        32,
+        33
+       ],
+       "reach the top 20, per seed": [
+        4,
+        5,
+        4
+       ],
+       "reach the top 20, mean of the seeds": 4.333333333333333,
+       "chunks that reach it in at least 1 seed": 9,
+       "in at least 2 seeds": 2,
+       "gain in recall@20": 0.006382361473745285,
+       "gain inside the group": 0.006382361473745285
+      },
+      "only words": {
+       "share a feature, per seed": [
+        53,
+        57,
+        57
+       ],
+       "reach the top 20, per seed": [
+        16,
+        19,
+        19
+       ],
+       "reach the top 20, mean of the seeds": 18.0,
+       "chunks that reach it in at least 1 seed": 27,
+       "in at least 2 seeds": 18,
+       "gain in recall@20": 0.027270089933275312,
+       "gain inside the group": 0.027270089933275312
+      }
+     },
+     "without the 5% rule": {
+      "any feature": {
+       "share a feature, per seed": [
+        103,
+        107,
+        111
+       ],
+       "reach the top 20, per seed": [
+        26,
+        28,
+        31
+       ],
+       "reach the top 20, mean of the seeds": 28.333333333333332,
+       "chunks that reach it in at least 1 seed": 42,
+       "in at least 2 seeds": 27,
+       "gain in recall@20": 0.0434435741224253,
+       "gain inside the group": 0.0434435741224253
+      },
+      "only names": {
+       "share a feature, per seed": [
+        62,
+        63,
+        62
+       ],
+       "reach the top 20, per seed": [
+        9,
+        9,
+        11
+       ],
+       "reach the top 20, mean of the seeds": 9.666666666666666,
+       "chunks that reach it in at least 1 seed": 17,
+       "in at least 2 seeds": 9,
+       "gain in recall@20": 0.01617348418914999,
+       "gain inside the group": 0.01617348418914999
+      },
+      "only topics": {
+       "share a feature, per seed": [
+        39,
+        42,
+        48
+       ],
+       "reach the top 20, per seed": [
+        5,
+        7,
+        8
+       ],
+       "reach the top 20, mean of the seeds": 6.666666666666667,
+       "chunks that reach it in at least 1 seed": 14,
+       "in at least 2 seeds": 3,
+       "gain in recall@20": 0.009646069045546851,
+       "gain inside the group": 0.009646069045546851
+      },
+      "only words": {
+       "share a feature, per seed": [
+        83,
+        91,
+        90
+       ],
+       "reach the top 20, per seed": [
+        23,
+        26,
+        28
+       ],
+       "reach the top 20, mean of the seeds": 25.666666666666668,
+       "chunks that reach it in at least 1 seed": 37,
+       "in at least 2 seeds": 25,
+       "gain in recall@20": 0.03836669567740064,
+       "gain inside the group": 0.03836669567740064
+      }
+     }
+    },
+    "one right chunk": {
+     "questions": 291,
+     "missing right chunks": 33,
+     "missing, per seed": [
+      31,
+      32,
+      33
+     ],
+     "with the 5% rule": {
+      "any feature": {
+       "share a feature, per seed": [
+        18,
+        20,
+        19
+       ],
+       "reach the top 20, per seed": [
+        6,
+        7,
+        8
+       ],
+       "reach the top 20, mean of the seeds": 7.0,
+       "chunks that reach it in at least 1 seed": 10,
+       "in at least 2 seeds": 8,
+       "gain in recall@20": 0.018276762402088774,
+       "gain inside the group": 0.024054982817869417
+      },
+      "only names": {
+       "share a feature, per seed": [
+        1,
+        1,
+        2
+       ],
+       "reach the top 20, per seed": [
+        0,
+        1,
+        1
+       ],
+       "reach the top 20, mean of the seeds": 0.6666666666666666,
+       "chunks that reach it in at least 1 seed": 1,
+       "in at least 2 seeds": 1,
+       "gain in recall@20": 0.0017406440382941688,
+       "gain inside the group": 0.0022909507445589916
+      },
+      "only topics": {
+       "share a feature, per seed": [
+        7,
+        9,
+        8
+       ],
+       "reach the top 20, per seed": [
+        1,
+        2,
+        1
+       ],
+       "reach the top 20, mean of the seeds": 1.3333333333333333,
+       "chunks that reach it in at least 1 seed": 2,
+       "in at least 2 seeds": 1,
+       "gain in recall@20": 0.0034812880765883376,
+       "gain inside the group": 0.004581901489117983
+      },
+      "only words": {
+       "share a feature, per seed": [
+        15,
+        17,
+        15
+       ],
+       "reach the top 20, per seed": [
+        6,
+        6,
+        6
+       ],
+       "reach the top 20, mean of the seeds": 6.0,
+       "chunks that reach it in at least 1 seed": 9,
+       "in at least 2 seeds": 7,
+       "gain in recall@20": 0.015665796344647518,
+       "gain inside the group": 0.020618556701030927
+      }
+     },
+     "without the 5% rule": {
+      "any feature": {
+       "share a feature, per seed": [
+        27,
+        29,
+        31
+       ],
+       "reach the top 20, per seed": [
+        8,
+        8,
+        11
+       ],
+       "reach the top 20, mean of the seeds": 9.0,
+       "chunks that reach it in at least 1 seed": 13,
+       "in at least 2 seeds": 9,
+       "gain in recall@20": 0.02349869451697128,
+       "gain inside the group": 0.030927835051546393
+      },
+      "only names": {
+       "share a feature, per seed": [
+        17,
+        19,
+        21
+       ],
+       "reach the top 20, per seed": [
+        3,
+        2,
+        6
+       ],
+       "reach the top 20, mean of the seeds": 3.6666666666666665,
+       "chunks that reach it in at least 1 seed": 7,
+       "in at least 2 seeds": 3,
+       "gain in recall@20": 0.009573542210617928,
+       "gain inside the group": 0.012600229095074456
+      },
+      "only topics": {
+       "share a feature, per seed": [
+        10,
+        13,
+        14
+       ],
+       "reach the top 20, per seed": [
+        1,
+        2,
+        3
+       ],
+       "reach the top 20, mean of the seeds": 2.0,
+       "chunks that reach it in at least 1 seed": 4,
+       "in at least 2 seeds": 1,
+       "gain in recall@20": 0.005221932114882507,
+       "gain inside the group": 0.006872852233676976
+      },
+      "only words": {
+       "share a feature, per seed": [
+        23,
+        24,
+        25
+       ],
+       "reach the top 20, per seed": [
+        7,
+        7,
+        9
+       ],
+       "reach the top 20, mean of the seeds": 7.666666666666667,
+       "chunks that reach it in at least 1 seed": 10,
+       "in at least 2 seeds": 8,
+       "gain in recall@20": 0.020017406440382943,
+       "gain inside the group": 0.026345933562428408
+      }
+     }
+    },
+    "two or more": {
+     "questions": 92,
+     "missing right chunks": 97,
+     "missing, per seed": [
+      94,
+      93,
+      95
+     ],
+     "with the 5% rule": {
+      "any feature": {
+       "share a feature, per seed": [
+        47,
+        46,
+        49
+       ],
+       "reach the top 20, per seed": [
+        13,
+        14,
+        14
+       ],
+       "reach the top 20, mean of the seeds": 13.666666666666666,
+       "chunks that reach it in at least 1 seed": 20,
+       "in at least 2 seeds": 12,
+       "gain in recall@20": 0.013780098636495508,
+       "gain inside the group": 0.057367149758454125
+      },
+      "only names": {
+       "share a feature, per seed": [
+        1,
+        3,
+        3
+       ],
+       "reach the top 20, per seed": [
+        1,
+        1,
+        1
+       ],
+       "reach the top 20, mean of the seeds": 1.0,
+       "chunks that reach it in at least 1 seed": 1,
+       "in at least 2 seeds": 1,
+       "gain in recall@20": 0.0013054830287206266,
+       "gain inside the group": 0.005434782608695652
+      },
+      "only topics": {
+       "share a feature, per seed": [
+        21,
+        23,
+        25
+       ],
+       "reach the top 20, per seed": [
+        3,
+        3,
+        3
+       ],
+       "reach the top 20, mean of the seeds": 3.0,
+       "chunks that reach it in at least 1 seed": 7,
+       "in at least 2 seeds": 1,
+       "gain in recall@20": 0.0029010733971569476,
+       "gain inside the group": 0.012077294685990336
+      },
+      "only words": {
+       "share a feature, per seed": [
+        38,
+        40,
+        42
+       ],
+       "reach the top 20, per seed": [
+        10,
+        13,
+        13
+       ],
+       "reach the top 20, mean of the seeds": 12.0,
+       "chunks that reach it in at least 1 seed": 18,
+       "in at least 2 seeds": 11,
+       "gain in recall@20": 0.011604293588627792,
+       "gain inside the group": 0.04830917874396135
+      }
+     },
+     "without the 5% rule": {
+      "any feature": {
+       "share a feature, per seed": [
+        76,
+        78,
+        80
+       ],
+       "reach the top 20, per seed": [
+        18,
+        20,
+        20
+       ],
+       "reach the top 20, mean of the seeds": 19.333333333333332,
+       "chunks that reach it in at least 1 seed": 29,
+       "in at least 2 seeds": 18,
+       "gain in recall@20": 0.01994487960545402,
+       "gain inside the group": 0.08303140096618358
+      },
+      "only names": {
+       "share a feature, per seed": [
+        45,
+        44,
+        41
+       ],
+       "reach the top 20, per seed": [
+        6,
+        7,
+        5
+       ],
+       "reach the top 20, mean of the seeds": 6.0,
+       "chunks that reach it in at least 1 seed": 10,
+       "in at least 2 seeds": 6,
+       "gain in recall@20": 0.006599941978532056,
+       "gain inside the group": 0.02747584541062802
+      },
+      "only topics": {
+       "share a feature, per seed": [
+        29,
+        29,
+        34
+       ],
+       "reach the top 20, per seed": [
+        4,
+        5,
+        5
+       ],
+       "reach the top 20, mean of the seeds": 4.666666666666667,
+       "chunks that reach it in at least 1 seed": 10,
+       "in at least 2 seeds": 2,
+       "gain in recall@20": 0.004424136930664346,
+       "gain inside the group": 0.018417874396135268
+      },
+      "only words": {
+       "share a feature, per seed": [
+        60,
+        67,
+        65
+       ],
+       "reach the top 20, per seed": [
+        16,
+        19,
+        19
+       ],
+       "reach the top 20, mean of the seeds": 18.0,
+       "chunks that reach it in at least 1 seed": 27,
+       "in at least 2 seeds": 17,
+       "gain in recall@20": 0.018349289237017695,
+       "gain inside the group": 0.07638888888888888
+      }
+     }
+    }
+   },
+   "luck": {
+    "all": {
+     "with the 5% rule": {
+      "right chunks": {
+       "pairs": 378,
+       "share a feature": 199,
+       "reach the top 20": 62,
+       "part that shares": 0.5264550264550265,
+       "part that reaches": 0.164021164021164
+      },
+      "random wrong chunks": {
+       "pairs": 7560,
+       "share a feature": 1909,
+       "reach the top 20": 106,
+       "part that shares": 0.2525132275132275,
+       "part that reaches": 0.014021164021164021
+      }
+     },
+     "without the 5% rule": {
+      "right chunks": {
+       "pairs": 378,
+       "share a feature": 321,
+       "reach the top 20": 85,
+       "part that shares": 0.8492063492063492,
+       "part that reaches": 0.22486772486772486
+      },
+      "random wrong chunks": {
+       "pairs": 7560,
+       "share a feature": 6117,
+       "reach the top 20": 208,
+       "part that shares": 0.8091269841269841,
+       "part that reaches": 0.027513227513227514
+      }
+     }
+    },
+    "one right chunk": {
+     "with the 5% rule": {
+      "right chunks": {
+       "pairs": 96,
+       "share a feature": 57,
+       "reach the top 20": 21,
+       "part that shares": 0.59375,
+       "part that reaches": 0.21875
+      },
+      "random wrong chunks": {
+       "pairs": 1920,
+       "share a feature": 535,
+       "reach the top 20": 44,
+       "part that shares": 0.2786458333333333,
+       "part that reaches": 0.022916666666666665
+      }
+     },
+     "without the 5% rule": {
+      "right chunks": {
+       "pairs": 96,
+       "share a feature": 87,
+       "reach the top 20": 27,
+       "part that shares": 0.90625,
+       "part that reaches": 0.28125
+      },
+      "random wrong chunks": {
+       "pairs": 1920,
+       "share a feature": 1669,
+       "reach the top 20": 67,
+       "part that shares": 0.8692708333333333,
+       "part that reaches": 0.034895833333333334
+      }
+     }
+    },
+    "two or more": {
+     "with the 5% rule": {
+      "right chunks": {
+       "pairs": 282,
+       "share a feature": 142,
+       "reach the top 20": 41,
+       "part that shares": 0.5035460992907801,
+       "part that reaches": 0.1453900709219858
+      },
+      "random wrong chunks": {
+       "pairs": 5640,
+       "share a feature": 1374,
+       "reach the top 20": 62,
+       "part that shares": 0.24361702127659574,
+       "part that reaches": 0.01099290780141844
+      }
+     },
+     "without the 5% rule": {
+      "right chunks": {
+       "pairs": 282,
+       "share a feature": 234,
+       "reach the top 20": 58,
+       "part that shares": 0.8297872340425532,
+       "part that reaches": 0.20567375886524822
+      },
+      "random wrong chunks": {
+       "pairs": 5640,
+       "share a feature": 4448,
+       "reach the top 20": 141,
+       "part that shares": 0.7886524822695036,
+       "part that reaches": 0.025
+      }
+     }
+    }
+   }
+  }
+ }
+}

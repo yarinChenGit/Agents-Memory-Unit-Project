@@ -1,0 +1,20 @@
+{
+ "q": 74,
+ "question": "Who likes Video game music?",
+ "lower_right_chunk_score": 2.2214841842651367,
+ "how to read": "q 74, 50 chunks per search: seed 2 holds chunks 14788 and 37391 in its top 20, seed 3 holds 2816, seed 1 none. The two right chunks have 2.4777 and 2.2215, the best other scored chunk 2.0913. If a new score is below 2.2215 the question keeps recall@2 = 1 in that seed; mean recall@2 with 50 is then .980. One new score between 2.2215 and 2.4777 or above costs half a question in that seed (.0025), two above 2.4777 a whole one (.005).",
+ "pairs": [
+  {
+   "c": 14788,
+   "text": "Arietta Narum likes Biomedical Engineering, Red Foxes, Ginger Ale Soda, Toxicology, Flashlights, Animators, Tectonic Plates, Sunstone, Paper Clips, Ravens, Cauliflower, Improvisational Theater, Sponges, Neoclassicism, Amaranth, Strategy Video Games, Binoculars, Silver, Poison Dart Frogs, Fjords, Gorges, Mascarpone, Slippers, Macarons, Computer Science, Jenga, The Feeling of a Fluffy Blanket, Panna Cotta, Ferrets, Crayfish, Madrigals, the Los Angeles Dodgers, Pruning Shears, Cabbages, Red Velvet Cakes, Cornbread, Carpenter Ants, Landscaping, Cassette Players, Maple Syrup, Landscape Photography, Shortbread, Basil, Cards Against Humanity and Protein Bars."
+  },
+  {
+   "c": 37391,
+   "text": "Jeremey Kampeter likes Electrical Engineering, Legends, Pipe Organs, Cumin, Drivers, Sunstone, Librarians, Inspiration, Paper Clips, Swordfish, Damselflies, Hawaiian Pizzas, Strategy Video Games, Animal Crackers, Blackberries, Mochas, Root Beer Floats, Moonstone, Post-Impressionism, Aspen Trees, Hippopotamuses, Pistol Shrimp, Parkour, Astronauts, Pruning Shears, the St. Louis Cardinals, Swing Dancing, Flying Drones, Visiting Zoos, Steamed Vegetables, Disco Music, French Toast, Maple Syrup, Jasper, Post-it Notes, the Dallas Cowboys, Puppetry, Baking Powder, Table Tennis, Ticket to Ride, Grilled Cheese Sandwiches, Interest, Folklore, Action Video Games and Halloumi."
+  },
+  {
+   "c": 2816,
+   "text": "Joetta Genord likes Adventure Movies, Soul Music, Punk Rock, Beets, Nutmeg, Focus, Bubble Tea, Inspiration, Butternut Squash, Zucchini, Chocolate Chip Cookies, Wakeboarding, Electric Guitars, Opals, Reading, Ciabatta, Strategy Video Games, Silver, Ambient Music, Rock Climbing, Bracelets, Black Forest Cakes, Halloumi, Layer Cakes, Composing Music, Manchego, Shaved Ice, Lollipops, Cabbages, Geologists, Visiting Zoos, Snowboarding, Connect Four, Ice Cream Sandwiches, Gorillas, Jelly, Monarch Butterflies, Ticket to Ride, Trash Cans, Duvets, Giant Tiger Prawns, the Pittsburgh Pirates, Action Video Games, Uno and Pajamas."
+  }
+ ]
+}

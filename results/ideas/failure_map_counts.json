@@ -1,0 +1,341 @@
+{
+ "right_chunks": 519,
+ "questions": 383,
+ "status": {
+  "top 20": 240,
+  "first": 149,
+  "missing": 130
+ },
+ "missing": 130,
+ "questions_with_a_missing_chunk": 91,
+ "missing_in_n_seeds": {
+  "0": 374,
+  "1": 15,
+  "2": 12,
+  "3": 118
+ },
+ "lost_in_the_merge": 17,
+ "lost_in_the_merge_if_every_missing_seed_must_agree": 12,
+ "lost_in_the_merge_and_also_in_bm25_or_dense_top20": 5,
+ "by_reason": {
+  "different words": 63,
+  "neighbouring turn": 23,
+  "detail in a long turn": 18,
+  "other": 9,
+  "decoy (wrong chunk shares more words)": 7,
+  "date only": 6,
+  "short reply": 4
+ },
+ "by_second_reason": {
+  "(none)": 47,
+  "detail in a long turn": 29,
+  "different words": 26,
+  "decoy (wrong chunk shares more words)": 25,
+  "neighbouring turn": 3
+ },
+ "by_either_reason": {
+  "date only": 6,
+  "short reply": 4,
+  "neighbouring turn": 26,
+  "different words": 89,
+  "detail in a long turn": 47,
+  "decoy (wrong chunk shares more words)": 32,
+  "other": 9
+ },
+ "by_lowest_stage": {
+  "in the SNN's top 20, lost in the merge": 17,
+  "in BM25's or dense's top 20, not merged": 27,
+  "in some top 50, in no top 20": 32,
+  "in no list's top 50": 54
+ },
+ "all_and_missing_by_category": {
+  "1 multi-hop": [
+   184,
+   72
+  ],
+  "2 temporal": [
+   93,
+   6
+  ],
+  "3 open-domain / commonsense": [
+   36,
+   21
+  ],
+  "4 single-hop": [
+   206,
+   31
+  ]
+ },
+ "all_and_missing_by_reason": {
+  "date only": [
+   94,
+   6
+  ],
+  "decoy (wrong chunk shares more words)": [
+   33,
+   7
+  ],
+  "detail in a long turn": [
+   160,
+   18
+  ],
+  "different words": [
+   99,
+   63
+  ],
+  "neighbouring turn": [
+   51,
+   23
+  ],
+  "other": [
+   76,
+   9
+  ],
+  "short reply": [
+   6,
+   4
+  ]
+ },
+ "all_and_missing_by_conversation": {
+  "0": [
+   203,
+   52
+  ],
+  "1": [
+   106,
+   39
+  ],
+  "2": [
+   210,
+   39
+  ]
+ },
+ "all_and_missing_by_cue_word": {
+  "why": [
+   17,
+   2
+  ],
+  "because": [
+   0,
+   0
+  ],
+  "before": [
+   4,
+   1
+  ],
+  "after": [
+   7,
+   0
+  ],
+  "first": [
+   2,
+   1
+  ],
+  "next": [
+   0,
+   0
+  ],
+  "when": [
+   92,
+   8
+  ],
+  "how long": [
+   8,
+   2
+  ],
+  "(none)": [
+   392,
+   116
+  ]
+ },
+ "questions_all_and_missing_by_cue_word": {
+  "why": [
+   15,
+   2
+  ],
+  "because": [
+   0,
+   0
+  ],
+  "before": [
+   4,
+   1
+  ],
+  "after": [
+   7,
+   0
+  ],
+  "first": [
+   2,
+   1
+  ],
+  "next": [
+   0,
+   0
+  ],
+  "when": [
+   88,
+   7
+  ],
+  "how long": [
+   7,
+   1
+  ],
+  "(none)": [
+   263,
+   79
+  ]
+ },
+ "reason_x_category": {
+  "different words": {
+   "1 multi-hop": 39,
+   "2 temporal": 0,
+   "3 open-domain / commonsense": 17,
+   "4 single-hop": 7
+  },
+  "neighbouring turn": {
+   "1 multi-hop": 10,
+   "2 temporal": 0,
+   "3 open-domain / commonsense": 1,
+   "4 single-hop": 12
+  },
+  "detail in a long turn": {
+   "1 multi-hop": 10,
+   "2 temporal": 0,
+   "3 open-domain / commonsense": 3,
+   "4 single-hop": 5
+  },
+  "other": {
+   "1 multi-hop": 9,
+   "2 temporal": 0,
+   "3 open-domain / commonsense": 0,
+   "4 single-hop": 0
+  },
+  "decoy (wrong chunk shares more words)": {
+   "1 multi-hop": 3,
+   "2 temporal": 0,
+   "3 open-domain / commonsense": 0,
+   "4 single-hop": 4
+  },
+  "date only": {
+   "1 multi-hop": 0,
+   "2 temporal": 6,
+   "3 open-domain / commonsense": 0,
+   "4 single-hop": 0
+  },
+  "short reply": {
+   "1 multi-hop": 1,
+   "2 temporal": 0,
+   "3 open-domain / commonsense": 0,
+   "4 single-hop": 3
+  }
+ },
+ "reason_x_lowest_stage": {
+  "different words": {
+   "in BM25's or dense's top 20, not merged": 7,
+   "in no list's top 50": 35,
+   "in some top 50, in no top 20": 14,
+   "in the SNN's top 20, lost in the merge": 7
+  },
+  "neighbouring turn": {
+   "in BM25's or dense's top 20, not merged": 1,
+   "in no list's top 50": 8,
+   "in some top 50, in no top 20": 9,
+   "in the SNN's top 20, lost in the merge": 5
+  },
+  "detail in a long turn": {
+   "in BM25's or dense's top 20, not merged": 11,
+   "in no list's top 50": 3,
+   "in some top 50, in no top 20": 2,
+   "in the SNN's top 20, lost in the merge": 2
+  },
+  "other": {
+   "in BM25's or dense's top 20, not merged": 2,
+   "in no list's top 50": 4,
+   "in some top 50, in no top 20": 2,
+   "in the SNN's top 20, lost in the merge": 1
+  },
+  "decoy (wrong chunk shares more words)": {
+   "in BM25's or dense's top 20, not merged": 2,
+   "in no list's top 50": 3,
+   "in some top 50, in no top 20": 2,
+   "in the SNN's top 20, lost in the merge": 0
+  },
+  "date only": {
+   "in BM25's or dense's top 20, not merged": 3,
+   "in no list's top 50": 1,
+   "in some top 50, in no top 20": 2,
+   "in the SNN's top 20, lost in the merge": 0
+  },
+  "short reply": {
+   "in BM25's or dense's top 20, not merged": 1,
+   "in no list's top 50": 0,
+   "in some top 50, in no top 20": 1,
+   "in the SNN's top 20, lost in the merge": 2
+  }
+ },
+ "category_x_lowest_stage": {
+  "1 multi-hop": {
+   "in BM25's or dense's top 20, not merged": 14,
+   "in no list's top 50": 27,
+   "in some top 50, in no top 20": 20,
+   "in the SNN's top 20, lost in the merge": 11
+  },
+  "4 single-hop": {
+   "in BM25's or dense's top 20, not merged": 7,
+   "in no list's top 50": 15,
+   "in some top 50, in no top 20": 4,
+   "in the SNN's top 20, lost in the merge": 5
+  },
+  "3 open-domain / commonsense": {
+   "in BM25's or dense's top 20, not merged": 3,
+   "in no list's top 50": 11,
+   "in some top 50, in no top 20": 6,
+   "in the SNN's top 20, lost in the merge": 1
+  },
+  "2 temporal": {
+   "in BM25's or dense's top 20, not merged": 3,
+   "in no list's top 50": 1,
+   "in some top 50, in no top 20": 2,
+   "in the SNN's top 20, lost in the merge": 0
+  }
+ },
+ "recall@20_if_all_of_a_reason_were_found": {
+  "different words": 0.06710182767624019,
+  "neighbouring turn": 0.04177545691906005,
+  "detail in a long turn": 0.025892080069625754,
+  "other": 0.009878154917319408,
+  "decoy (wrong chunk shares more words)": 0.013054830287206266,
+  "date only": 0.014360313315926894,
+  "short reply": 0.009138381201044387
+ },
+ "recall@20_if_all_of_a_stage_were_found": {
+  "in no list's top 50": 0.07297650130548301,
+  "in some top 50, in no top 20": 0.04033942558746736,
+  "in BM25's or dense's top 20, not merged": 0.043516100957354226,
+  "in the SNN's top 20, lost in the merge": 0.024369016536118365
+ },
+ "category_names_from": "docs/BENCHMARKS_EXPLAINED.md section C and hybrid_memory/embed_diag.py; data/locomo/locomo10.json holds only the numbers",
+ "category_check": {
+  "2 temporal": {
+   "questions": 90,
+   "start_with_when": 84,
+   "two_or_more_right_chunks": 3
+  },
+  "3 open-domain / commonsense": {
+   "questions": 19,
+   "start_with_when": 0,
+   "two_or_more_right_chunks": 12
+  },
+  "1 multi-hop": {
+   "questions": 74,
+   "start_with_when": 1,
+   "two_or_more_right_chunks": 71
+  },
+  "4 single-hop": {
+   "questions": 200,
+   "start_with_when": 0,
+   "two_or_more_right_chunks": 6
+  }
+ }
+}

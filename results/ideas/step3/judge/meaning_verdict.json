@@ -1,0 +1,509 @@
+{
+ "judge": "a new, empty Claude session (claude -p, no tools, no project files)",
+ "models": [
+  "claude-opus-5-6"
+ ],
+ "input_sha256": "810aeb6db166d226da7ff18f29f42b1c86565b313bfa1e9c488efaaeab8b38cd",
+ "items": [
+  {
+   "n": 1,
+   "label": "same",
+   "why": "same fact, giver left open"
+  },
+  {
+   "n": 2,
+   "label": "same",
+   "why": "words fit the question"
+  },
+  {
+   "n": 3,
+   "label": "same",
+   "why": "Maria speaks about the gap between the adoptions"
+  },
+  {
+   "n": 4,
+   "label": "same",
+   "why": "children's interests cover what they like"
+  },
+  {
+   "n": 5,
+   "label": "same",
+   "why": "words fit Jon's offer to the dancers"
+  },
+  {
+   "n": 6,
+   "label": "same",
+   "why": "same content, meaning left open"
+  },
+  {
+   "n": 7,
+   "label": "same",
+   "why": "beliefs and culture can include important symbols"
+  },
+  {
+   "n": 8,
+   "label": "same",
+   "why": "Maria speaks about the same hike"
+  },
+  {
+   "n": 9,
+   "label": "same",
+   "why": "words fit sentiment about the opening"
+  },
+  {
+   "n": 10,
+   "label": "same",
+   "why": "Melanie speaks about a loved childhood book"
+  },
+  {
+   "n": 11,
+   "label": "same",
+   "why": "field of study equals degree subject"
+  },
+  {
+   "n": 12,
+   "label": "same",
+   "why": "broader topic of John and community development"
+  },
+  {
+   "n": 13,
+   "label": "same",
+   "why": "Melanie speaks about her realization after the race"
+  },
+  {
+   "n": 14,
+   "label": "same",
+   "why": "Jon speaks about both competing"
+  },
+  {
+   "n": 15,
+   "label": "same",
+   "why": "words fit John, kids and the date"
+  },
+  {
+   "n": 16,
+   "label": "same",
+   "why": "same event, date left open"
+  },
+  {
+   "n": 17,
+   "label": "same",
+   "why": "Caroline speaks about how long she has had her friends"
+  },
+  {
+   "n": 18,
+   "label": "same",
+   "why": "asks who John's children are"
+  },
+  {
+   "n": 19,
+   "label": "same",
+   "why": "key issue in local government equals main focus"
+  },
+  {
+   "n": 20,
+   "label": "same",
+   "why": "broader motivation for joining community events"
+  },
+  {
+   "n": 21,
+   "label": "same",
+   "why": "same content, activity left open"
+  },
+  {
+   "n": 22,
+   "label": "same",
+   "why": "John speaks about frequency of family workouts"
+  },
+  {
+   "n": 23,
+   "label": "same",
+   "why": "same content, unknown left open"
+  },
+  {
+   "n": 24,
+   "label": "same",
+   "why": "words fit Maria's car accident"
+  },
+  {
+   "n": 25,
+   "label": "same",
+   "why": "same content, emotions left open"
+  },
+  {
+   "n": 26,
+   "label": "same",
+   "why": "same question about the hike's date"
+  },
+  {
+   "n": 27,
+   "label": "same",
+   "why": "sights on last year's outdoor trip"
+  },
+  {
+   "n": 28,
+   "label": "same",
+   "why": "words fit the realization after the race"
+  },
+  {
+   "n": 29,
+   "label": "same",
+   "why": "same content, manner left open"
+  },
+  {
+   "n": 30,
+   "label": "same",
+   "why": "words fit John, Maria and the shared sunset"
+  },
+  {
+   "n": 31,
+   "label": "same",
+   "why": "same giver and receiver, advice left open"
+  },
+  {
+   "n": 32,
+   "label": "same",
+   "why": "words fit the decision to collaborate"
+  },
+  {
+   "n": 33,
+   "label": "same",
+   "why": "celebrity topic includes mentioning Shia Labeouf"
+  },
+  {
+   "n": 34,
+   "label": "same",
+   "why": "same content, traits left open"
+  },
+  {
+   "n": 35,
+   "label": "same",
+   "why": "career and helpers include the support received"
+  },
+  {
+   "n": 36,
+   "label": "same",
+   "why": "same activity, friends and month"
+  },
+  {
+   "n": 37,
+   "label": "same",
+   "why": "same question about number of children"
+  },
+  {
+   "n": 38,
+   "label": "same",
+   "why": "Caroline speaks about a song that gives her courage"
+  },
+  {
+   "n": 39,
+   "label": "same",
+   "why": "same possibility, stated tentatively"
+  },
+  {
+   "n": 40,
+   "label": "same",
+   "why": "same content, item left open"
+  },
+  {
+   "n": 41,
+   "label": "changed",
+   "why": "loses the donations and what was acquired"
+  },
+  {
+   "n": 42,
+   "label": "same",
+   "why": "the son is the one asked about, and he speaks about the trip"
+  },
+  {
+   "n": 43,
+   "label": "same",
+   "why": "goals of the race include its cause"
+  },
+  {
+   "n": 44,
+   "label": "same",
+   "why": "same content, book left open"
+  },
+  {
+   "n": 45,
+   "label": "same",
+   "why": "words fit what dance makes Jon"
+  },
+  {
+   "n": 46,
+   "label": "same",
+   "why": "Maria speaks about the food at dinner with her mother"
+  },
+  {
+   "n": 47,
+   "label": "same",
+   "why": "John speaks about his recent blog topic"
+  },
+  {
+   "n": 48,
+   "label": "same",
+   "why": "new experiences in transition are close to changes faced"
+  },
+  {
+   "n": 49,
+   "label": "same",
+   "why": "Jean speaks about the time before meeting Maria"
+  },
+  {
+   "n": 50,
+   "label": "same",
+   "why": "valuing interactions can include the hospital visit"
+  },
+  {
+   "n": 51,
+   "label": "same",
+   "why": "small statues equals figurines, same date question"
+  },
+  {
+   "n": 52,
+   "label": "same",
+   "why": "Melanie speaks about camping activities"
+  },
+  {
+   "n": 53,
+   "label": "same",
+   "why": "expectations for the event cover the sentiment, though vague"
+  },
+  {
+   "n": 54,
+   "label": "same",
+   "why": "words fit Jon's current book"
+  },
+  {
+   "n": 55,
+   "label": "same",
+   "why": "John's view on children and veterans"
+  },
+  {
+   "n": 56,
+   "label": "same",
+   "why": "same start of volunteering, though how becomes a reason"
+  },
+  {
+   "n": 57,
+   "label": "same",
+   "why": "childhood memories include items he had"
+  },
+  {
+   "n": 58,
+   "label": "same",
+   "why": "same topic of Melanie's purchases"
+  },
+  {
+   "n": 59,
+   "label": "same",
+   "why": "mementos in her home include the England reminder"
+  },
+  {
+   "n": 60,
+   "label": "same",
+   "why": "words fit the studio's offerings"
+  },
+  {
+   "n": 61,
+   "label": "same",
+   "why": "John speaks about other studio activities"
+  },
+  {
+   "n": 62,
+   "label": "same",
+   "why": "shared art experiences include a common subject"
+  },
+  {
+   "n": 63,
+   "label": "same",
+   "why": "same event, date left open"
+  },
+  {
+   "n": 64,
+   "label": "changed",
+   "why": "adds that she stayed there for a while"
+  },
+  {
+   "n": 65,
+   "label": "same",
+   "why": "words fit the pride festival together"
+  },
+  {
+   "n": 66,
+   "label": "same",
+   "why": "celebrated events include birthdays"
+  },
+  {
+   "n": 67,
+   "label": "same",
+   "why": "words fit Maria's beach visit"
+  },
+  {
+   "n": 68,
+   "label": "same",
+   "why": "words fit starting church community work"
+  },
+  {
+   "n": 69,
+   "label": "same",
+   "why": "words fit duration of art practice"
+  },
+  {
+   "n": 70,
+   "label": "same",
+   "why": "Melanie speaks about their shared journey"
+  },
+  {
+   "n": 71,
+   "label": "same",
+   "why": "same event, date left open"
+  },
+  {
+   "n": 72,
+   "label": "same",
+   "why": "same content, item left open"
+  },
+  {
+   "n": 73,
+   "label": "same",
+   "why": "family exchanges include what they give her"
+  },
+  {
+   "n": 74,
+   "label": "changed",
+   "why": "adds that she has told no one, which conflicts with the question"
+  },
+  {
+   "n": 75,
+   "label": "same",
+   "why": "same place question about the road trip"
+  },
+  {
+   "n": 76,
+   "label": "changed",
+   "why": "adds that she had no idea what she was talking about"
+  },
+  {
+   "n": 77,
+   "label": "same",
+   "why": "same date question about the parade"
+  },
+  {
+   "n": 78,
+   "label": "same",
+   "why": "shared experiences include the festival"
+  },
+  {
+   "n": 79,
+   "label": "same",
+   "why": "words fit John's belief on children and veterans"
+  },
+  {
+   "n": 80,
+   "label": "same",
+   "why": "same date question about the performance"
+  },
+  {
+   "n": 81,
+   "label": "same",
+   "why": "words fit John's recent promotion"
+  },
+  {
+   "n": 82,
+   "label": "same",
+   "why": "family trips include the road trip"
+  },
+  {
+   "n": 83,
+   "label": "same",
+   "why": "food cooked together includes the meal in the photo"
+  },
+  {
+   "n": 84,
+   "label": "same",
+   "why": "same content, activities left open"
+  },
+  {
+   "n": 85,
+   "label": "same",
+   "why": "words fit John's emotions at the party"
+  },
+  {
+   "n": 86,
+   "label": "same",
+   "why": "words fit Melanie's pets"
+  },
+  {
+   "n": 87,
+   "label": "same",
+   "why": "getting closer to religion equals closer to faith"
+  },
+  {
+   "n": 88,
+   "label": "same",
+   "why": "firefighting experiences include the first call-out"
+  },
+  {
+   "n": 89,
+   "label": "same",
+   "why": "words fit the certificate's purpose"
+  },
+  {
+   "n": 90,
+   "label": "same",
+   "why": "same content, martial arts left open"
+  },
+  {
+   "n": 91,
+   "label": "same",
+   "why": "meaning of her artwork equals what the drawing symbolizes"
+  },
+  {
+   "n": 92,
+   "label": "same",
+   "why": "words fit Gina's business advice to Jon"
+  },
+  {
+   "n": 93,
+   "label": "same",
+   "why": "same class question and month"
+  },
+  {
+   "n": 94,
+   "label": "same",
+   "why": "travel motivations include the Rome trip"
+  },
+  {
+   "n": 95,
+   "label": "same",
+   "why": "asks for the reason behind Maria's same belief"
+  },
+  {
+   "n": 96,
+   "label": "changed",
+   "why": "narrows to items and adds regularly"
+  },
+  {
+   "n": 97,
+   "label": "same",
+   "why": "same content, reason left open"
+  },
+  {
+   "n": 98,
+   "label": "changed",
+   "why": "adds that the focus is related to community needs"
+  },
+  {
+   "n": 99,
+   "label": "same",
+   "why": "same content, companion left open"
+  },
+  {
+   "n": 100,
+   "label": "same",
+   "why": "her art activity includes painting a sunrise"
+  }
+ ]
+}

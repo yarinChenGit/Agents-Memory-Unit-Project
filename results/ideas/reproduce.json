@@ -1,0 +1,37 @@
+{
+ "per_conversation": {
+  "lists": 1149,
+  "top20_equal_in_order": 1149,
+  "top20_equal_in_content": 1149,
+  "whole_list_equal": 1149,
+  "snn_list_equal_to_colab": 1149,
+  "snn_lists_shorter_than_50": 102,
+  "recall@20": 0.8155787641427328,
+  "recall@20_per_seed": [
+   0.820757180156658,
+   0.8052219321148825,
+   0.820757180156658
+  ],
+  "expected": 0.816,
+  "different": [],
+  "ok": true
+ },
+ "pooled": {
+  "lists": 1149,
+  "top20_equal_in_order": 1149,
+  "top20_equal_in_content": 1149,
+  "whole_list_equal": 1149,
+  "snn_list_equal_to_colab": 1149,
+  "snn_lists_shorter_than_50": 0,
+  "recall@20": 0.7927328111401218,
+  "recall@20_per_seed": [
+   0.7933420365535249,
+   0.7939947780678852,
+   0.7908616187989556
+  ],
+  "expected": 0.793,
+  "different": [],
+  "ok": true
+ },
+ "ok": true
+}

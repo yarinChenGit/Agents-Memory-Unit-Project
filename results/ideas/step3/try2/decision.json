@@ -1,0 +1,16 @@
+{
+ "decision": "PASS",
+ "questions with a leak": 2,
+ "of questions": 80,
+ "allowed": 4,
+ "by kind": {
+  "everyday": 0,
+  "statement": 1,
+  "statement2": 0,
+  "broader": 0,
+  "keywords": 2
+ },
+ "with a leak in everyday, statement or statement2": 1,
+ "rewrites_sha256": "238bc34bf64a47f5669bf5abe401b480c7bcaefe204c432f6000c2d905eacd45",
+ "leak_verdict_sha256": "d4ffc9ab26a281455d2f38df585a9c3732d32d0bf94c0898f045901c6b117c48"
+}

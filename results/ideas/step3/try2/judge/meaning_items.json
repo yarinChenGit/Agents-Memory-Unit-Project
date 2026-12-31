@@ -1,0 +1,602 @@
+[
+ {
+  "n": 1,
+  "question": "What has Melanie painted?",
+  "kind": "statement",
+  "rewrite": "Melanie painted something recently."
+ },
+ {
+  "n": 2,
+  "question": "What does Melanie say running has been great for?",
+  "kind": "statement2",
+  "rewrite": "There is something that running has been great for, according to Melanie."
+ },
+ {
+  "n": 3,
+  "question": "Who is Melanie a fan of in terms of modern music?",
+  "kind": "broader",
+  "rewrite": "What kind of music does Melanie like?"
+ },
+ {
+  "n": 4,
+  "question": "What LGBTQ+ events has Caroline participated in?",
+  "kind": "keywords",
+  "rewrite": "Caroline LGBTQ+ events participate participated participation community"
+ },
+ {
+  "n": 5,
+  "question": "How does Melanie prioritize self-care?",
+  "kind": "statement",
+  "rewrite": "Melanie prioritizes self-care in some way."
+ },
+ {
+  "n": 6,
+  "question": "When did Melanie paint a sunrise?",
+  "kind": "statement2",
+  "rewrite": "There was a day when Melanie made a sunrise painting."
+ },
+ {
+  "n": 7,
+  "question": "Why did Jon shut down his bank account?",
+  "kind": "keywords",
+  "rewrite": "Jon shut down close bank account reason financial"
+ },
+ {
+  "n": 8,
+  "question": "Which activity has John done apart from yoga at the studio?",
+  "kind": "everyday",
+  "rewrite": "What other exercise has John done besides yoga at the studio?"
+ },
+ {
+  "n": 9,
+  "question": "When is Melanie planning on going camping?",
+  "kind": "statement2",
+  "rewrite": "There is a day when Melanie will go camping, and she is planning for it."
+ },
+ {
+  "n": 10,
+  "question": "When did Jon start learning marketing and analytics tools?",
+  "kind": "everyday",
+  "rewrite": "On what day did Jon begin using marketing and analytics tools?"
+ },
+ {
+  "n": 11,
+  "question": "What recognition did Maria receive at the homeless shelter in August 2023?",
+  "kind": "everyday",
+  "rewrite": "What did Maria get at the homeless shelter in August 2023?"
+ },
+ {
+  "n": 12,
+  "question": "When did Gina start being recognized by fashion editors?",
+  "kind": "broader",
+  "rewrite": "What has Gina said about her career?"
+ },
+ {
+  "n": 13,
+  "question": "What book is Jon currently reading?",
+  "kind": "keywords",
+  "rewrite": "Jon book reading currently reading working through"
+ },
+ {
+  "n": 14,
+  "question": "Who gave Maria's family money when she was younger and her family was going through tough times?",
+  "kind": "broader",
+  "rewrite": "What has Maria said about people who helped her family?"
+ },
+ {
+  "n": 15,
+  "question": "How long did it take for Jon to open his studio?",
+  "kind": "broader",
+  "rewrite": "What has Jon said about his studio?"
+ },
+ {
+  "n": 16,
+  "question": "What happened to Melanie's son on their road trip?",
+  "kind": "broader",
+  "rewrite": "What has Melanie said about their road trip?"
+ },
+ {
+  "n": 17,
+  "question": "What creative project do Mel and her kids do together besides pottery?",
+  "kind": "statement",
+  "rewrite": "Mel and her kids do something creative together besides pottery."
+ },
+ {
+  "n": 18,
+  "question": "What did Gina receive from a dance contest?",
+  "kind": "keywords",
+  "rewrite": "Gina receive received receives dance contest prize award"
+ },
+ {
+  "n": 19,
+  "question": "Who did Maria have dinner with on May 3, 2023?",
+  "kind": "broader",
+  "rewrite": "What has Maria said about her social gatherings?"
+ },
+ {
+  "n": 20,
+  "question": "What outdoor activities has John done with his colleagues?",
+  "kind": "statement2",
+  "rewrite": "There are some outdoor activities that John has done with his colleagues."
+ },
+ {
+  "n": 21,
+  "question": "Who have written notes of gratitude to Maria?",
+  "kind": "broader",
+  "rewrite": "What has Maria said about the people who thanked her?"
+ },
+ {
+  "n": 22,
+  "question": "What is Jon's attitude towards being part of the dance festival?",
+  "kind": "statement2",
+  "rewrite": "There is something about Jon's feelings regarding the dance festival."
+ },
+ {
+  "n": 23,
+  "question": "What symbols are important to Caroline?",
+  "kind": "statement",
+  "rewrite": "Caroline finds some symbols important."
+ },
+ {
+  "n": 24,
+  "question": "What did Jean go through before meeting Maria?",
+  "kind": "everyday",
+  "rewrite": "What experiences did Jean have before meeting Maria?"
+ },
+ {
+  "n": 25,
+  "question": "When did Jon receive mentorship to promote his venture?",
+  "kind": "broader",
+  "rewrite": "What has Jon said about his business growth?"
+ },
+ {
+  "n": 26,
+  "question": "When did John participate in a 5K charity run?",
+  "kind": "broader",
+  "rewrite": "What has John said about charity runs?"
+ },
+ {
+  "n": 27,
+  "question": "Would Melanie be more interested in going to a national park or a theme park?",
+  "kind": "statement",
+  "rewrite": "Melanie might be more interested in going to a national park or a theme park for some reason."
+ },
+ {
+  "n": 28,
+  "question": "What did John attend with his colleagues in March 2023?",
+  "kind": "broader",
+  "rewrite": "What has John said about his work activities?"
+ },
+ {
+  "n": 29,
+  "question": "Would John be open to moving to another country?",
+  "kind": "keywords",
+  "rewrite": "John move moving relocate country open willing"
+ },
+ {
+  "n": 30,
+  "question": "Why did John decide to run for office again?",
+  "kind": "statement2",
+  "rewrite": "Something prompted John to run for office again."
+ },
+ {
+  "n": 31,
+  "question": "What attributes describe John?",
+  "kind": "keywords",
+  "rewrite": "John attributes qualities traits describe characteristics"
+ },
+ {
+  "n": 32,
+  "question": "How long have Mel and her husband been married?",
+  "kind": "statement2",
+  "rewrite": "There is a duration that Mel and her husband have been married, but it is unknown."
+ },
+ {
+  "n": 33,
+  "question": "What did Jon say about creating a special experience for customers?",
+  "kind": "everyday",
+  "rewrite": "What did Jon mention about making a unique experience for customers?"
+ },
+ {
+  "n": 34,
+  "question": "What cause did the 5K charity run organized by John support?",
+  "kind": "broader",
+  "rewrite": "What has John said about charity events?"
+ },
+ {
+  "n": 35,
+  "question": "What offer does Gina make to Jon regarding social media?",
+  "kind": "everyday",
+  "rewrite": "What does Gina suggest Jon do with social media?"
+ },
+ {
+  "n": 36,
+  "question": "Would Melanie likely enjoy the song \"The Four Seasons\" by Vivaldi?",
+  "kind": "statement",
+  "rewrite": "It is about whether Melanie would enjoy the song 'The Four Seasons' by Vivaldi for some reason."
+ },
+ {
+  "n": 37,
+  "question": "What pets does Melanie have?",
+  "kind": "statement",
+  "rewrite": "Melanie has some pets."
+ },
+ {
+  "n": 38,
+  "question": "When did John participate in a 5K charity run?",
+  "kind": "keywords",
+  "rewrite": "John participate participated participating 5K charity run day date"
+ },
+ {
+  "n": 39,
+  "question": "When is Caroline going to the transgender conference?",
+  "kind": "statement",
+  "rewrite": "Caroline is going to the transgender conference some day."
+ },
+ {
+  "n": 40,
+  "question": "Where did John explore on a road trip last year?",
+  "kind": "statement",
+  "rewrite": "John explored somewhere on his road trip last year."
+ },
+ {
+  "n": 41,
+  "question": "What does Jon tell Gina he won't do?",
+  "kind": "everyday",
+  "rewrite": "What does Jon say he will not do to Gina?"
+ },
+ {
+  "n": 42,
+  "question": "When was Jon in Paris?",
+  "kind": "keywords",
+  "rewrite": "Jon Paris visit day date time"
+ },
+ {
+  "n": 43,
+  "question": "What is Jon working on opening?",
+  "kind": "keywords",
+  "rewrite": "Jon work working on opening project task activity"
+ },
+ {
+  "n": 44,
+  "question": "What was the poetry reading that Caroline attended about?",
+  "kind": "broader",
+  "rewrite": "What has Caroline said about poetry readings?"
+ },
+ {
+  "n": 45,
+  "question": "Why did Melanie choose to use colors and patterns in her pottery project?",
+  "kind": "everyday",
+  "rewrite": "What made Melanie decide to use colors and patterns in her pottery?"
+ },
+ {
+  "n": 46,
+  "question": "When did Melanie go camping in July?",
+  "kind": "broader",
+  "rewrite": "What has Melanie said about camping?"
+ },
+ {
+  "n": 47,
+  "question": "What does Gina say to Jon about the grand opening?",
+  "kind": "keywords",
+  "rewrite": "Gina say says telling Jon grand opening event"
+ },
+ {
+  "n": 48,
+  "question": "When did Maria take up community work with her church friends?",
+  "kind": "everyday",
+  "rewrite": "On what day did Maria start doing community work with her church friends?"
+ },
+ {
+  "n": 49,
+  "question": "When did John start boot camp with his family?",
+  "kind": "broader",
+  "rewrite": "What has John said about his family's activities?"
+ },
+ {
+  "n": 50,
+  "question": "What did Jon and Gina compare their entrepreneurial journeys to?",
+  "kind": "broader",
+  "rewrite": "What have Jon and Gina said about their experiences?"
+ },
+ {
+  "n": 51,
+  "question": "What Jon thinks the ideal dance studio should look like?",
+  "kind": "broader",
+  "rewrite": "What has Jon said about dance studios?"
+ },
+ {
+  "n": 52,
+  "question": "What inspired Caroline's painting for the art show?",
+  "kind": "everyday",
+  "rewrite": "What made Caroline create the painting for the art show?"
+ },
+ {
+  "n": 53,
+  "question": "What states has Maria vacationed at?",
+  "kind": "statement",
+  "rewrite": "Maria has vacationed in some states."
+ },
+ {
+  "n": 54,
+  "question": "When did John help renovate his hometown community center?",
+  "kind": "broader",
+  "rewrite": "What has John said about his hometown?"
+ },
+ {
+  "n": 55,
+  "question": "What did Mel and her kids make during the pottery workshop?",
+  "kind": "keywords",
+  "rewrite": "Mel kids make making pottery workshop craft creation"
+ },
+ {
+  "n": 56,
+  "question": "What is the name of John's one-year-old child?",
+  "kind": "broader",
+  "rewrite": "What has John said about his family?"
+ },
+ {
+  "n": 57,
+  "question": "Where is Gina's fashion internship?",
+  "kind": "everyday",
+  "rewrite": "At what location is Gina's fashion internship held?"
+ },
+ {
+  "n": 58,
+  "question": "When did Melanie read the book \"nothing is impossible\"?",
+  "kind": "statement",
+  "rewrite": "Melanie read the book 'nothing is impossible' some day."
+ },
+ {
+  "n": 59,
+  "question": "What does Maria say she feels when doing upside-down yoga poses?",
+  "kind": "keywords",
+  "rewrite": "Maria say says feels feeling upside-down yoga poses inverted"
+ },
+ {
+  "n": 60,
+  "question": "What does Gina say about the dancers in the photo?",
+  "kind": "statement",
+  "rewrite": "Gina says something about the dancers in the photo."
+ },
+ {
+  "n": 61,
+  "question": "How does Gina stay confident in her business?",
+  "kind": "everyday",
+  "rewrite": "What methods does Gina use to keep her confidence in her business?"
+ },
+ {
+  "n": 62,
+  "question": "How do Melanie and Caroline describe their journey through life together?",
+  "kind": "broader",
+  "rewrite": "What do Melanie and Caroline say about their relationship?"
+ },
+ {
+  "n": 63,
+  "question": "When did Melanie's friend adopt a child?",
+  "kind": "keywords",
+  "rewrite": "Melanie friend adopt adoption child day date"
+ },
+ {
+  "n": 64,
+  "question": "What did Caroline research?",
+  "kind": "everyday",
+  "rewrite": "What topic did Caroline study?"
+ },
+ {
+  "n": 65,
+  "question": "Why did Maria need to help her cousin find a new place to live?",
+  "kind": "broader",
+  "rewrite": "What has Maria said about helping her cousin?"
+ },
+ {
+  "n": 66,
+  "question": "When did John have a party with veterans?",
+  "kind": "statement",
+  "rewrite": "John had a party with veterans some day."
+ },
+ {
+  "n": 67,
+  "question": "What type of volunteering have John and Maria both done?",
+  "kind": "broader",
+  "rewrite": "What kind of activities have John and Maria participated in?"
+ },
+ {
+  "n": 68,
+  "question": "Who did John go to yoga with?",
+  "kind": "broader",
+  "rewrite": "What has John said about his yoga practice?"
+ },
+ {
+  "n": 69,
+  "question": "What did the posters at the poetry reading say?",
+  "kind": "keywords",
+  "rewrite": "posters poetry reading say message content"
+ },
+ {
+  "n": 70,
+  "question": "What transgender-specific events has Caroline attended?",
+  "kind": "statement",
+  "rewrite": "Caroline has attended some transgender-specific events."
+ },
+ {
+  "n": 71,
+  "question": "What is Jon's favorite style of dance?",
+  "kind": "statement",
+  "rewrite": "Jon has a favorite style of dance, but it is something unknown."
+ },
+ {
+  "n": 72,
+  "question": "What kind of event did John and his family attend in June 2023?",
+  "kind": "broader",
+  "rewrite": "What has John said about events he attends?"
+ },
+ {
+  "n": 73,
+  "question": "What is the general sentiment about the upcoming grand opening?",
+  "kind": "keywords",
+  "rewrite": "sentiment general feeling upcoming grand opening event"
+ },
+ {
+  "n": 74,
+  "question": "When did Melanie sign up for a pottery class?",
+  "kind": "everyday",
+  "rewrite": "On what day did Melanie register for the pottery class?"
+ },
+ {
+  "n": 75,
+  "question": "What items des John mention having as a child?",
+  "kind": "statement",
+  "rewrite": "John mentions something about having items as a child."
+ },
+ {
+  "n": 76,
+  "question": "Would John be considered a patriotic person?",
+  "kind": "keywords",
+  "rewrite": "John patriotic patriotic person country loyalty national"
+ },
+ {
+  "n": 77,
+  "question": "Why does John say he feels stuck and questioning his decisions and goals?",
+  "kind": "statement2",
+  "rewrite": "There is something that makes John feel stuck and doubt his decisions and goals."
+ },
+ {
+  "n": 78,
+  "question": "What books has Melanie read?",
+  "kind": "everyday",
+  "rewrite": "Which books has Melanie gone through?"
+ },
+ {
+  "n": 79,
+  "question": "What are the names of John's children?",
+  "kind": "keywords",
+  "rewrite": "John children name names kid kids family"
+ },
+ {
+  "n": 80,
+  "question": "What types of yoga has Maria practiced?",
+  "kind": "broader",
+  "rewrite": "What has Maria said about yoga?"
+ },
+ {
+  "n": 81,
+  "question": "Where has Melanie camped?",
+  "kind": "statement",
+  "rewrite": "Melanie has camped somewhere."
+ },
+ {
+  "n": 82,
+  "question": "What does Melanie do to keep herself busy during her pottery break?",
+  "kind": "broader",
+  "rewrite": "What has Melanie said about her hobbies?"
+ },
+ {
+  "n": 83,
+  "question": "What writing classes has Maria taken?",
+  "kind": "statement",
+  "rewrite": "Maria has taken some writing classes."
+ },
+ {
+  "n": 84,
+  "question": "What exciting news did Maria share on 16 June, 2023?",
+  "kind": "statement2",
+  "rewrite": "On 16 June, 2023, Maria told someone about something exciting."
+ },
+ {
+  "n": 85,
+  "question": "What advice does Gina give to Jon about running a successful business?",
+  "kind": "statement2",
+  "rewrite": "There is some advice that Gina gives Jon regarding running a successful business."
+ },
+ {
+  "n": 86,
+  "question": "What martial arts has John done?",
+  "kind": "broader",
+  "rewrite": "What has John said about martial arts?"
+ },
+ {
+  "n": 87,
+  "question": "What areas is John particularly interested in for policymaking?",
+  "kind": "everyday",
+  "rewrite": "What topics does John focus on when making policies?"
+ },
+ {
+  "n": 88,
+  "question": "When did Gina develop a video presentation to teach how to style her fashion pieces? ",
+  "kind": "keywords",
+  "rewrite": "Gina develop developed developing video presentation teach style fashion pieces day date"
+ },
+ {
+  "n": 89,
+  "question": "How did Melanie feel about her family supporting her?",
+  "kind": "statement2",
+  "rewrite": "There was a way Melanie felt about her family's support, and it was something she experienced."
+ },
+ {
+  "n": 90,
+  "question": "What did Jon say about Gina's progress with her store?",
+  "kind": "statement",
+  "rewrite": "Jon talked about Gina's progress with her store in some way."
+ },
+ {
+  "n": 91,
+  "question": "When is Caroline going to the transgender conference?",
+  "kind": "statement2",
+  "rewrite": "There is a day when Caroline will be at the transgender conference."
+ },
+ {
+  "n": 92,
+  "question": "Which cities has Jon visited?",
+  "kind": "broader",
+  "rewrite": "What has Jon said about traveling?"
+ },
+ {
+  "n": 93,
+  "question": "When did Maria join a gym?",
+  "kind": "keywords",
+  "rewrite": "Maria join joined joining gym day date"
+ },
+ {
+  "n": 94,
+  "question": "What is Gina's favorite style of dance?",
+  "kind": "statement2",
+  "rewrite": "There is a style of dance that Gina prefers, and it is not clear which one."
+ },
+ {
+  "n": 95,
+  "question": "When did Maria receive a medal from the homeless shelter?",
+  "kind": "broader",
+  "rewrite": "What has Maria said about the homeless shelter?"
+ },
+ {
+  "n": 96,
+  "question": "What was the name of the pet that John had to say goodbye to on 3 June, 2023?",
+  "kind": "keywords",
+  "rewrite": "John pet goodbye name June 3 2023 animal"
+ },
+ {
+  "n": 97,
+  "question": "What did Gina find for her clothing store on 1 February, 2023?",
+  "kind": "broader",
+  "rewrite": "What has Gina said about her clothing store?"
+ },
+ {
+  "n": 98,
+  "question": "When did Caroline have a picnic?",
+  "kind": "statement",
+  "rewrite": "Caroline had a picnic some day."
+ },
+ {
+  "n": 99,
+  "question": "What did Caroline make for a local church?",
+  "kind": "broader",
+  "rewrite": "What has Caroline said about her work?"
+ },
+ {
+  "n": 100,
+  "question": "What did Gina design for her store?",
+  "kind": "keywords",
+  "rewrite": "Gina design designed design store product creation"
+ }
+]

@@ -1,0 +1,127 @@
+{
+ "rules_sha256": "6a6393f97d5b57c80380b48480d3d59ba9cc689664004a51bc30f1cf7f75b488",
+ "IDEA": [
+  {
+   "test group": 0,
+   "T_POS": 2.950161610536279,
+   "FLOOR": 1.8793349266052246,
+   "T_NEG": 5.525533265237849,
+   "fitted on (questions x seeds)": 915,
+   "+1 per question": 0.5256830601092897,
+   "+1 right": 0.7297297297297297,
+   "right chunks that got +1": 0.3475247524752475,
+   "-1 per question": 2.9901639344262296,
+   "-1 on right chunks": 0.005482456140350877
+  },
+  {
+   "test group": 1,
+   "T_POS": 2.641824434985849,
+   "FLOOR": 1.9342819452285767,
+   "T_NEG": 5.525533265237849,
+   "fitted on (questions x seeds)": 918,
+   "+1 per question": 0.6938997821350763,
+   "+1 right": 0.6483516483516484,
+   "right chunks that got +1": 0.3967339097022094,
+   "-1 per question": 3.0,
+   "-1 on right chunks": 0.005809731299927378
+  },
+  {
+   "test group": 2,
+   "T_POS": 2.6198681191934687,
+   "FLOOR": 1.9572370052337646,
+   "T_NEG": 5.2940785696391215,
+   "fitted on (questions x seeds)": 921,
+   "+1 per question": 0.6699239956568946,
+   "+1 right": 0.646677471636953,
+   "right chunks that got +1": 0.3966202783300199,
+   "-1 per question": 2.990228013029316,
+   "-1 on right chunks": 0.0054466230936819175
+  },
+  {
+   "test group": 3,
+   "T_POS": 2.9581583500026944,
+   "FLOOR": 1.8780993333615763,
+   "T_NEG": 5.525533265237849,
+   "fitted on (questions x seeds)": 921,
+   "+1 per question": 0.5298588490770901,
+   "+1 right": 0.7295081967213115,
+   "right chunks that got +1": 0.36105476673427994,
+   "-1 per question": 2.990228013029316,
+   "-1 on right chunks": 0.0054466230936819175
+  },
+  {
+   "test group": 4,
+   "T_POS": 2.626109815157892,
+   "FLOOR": -Infinity,
+   "T_NEG": 5.525533265237849,
+   "fitted on (questions x seeds)": 921,
+   "+1 per question": 0.6992399565689468,
+   "+1 right": 0.6785714285714286,
+   "right chunks that got +1": 0.44008056394763345,
+   "-1 per question": 2.990228013029316,
+   "-1 on right chunks": 0.0054466230936819175
+  }
+ ],
+ "NO-REWRITE": [
+  {
+   "test group": 0,
+   "T_POS": 2.3532146270457317,
+   "FLOOR": -Infinity,
+   "T_NEG": 4.297272220731465,
+   "fitted on (questions x seeds)": 915,
+   "+1 per question": 0.6021857923497268,
+   "+1 right": 0.7241379310344828,
+   "right chunks that got +1": 0.4204425711275026,
+   "-1 per question": 2.9901639344262296,
+   "-1 on right chunks": 0.005482456140350877
+  },
+  {
+   "test group": 1,
+   "T_POS": 2.129695478592761,
+   "FLOOR": 1.882474422454834,
+   "T_NEG": 4.297272220731465,
+   "fitted on (questions x seeds)": 918,
+   "+1 per question": 0.7222222222222222,
+   "+1 right": 0.6847662141779789,
+   "right chunks that got +1": 0.4590495449949444,
+   "-1 per question": 3.0,
+   "-1 on right chunks": 0.005809731299927378
+  },
+  {
+   "test group": 2,
+   "T_POS": 2.08928991686627,
+   "FLOOR": -Infinity,
+   "T_NEG": 4.297272220731465,
+   "fitted on (questions x seeds)": 921,
+   "+1 per question": 0.748099891422367,
+   "+1 right": 0.660377358490566,
+   "right chunks that got +1": 0.47346514047866806,
+   "-1 per question": 2.990228013029316,
+   "-1 on right chunks": 0.0054466230936819175
+  },
+  {
+   "test group": 3,
+   "T_POS": 2.4959672291897728,
+   "FLOOR": 1.8794392347335815,
+   "T_NEG": 4.161991265562701,
+   "fitted on (questions x seeds)": 921,
+   "+1 per question": 0.5244299674267101,
+   "+1 right": 0.7556935817805382,
+   "right chunks that got +1": 0.39374325782092773,
+   "-1 per question": 2.990228013029316,
+   "-1 on right chunks": 0.0054466230936819175
+  },
+  {
+   "test group": 4,
+   "T_POS": 2.4414393469988314,
+   "FLOOR": 1.7160336675984538,
+   "T_NEG": 4.297272220731465,
+   "fitted on (questions x seeds)": 921,
+   "+1 per question": 0.5276872964169381,
+   "+1 right": 0.7839506172839507,
+   "right chunks that got +1": 0.40618336886993606,
+   "-1 per question": 2.990228013029316,
+   "-1 on right chunks": 0.0054466230936819175
+  }
+ ]
+}

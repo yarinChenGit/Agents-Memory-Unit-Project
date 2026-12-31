@@ -1,0 +1,274 @@
+{
+ "judge": "a new, empty Claude session (claude -p, no tools, no project files)",
+ "models": [
+  "claude-opus-5-6"
+ ],
+ "input_sha256": "5312219467fbe33e6879c459b119de777757ea40086244ddbf1bc763a3b6590d",
+ "items": [
+  {
+   "n": 1,
+   "leak": "no",
+   "kinds": [],
+   "why": "only restates that fitness improved, which the question already says"
+  },
+  {
+   "n": 2,
+   "leak": "no",
+   "kinds": [],
+   "why": "no date given, only 'some day'"
+  },
+  {
+   "n": 3,
+   "leak": "no",
+   "kinds": [],
+   "why": "no career named"
+  },
+  {
+   "n": 4,
+   "leak": "no",
+   "kinds": [],
+   "why": "no date given; 'eye-opening' does not answer when"
+  },
+  {
+   "n": 5,
+   "leak": "no",
+   "kinds": [],
+   "why": "'make time for self-care' only rewords prioritizing; no specific habit or activity named"
+  },
+  {
+   "n": 6,
+   "leak": "no",
+   "kinds": [],
+   "why": "no date, only 'some day' and a vague 'lately'"
+  },
+  {
+   "n": 7,
+   "leak": "yes",
+   "kinds": [
+    "first_person",
+    "keywords"
+   ],
+   "why": "gives a reason: wanted to share his passion; keywords also have 'passion'"
+  },
+  {
+   "n": 8,
+   "leak": "yes",
+   "kinds": [
+    "first_person"
+   ],
+   "why": "names taking photos and sharing stories"
+  },
+  {
+   "n": 9,
+   "leak": "yes",
+   "kinds": [
+    "first_person"
+   ],
+   "why": "says he did not know how to deal with it at first, which is a reaction not in the question"
+  },
+  {
+   "n": 10,
+   "leak": "no",
+   "kinds": [],
+   "why": "only 'someone' and 'people'"
+  },
+  {
+   "n": 11,
+   "leak": "no",
+   "kinds": [],
+   "why": "no meaning named, only 'something'"
+  },
+  {
+   "n": 12,
+   "leak": "no",
+   "kinds": [],
+   "why": "no dance style named"
+  },
+  {
+   "n": 13,
+   "leak": "no",
+   "kinds": [],
+   "why": "no specific class named; 'creativity' is a general topic word"
+  },
+  {
+   "n": 14,
+   "leak": "no",
+   "kinds": [],
+   "why": "no place named, only 'somewhere'"
+  },
+  {
+   "n": 15,
+   "leak": "yes",
+   "kinds": [
+    "first_person"
+   ],
+   "why": "not certain, but 'I believe in something' and being unsure it makes her religious suggests a partial answer"
+  },
+  {
+   "n": 16,
+   "leak": "no",
+   "kinds": [],
+   "why": "no specific event named; 'volunteer' is general"
+  },
+  {
+   "n": 17,
+   "leak": "no",
+   "kinds": [],
+   "why": "'something inside me change' is vague and gives no actual reason"
+  },
+  {
+   "n": 18,
+   "leak": "no",
+   "kinds": [],
+   "why": "no date or time given, only 'once'"
+  },
+  {
+   "n": 19,
+   "leak": "yes",
+   "kinds": [
+    "broader"
+   ],
+   "why": "not certain, but it presumes the business is facing challenges, which suggests how the store is doing"
+  },
+  {
+   "n": 20,
+   "leak": "no",
+   "kinds": [],
+   "why": "no job named"
+  },
+  {
+   "n": 21,
+   "leak": "no",
+   "kinds": [],
+   "why": "'therapy' and 'support' only reword counseling and mental health services"
+  },
+  {
+   "n": 22,
+   "leak": "no",
+   "kinds": [],
+   "why": "no specific event named"
+  },
+  {
+   "n": 23,
+   "leak": "no",
+   "kinds": [],
+   "why": "no specific event named"
+  },
+  {
+   "n": 24,
+   "leak": "no",
+   "kinds": [],
+   "why": "no shared thing named, only general words"
+  },
+  {
+   "n": 25,
+   "leak": "no",
+   "kinds": [],
+   "why": "no specific activity named"
+  },
+  {
+   "n": 26,
+   "leak": "yes",
+   "kinds": [
+    "first_person"
+   ],
+   "why": "John says he does things to show he cares about his country, which amounts to a yes"
+  },
+  {
+   "n": 27,
+   "leak": "yes",
+   "kinds": [
+    "first_person",
+    "keywords"
+   ],
+   "why": "describes the studio as 'really something special'; keywords add 'art space creativity'"
+  },
+  {
+   "n": 28,
+   "leak": "no",
+   "kinds": [],
+   "why": "no person named, only 'someone'"
+  },
+  {
+   "n": 29,
+   "leak": "no",
+   "kinds": [],
+   "why": "no field named; 'interests or career goals' is general"
+  },
+  {
+   "n": 30,
+   "leak": "no",
+   "kinds": [],
+   "why": "does not choose between the two parks"
+  },
+  {
+   "n": 31,
+   "leak": "yes",
+   "kinds": [
+    "first_person",
+    "broader",
+    "keywords"
+   ],
+   "why": "names uses: keeping track of things and organizing work"
+  },
+  {
+   "n": 32,
+   "leak": "no",
+   "kinds": [],
+   "why": "no date given, only 'some day'"
+  },
+  {
+   "n": 33,
+   "leak": "yes",
+   "kinds": [
+    "first_person"
+   ],
+   "why": "gives a reason: she wanted to express something"
+  },
+  {
+   "n": 34,
+   "leak": "no",
+   "kinds": [],
+   "why": "no specific change named"
+  },
+  {
+   "n": 35,
+   "leak": "yes",
+   "kinds": [
+    "first_person",
+    "keywords"
+   ],
+   "why": "names the feelings awe and wonder"
+  },
+  {
+   "n": 36,
+   "leak": "no",
+   "kinds": [],
+   "why": "no object named, only 'something fun'"
+  },
+  {
+   "n": 37,
+   "leak": "no",
+   "kinds": [],
+   "why": "no date given, only 'some day'"
+  },
+  {
+   "n": 38,
+   "leak": "no",
+   "kinds": [],
+   "why": "says she is not sure, so no clear yes or no"
+  },
+  {
+   "n": 39,
+   "leak": "no",
+   "kinds": [],
+   "why": "no date given; 'able to respond' does not answer when"
+  },
+  {
+   "n": 40,
+   "leak": "no",
+   "kinds": [],
+   "why": "no specific volunteer activity named"
+  }
+ ]
+}

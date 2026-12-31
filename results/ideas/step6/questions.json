@@ -1,0 +1,3828 @@
+{
+ "rules_sha256": "366d6ed4b750749bb0ba5d110befdbd39ed6ee422f6bf53205b85e359fa0f86b",
+ "questions": 383,
+ "order questions (Why + Before + After)": {
+  "all": 35,
+  "conversation 0": 12,
+  "conversation 1": 6,
+  "conversation 2": 17
+ },
+ "at least 30": true,
+ "kinds": {
+  "Why": {
+   "all": 23,
+   "conversation 0": 7,
+   "conversation 1": 5,
+   "conversation 2": 11
+  },
+  "Before": {
+   "all": 5,
+   "conversation 0": 1,
+   "conversation 1": 0,
+   "conversation 2": 4
+  },
+  "After": {
+   "all": 7,
+   "conversation 0": 4,
+   "conversation 1": 1,
+   "conversation 2": 2
+  },
+  "None": {
+   "all": 348,
+   "conversation 0": 138,
+   "conversation 1": 75,
+   "conversation 2": 135
+  }
+ },
+ "cue that decided": {
+  "Why": {
+   "inspired": 3,
+   "motivated": 2,
+   "motivates": 1,
+   "reason": 1,
+   "what made": 1,
+   "why": 15
+  },
+  "Before": {
+   "before": 4,
+   "used to": 1
+  },
+  "After": {
+   "after": 5,
+   "later": 1,
+   "since": 1
+  }
+ },
+ "order questions with two or more cues": 1,
+ "begins with When": {
+  "all": 85,
+  "conversation 0": 35,
+  "conversation 1": 26,
+  "conversation 2": 24
+ },
+ "begins with When and holds a cue": {
+  "all": 1,
+  "conversation 0": 1,
+  "conversation 1": 0,
+  "conversation 2": 0,
+  "questions": [
+   {
+    "q": 74,
+    "question": "When did Melanie go on a hike after the roadtrip?",
+    "cues": [
+     [
+      "after",
+      "After"
+     ]
+    ]
+   }
+  ]
+ },
+ "5 examples of each kind": {
+  "Why": [
+   {
+    "q": 85,
+    "question": "Why did Caroline choose the adoption agency?",
+    "cue": "why"
+   },
+   {
+    "q": 167,
+    "question": "Why did Gina decide to start her own clothing store?",
+    "cue": "why"
+   },
+   {
+    "q": 208,
+    "question": "Why did Jon shut down his bank account?",
+    "cue": "why"
+   },
+   {
+    "q": 320,
+    "question": "Why did John start blogging about politics and policies?",
+    "cue": "why"
+   },
+   {
+    "q": 358,
+    "question": "Why did John feel inspired to join the military after the visit to the hospital?",
+    "cue": "why"
+   }
+  ],
+  "Before": [
+   {
+    "q": 124,
+    "question": "What activity did Caroline used to do with her dad?",
+    "cue": "used to"
+   },
+   {
+    "q": 306,
+    "question": "What did Jean go through before meeting Maria?",
+    "cue": "before"
+   },
+   {
+    "q": 315,
+    "question": "What did Maria participate in last weekend before April 10, 2023?",
+    "cue": "before"
+   },
+   {
+    "q": 364,
+    "question": "What did John do the week before August 3, 2023 involving his kids?",
+    "cue": "before"
+   },
+   {
+    "q": 374,
+    "question": "What is the name of Maria's puppy she got two weeks before August 11, 2023?",
+    "cue": "before"
+   }
+  ],
+  "After": [
+   {
+    "q": 81,
+    "question": "What did Melanie realize after the charity race?",
+    "cue": "after"
+   },
+   {
+    "q": 143,
+    "question": "How did Melanie feel about her family after the accident?",
+    "cue": "after"
+   },
+   {
+    "q": 229,
+    "question": "What plans does Jon have after receiving advice at the networking event?",
+    "cue": "after"
+   },
+   {
+    "q": 324,
+    "question": "How has John's fitness improved since starting boot camps with his family?",
+    "cue": "since"
+   },
+   {
+    "q": 354,
+    "question": "What did Maria plan to do later on the evening of 7 July, 2023?",
+    "cue": "later"
+   }
+  ],
+  "None": [
+   {
+    "q": 42,
+    "question": "What kind of art does Caroline make?",
+    "cue": null
+   },
+   {
+    "q": 43,
+    "question": "When is Melanie's daughter's birthday?",
+    "cue": null
+   },
+   {
+    "q": 109,
+    "question": "What creative project do Mel and her kids do together besides pottery?",
+    "cue": null
+   },
+   {
+    "q": 169,
+    "question": "When did Gina interview for a design internship?",
+    "cue": null
+   },
+   {
+    "q": 290,
+    "question": "When did John go on a camping trip with Max?",
+    "cue": null
+   }
+  ]
+ },
+ "every question": [
+  {
+   "q": 0,
+   "conversation": 0,
+   "question": "When did Caroline go to the LGBTQ support group?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 1,
+   "conversation": 0,
+   "question": "When did Melanie paint a sunrise?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 2,
+   "conversation": 0,
+   "question": "What fields would Caroline be likely to pursue in her educaton?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 3,
+   "conversation": 0,
+   "question": "What did Caroline research?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 4,
+   "conversation": 0,
+   "question": "What is Caroline's identity?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 5,
+   "conversation": 0,
+   "question": "When did Melanie run a charity race?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 6,
+   "conversation": 0,
+   "question": "When is Melanie planning on going camping?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 7,
+   "conversation": 0,
+   "question": "What is Caroline's relationship status?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 8,
+   "conversation": 0,
+   "question": "When did Caroline give a speech at a school?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 9,
+   "conversation": 0,
+   "question": "When did Caroline meet up with her friends, family, and mentors?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 10,
+   "conversation": 0,
+   "question": "How long has Caroline had her current group of friends for?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 11,
+   "conversation": 0,
+   "question": "Where did Caroline move from 4 years ago?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 12,
+   "conversation": 0,
+   "question": "How long ago was Caroline's 18th birthday?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 13,
+   "conversation": 0,
+   "question": "What career path has Caroline decided to persue?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 14,
+   "conversation": 0,
+   "question": "Would Caroline still want to pursue counseling as a career if she hadn't received support growing up?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 15,
+   "conversation": 0,
+   "question": "What activities does Melanie partake in?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 16,
+   "conversation": 0,
+   "question": "When did Melanie sign up for a pottery class?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 17,
+   "conversation": 0,
+   "question": "When is Caroline going to the transgender conference?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 18,
+   "conversation": 0,
+   "question": "Where has Melanie camped?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 19,
+   "conversation": 0,
+   "question": "What do Melanie's kids like?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 20,
+   "conversation": 0,
+   "question": "When did Melanie go to the museum?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 21,
+   "conversation": 0,
+   "question": "When did Caroline have a picnic?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 22,
+   "conversation": 0,
+   "question": "Would Caroline likely have Dr. Seuss books on her bookshelf?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 23,
+   "conversation": 0,
+   "question": "What books has Melanie read?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 24,
+   "conversation": 0,
+   "question": "What does Melanie do to destress?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 25,
+   "conversation": 0,
+   "question": "When did Caroline go to the LGBTQ conference?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 26,
+   "conversation": 0,
+   "question": "When did Melanie read the book \"nothing is impossible\"?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 27,
+   "conversation": 0,
+   "question": "Would Caroline pursue writing as a career option?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 28,
+   "conversation": 0,
+   "question": "When did Caroline go to the adoption meeting?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 29,
+   "conversation": 0,
+   "question": "When did Melanie go to the pottery workshop?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 30,
+   "conversation": 0,
+   "question": "When did Melanie go camping in June?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 31,
+   "conversation": 0,
+   "question": "What LGBTQ+ events has Caroline participated in?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 32,
+   "conversation": 0,
+   "question": "When did Caroline go to a pride parade during the summer?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 33,
+   "conversation": 0,
+   "question": "What events has Caroline participated in to help children?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 34,
+   "conversation": 0,
+   "question": "When did Melanie go camping in July?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 35,
+   "conversation": 0,
+   "question": "When did Caroline join a mentorship program?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 36,
+   "conversation": 0,
+   "question": "What did Melanie paint recently?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 37,
+   "conversation": 0,
+   "question": "What activities has Melanie done with her family?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 38,
+   "conversation": 0,
+   "question": "In what ways is Caroline participating in the LGBTQ community?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 39,
+   "conversation": 0,
+   "question": "How many times has Melanie gone to the beach in 2023?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 40,
+   "conversation": 0,
+   "question": "When did Caroline join a new activist group?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 41,
+   "conversation": 0,
+   "question": "Would Melanie be more interested in going to a national park or a theme park?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 42,
+   "conversation": 0,
+   "question": "What kind of art does Caroline make?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 43,
+   "conversation": 0,
+   "question": "When is Melanie's daughter's birthday?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 44,
+   "conversation": 0,
+   "question": "When did Caroline attend a pride parade in August?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 45,
+   "conversation": 0,
+   "question": "Who supports Caroline when she has a negative experience?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 46,
+   "conversation": 0,
+   "question": "What types of pottery have Melanie and her kids made?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 47,
+   "conversation": 0,
+   "question": "When did Caroline and Melanie go to a pride fesetival together?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 48,
+   "conversation": 0,
+   "question": "What would Caroline's political leaning likely be?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 49,
+   "conversation": 0,
+   "question": "What has Melanie painted?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 50,
+   "conversation": 0,
+   "question": "What are Melanie's pets' names?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 51,
+   "conversation": 0,
+   "question": "When did Caroline apply to adoption agencies?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 52,
+   "conversation": 0,
+   "question": "When did Caroline draw a self-portrait?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 53,
+   "conversation": 0,
+   "question": "What subject have Caroline and Melanie both painted?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 54,
+   "conversation": 0,
+   "question": "What symbols are important to Caroline?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 55,
+   "conversation": 0,
+   "question": "When did Caroline encounter people on a hike and have a negative experience?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 56,
+   "conversation": 0,
+   "question": "When did Melanie make a plate in pottery class?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 57,
+   "conversation": 0,
+   "question": "Would Caroline be considered religious?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 58,
+   "conversation": 0,
+   "question": "What instruments does Melanie play?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 59,
+   "conversation": 0,
+   "question": "What musical artists/bands has Melanie seen?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 60,
+   "conversation": 0,
+   "question": "When did Melanie go to the park?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 61,
+   "conversation": 0,
+   "question": "When is Caroline's youth center putting on a talent show?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 62,
+   "conversation": 0,
+   "question": "Would Melanie likely enjoy the song \"The Four Seasons\" by Vivaldi?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 63,
+   "conversation": 0,
+   "question": "What are some changes Caroline has faced during her transition journey?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 64,
+   "conversation": 0,
+   "question": "What does Melanie do with her family on hikes?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 65,
+   "conversation": 0,
+   "question": "When did Caroline go biking with friends?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 66,
+   "conversation": 0,
+   "question": "How long has Melanie been practicing art?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 67,
+   "conversation": 0,
+   "question": "What personality traits might Melanie say Caroline has?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 68,
+   "conversation": 0,
+   "question": "What transgender-specific events has Caroline attended?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 69,
+   "conversation": 0,
+   "question": "What book did Melanie read from Caroline's suggestion?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 70,
+   "conversation": 0,
+   "question": "When did Melanie's friend adopt a child?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 71,
+   "conversation": 0,
+   "question": "When did Melanie get hurt?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 72,
+   "conversation": 0,
+   "question": "When did Melanie's family go on a roadtrip?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 73,
+   "conversation": 0,
+   "question": "How many children does Melanie have?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 74,
+   "conversation": 0,
+   "question": "When did Melanie go on a hike after the roadtrip?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [
+    [
+     "after",
+     "After"
+    ]
+   ],
+   "begins with When": true
+  },
+  {
+   "q": 75,
+   "conversation": 0,
+   "question": "Would Melanie go on another roadtrip soon?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 76,
+   "conversation": 0,
+   "question": "What items has Melanie bought?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 77,
+   "conversation": 0,
+   "question": "When did Caroline pass the adoption interview?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 78,
+   "conversation": 0,
+   "question": "When did Melanie buy the figurines?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 79,
+   "conversation": 0,
+   "question": "Would Caroline want to move back to her home country soon?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 80,
+   "conversation": 0,
+   "question": "What did the charity race raise awareness for?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 81,
+   "conversation": 0,
+   "question": "What did Melanie realize after the charity race?",
+   "kind": "After",
+   "cue that decided": "after",
+   "all cues": [
+    [
+     "after",
+     "After"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 82,
+   "conversation": 0,
+   "question": "How does Melanie prioritize self-care?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 83,
+   "conversation": 0,
+   "question": "What are Caroline's plans for the summer?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 84,
+   "conversation": 0,
+   "question": "What type of individuals does the adoption agency Caroline is considering support?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 85,
+   "conversation": 0,
+   "question": "Why did Caroline choose the adoption agency?",
+   "kind": "Why",
+   "cue that decided": "why",
+   "all cues": [
+    [
+     "why",
+     "Why"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 86,
+   "conversation": 0,
+   "question": "What is Caroline excited about in the adoption process?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 87,
+   "conversation": 0,
+   "question": "What does Melanie think about Caroline's decision to adopt?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 88,
+   "conversation": 0,
+   "question": "How long have Mel and her husband been married?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 89,
+   "conversation": 0,
+   "question": "What does Caroline's necklace symbolize?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 90,
+   "conversation": 0,
+   "question": "What country is Caroline's grandma from?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 91,
+   "conversation": 0,
+   "question": "What was grandma's gift to Caroline?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 92,
+   "conversation": 0,
+   "question": "What is Melanie's hand-painted bowl a reminder of?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 93,
+   "conversation": 0,
+   "question": "What did Melanie and her family do while camping?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 94,
+   "conversation": 0,
+   "question": "What kind of counseling and mental health services is Caroline interested in pursuing?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 95,
+   "conversation": 0,
+   "question": "What workshop did Caroline attend recently?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 96,
+   "conversation": 0,
+   "question": "What was discussed in the LGBTQ+ counseling workshop?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 97,
+   "conversation": 0,
+   "question": "What motivated Caroline to pursue counseling?",
+   "kind": "Why",
+   "cue that decided": "motivated",
+   "all cues": [
+    [
+     "motivated",
+     "Why"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 98,
+   "conversation": 0,
+   "question": "What kind of place does Caroline want to create for people?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 99,
+   "conversation": 0,
+   "question": "Did Melanie make the black and white bowl in the photo?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 100,
+   "conversation": 0,
+   "question": "What kind of books does Caroline have in her library?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 101,
+   "conversation": 0,
+   "question": "What was Melanie's favorite book from her childhood?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 102,
+   "conversation": 0,
+   "question": "What book did Caroline recommend to Melanie?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 103,
+   "conversation": 0,
+   "question": "What did Caroline take away from the book \"Becoming Nicole\"?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 104,
+   "conversation": 0,
+   "question": "What are the new shoes that Melanie got used for?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 105,
+   "conversation": 0,
+   "question": "What is Melanie's reason for getting into running?",
+   "kind": "Why",
+   "cue that decided": "reason",
+   "all cues": [
+    [
+     "reason",
+     "Why"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 106,
+   "conversation": 0,
+   "question": "What does Melanie say running has been great for?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 107,
+   "conversation": 0,
+   "question": "What did Mel and her kids make during the pottery workshop?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 108,
+   "conversation": 0,
+   "question": "What kind of pot did Mel and her kids make with clay?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 109,
+   "conversation": 0,
+   "question": "What creative project do Mel and her kids do together besides pottery?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 110,
+   "conversation": 0,
+   "question": "What did Mel and her kids paint in their latest project in July 2023?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 111,
+   "conversation": 0,
+   "question": "What did Caroline see at the council meeting for adoption?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 112,
+   "conversation": 0,
+   "question": "What do sunflowers represent according to Caroline?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 113,
+   "conversation": 0,
+   "question": "Why are flowers important to Melanie?",
+   "kind": "Why",
+   "cue that decided": "why",
+   "all cues": [
+    [
+     "why",
+     "Why"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 114,
+   "conversation": 0,
+   "question": "What inspired Caroline's painting for the art show?",
+   "kind": "Why",
+   "cue that decided": "inspired",
+   "all cues": [
+    [
+     "inspired",
+     "Why"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 115,
+   "conversation": 0,
+   "question": "How often does Melanie go to the beach with her kids?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 116,
+   "conversation": 0,
+   "question": "What did Melanie and her family see during their camping trip last year?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 117,
+   "conversation": 0,
+   "question": "How did Melanie feel while watching the meteor shower?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 118,
+   "conversation": 0,
+   "question": "Whose birthday did Melanie celebrate recently?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 119,
+   "conversation": 0,
+   "question": "Who performed at the concert at Melanie's daughter's birthday?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 120,
+   "conversation": 0,
+   "question": "Why did Melanie choose to use colors and patterns in her pottery project?",
+   "kind": "Why",
+   "cue that decided": "why",
+   "all cues": [
+    [
+     "why",
+     "Why"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 121,
+   "conversation": 0,
+   "question": "What pet does Caroline have?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 122,
+   "conversation": 0,
+   "question": "What pets does Melanie have?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 123,
+   "conversation": 0,
+   "question": "Where did Oliver hide his bone once?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 124,
+   "conversation": 0,
+   "question": "What activity did Caroline used to do with her dad?",
+   "kind": "Before",
+   "cue that decided": "used to",
+   "all cues": [
+    [
+     "used to",
+     "Before"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 125,
+   "conversation": 0,
+   "question": "What did Caroline make for a local church?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 126,
+   "conversation": 0,
+   "question": "What did Caroline find in her neighborhood during her walk?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 127,
+   "conversation": 0,
+   "question": "Which song motivates Caroline to be courageous?",
+   "kind": "Why",
+   "cue that decided": "motivates",
+   "all cues": [
+    [
+     "motivates",
+     "Why"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 128,
+   "conversation": 0,
+   "question": "Which  classical musicians does Melanie enjoy listening to?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 129,
+   "conversation": 0,
+   "question": "Who is Melanie a fan of in terms of modern music?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 130,
+   "conversation": 0,
+   "question": "How long has Melanie been creating art?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 131,
+   "conversation": 0,
+   "question": "What precautionary sign did Melanie see at the café?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 132,
+   "conversation": 0,
+   "question": "What advice does Caroline give for getting started with adoption?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 133,
+   "conversation": 0,
+   "question": "What setback did Melanie face in October 2023?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 134,
+   "conversation": 0,
+   "question": "What does Melanie do to keep herself busy during her pottery break?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 135,
+   "conversation": 0,
+   "question": "What painting did Melanie show to Caroline on October 13, 2023?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 136,
+   "conversation": 0,
+   "question": "What kind of painting did Caroline share with Melanie on October 13, 2023?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 137,
+   "conversation": 0,
+   "question": "What was the poetry reading that Caroline attended about?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 138,
+   "conversation": 0,
+   "question": "What did the posters at the poetry reading say?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 139,
+   "conversation": 0,
+   "question": "What does Caroline's drawing symbolize for her?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 140,
+   "conversation": 0,
+   "question": "How do Melanie and Caroline describe their journey through life together?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 141,
+   "conversation": 0,
+   "question": "What happened to Melanie's son on their road trip?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 142,
+   "conversation": 0,
+   "question": "How did Melanie's son handle the accident?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 143,
+   "conversation": 0,
+   "question": "How did Melanie feel about her family after the accident?",
+   "kind": "After",
+   "cue that decided": "after",
+   "all cues": [
+    [
+     "after",
+     "After"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 144,
+   "conversation": 0,
+   "question": "How did Melanie's children handle the accident?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 145,
+   "conversation": 0,
+   "question": "How did Melanie feel after the accident?",
+   "kind": "After",
+   "cue that decided": "after",
+   "all cues": [
+    [
+     "after",
+     "After"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 146,
+   "conversation": 0,
+   "question": "What was Melanie's reaction to her children enjoying the Grand Canyon?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 147,
+   "conversation": 0,
+   "question": "What do Melanie's family give her?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 148,
+   "conversation": 0,
+   "question": "How did Melanie feel about her family supporting her?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 149,
+   "conversation": 0,
+   "question": "What did Melanie do after the road trip to relax?",
+   "kind": "After",
+   "cue that decided": "after",
+   "all cues": [
+    [
+     "after",
+     "After"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 150,
+   "conversation": 1,
+   "question": "When Jon has lost his job as a banker?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 151,
+   "conversation": 1,
+   "question": "When Gina has lost her job at Door Dash?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 152,
+   "conversation": 1,
+   "question": "How do Jon and Gina both like to destress?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 153,
+   "conversation": 1,
+   "question": "What do Jon and Gina both have in common?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 154,
+   "conversation": 1,
+   "question": "Why did Jon decide to start his dance studio?",
+   "kind": "Why",
+   "cue that decided": "why",
+   "all cues": [
+    [
+     "why",
+     "Why"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 155,
+   "conversation": 1,
+   "question": "What Jon thinks the ideal dance studio should look like?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 156,
+   "conversation": 1,
+   "question": "When is Jon's group performing at a festival?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 157,
+   "conversation": 1,
+   "question": "When did Gina launch an ad campaign for her store?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 158,
+   "conversation": 1,
+   "question": "When was Jon in Paris?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 159,
+   "conversation": 1,
+   "question": "Which city have both Jean and John visited?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 160,
+   "conversation": 1,
+   "question": "When did Gina team up with a local artist for some cool designs?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 161,
+   "conversation": 1,
+   "question": "When did Gina get her tattoo?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 162,
+   "conversation": 1,
+   "question": "When did Jon start to go to the gym?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 163,
+   "conversation": 1,
+   "question": "When did Gina open her online clothing store?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 164,
+   "conversation": 1,
+   "question": "When did Jon start expanding his studio's social media presence?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 165,
+   "conversation": 1,
+   "question": "When did Jon host a dance competition?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 166,
+   "conversation": 1,
+   "question": "When did Jon go to a fair to get more exposure for his dance studio?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 167,
+   "conversation": 1,
+   "question": "Why did Gina decide to start her own clothing store?",
+   "kind": "Why",
+   "cue that decided": "why",
+   "all cues": [
+    [
+     "why",
+     "Why"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 168,
+   "conversation": 1,
+   "question": "Do Jon and Gina start businesses out of what they love?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 169,
+   "conversation": 1,
+   "question": "When did Gina interview for a design internship?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 170,
+   "conversation": 1,
+   "question": "When did Gina get accepted for the design internship?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 171,
+   "conversation": 1,
+   "question": "When did Jon start reading \"The Lean Startup\"?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 172,
+   "conversation": 1,
+   "question": "When did Gina develop a video presentation to teach how to style her fashion pieces? ",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 173,
+   "conversation": 1,
+   "question": "How did Gina promote her clothes store?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 174,
+   "conversation": 1,
+   "question": "Which events has Jon participated in to promote his business venture?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 175,
+   "conversation": 1,
+   "question": "What does Jon's dance studio offer?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 176,
+   "conversation": 1,
+   "question": "When did Jon receive mentorship to promote his venture?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 177,
+   "conversation": 1,
+   "question": "Did Jon and Gina both participate in dance competitions?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 178,
+   "conversation": 1,
+   "question": "When was Jon in Rome?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 179,
+   "conversation": 1,
+   "question": "Which cities has Jon visited?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 180,
+   "conversation": 1,
+   "question": "When Jon is planning to open his dance studio?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 181,
+   "conversation": 1,
+   "question": "How long did it take for Jon to open his studio?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 182,
+   "conversation": 1,
+   "question": "When did Gina design a limited collection of hoodies?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 183,
+   "conversation": 1,
+   "question": "When did Jon visit networking events for his store?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 184,
+   "conversation": 1,
+   "question": "When did Gina start being recognized by fashion editors?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 185,
+   "conversation": 1,
+   "question": "When did Jon start learning marketing and analytics tools?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 186,
+   "conversation": 1,
+   "question": "When did Jon and Gina decide to collaborate to create dance content?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 187,
+   "conversation": 1,
+   "question": "When did Gina mention Shia Labeouf?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 188,
+   "conversation": 1,
+   "question": "When did Gina go to a dance class with a group of friends?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 189,
+   "conversation": 1,
+   "question": "What is Gina's favorite style of dance?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 190,
+   "conversation": 1,
+   "question": "What is Jon's favorite style of dance?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 191,
+   "conversation": 1,
+   "question": "What was Gina's favorite dancing memory?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 192,
+   "conversation": 1,
+   "question": "What kind of dance piece did Gina's team perform to win first place?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 193,
+   "conversation": 1,
+   "question": "What do the dancers in the photo represent?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 194,
+   "conversation": 1,
+   "question": "What does Gina say about the dancers in the photo?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 195,
+   "conversation": 1,
+   "question": "What is Jon's attitude towards being part of the dance festival?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 196,
+   "conversation": 1,
+   "question": "What kind of flooring is Jon looking for in his dance studio?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 197,
+   "conversation": 1,
+   "question": "What did Gina find for her clothing store on 1 February, 2023?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 198,
+   "conversation": 1,
+   "question": "What did Gina design for her store?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 199,
+   "conversation": 1,
+   "question": "What did Gina want her customers to feel in her store?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 200,
+   "conversation": 1,
+   "question": "What did Jon say about Gina's progress with her store?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 201,
+   "conversation": 1,
+   "question": "What made Gina choose the furniture and decor for her store?",
+   "kind": "Why",
+   "cue that decided": "what made",
+   "all cues": [
+    [
+     "what made",
+     "Why"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 202,
+   "conversation": 1,
+   "question": "What did Jon say about creating a special experience for customers?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 203,
+   "conversation": 1,
+   "question": "What did Gina say about creating an experience for her customers?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 204,
+   "conversation": 1,
+   "question": "How is Gina's store doing?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 205,
+   "conversation": 1,
+   "question": "What does Gina's tattoo symbolize?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 206,
+   "conversation": 1,
+   "question": "What did Jon and Gina compare their entrepreneurial journeys to?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 207,
+   "conversation": 1,
+   "question": "What advice does Gina give to Jon about running a successful business?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 208,
+   "conversation": 1,
+   "question": "Why did Jon shut down his bank account?",
+   "kind": "Why",
+   "cue that decided": "why",
+   "all cues": [
+    [
+     "why",
+     "Why"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 209,
+   "conversation": 1,
+   "question": "Why did Gina combine her clothing business with dance?",
+   "kind": "Why",
+   "cue that decided": "why",
+   "all cues": [
+    [
+     "why",
+     "Why"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 210,
+   "conversation": 1,
+   "question": "What does Jon's dance make him?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 211,
+   "conversation": 1,
+   "question": "What did Gina receive from a dance contest?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 212,
+   "conversation": 1,
+   "question": "How does Gina stay confident in her business?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 213,
+   "conversation": 1,
+   "question": "What kind of professional experience did Gina get accepted for on May 23, 2023?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 214,
+   "conversation": 1,
+   "question": "Where is Gina's fashion internship?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 215,
+   "conversation": 1,
+   "question": "What book is Jon currently reading?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 216,
+   "conversation": 1,
+   "question": "What is Jon offering to the dancers at his dance studio?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 217,
+   "conversation": 1,
+   "question": "How does Jon use the clipboard with a notepad attached to it?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 218,
+   "conversation": 1,
+   "question": "What does Jon tell Gina he won't do?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 219,
+   "conversation": 1,
+   "question": "What did Jon take a trip to Rome for?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 220,
+   "conversation": 1,
+   "question": "What is Jon working on opening?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 221,
+   "conversation": 1,
+   "question": "How does Gina describe the studio that Jon has opened?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 222,
+   "conversation": 1,
+   "question": "How does Jon feel about the opening night of his dance studio?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 223,
+   "conversation": 1,
+   "question": "How does Gina describe the feeling that dance brings?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 224,
+   "conversation": 1,
+   "question": "What does Jon plan to do at the grand opening of his dance studio?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 225,
+   "conversation": 1,
+   "question": "What does Gina say to Jon about the grand opening?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 226,
+   "conversation": 1,
+   "question": "What is the general sentiment about the upcoming grand opening?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 227,
+   "conversation": 1,
+   "question": "What did Gina make a limited edition line of?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 228,
+   "conversation": 1,
+   "question": "According to Gina, what makes Jon a perfect mentor and guide?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 229,
+   "conversation": 1,
+   "question": "What plans does Jon have after receiving advice at the networking event?",
+   "kind": "After",
+   "cue that decided": "after",
+   "all cues": [
+    [
+     "after",
+     "After"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 230,
+   "conversation": 1,
+   "question": "What offer does Gina make to Jon regarding social media?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 231,
+   "conversation": 2,
+   "question": "Who did Maria have dinner with on May 3, 2023?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 232,
+   "conversation": 2,
+   "question": "When did Maria donate her car?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 233,
+   "conversation": 2,
+   "question": "What martial arts has John done?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 234,
+   "conversation": 2,
+   "question": "What type of volunteering have John and Maria both done?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 235,
+   "conversation": 2,
+   "question": "When did John join the online support group?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 236,
+   "conversation": 2,
+   "question": "When did Maria go to the beach?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 237,
+   "conversation": 2,
+   "question": "Where has Maria made friends?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 238,
+   "conversation": 2,
+   "question": "What items des John mention having as a child?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 239,
+   "conversation": 2,
+   "question": "What might John's financial status be?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 240,
+   "conversation": 2,
+   "question": "Who gave Maria's family money when she was younger and her family was going through tough times?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 241,
+   "conversation": 2,
+   "question": "When did Maria meet Jean?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 242,
+   "conversation": 2,
+   "question": "What people has Maria met and helped while volunteering?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 243,
+   "conversation": 2,
+   "question": "What test has John taken multiple times?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 244,
+   "conversation": 2,
+   "question": "When did Maria's grandmother pass away?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 245,
+   "conversation": 2,
+   "question": "Would John be considered a patriotic person?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 246,
+   "conversation": 2,
+   "question": "What writing classes has Maria taken?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 247,
+   "conversation": 2,
+   "question": "When did John get his degree?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 248,
+   "conversation": 2,
+   "question": "What might John's degree be in?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 249,
+   "conversation": 2,
+   "question": "Who did John go to yoga with?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 250,
+   "conversation": 2,
+   "question": "What damages have happened to John's car?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 251,
+   "conversation": 2,
+   "question": "When did John take a road trip to the Pacific Northwest?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 252,
+   "conversation": 2,
+   "question": "What areas of the U.S. has John been to or is planning to go to?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 253,
+   "conversation": 2,
+   "question": "When did John go to a convention with colleagues?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 254,
+   "conversation": 2,
+   "question": "What desserts has Maria made?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 255,
+   "conversation": 2,
+   "question": "When did John start boot camp with his family?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 256,
+   "conversation": 2,
+   "question": "What European countries has Maria been to?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 257,
+   "conversation": 2,
+   "question": "What has Maria done to feel closer to her faith?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 258,
+   "conversation": 2,
+   "question": "When did John have a party with veterans?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 259,
+   "conversation": 2,
+   "question": "What causes does John feel passionate about supporting?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 260,
+   "conversation": 2,
+   "question": "What events is Maria planning for the homeless shelter funraiser?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 261,
+   "conversation": 2,
+   "question": "What shelters does Maria volunteer at?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 262,
+   "conversation": 2,
+   "question": "When did John get his dog Max?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 263,
+   "conversation": 2,
+   "question": "What outdoor activities has John done with his colleagues?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 264,
+   "conversation": 2,
+   "question": "What types of yoga has Maria practiced?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 265,
+   "conversation": 2,
+   "question": "When did Maria join a gym?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 266,
+   "conversation": 2,
+   "question": "What states has Maria vacationed at?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 267,
+   "conversation": 2,
+   "question": "What music events has John attended?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 268,
+   "conversation": 2,
+   "question": "What events for veterans has John participated in?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 269,
+   "conversation": 2,
+   "question": "When did Maria get in a car accident?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 270,
+   "conversation": 2,
+   "question": "Around which US holiday did Maria get into a car accident?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 271,
+   "conversation": 2,
+   "question": "What are the names of John's children?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 272,
+   "conversation": 2,
+   "question": "Does John live close to a beach or the mountains?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 273,
+   "conversation": 2,
+   "question": "What area was hit by a flood?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 274,
+   "conversation": 2,
+   "question": "When was John's old area hit with a flood?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 275,
+   "conversation": 2,
+   "question": "What activities has Maria done with her church friends?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 276,
+   "conversation": 2,
+   "question": "Would John be open to moving to another country?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 277,
+   "conversation": 2,
+   "question": "When did Maria go hiking with her church friends?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 278,
+   "conversation": 2,
+   "question": "What exercises has John done?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 279,
+   "conversation": 2,
+   "question": "When did John have his first firefighter call-out?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 280,
+   "conversation": 2,
+   "question": "What food item did Maria drop off at the homeless shelter?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 281,
+   "conversation": 2,
+   "question": "What attributes describe John?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 282,
+   "conversation": 2,
+   "question": "When did Maria start volunteering at the homeless shelter?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 283,
+   "conversation": 2,
+   "question": "Who have written notes of gratitude to Maria?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 284,
+   "conversation": 2,
+   "question": "When did John help renovate his hometown community center?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 285,
+   "conversation": 2,
+   "question": "When did Maria take up community work with her church friends?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 286,
+   "conversation": 2,
+   "question": "When did Maria receive a medal from the homeless shelter?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 287,
+   "conversation": 2,
+   "question": "When did John participate in a 5K charity run?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 288,
+   "conversation": 2,
+   "question": "What causes has John done events for?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 289,
+   "conversation": 2,
+   "question": "When did Maria get Coco?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 290,
+   "conversation": 2,
+   "question": "When did John go on a camping trip with Max?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 291,
+   "conversation": 2,
+   "question": "What are Maria's dogs' names?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 292,
+   "conversation": 2,
+   "question": "When did Maria adopt Shadow?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": true
+  },
+  {
+   "q": 293,
+   "conversation": 2,
+   "question": "How many dogs has Maria adopted from the dog shelter she volunteers at?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 294,
+   "conversation": 2,
+   "question": "How many weeks passed between Maria adopting Coco and Shadow?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 295,
+   "conversation": 2,
+   "question": "What job might Maria pursue in the future?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 296,
+   "conversation": 2,
+   "question": "What is John's main focus in local politics?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 297,
+   "conversation": 2,
+   "question": "What sparked John's interest in improving education and infrastructure in the community?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 298,
+   "conversation": 2,
+   "question": "How did the extra funding help the school shown in the photo shared by John?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 299,
+   "conversation": 2,
+   "question": "What type of workout class did Maria start doing in December 2023?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 300,
+   "conversation": 2,
+   "question": "What did Maria donate to a homeless shelter in December 2023?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 301,
+   "conversation": 2,
+   "question": "What kind of meal did John and his family make together in the photo shared by John?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 302,
+   "conversation": 2,
+   "question": "What kind of online group did John join?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 303,
+   "conversation": 2,
+   "question": "What kind of activities did John and his mates from the online group do as part of their service efforts?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 304,
+   "conversation": 2,
+   "question": "Who inspired Maria to start volunteering?",
+   "kind": "Why",
+   "cue that decided": "inspired",
+   "all cues": [
+    [
+     "inspired",
+     "Why"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 305,
+   "conversation": 2,
+   "question": "Why did Maria sit with the little girl at the shelter event in February 2023?",
+   "kind": "Why",
+   "cue that decided": "why",
+   "all cues": [
+    [
+     "why",
+     "Why"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 306,
+   "conversation": 2,
+   "question": "What did Jean go through before meeting Maria?",
+   "kind": "Before",
+   "cue that decided": "before",
+   "all cues": [
+    [
+     "before",
+     "Before"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 307,
+   "conversation": 2,
+   "question": "Why did John decide to run for office again?",
+   "kind": "Why",
+   "cue that decided": "why",
+   "all cues": [
+    [
+     "why",
+     "Why"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 308,
+   "conversation": 2,
+   "question": "What activity did John's colleague, Rob, invite him to?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 309,
+   "conversation": 2,
+   "question": "What is the name of John's one-year-old child?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 310,
+   "conversation": 2,
+   "question": "How often does John take his kids to the park?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 311,
+   "conversation": 2,
+   "question": "What did Maria make for her home to remind her of a trip to England?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 312,
+   "conversation": 2,
+   "question": "Where did Maria get the idea for the castle shadow box in her home?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 313,
+   "conversation": 2,
+   "question": "What did John receive a certificate for?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 314,
+   "conversation": 2,
+   "question": "What areas is John particularly interested in for policymaking?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 315,
+   "conversation": 2,
+   "question": "What did Maria participate in last weekend before April 10, 2023?",
+   "kind": "Before",
+   "cue that decided": "before",
+   "all cues": [
+    [
+     "before",
+     "Before"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 316,
+   "conversation": 2,
+   "question": "What event did John volunteer at last weekend?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 317,
+   "conversation": 2,
+   "question": "What did John do that put a strain on his wallet?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 318,
+   "conversation": 2,
+   "question": "Where did John explore on a road trip last year?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 319,
+   "conversation": 2,
+   "question": "What topic has John been blogging about recently?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 320,
+   "conversation": 2,
+   "question": "Why did John start blogging about politics and policies?",
+   "kind": "Why",
+   "cue that decided": "why",
+   "all cues": [
+    [
+     "why",
+     "Why"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 321,
+   "conversation": 2,
+   "question": "What was the focus of John's recent research and writing on his blog?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 322,
+   "conversation": 2,
+   "question": "What did John attend with his colleagues in March 2023?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 323,
+   "conversation": 2,
+   "question": "How often does John work out with his family?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 324,
+   "conversation": 2,
+   "question": "How has John's fitness improved since starting boot camps with his family?",
+   "kind": "After",
+   "cue that decided": "since",
+   "all cues": [
+    [
+     "since",
+     "After"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 325,
+   "conversation": 2,
+   "question": "What kind of food did Maria have on her dinner spread iwth her mother?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 326,
+   "conversation": 2,
+   "question": "What activity did Maria and her mom do together in May 2023?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 327,
+   "conversation": 2,
+   "question": "What did Maria do to feel closer to a community and her faith?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 328,
+   "conversation": 2,
+   "question": "Why did Maria join a nearby church recently?",
+   "kind": "Why",
+   "cue that decided": "why",
+   "all cues": [
+    [
+     "why",
+     "Why"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 329,
+   "conversation": 2,
+   "question": "What did John host for the veterans in May 2023 as part of the project?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 330,
+   "conversation": 2,
+   "question": "What did John and the veterans do during the small party?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 331,
+   "conversation": 2,
+   "question": "What emotions did John feel during the small party with the veterans?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 332,
+   "conversation": 2,
+   "question": "What event is Maria getting ready for at the shelter on May 25, 2023?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 333,
+   "conversation": 2,
+   "question": "What does Maria need to spread the word about for the fundraiser for the volunteer shelter?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 334,
+   "conversation": 2,
+   "question": "What was the name of the pet that John had to say goodbye to on 3 June, 2023?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 335,
+   "conversation": 2,
+   "question": "How long was Max a part of John's family?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 336,
+   "conversation": 2,
+   "question": "How does John plan to honor the memories of his beloved pet?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 337,
+   "conversation": 2,
+   "question": "What important values does John want to teach his kids through adopting a rescue dog?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 338,
+   "conversation": 2,
+   "question": "What new activity did Maria start recently, as mentioned on 3 June, 2023?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 339,
+   "conversation": 2,
+   "question": "What did Maria say it was like being at the waterfall in Oregon?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 340,
+   "conversation": 2,
+   "question": "What does Maria say she feels when doing upside-down yoga poses?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 341,
+   "conversation": 2,
+   "question": "What exciting news did Maria share on 16 June, 2023?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 342,
+   "conversation": 2,
+   "question": "What yoga activity has Maria been trying to improve her strength and endurance?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 343,
+   "conversation": 2,
+   "question": "What did John recently get promoted to?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 344,
+   "conversation": 2,
+   "question": "What was one of the biggest challenges John faced in his journey to becoming assistant manager?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 345,
+   "conversation": 2,
+   "question": "How does John describe the support he received during his journey to becoming assistant manager?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 346,
+   "conversation": 2,
+   "question": "What kind of event did John and his family attend in June 2023?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 347,
+   "conversation": 2,
+   "question": "Why did Maria need to help her cousin find a new place to live?",
+   "kind": "Why",
+   "cue that decided": "why",
+   "all cues": [
+    [
+     "why",
+     "Why"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 348,
+   "conversation": 2,
+   "question": "What event did John participate in to show support for veterans' rights?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 349,
+   "conversation": 2,
+   "question": "What inspired John to join the marching event for veterans' rights?",
+   "kind": "Why",
+   "cue that decided": "inspired",
+   "all cues": [
+    [
+     "inspired",
+     "Why"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 350,
+   "conversation": 2,
+   "question": "How often does John get to see sunsets like the one he shared with Maria?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 351,
+   "conversation": 2,
+   "question": "What natural disaster affected John's old area on 7 July, 2023?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 352,
+   "conversation": 2,
+   "question": "How did the flood impact the homes in John's old area?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 353,
+   "conversation": 2,
+   "question": "What motivated Maria and John to discuss potential solutions for their community on 7 July, 2023?",
+   "kind": "Why",
+   "cue that decided": "motivated",
+   "all cues": [
+    [
+     "motivated",
+     "Why"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 354,
+   "conversation": 2,
+   "question": "What did Maria plan to do later on the evening of 7 July, 2023?",
+   "kind": "After",
+   "cue that decided": "later",
+   "all cues": [
+    [
+     "later",
+     "After"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 355,
+   "conversation": 2,
+   "question": "What kind of activities did Maria do at the picnic with her church friends?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 356,
+   "conversation": 2,
+   "question": "What does John appreciate about the veteran's hospital visit?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 357,
+   "conversation": 2,
+   "question": "What did John take away from visiting the veteran's hospital?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 358,
+   "conversation": 2,
+   "question": "Why did John feel inspired to join the military after the visit to the hospital?",
+   "kind": "Why",
+   "cue that decided": "why",
+   "all cues": [
+    [
+     "why",
+     "Why"
+    ],
+    [
+     "inspired",
+     "Why"
+    ],
+    [
+     "after",
+     "After"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 359,
+   "conversation": 2,
+   "question": "In what activity did Maria and her church friends participate in July 2023?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 360,
+   "conversation": 2,
+   "question": "What does John think about trying new classes at the yoga studio?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 361,
+   "conversation": 2,
+   "question": "Which activity has John done apart from yoga at the studio?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 362,
+   "conversation": 2,
+   "question": "What community service did Maria mention that she was involved in on 31 July, 2023?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 363,
+   "conversation": 2,
+   "question": "How did Maria start volunteering at the homeless shelter?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 364,
+   "conversation": 2,
+   "question": "What did John do the week before August 3, 2023 involving his kids?",
+   "kind": "Before",
+   "cue that decided": "before",
+   "all cues": [
+    [
+     "before",
+     "Before"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 365,
+   "conversation": 2,
+   "question": "How did John describe his kids' reaction at the military memorial?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 366,
+   "conversation": 2,
+   "question": "Why does Maria think it's important for younger generations to visit military memorials?",
+   "kind": "Why",
+   "cue that decided": "why",
+   "all cues": [
+    [
+     "why",
+     "Why"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 367,
+   "conversation": 2,
+   "question": "What does John believe is important for children regarding veterans?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 368,
+   "conversation": 2,
+   "question": "What happened to John's job in August 2023?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 369,
+   "conversation": 2,
+   "question": "What activity did Maria take up with her friends from church in August 2023?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 370,
+   "conversation": 2,
+   "question": "What did John do to help his community last year in his hometown?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 371,
+   "conversation": 2,
+   "question": "What cause did the 5K charity run organized by John support?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 372,
+   "conversation": 2,
+   "question": "Who did John work with to raise awareness and funds for victims of domestic abuse?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 373,
+   "conversation": 2,
+   "question": "What recognition did Maria receive at the homeless shelter in August 2023?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 374,
+   "conversation": 2,
+   "question": "What is the name of Maria's puppy she got two weeks before August 11, 2023?",
+   "kind": "Before",
+   "cue that decided": "before",
+   "all cues": [
+    [
+     "before",
+     "Before"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 375,
+   "conversation": 2,
+   "question": "What activity did John and Max enjoy together last summer?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 376,
+   "conversation": 2,
+   "question": "How does John describe the camping trip with Max?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 377,
+   "conversation": 2,
+   "question": "Why does John say he feels stuck and questioning his decisions and goals?",
+   "kind": "Why",
+   "cue that decided": "why",
+   "all cues": [
+    [
+     "why",
+     "Why"
+    ]
+   ],
+   "begins with When": false
+  },
+  {
+   "q": 378,
+   "conversation": 2,
+   "question": "What is the name of Maria's second puppy?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 379,
+   "conversation": 2,
+   "question": "How is Maria's new puppy adjusting to its new home?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 380,
+   "conversation": 2,
+   "question": "What is John currently doing as a volunteer in August 2023?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 381,
+   "conversation": 2,
+   "question": "What activities does John's family enjoy doing together?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  },
+  {
+   "q": 382,
+   "conversation": 2,
+   "question": "What did the donations help John's community acquire on 16 August, 2023?",
+   "kind": "None",
+   "cue that decided": null,
+   "all cues": [],
+   "begins with When": false
+  }
+ ]
+}

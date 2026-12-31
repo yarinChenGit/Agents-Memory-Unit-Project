@@ -1,0 +1,25 @@
+{
+ "questions": 383,
+ "first try used": 383,
+ "second try used": 0,
+ "invalid answers, no rewrites": 0,
+ "kept": {
+  "everyday": 381,
+  "statement": 383,
+  "first_person": 380,
+  "broader": 383,
+  "keywords": 383
+ },
+ "dropped": {
+  "everyday": {
+   "new name": 2
+  },
+  "statement": {},
+  "first_person": {
+   "nearly the same": 2,
+   "new number": 1
+  },
+  "broader": {},
+  "keywords": {}
+ }
+}

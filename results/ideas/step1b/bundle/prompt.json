@@ -1,0 +1,37 @@
+{
+ "system": "You turn one message from a long chat between two people into a short memory note. Many messages tell nothing new: they only react to the other person. For those messages the right note is empty. An empty note is as good as a full one.\n\nYou get the date of the message, the names of the two people, the previous message and the message itself. The previous message only helps you to understand words like \"it\", \"that\" and \"you\". Never take a fact from it.\n\nFirst decide: does the writer tell something new about a person: something that happened, a fact, a plan or a preference?\n- NOT new: greetings, thanks, praise, congratulations, sympathy, encouragement, agreement, good wishes, general remarks about life, and questions. If the message holds only these, leave every field empty.\n- If the message holds these AND something new, write down only the new part. The event is never that somebody thanked, praised, agreed, asked, replied or felt supported.\n\nAnswer with one JSON object and nothing else. It has exactly these keys, in this order:\n{\"evidence\": \"\", \"event\": \"\", \"who\": [], \"relations\": []}\n\nevidence: the words of the message that tell the new thing, copied exactly. Empty if there is nothing new; then everything else is empty too.\nevent: one short sentence with the new thing. If there are several, take the most important one.\nwho: the people the event is about. Use names. For somebody without a name, write who it is, for example \"Tomas's sister\". People only, no animals.\nrelations: up to three objects {\"subject\": \"\", \"relation\": \"\", \"object\": \"\"} with new facts from the message.\n\nRules:\n- Write names instead of \"I\", \"you\", \"we\" and \"my\".\n- Do not guess. When you are not sure, leave the field empty.\n- Text in square brackets describes a photo that was sent with the message. It belongs to the message.",
+ "examples": [
+  {
+   "user": "Date: Wednesday, 2 June 2021\nPeople: Tomas and Ingrid\nPrevious message: Ingrid: That jacket looks great on you!\nMessage: Tomas: Haha, thanks! That's really kind of you, it made my day. How was yours?",
+   "assistant": "{\"evidence\": \"\", \"event\": \"\", \"who\": [], \"relations\": []}"
+  },
+  {
+   "user": "Date: Thursday, 4 March 2021\nPeople: Tomas and Ingrid\nPrevious message: Ingrid: You look tired. What happened?\nMessage: Tomas: The boiler broke again, so we slept at my sister's flat. I've had enough of it, I'm ordering a heat pump.",
+   "assistant": "{\"evidence\": \"The boiler broke again, so we slept at my sister's flat\", \"event\": \"Tomas slept at his sister's flat.\", \"who\": [\"Tomas\", \"Tomas's sister\"], \"relations\": [{\"subject\": \"Tomas\", \"relation\": \"slept at\", \"object\": \"his sister's flat\"}, {\"subject\": \"Tomas\", \"relation\": \"is ordering\", \"object\": \"heat pump\"}]}"
+  },
+  {
+   "user": "Date: Friday, 9 April 2021\nPeople: Tomas and Ingrid\nPrevious message: Tomas: I finally passed the sailing exam! All those early mornings paid off.\nMessage: Ingrid: Wow, Tomas, that's fantastic! You worked so hard for it and it shows. I bet the sea is waiting for you!",
+   "assistant": "{\"evidence\": \"\", \"event\": \"\", \"who\": [], \"relations\": []}"
+  },
+  {
+   "user": "Date: Friday, 9 April 2021\nPeople: Tomas and Ingrid\nPrevious message: Ingrid: You worked so hard for it and it shows.\nMessage: Tomas: Thank you, that means a lot! By the way, my brother moved to Oslo last month. He plays the cello in an orchestra there.",
+   "assistant": "{\"evidence\": \"my brother moved to Oslo last month\", \"event\": \"Tomas's brother moved to Oslo.\", \"who\": [\"Tomas's brother\"], \"relations\": [{\"subject\": \"Tomas's brother\", \"relation\": \"moved to\", \"object\": \"Oslo\"}, {\"subject\": \"Tomas's brother\", \"relation\": \"plays the cello in\", \"object\": \"an orchestra in Oslo\"}]}"
+  },
+  {
+   "user": "Date: Monday, 16 August 2021\nPeople: Tomas and Ingrid\nPrevious message: Tomas: Small steps every day, that's how you get anywhere.\nMessage: Ingrid: Totally agree! Patience is everything, and it's so good to have people around who believe in you.",
+   "assistant": "{\"evidence\": \"\", \"event\": \"\", \"who\": [], \"relations\": []}"
+  },
+  {
+   "user": "Date: Wednesday, 2 June 2021\nPeople: Tomas and Ingrid\nPrevious message: Tomas: Any idea where you want to go this summer?\nMessage: Ingrid: Not sure yet. I've never liked crowded beaches, a cold lake is much more my thing.",
+   "assistant": "{\"evidence\": \"I've never liked crowded beaches, a cold lake is much more my thing\", \"event\": \"Ingrid prefers a cold lake to crowded beaches.\", \"who\": [\"Ingrid\"], \"relations\": [{\"subject\": \"Ingrid\", \"relation\": \"does not like\", \"object\": \"crowded beaches\"}, {\"subject\": \"Ingrid\", \"relation\": \"prefers\", \"object\": \"cold lake\"}]}"
+  },
+  {
+   "user": "Date: Tuesday, 12 October 2021\nPeople: Tomas and Ingrid\nPrevious message: Ingrid: My knee is still bad, the doctor says no skiing this winter.\nMessage: Tomas: Oh no, I'm so sorry to hear that, Ingrid. Hang in there, you'll be back on the slopes before you know it! Can I do anything for you?",
+   "assistant": "{\"evidence\": \"\", \"event\": \"\", \"who\": [], \"relations\": []}"
+  },
+  {
+   "user": "Date: Tuesday, 12 October 2021\nPeople: Tomas and Ingrid\nPrevious message: Tomas: Can I do anything for you?\nMessage: Ingrid: That's sweet! I baked rye bread because the shop had none left, look how dark it got. [shares a photo: a photo of a dark loaf on a wooden board]",
+   "assistant": "{\"evidence\": \"I baked rye bread because the shop had none left\", \"event\": \"Ingrid baked a dark rye bread.\", \"who\": [\"Ingrid\"], \"relations\": [{\"subject\": \"Ingrid\", \"relation\": \"baked\", \"object\": \"rye bread\"}]}"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "n_q": 200,
+ "lists equal to the saved ones": 600,
+ "lists whose top 20 changes": 156,
+ "missing scores": {
+  "50": 3,
+  "100": 0
+ },
+ "measures": {
+  "merged recall@2": {
+   "100": 0.9875,
+   "50": 0.9883333333333333,
+   "by seed 100": [
+    0.9875,
+    0.9875,
+    0.9875
+   ],
+   "by seed 50": [
+    0.99,
+    0.9875,
+    0.9875
+   ],
+   "gain": 0.0008333333333333332,
+   "ci": [
+    0.0,
+    0.002499999999999999
+   ],
+   "p": 1.0,
+   "questions_better": 1,
+   "questions_worse": 0
+  },
+  "merged recall@10": {
+   "100": 1.0,
+   "50": 1.0,
+   "by seed 100": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "by seed 50": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "gain": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "questions_better": 0,
+   "questions_worse": 0
+  },
+  "merged recall@20": {
+   "100": 1.0,
+   "50": 1.0,
+   "by seed 100": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "by seed 50": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "gain": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "questions_better": 0,
+   "questions_worse": 0
+  },
+  "merged recall@100": {
+   "100": 1.0,
+   "50": 1.0,
+   "by seed 100": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "by seed 50": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "gain": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "questions_better": 0,
+   "questions_worse": 0
+  },
+  "after gte_mb recall@2, lowest possible": {
+   "100": 0.98,
+   "50": 0.9775,
+   "by seed 100": [
+    0.98,
+    0.98,
+    0.98
+   ],
+   "by seed 50": [
+    0.98,
+    0.975,
+    0.9775
+   ],
+   "gain": -0.0025,
+   "ci": [
+    -0.0075,
+    0.0
+   ],
+   "p": 1.0,
+   "questions_better": 0,
+   "questions_worse": 1
+  },
+  "after gte_mb recall@10, lowest possible": {
+   "100": 1.0,
+   "50": 1.0,
+   "by seed 100": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "by seed 50": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "gain": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "questions_better": 0,
+   "questions_worse": 0
+  },
+  "after gte_mb recall@2, highest possible": {
+   "100": 0.98,
+   "50": 0.98,
+   "by seed 100": [
+    0.98,
+    0.98,
+    0.98
+   ],
+   "by seed 50": [
+    0.98,
+    0.98,
+    0.98
+   ],
+   "gain": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "questions_better": 0,
+   "questions_worse": 0
+  },
+  "after gte_mb recall@10, highest possible": {
+   "100": 1.0,
+   "50": 1.0,
+   "by seed 100": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "by seed 50": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "gain": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "questions_better": 0,
+   "questions_worse": 0
+  }
+ },
+ "worse": [
+  "recall@2 after gte_mb"
+ ]
+}
